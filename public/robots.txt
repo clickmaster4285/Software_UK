@@ -13,6 +13,7 @@ Disallow: /api
 Disallow: /api/
 Disallow: /login
 Disallow: /login/
+Disallow: /erp-preview
 
 # Block Next.js RSC duplicate crawl URLs
 Disallow: /*?_rsc=

@@ -67,11 +67,15 @@ export default function RootLayout({ children }) {
           function gtag(){dataLayer.push(arguments);}
           gtag('js', new Date());
         `}</Script>
-        <Script
-          id="gtm"
-          src={`https://www.googletagmanager.com/gtm.js?id=${GTM_ID}`}
-          strategy="afterInteractive"
-        />
+        {/* Not on /erp-preview (the ERP editor's draft preview): no analytics there. */}
+        <Script id="gtm" strategy="afterInteractive">{`
+          if (window.location.pathname.indexOf('/erp-preview') !== 0) {
+            var s = document.createElement('script');
+            s.async = true;
+            s.src = 'https://www.googletagmanager.com/gtm.js?id=${GTM_ID}';
+            document.head.appendChild(s);
+          }
+        `}</Script>
         <JsonLd schema={organizationSchema()} />
         <JsonLd schema={webSiteSchema()} />
         <ToasterProvider />

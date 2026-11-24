@@ -14,11 +14,14 @@ export default function ErpPreviewRefresh({ allowedOrigins = [] }) {
     const [pending, startTransition] = useTransition();
     // Editors waiting for "erp-preview:refreshed".
     const waiting = useRef([]);
+    // A new array arrives on every refresh: key the effects on its contents so
+    // "ready" is sent once and the listener isn't re-attached each time.
+    const originsKey = allowedOrigins.join(",");
 
     useEffect(() => {
         if (window.parent === window)
             return;
-        for (const origin of allowedOrigins) {
+        for (const origin of originsKey.split(",").filter(Boolean)) {
             try {
                 window.parent.postMessage({ type: "erp-preview:ready" }, origin);
             }
@@ -26,11 +29,12 @@ export default function ErpPreviewRefresh({ allowedOrigins = [] }) {
                 // Origin mismatch: the message is simply not delivered.
             }
         }
-    }, [allowedOrigins]);
+    }, [originsKey]);
 
     useEffect(() => {
+        const allowed = originsKey.split(",").filter(Boolean);
         const onMessage = (event) => {
-            if (!allowedOrigins.includes(event.origin))
+            if (!allowed.includes(event.origin))
                 return;
             if (event.data?.type !== "erp-preview:refresh")
                 return;
@@ -39,7 +43,7 @@ export default function ErpPreviewRefresh({ allowedOrigins = [] }) {
         };
         window.addEventListener("message", onMessage);
         return () => window.removeEventListener("message", onMessage);
-    }, [allowedOrigins, router]);
+    }, [originsKey, router]);
 
     // Once the refreshed draft has rendered, tell every waiting editor.
     useEffect(() => {

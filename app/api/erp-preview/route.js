@@ -1,10 +1,10 @@
 // app/api/erp-preview/route.js
-// The ERP page editor calls this to detect that the site supports the live
-// preview (/erp-preview). No auth and no other data.
+// The ERP backend calls this to detect that the site supports the live
+// editor preview (/erp-preview). No auth and no other data.
 import { NextResponse } from "next/server";
 
-export const dynamic = "force-static";
+export const dynamic = "force-dynamic";
 
 export function GET() {
-  return NextResponse.json({ erpPreview: true });
+  return NextResponse.json({ erpPreview: true }, { headers: { "Cache-Control": "no-store" } });
 }
