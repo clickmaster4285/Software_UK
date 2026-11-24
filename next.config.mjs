@@ -1,4 +1,47 @@
 import { industrySlugRedirects } from './data/industry-slug-redirects.js';
+import nextEnv from '@next/env';
+
+// Load .env / .env.local here too, so CMS_API_URL and ERP_ADMIN_ORIGINS below
+// (image + framing security headers) always match the values lib/cms.js uses.
+nextEnv.loadEnvConfig(process.cwd());
+
+// ERP (CMS) backend: uploaded images are served from {CMS_API_URL}/uploads/…
+const CMS_API_URL = (process.env.CMS_API_URL || 'https://apierp.clickmasters.pk').replace(/\/+$/, '');
+const cmsApi = new URL(CMS_API_URL);
+
+// ERP dashboard origins that may show /erp-preview in an iframe (same parsing
+// as lib/erp-admin-origins.js).
+const ERP_ADMIN_ORIGINS = [
+  ...new Set(
+    String(process.env.ERP_ADMIN_ORIGINS || 'https://erp.clickmasters.pk')
+      .split(',')
+      .map((value) => {
+        try {
+          const url = new URL(value.trim());
+          return /^https?:$/.test(url.protocol) ? url.origin : '';
+        } catch {
+          return '';
+        }
+      })
+      .filter(Boolean),
+  ),
+];
+
+const csp = (frameAncestors) =>
+  [
+    "default-src 'self'",
+    "script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.google-analytics.com",
+    "style-src 'self' 'unsafe-inline'",
+    `img-src 'self' data: blob: https://images.unsplash.com https://img.icons8.com https://cdn.jsdelivr.net https://upload.wikimedia.org https://www.transparenttextures.com https://www.googletagmanager.com https://www.google-analytics.com ${cmsApi.origin}`,
+    "font-src 'self'",
+    "connect-src 'self' https://www.googletagmanager.com https://www.google-analytics.com https://region1.google-analytics.com",
+    "worker-src 'self' blob:",
+    // YouTube / Vimeo embeds from ERP "video" sections.
+    'frame-src https://www.googletagmanager.com https://www.youtube-nocookie.com https://player.vimeo.com',
+    `frame-ancestors ${frameAncestors}`,
+    "base-uri 'self'",
+    "form-action 'self'",
+  ].join('; ');
 
 /** @type {import('next').NextConfig} */
 const nextConfig = {
@@ -42,7 +85,13 @@ const nextConfig = {
       {
         protocol: 'https',
         hostname: 'www.magnific.com',
-      }
+      },
+      {
+        // ERP uploads (pages created in the ERP)
+        protocol: cmsApi.protocol.replace(':', ''),
+        hostname: cmsApi.hostname,
+        pathname: '/uploads/**',
+      },
     ],
   },
   experimental: {
@@ -57,15 +106,27 @@ const nextConfig = {
         source: '/:path*',
         headers: [
           { key: 'X-Robots-Tag', value: 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1' },
-          { key: 'X-Frame-Options', value: 'SAMEORIGIN' },
           { key: 'X-Content-Type-Options', value: 'nosniff' },
           { key: 'Referrer-Policy', value: 'strict-origin-when-cross-origin' },
           { key: 'Permissions-Policy', value: 'camera=(), microphone=(), geolocation=(), payment=(), usb=(), interest-cohort=()' },
           { key: 'Strict-Transport-Security', value: 'max-age=63072000; includeSubDomains' },
-          {
-            key: 'Content-Security-Policy',
-            value: "default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.google-analytics.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://images.unsplash.com https://img.icons8.com https://cdn.jsdelivr.net https://upload.wikimedia.org https://www.transparenttextures.com https://www.googletagmanager.com https://www.google-analytics.com; font-src 'self'; connect-src 'self' https://www.googletagmanager.com https://www.google-analytics.com https://region1.google-analytics.com; worker-src 'self' blob:; frame-src https://www.googletagmanager.com; frame-ancestors 'self'; base-uri 'self'; form-action 'self'",
-          },
+        ],
+      },
+      {
+        // Every page except the ERP live preview: same-origin framing only.
+        source: '/:path((?!erp-preview$).*)',
+        headers: [
+          { key: 'X-Frame-Options', value: 'SAMEORIGIN' },
+          { key: 'Content-Security-Policy', value: csp("'self'") },
+        ],
+      },
+      {
+        // /erp-preview is shown inside the ERP page editor.
+        source: '/erp-preview',
+        headers: [
+          { key: 'Content-Security-Policy', value: csp(["'self'", ...ERP_ADMIN_ORIGINS].join(' ')) },
+          { key: 'X-Robots-Tag', value: 'noindex, nofollow' },
+          { key: 'Cache-Control', value: 'no-store' },
         ],
       },
     ];

@@ -574,3 +574,21 @@
 .service-card-tilt:hover .card-image-zoom {
   transform: scale(1.08);
 }
+/* ERP sections (components/cms/CmsReveal.jsx): scroll-driven reveal, CSS only.
+   Without support (or with reduced motion) content is simply shown. */
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .cms-reveal {
+      animation: cms-reveal-fade-up linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 35%;
+    }
+    .cms-reveal-fade { animation-name: cms-reveal-fade; }
+    .cms-reveal-zoom { animation-name: cms-reveal-zoom; }
+    .cms-reveal-slide-in { animation-name: cms-reveal-slide-in; }
+  }
+}
+@keyframes cms-reveal-fade-up { from { opacity: 0; transform: translateY(28px); } }
+@keyframes cms-reveal-fade { from { opacity: 0; } }
+@keyframes cms-reveal-zoom { from { opacity: 0; transform: scale(0.97); } }
+@keyframes cms-reveal-slide-in { from { opacity: 0; transform: translateX(-28px); } }

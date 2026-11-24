@@ -4,6 +4,7 @@ import "./globals.css";
 import Providers from "@/components/Providers";
 import { ToasterProvider } from "@/components/ToasterProvider";
 import JsonLd from "@/components/JsonLd";
+import ErpPageEdits from "@/components/cms/ErpPageEdits";
 import { organizationSchema, webSiteSchema } from "@/app/metadata-config";
 
 const GTM_ID = "GTM-N4W55GFS";
@@ -74,6 +75,8 @@ export default function RootLayout({ children }) {
         <JsonLd schema={organizationSchema()} />
         <JsonLd schema={webSiteSchema()} />
         <ToasterProvider />
+        {/* Applies visual edits published in the ERP (Page Editing). Renders nothing. */}
+        <ErpPageEdits />
         <Providers>
           {children}
         </Providers>
