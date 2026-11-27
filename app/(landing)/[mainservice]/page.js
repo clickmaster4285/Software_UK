@@ -1,8 +1,14 @@
 // \app\(landing)\[mainservice]\page.js
-import { notFound } from 'next/navigation';
 import { getServiceData, getAllServiceSlugs } from '@/data/main-services';
 import { metadataConfig, breadcrumbSchema, faqSchema, serviceSchema, siteConfig } from '@/app/metadata-config';
 import ServiceClient from './main-service';
+import CmsRoute, { cmsPath, cmsRouteMetadata } from '@/components/cms/CmsRoute';
+import { withEditedPageSeo } from '@/lib/erp-edits';
+
+// Slugs that are not a service category fall back to pages created in the ERP
+// (rendered on demand). ERP publishes refresh instantly via /api/erp-revalidate;
+// this interval is only a safety net.
+export const revalidate = 300;
 
 // Generate static paths for all services at build time
 export async function generateStaticParams() {
@@ -15,7 +21,7 @@ export async function generateMetadata({ params }) {
    const serviceData = getServiceData(mainservice);
 
    if (!serviceData) {
-      return { title: 'Service Not Found' };
+      return cmsRouteMetadata(cmsPath([mainservice]));
    }
 
    const metadata = metadataConfig.serviceDetail(
@@ -28,7 +34,7 @@ export async function generateMetadata({ params }) {
       metadata.keywords = serviceData.metaKeywords;
    }
 
-   return metadata;
+   return withEditedPageSeo(`/${mainservice}`, metadata);
 }
 
 export default async function ServicePage({ params }) {
@@ -40,7 +46,8 @@ export default async function ServicePage({ params }) {
    const mainData = getServiceData(mainservice);
 
    if (!mainData) {
-      notFound();
+      // Not a service category: a page created in the ERP, or the normal 404.
+      return <CmsRoute path={cmsPath([mainservice])} />;
    }
 
    const pageUrl = `${siteConfig.url}/${mainservice}`;

@@ -1,6 +1,6 @@
 
 import dynamic from 'next/dynamic';
-import { notFound, redirect } from 'next/navigation';
+import { redirect } from 'next/navigation';
 import Script from 'next/script';
 import {
   breadcrumbSchema,
@@ -24,6 +24,8 @@ import { ServicesSection } from '@/components/landing/sub-services/ServicesSecti
 import { EngineeringBaseline } from '@/components/landing/sub-services/EngineeringBaseline';
 import { WhyChooseUs } from '@/components/landing/sub-services/WhyChooseUs';
 import { ClientScrollWheel } from './ClientScrollWheel';
+import CmsRoute, { cmsPath, cmsRouteMetadata } from '@/components/cms/CmsRoute';
+import { withEditedPageSeo } from '@/lib/erp-edits';
 
 // Dynamically import heavy below-the-fold components
 const ProcessSection = dynamic(() => import('@/components/landing/sub-services/ProcessSection').then(mod => mod.ProcessSection));
@@ -54,6 +56,10 @@ const defaultFaqs = homepageFaqSchema.mainEntity.map((item) => ({
   answer: item.acceptedAnswer.text,
 }));
 
+// Other paths fall back to ERP-created pages, rendered on demand; publishes
+// refresh instantly via /api/erp-revalidate (this is a safety net).
+export const revalidate = 300;
+
 export async function generateStaticParams() {
   return getAllServicePages().map((page) => ({
     mainservice: page.categorySlug,
@@ -64,14 +70,16 @@ export async function generateStaticParams() {
 export async function generateMetadata({ params }) {
   const { mainservice, subservice } = await params;
   const page = getServicePage(subservice);
-  if (!page || page.categorySlug !== mainservice) return { title: 'Service' };
+  // Not a sub-service: a page created in the ERP (or the normal 404).
+  if (!page) return cmsRouteMetadata(cmsPath([mainservice, subservice]));
+  if (page.categorySlug !== mainservice) return { title: 'Service' };
 
   const description = clampDescription(page.metaDescription);
   const title = withBrandSuffix(page.metaTitle || `${page.title} Services`);
   const canonicalPath = getCanonicalPath(page);
   const canonical = `${siteConfig.url}${canonicalPath}`;
 
-  return {
+  return withEditedPageSeo(canonicalPath, {
     title,
     description,
     keywords: page.metaKeywords || undefined,
@@ -95,7 +103,7 @@ export async function generateMetadata({ params }) {
       description,
       images: [`${siteConfig.url}/og/services.webp`],
     },
-  };
+  });
 }
 
 function getCanonicalPath(page) {
@@ -106,7 +114,8 @@ export default async function ServiceByCategoryPage({ params }) {
   const { mainservice, subservice } = await params;
   const page = getServicePage(subservice);
 
-  if (!page) notFound();
+  // Not a sub-service: a page created in the ERP, or the normal 404.
+  if (!page) return <CmsRoute path={cmsPath([mainservice, subservice])} />;
 
   // If the category slug doesn't match, redirect to the correct one (canonical URL)
   if (page.categorySlug !== mainservice) {

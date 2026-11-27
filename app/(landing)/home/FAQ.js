@@ -8,41 +8,13 @@ import {
   AccordionTrigger,
 } from '@/components/ui/accordion';
 import { HelpCircle, MessageCircle } from 'lucide-react';
+import { homeFaqs } from './homeContent';
 
-const faqs = [
-  {
-    question: "What does a software development company do?",
-    answer: "A software development company helps businesses plan, design, build, test and improve digital products such as custom software, websites, applications, SaaS platforms and AI-powered systems.",
-  },
-  {
-    question: "What software development services does Clickmasters provide?",
-    answer: "Our software development services include custom software development, website development, application development, AI software development, SaaS development, enterprise software development and cloud development.",
-  },
-  {
-    question: "Why work with a software development agency?",
-    answer: "A software development agency gives businesses access to product planning, design and engineering expertise for building or improving digital products without developing every capability internally.",
-  },
-  {
-    question: "Can you develop software around our requirements?",
-    answer: "Yes. Software can be designed around specific users, workflows, processes, integrations and functionality rather than relying entirely on standard software.",
-  },
-  {
-    question: "Can you develop AI-powered software?",
-    answer: "Yes. AI capabilities can include AI agents, chatbots, LLM-powered functionality, intelligent automation and integrations where they provide genuine value.",
-  },
-  {
-    question: "Can you improve existing software?",
-    answer: "Yes. Existing software can be enhanced, extended, integrated or modernised depending on its technology, limitations and future requirements.",
-  },
-  {
-    question: "Do you provide ongoing software support?",
-    answer: "Yes. Ongoing development can include maintenance, updates, optimisation, new functionality and further improvements as the product evolves.",
-  },
-];
+const faqs = homeFaqs;
 
 export default function FAQ() {
   return (
-    <section className="py-24 bg-surface relative overflow-hidden">
+    <section id="faq" className="py-24 bg-surface relative overflow-hidden">
       {/* Background Decorative Elements using global CSS colors */}
       <div className="absolute top-0 left-0 w-full h-full pointer-events-none opacity-20">
         <div className="absolute top-[-10%] right-[-10%] w-[40%] h-[40%] bg-primary/10 rounded-full blur-3xl" />
@@ -59,7 +31,7 @@ export default function FAQ() {
             Frequently Asked Questions
           </h2>
           <p className="text-text-body font-body max-w-2xl mx-auto text-lg">
-            Everything you need to know about our process, technology, and how we help businesses scale.
+            Straight answers on cost, timelines, ownership, AI and support.
           </p>
         </div>
 

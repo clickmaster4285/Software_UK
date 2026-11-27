@@ -51,3 +51,6 @@ public/sitemap-*.xml
 # no content
 # https://clickmasterssoftwaredevelopmentcompany.co.uk/cloud-and-devops/infrastructure-as-code
 # https://clickmasterssoftwaredevelopmentcompany.co.uk/blockchain-and-web3/dapp-development
+
+# ERP integration env template (no secrets)
+!.env.example

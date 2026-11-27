@@ -306,7 +306,11 @@ function run() {
     console.log(`✅ Generated ${catFilename} with ${urls.length} urls.`);
   }
 
-  // 4. Generate Sitemap Index (sitemap.xml)
+  // 4. Pages created in the ERP: served live by app/sitemap-erp.xml/route.js
+  //    (not written here), so ERP publishes show without a rebuild.
+  activeSitemaps.push(`${BASE_URL}/sitemap-erp.xml`);
+
+  // 5. Generate Sitemap Index (sitemap.xml)
   const indexXml = generateSitemapIndexXml(activeSitemaps);
   fs.writeFileSync(path.join(PUBLIC_DIR, 'sitemap.xml'), indexXml);
   console.log(`✅ Generated main sitemap index: sitemap.xml listing ${activeSitemaps.length} categories.`);

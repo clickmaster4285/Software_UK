@@ -1,54 +1,64 @@
-'use client';
-
 import dynamic from 'next/dynamic';
 import Hero from "@/app/(landing)/home/Hero";
 import JsonLd from "@/components/JsonLd";
-import { webPageSchema, serviceSchema, homepageFaqSchema } from "@/app/metadata-config";
+import { HOME_SEO, homeJsonLd } from "@/app/(landing)/home/homeContent";
 
-// Lazy-load all sections below the fold (all have default exports)
-const TrustedBy = dynamic(() => import("@/app/(landing)/home/TrustedBy"), { ssr: true });
-const Portfolio = dynamic(() => import("@/app/(landing)/home/Portfolio"), { ssr: true });
-const StatsBanner = dynamic(() => import("@/components/StatsBanner"), { ssr: true });
-const About = dynamic(() => import("@/app/(landing)/home/About"), { ssr: true });
-const Services = dynamic(() => import("@/app/(landing)/home/Services"), { ssr: true });
-const SolutionCTA = dynamic(() => import("@/app/(landing)/home/SolutionCTA"), { ssr: true });
-const MidCTA = dynamic(() => import("@/app/(landing)/home/MidCTA"), { ssr: true });
-const Pricing = dynamic(() => import("@/app/(landing)/home/Pricing"), { ssr: true });
-const Benefits = dynamic(() => import("@/app/(landing)/home/Benefits"), { ssr: true });
-const Testimonials = dynamic(() => import("@/app/(landing)/home/Testimonials"), { ssr: true });
+const SITE = "https://clickmasterssoftwaredevelopmentcompany.co.uk";
 
-const FAQ = dynamic(() => import("@/app/(landing)/home/FAQ"), { ssr: true });
-const FinalCTA = dynamic(() => import("@/app/(landing)/home/FinalCTA"), { ssr: true });
+export const metadata = {
+  title: { absolute: HOME_SEO.title },
+  description: HOME_SEO.description,
+  alternates: { canonical: `${SITE}/` },
+  openGraph: {
+    title: HOME_SEO.title,
+    description: HOME_SEO.description,
+    url: `${SITE}/`,
+    siteName: "Clickmasters",
+    locale: "en_GB",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: HOME_SEO.title,
+    description: HOME_SEO.description,
+  },
+};
 
-// Named export — wrap as a component function
+// Sections below the fold are code-split (all are client components).
+const TrustedBy = dynamic(() => import("@/app/(landing)/home/TrustedBy"));
+const Services = dynamic(() => import("@/app/(landing)/home/Services"));
+const WhatWeDo = dynamic(() => import("@/app/(landing)/home/WhatWeDo"));
+const HowToChoose = dynamic(() => import("@/app/(landing)/home/HowToChoose"));
+const WhyChoose = dynamic(() => import("@/app/(landing)/home/WhyChoose"));
+const Portfolio = dynamic(() => import("@/app/(landing)/home/Portfolio"));
+const SelectedWork = dynamic(() => import("@/app/(landing)/home/SelectedWork"));
+const Process = dynamic(() => import("@/app/(landing)/home/Process"));
 const TechStackSection = dynamic(() =>
-  import("@/app/(landing)/home/TechStackSection").then(mod => {
-    const Comp = mod.TechStackSection;
-    const Wrapper = (props) => <Comp {...props} />;
-    Wrapper.displayName = "TechStackSection";
-    return Wrapper;
-  }),
-  { ssr: true }
+  import("@/app/(landing)/home/TechStackSection").then((mod) => mod.TechStackSection)
 );
+const TechSecurity = dynamic(() => import("@/app/(landing)/home/TechSecurity"));
+const Pricing = dynamic(() => import("@/app/(landing)/home/Pricing"));
+const AffordablePricing = dynamic(() => import("@/app/(landing)/home/AffordablePricing"));
+const FAQ = dynamic(() => import("@/app/(landing)/home/FAQ"));
+const FinalCTA = dynamic(() => import("@/app/(landing)/home/FinalCTA"));
 
 export default function Home() {
   return (
     <>
-      <JsonLd schema={webPageSchema('Software Development Company UK | Clickmasters', 'Clickmasters is a software development company providing software development services that build digital products, improve systems and drive digital growth.', '/')} />
-      <JsonLd schema={serviceSchema('Software Development Services', 'Clickmasters provides software development services that help businesses build digital products, improve software systems and support digital growth.', '/', 'United Kingdom', 'software-development-service')} />
-      <JsonLd schema={homepageFaqSchema} />
+      <JsonLd schema={homeJsonLd} />
       <Hero />
       <TrustedBy />
-      <Portfolio />
-      <StatsBanner />
-      <About />
-      <TechStackSection />
       <Services />
-      <SolutionCTA />
-      <MidCTA />
+      <WhatWeDo />
+      <HowToChoose />
+      <WhyChoose />
+      <Portfolio />
+      <SelectedWork />
+      <Process />
+      <TechStackSection />
+      <TechSecurity />
       <Pricing />
-      <Benefits />
-      <Testimonials />
+      <AffordablePricing />
       <FAQ />
       <FinalCTA />
     </>

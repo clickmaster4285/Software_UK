@@ -1,7 +1,9 @@
 "use client";
 
 import Link from "next/link";
-import Image from "next/image";  
+import Image from "next/image";
+import { Phone, Mail, MapPin } from "lucide-react";
+import { CONTACT } from "./homeContent";
 
 export default function Hero() {
    return (
@@ -16,7 +18,6 @@ export default function Hero() {
                preload="metadata"
                className="absolute inset-0 w-full h-full object-cover"
             >
-               {/* <source src="/vedios/bg-vedio1.mp4" type="video/mp4" /> */}
                <source src="/vedios/bg-video.webm" type="video/webm" />
                <source src="/vedios/bg-video-final.mp4" type="video/mp4" />
             </video>
@@ -26,63 +27,52 @@ export default function Hero() {
 
          <div className="relative z-20 max-w-[96vw] lg:max-w-[90vw] mx-auto px-6 py-24 w-full">
             <div className="grid grid-cols-1 lg:grid-cols-[1fr_0.8fr] gap-10 items-center">
-               <div className="text-left hero-fade-in" >
+               <div className="text-left hero-fade-in">
                   <h1 className="font-heading font-bold text-3xl md:text-4xl lg:text-6xl text-white mb-6 leading-tight">
-                     Software Development Company UK -<span className="text-accent">We Build. You Grow</span>
+                     Software Development Company <span className="text-accent">in the UK</span>
                   </h1>
-                  <p className="text-gray-200 font-body text-lg md:text-xl max-w-3xl mb-2">
-                     Clickmasters is a software development company UK businesses can rely on to turn ideas, requirements and growth opportunities into practical digital products. We deliver software development services across custom software, websites, applications, SaaS platforms, enterprise systems and AI-powered solutions, all built around real users, business needs and long-term digital growth.
+                  <p className="text-gray-200 font-body text-lg md:text-xl max-w-3xl mb-4">
+                     Clickmasters is a London-based software development company. We design, build and support bespoke software development UK businesses rely on: web applications, mobile apps, AI-powered tools, system integrations and legacy upgrades, all tailored to your organisation.
                   </p>
                   <p className="text-gray-200 font-body text-lg md:text-xl mb-10 max-w-3xl">
-                     Whether you have a clear product idea, an existing system that needs improving or an opportunity to work smarter with technology, we bring strategy, design and development together to turn your requirements into working software.
+                     You work directly with the engineers writing your code. You own everything we build. And we handle UK GDPR, security and accessibility from the first sprint, not as a fix at the end.
                   </p>
-                  <div className="flex flex-wrap gap-4 mb-10">
+                  <div className="flex flex-wrap gap-4 mb-8">
                      <Link
                         href="/contact"
-                        className="px-8 py-4 bg-accent text-white font-body font-bold text-lg rounded-lg hover:bg-accent-hover transition-all transform hover:scale-105 shadow-xl">
-                        Start Your Software Project
+                        className="px-8 py-4 bg-accent text-white font-body font-bold text-lg rounded-lg hover:bg-accent-hover transition-all transform hover:scale-105 shadow-xl"
+                     >
+                        Book a free 30-minute discovery call
                      </Link>
                      <Link
-                        href="/case-studies"
+                        href="#starting-prices"
                         className="px-8 py-4 border-2 border-white text-white font-body font-bold text-lg rounded-lg hover:bg-white hover:text-primary transition-all transform hover:scale-105 shadow-xl"
                      >
-                        View Our Work
+                        Get a ballpark estimate in GBP
                      </Link>
                   </div>
-                  <div className="flex items-center gap-4">
-                     <div className="flex -space-x-3" aria-hidden="true">
-                        {["CM", "UK", "FS", "AI"].map((initials, i) => (
-                           <div
-                              key={initials}
-                              className="relative flex h-10 w-10 items-center justify-center rounded-full border-2 border-white text-[11px] font-heading font-bold text-white"
-                              style={{
-                                 background:
-                                    ["oklch(0.45 0.12 250)", "oklch(0.5 0.14 30)", "oklch(0.42 0.1 160)", "oklch(0.48 0.13 300)"][i],
-                                 zIndex: 4 - i,
-                              }}
-                           >
-                              {initials}
-                           </div>
-                        ))}
-                     </div>
-                     <p className="text-gray-300 font-body text-sm">
-                        Trusted by <span className="text-white font-bold">50+</span> UK &amp; international businesses
-                     </p>
+                  <div className="flex flex-wrap gap-x-8 gap-y-3 mb-8 font-body text-white">
+                     <a href={CONTACT.phoneHref} className="flex items-center gap-2 hover:text-accent transition-colors">
+                        <Phone className="w-5 h-5 text-accent" />
+                        <span>Call: {CONTACT.phoneDisplay}</span>
+                     </a>
+                     <a href={`mailto:${CONTACT.email}`} className="flex items-center gap-2 hover:text-accent transition-colors break-all">
+                        <Mail className="w-5 h-5 text-accent shrink-0" />
+                        <span>Email: {CONTACT.email}</span>
+                     </a>
                   </div>
+                  <p className="flex items-start gap-2 text-gray-300 font-body text-sm md:text-base max-w-3xl">
+                     <MapPin className="w-5 h-5 text-accent shrink-0 mt-0.5" />
+                     We work with startups, SMEs and mid-market organisations across England, Scotland, Wales and Northern Ireland. Workshops happen in person in London or remotely, whichever suits you.
+                  </p>
                </div>
 
-               <div
-                  className="hidden lg:flex justify-center relative hero-image-enter"
-               >
-                  {/* Decorative background glow */}
+               <div className="hidden lg:flex justify-center relative hero-image-enter">
                   <div className="absolute inset-0 bg-accent/20 blur-3xl rounded-full" />
-
-                  <div
-                     className="relative z-10 w-full max-w-lg h-auto drop-shadow-[0_20px_50px_rgba(0,0,0,0.5)] hero-float"
-                  >
+                  <div className="relative z-10 w-full max-w-lg h-auto drop-shadow-[0_20px_50px_rgba(0,0,0,0.5)] hero-float">
                      <Image
                         src="/landing/hero-home-image-1.webp"
-                        alt="Software Development Specialist"
+                        alt="Clickmasters software development specialist"
                         width={600}
                         height={800}
                         priority
@@ -95,4 +85,3 @@ export default function Hero() {
       </section>
    );
 }
-
