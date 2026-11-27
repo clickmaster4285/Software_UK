@@ -126,7 +126,7 @@ export default function Portfolio() {
                ))}
             </div>
 
-            <div className="mt-14 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 max-w-5xl mx-auto">
+            {/* <div className="mt-14 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 max-w-5xl mx-auto">
                {[
                   { href: "/case-studies/open-banking-aisp-platform-fintech", label: "FinTech — Open Banking AISP" },
                   { href: "/case-studies/nhs-mental-health-app-dtac", label: "HealthTech — NHS Mental Health App" },
@@ -143,7 +143,7 @@ export default function Portfolio() {
                      {item.label}
                   </Link>
                ))}
-            </div>
+            </div> */}
 
             <div className="text-center mt-10 flex flex-col sm:flex-row items-center justify-center gap-6">
                <Link

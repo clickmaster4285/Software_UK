@@ -1,117 +1,91 @@
 'use client';
 
 import Link from "next/link";
-import { ArrowRight, Zap, Clock, Headphones } from "lucide-react";
+import { ArrowRight, Phone, Mail, MapPin, Globe, Building2, CheckCircle2 } from "lucide-react";
 import { motion } from "framer-motion";
+import { CONTACT } from "./homeContent";
 
 export default function FinalCTA() {
+  const details = [
+    { icon: Building2, label: "Company", value: "Clickmasters" },
+    { icon: MapPin, label: "Location", value: CONTACT.location },
+    { icon: Globe, label: "Website", value: CONTACT.website, href: CONTACT.website },
+    { icon: Phone, label: "Telephone", value: CONTACT.phoneDisplay, href: CONTACT.phoneHref },
+    { icon: Mail, label: "Email", value: CONTACT.email, href: `mailto:${CONTACT.email}` },
+  ];
+
   return (
     <section className="py-24 relative overflow-hidden bg-primary">
-      {/* Animated Mesh Gradient Background using global colors */}
-      <div className="absolute top-0 left-0 w-full h-full overflow-hidden pointer-events-none">
+      <div className="absolute inset-0 overflow-hidden pointer-events-none">
         <motion.div
-          animate={{
-            scale: [1, 1.2, 1],
-            rotate: [0, 90, 0],
-            x: [0, 100, 0],
-          }}
+          animate={{ scale: [1, 1.2, 1], rotate: [0, 90, 0], x: [0, 100, 0] }}
           transition={{ duration: 20, repeat: Infinity, ease: "linear" }}
           className="absolute top-[-20%] right-[-10%] w-[60%] h-[60%] bg-accent/20 rounded-full blur-[120px]"
         />
         <motion.div
-          animate={{
-            scale: [1.2, 1, 1.2],
-            rotate: [0, -90, 0],
-            x: [0, -100, 0],
-          }}
+          animate={{ scale: [1.2, 1, 1.2], rotate: [0, -90, 0], x: [0, -100, 0] }}
           transition={{ duration: 25, repeat: Infinity, ease: "linear" }}
           className="absolute bottom-[-20%] left-[-10%] w-[60%] h-[60%] bg-white/5 rounded-full blur-[120px]"
         />
       </div>
 
-      <div className="max-w-[96vw] lg:max-w-[90vw] mx-auto px-6 relative z-10 text-center">
-        <div className="mb-12 text-center">
-          <h2 className="font-heading font-bold text-4xl md:text-6xl text-white mb-6 tracking-tight">
-            Build Smarter Software.<span className="text-accent">Grow Digitally.</span>
-          </h2>
-          <p className="text-white/70 font-body text-lg md:text-xl max-w-5xl mx-auto leading-relaxed">
-            Your next opportunity may begin with an idea, an existing product ready for improvement or a process that technology could make better.
-            Clickmasters brings software strategy and development expertise together to turn that requirement into software built with purpose and ready for what comes next.
-          </p>
-        </div>
+      <div className="max-w-[96vw] lg:max-w-[90vw] mx-auto px-6 relative z-10">
+        <div className="grid lg:grid-cols-[1.2fr_0.8fr] gap-12 items-center">
+          <div className="text-center lg:text-left">
+            <h2 className="font-heading font-bold text-4xl md:text-6xl text-white mb-6 tracking-tight">
+              Ready to Talk About <span className="text-accent">Your Project?</span>
+            </h2>
+            <p className="text-white/80 font-body text-lg md:text-xl leading-relaxed mb-10">
+              Tell us what you are trying to fix, whether that is a slow manual process, an ageing system or a product idea. You will get a straight answer on whether bespoke software is the right fit, a rough budget range in GBP, and what we would do first. There is no obligation and no hard sell.
+            </p>
 
-        {/* Bento Stats Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-16 max-w-4xl mx-auto">
-          <div className="bg-white/5 backdrop-blur-sm border border-white/10 p-8 rounded-3xl hover:bg-white/10 transition-colors group">
-            <div className="w-12 h-12 bg-accent/20 rounded-2xl flex items-center justify-center text-accent mb-6 mx-auto group-hover:scale-110 transition-transform duration-500">
-              <Zap className="w-6 h-6" />
+            <div className="flex flex-col sm:flex-row flex-wrap items-center lg:items-start justify-center lg:justify-start gap-4">
+              <Link
+                href="/contact"
+                className="group relative inline-flex items-center gap-2 px-8 py-4 bg-accent text-white font-heading font-bold rounded-2xl overflow-hidden shadow-2xl shadow-accent/20 hover:-translate-y-1 transition-all"
+              >
+                <span>Book a free discovery call</span>
+                <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform duration-500" />
+              </Link>
+              <a
+                href={`mailto:${CONTACT.email}?subject=Project%20brief`}
+                className="inline-flex items-center gap-2 px-8 py-4 bg-white/5 text-white font-heading font-bold rounded-2xl border border-white/15 hover:bg-white/10 transition-all"
+              >
+                <Mail className="w-5 h-5" /> Email us your brief
+              </a>
+              <a
+                href={CONTACT.phoneHref}
+                className="inline-flex items-center gap-2 px-8 py-4 bg-white/5 text-white font-heading font-bold rounded-2xl border border-white/15 hover:bg-white/10 transition-all"
+              >
+                <Phone className="w-5 h-5" /> Call {CONTACT.phoneDisplay}
+              </a>
             </div>
-            <div className="font-heading font-bold text-3xl text-white mb-1">Agile</div>
-            <div className="text-white/40 font-body text-sm">Development Process</div>
+
+            <p className="mt-10 flex items-start justify-center lg:justify-start gap-2 text-white/70 font-body">
+              <CheckCircle2 className="w-5 h-5 text-accent shrink-0 mt-0.5" />
+              No obligation, no hard sell. If off-the-shelf software would serve you better, we will let you know.
+            </p>
           </div>
 
-          <div className="bg-white/5 backdrop-blur-sm border border-white/10 p-8 rounded-3xl hover:bg-white/10 transition-colors group">
-            <div className="w-12 h-12 bg-white/10 rounded-2xl flex items-center justify-center text-white/60 mb-6 mx-auto group-hover:scale-110 transition-transform duration-500">
-              <Clock className="w-6 h-6" />
-            </div>
-            <div className="font-heading font-bold text-3xl text-white mb-1">On-time</div>
-            <div className="text-white/40 font-body text-sm">Guaranteed Delivery</div>
-          </div>
-
-          <div className="bg-white/5 backdrop-blur-sm border border-white/10 p-8 rounded-3xl hover:bg-white/10 transition-colors group">
-            <div className="w-12 h-12 bg-accent/20 rounded-2xl flex items-center justify-center text-accent mb-6 mx-auto group-hover:scale-110 transition-transform duration-500">
-              <Headphones className="w-6 h-6" />
-            </div>
-            <div className="font-heading font-bold text-3xl text-white mb-1">24/7</div>
-            <div className="text-white/40 font-body text-sm">Technical Support</div>
-          </div>
-        </div>
-
-        <div className="flex flex-col sm:flex-row items-center justify-center gap-6">
-          <Link
-            href="/contact"
-            className="group relative inline-flex items-center gap-2 px-10 py-5 bg-accent text-white font-heading font-bold rounded-2xl overflow-hidden shadow-2xl shadow-accent/20 hover:shadow-accent/40 transition-all hover:-translate-y-1 active:translate-y-0"
-          >
-            <div className="absolute top-0 left-0 w-full h-full bg-linear-to-r from-white/0 via-white/20 to-white/0 -translate-x-full group-hover:translate-x-full transition-transform duration-1000" />
-            <span>Start Your Project</span>
-            <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform duration-500" />
-          </Link>
-
-          <Link
-            href="/projects"
-            className="px-10 py-5 bg-white/5 text-white font-heading font-bold rounded-2xl border border-white/10 hover:bg-white/10 transition-all backdrop-blur-sm"
-          >
-            View Our Work
-          </Link>
-        </div>
-
-        <div className="mt-12 text-white/40 font-body text-sm flex items-center justify-center gap-4">
-          <span className="flex items-center gap-1.5"><CheckCircle2 className="w-4 h-4 text-accent" /> Free Consultation</span>
-          <span className="w-1.5 h-1.5 rounded-full bg-white/10" />
-          <span className="flex items-center gap-1.5"><CheckCircle2 className="w-4 h-4 text-accent" /> NDA Protected</span>
+          <address className="not-italic bg-white/5 backdrop-blur-sm border border-white/10 rounded-[2rem] p-8 space-y-5">
+            {details.map(({ icon: Icon, label, value, href }) => (
+              <div key={label} className="flex items-start gap-4">
+                <div className="w-11 h-11 shrink-0 rounded-xl bg-accent/20 text-accent flex items-center justify-center">
+                  <Icon className="w-5 h-5" />
+                </div>
+                <div className="min-w-0">
+                  <div className="text-white/50 font-body text-xs uppercase tracking-widest mb-0.5">{label}</div>
+                  {href ? (
+                    <a href={href} className="text-white font-body font-bold break-all hover:text-accent transition-colors">{value}</a>
+                  ) : (
+                    <div className="text-white font-body font-bold">{value}</div>
+                  )}
+                </div>
+              </div>
+            ))}
+          </address>
         </div>
       </div>
-    </section >
+    </section>
   );
 }
-
-function CheckCircle2({ className }) {
-  return (
-    <svg
-      xmlns="http://www.w3.org/2000/svg"
-      width="24"
-      height="24"
-      viewBox="0 0 24 24"
-      fill="none"
-      stroke="currentColor"
-      strokeWidth="2"
-      strokeLinecap="round"
-      strokeLinejoin="round"
-      className={className}
-    >
-      <path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z" />
-      <path d="m9 12 2 2 4-4" />
-    </svg>
-  );
-}
-
