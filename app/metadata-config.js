@@ -19,7 +19,6 @@ export function withBrandSuffix(title, maxLen = 60) {
   const brand = ' | Clickmasters';
   let cleaned = String(title || '')
     .replace(/\s*\|\s*Clickmasters\s*$/i, '')
-    .replace(/\s*\|\s*ClickMasters\s*$/i, '')
     .trim();
   const maxCore = Math.max(20, maxLen - brand.length);
   if (cleaned.length > maxCore) {
@@ -39,8 +38,9 @@ export function clampDescription(description, maxLen = 155) {
 }
 
 export const metadataConfig = {
-  serviceDetail: (title, description, slug) => {
-    const branded = withBrandSuffix(title);
+  // exactTitle: use the page's own SEO title verbatim (no " | Clickmasters" suffix / truncation).
+  serviceDetail: (title, description, slug, { exactTitle = false } = {}) => {
+    const branded = exactTitle && title ? String(title).trim() : withBrandSuffix(title);
     const desc = clampDescription(description);
     return {
       title: branded,

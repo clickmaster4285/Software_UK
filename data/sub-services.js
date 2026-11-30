@@ -282,19 +282,25 @@ const customSoftwareDevelopmentOverride = {
   categorySlug: "software-development",
   sectionId: "custom-software-development",
   category: "Software Development",
-  title: "Custom Software Development Company for Business-Focused Software Solutions",
+  title: "Custom Software Development UK",
   serviceName: "Custom Software Development",
   heroImage: "https://images.unsplash.com/photo-1555066931-4365d14bab8c?q=80&w=1332&auto=format&fit=crop",
-  metaTitle: "Custom Software Development Company UK - Clickmasters",
-  metaKeywords: ["custom software development", "custom software development company", "custom software development company UK", "custom software development agency", "custom software development services"],
-  metaDescription: "Clickmasters provides custom software development services for businesses that need secure, scalable, and bespoke software solutions built around their workflows, operations, and growth.",
-  lead: "Clickmasters provides custom software development services for businesses that need software built around their real workflows, operations, and growth goals. We design and develop secure, scalable, and easy-to-use software solutions that help companies reduce manual work, connect systems, and improve business performance.",
+  metaTitle: "Custom Software Development UK | Clickmasters",
+  metaKeywords: ["custom software development UK", "custom software development company UK", "bespoke software development UK", "custom software development services", "custom software development London"],
+  metaDescription: "Custom software development services in the UK. Build bespoke business applications, portals and integrated systems around your needs.",
+  lead: "Custom software development built around the way your business works",
   highlights: [
-    "Business-Focused Planning",
-    "Secure & Scalable",
-    "Clean UI/UX Design",
-    "API & Third-Party Integrations",
-    "Ongoing Support After Launch"
+    "Business-First Planning",
+    "Connected Systems",
+    "Usable Interfaces",
+    "Visible Delivery",
+    "Maintainable Software"
+  ],
+  marketStats: [
+    { value: "200+", label: "Projects delivered" },
+    { value: "50+", label: "Clients served" },
+    { value: "10+", label: "Years of experience" },
+    { value: "12+", label: "Industries" }
   ],
   checklist: [
     { item: "Clean architecture with clear separation of concerns", standard: "Mandatory engineering baseline" },
@@ -304,34 +310,33 @@ const customSoftwareDevelopmentOverride = {
     { item: "Scalable infrastructure configured as code (Terraform)", standard: "Mandatory engineering baseline" }
   ],
   servicesCards: [
-    { title: "Custom Business Software Development", description: "Tailored software built around your business process, team workflow, and long-term growth goals." },
-    { title: "Internal Software Development", description: "Private internal tools that help your team manage tasks, data, approvals, and daily operations more efficiently." },
-    { title: "Workflow Management Software", description: "Custom workflow systems that reduce manual work, improve visibility, and help teams move tasks through each stage faster." },
-    { title: "Custom Dashboard Development", description: "Business dashboards that bring important data, reports, users, and activity into one easy-to-manage view." },
-    { title: "Custom Admin Panel Development", description: "Secure admin panels for managing users, content, products, orders, reports, approvals, and business operations." },
-    { title: "Custom Portal Development", description: "Customer, employee, vendor, or partner portals designed around your access, communication, and service delivery needs." },
-    { title: "Database-Driven Software Development", description: "Custom software powered by structured databases for storing, managing, and using business data properly." },
-    { title: "Third-Party Software Integration", description: "Integration with CRMs, ERPs, payment systems, accounting tools, booking platforms, APIs, and other business software." },
-    { title: "Legacy Software Modernisation", description: "Upgrade old, slow, or outdated software into a modern system with better performance, security, and usability." },
-    { title: "Custom Reporting Software", description: "Reporting tools that help teams track performance, monitor KPIs, and make better decisions from business data." }
+    {"title":"Custom Business Software Development","description":"Business applications built around your operating model, processes, user roles, approvals and reporting requirements."},
+    {"title":"Internal Software and Operational Tools","description":"Centralise tasks, records, scheduling, approvals and operational information instead of relying on disconnected spreadsheets and manual processes."},
+    {"title":"Workflow Management and Business Process Automation","description":"Automate routine steps, route work between teams, apply business rules and give managers visibility of outstanding tasks."},
+    {"title":"Custom Dashboards and Reporting Software","description":"Bring information from relevant systems into useful dashboards, operational reports and role-specific views."},
+    {"title":"Custom Admin Panels and Management Systems","description":"Give authorised staff a structured way to manage users, products, orders, records, permissions and system activity."},
+    {"title":"Customer, Employee and Partner Portals","description":"Secure online spaces for account access, document exchange, requests, approvals, notifications and status tracking."},
+    {"title":"Database-Driven Applications","description":"Applications supported by structured data, database design, validation, search, reporting and reliable data relationships."},
+    {"title":"API Development and Third-Party Integrations","description":"Connect applications with CRM and ERP platforms, accounting packages, payment providers, booking systems and other services through available APIs."},
+    {"title":"Legacy Software Modernisation","description":"Improve older applications through targeted component replacement, interface improvements, data migration, API integration or architectural changes."},
+    {"title":"Custom CRM and ERP-Style Systems","description":"Tailored customer, sales, stock, purchasing and operational management functionality when standard products do not adequately support your processes."}
   ],
   differentiators: [
-    { feature: "Business-Focused Software Planning", description: "We start with your workflow, users, and goals before writing any code." },
-    { feature: "Custom Solutions Built Around Your Workflow", description: "Software designed to match the way your business works, not generic templates." },
-    { feature: "Secure & Scalable Development", description: "Clean architecture, secure access, database protection, and performance from day one." },
-    { feature: "Clean UI/UX & Practical User Experience", description: "Interfaces your team or customers can actually use easily." },
-    { feature: "API & Third-Party Software Integrations", description: "Connect your software with CRMs, ERPs, payment systems, and other tools." },
-    { feature: "Transparent Project Scope & Communication", description: "Clear planning, regular updates, and honest timelines throughout the project." },
-    { feature: "Ongoing Support After Launch", description: "Updates, improvements, bug fixes, performance optimisation, and new features after launch." }
+    {"feature":"Business-First Planning","description":"Understanding the workflow before selecting a solution."},
+    {"feature":"Purposeful Engineering","description":"Choosing technology to suit the application, not the other way round."},
+    {"feature":"Connected Systems","description":"Considering APIs and the software you already use from the start."},
+    {"feature":"Usable Interfaces","description":"Designing around the people who will actually use the application."},
+    {"feature":"Visible Delivery","description":"Agreeing scope, priorities and review points so progress is always clear."},
+    {"feature":"Maintainability","description":"Considering testing, security and future changes so the system can evolve."}
   ],
   processPhases: [
-    { phase: "Phase 1", title: "Discovery & Planning", timeline: "Week 1-2", text: "We start by understanding your business goals, users, workflows, current tools, and the problem your software needs to solve." },
-    { phase: "Phase 2", title: "Solution Design", timeline: "Week 2-3", text: "We map the user journey, system structure, main features, data flow, and technical requirements before development begins." },
-    { phase: "Phase 3", title: "UI/UX Design", timeline: "Week 3-4", text: "We design clear, practical, and user-friendly interfaces so your team or customers can use the software easily." },
-    { phase: "Phase 4", title: "Software Development", timeline: "Week 4 onward", text: "Our developers build the software using secure, scalable, and maintainable code based on the agreed project scope." },
-    { phase: "Phase 5", title: "Testing & QA", timeline: "Ongoing", text: "We test functionality, performance, usability, integrations, and security before launch." },
-    { phase: "Phase 6", title: "Deployment", timeline: "Per Milestone", text: "We launch your software in the right environment with proper setup, configuration, and handover." },
-    { phase: "Phase 7", title: "Support & Improvement", timeline: "Post-Launch", text: "After launch, we can help with updates, improvements, bug fixes, performance optimisation, and new features." }
+    {"phase":"Phase 1","title":"Discovery & Requirements Gathering","timeline":"Before scope is agreed","text":"We discuss the business problem, users, workflows, existing systems, data requirements and constraints to establish priorities and identify questions that need resolving before development."},
+    {"phase":"Phase 2","title":"Feasibility & Solution Architecture","timeline":"Before build","text":"We assess the technical approach, application architecture, database design, API requirements, hosting considerations, security needs and dependencies."},
+    {"phase":"Phase 3","title":"UX/UI Design & Prototyping","timeline":"Per agreed scope","text":"We map user journeys and design the screens and interactions needed, which may include wireframes, prototypes, responsive layouts and accessibility considerations."},
+    {"phase":"Phase 4","title":"Software Development","timeline":"Milestones or iterative releases","text":"We build the agreed functionality across the frontend, backend, database and integrations, using a stack chosen for the project (such as React, Next.js, Node.js, Python or .NET), with regular reviews of working software."},
+    {"phase":"Phase 5","title":"Testing & Quality Assurance","timeline":"Throughout delivery","text":"Functional, unit, integration, API, regression, performance and security-focused checks, together with user acceptance testing where appropriate."},
+    {"phase":"Phase 6","title":"Deployment, Migration & Handover","timeline":"Release","text":"We prepare the application for its target environment, plan data migration and release where required, and agree handover: documentation, access arrangements and knowledge transfer."},
+    {"phase":"Phase 7","title":"Post-Launch Support & Improvement","timeline":"After launch","text":"Bug fixes, maintenance, updates, performance improvements and new features, with the support scope and response arrangements agreed for your project."}
   ],
   techStackCategories: [
     { layer: "Frontend", technologies: "React.js, Next.js, Vue.js, Angular, TypeScript, Tailwind CSS" },
@@ -344,22 +349,9 @@ const customSoftwareDevelopmentOverride = {
     { layer: "Security", technologies: "OWASP ASVS, SAST/DAST scanning, Vault (secrets), AWS IAM, SSL/TLS hardening" }
   ],
   pricingTiers: [
-    { type: "MVP Build", investment: "£8,000 - £25,000", timeline: "6 - 12 weeks", bestFor: "Startups validating a product idea with real users" },
-    { type: "Web / Mobile App", investment: "£15,000 - £80,000", timeline: "3 - 6 months", bestFor: "B2B apps, portals, platforms, and internal tools" },
-    { type: "SaaS Platform", investment: "£30,000 - £150,000", timeline: "4 - 9 months", bestFor: "Multi-tenant SaaS with billing, auth, and API layer" },
-    { type: "Enterprise System", investment: "£60,000 - £250,000+", timeline: "6 - 18 months", bestFor: "ERP/CRM builds, compliance systems, large integrations" },
-    { type: "Dedicated Team", investment: "£8,000 - £25,000/mo", timeline: "Ongoing", bestFor: "Companies needing long-term embedded development capacity" }
-  ],
-  industryUseCases: [
-    { name: "Healthcare", description: "Custom healthcare software including patient management, appointment scheduling, telehealth platforms, and clinical workflow systems." },
-    { name: "Retail & Ecommerce", description: "Ecommerce platforms, inventory management, order processing systems, and customer management tools." },
-    { name: "Real Estate", description: "Property management, tenant portals, listing platforms, and lease lifecycle automation." },
-    { name: "Logistics", description: "Fleet management, shipment tracking, warehouse systems, and delivery optimisation." },
-    { name: "Education", description: "Learning management systems, student portals, course management, and EdTech platforms." },
-    { name: "Professional Services", description: "Client portals, project management, time tracking, and billing systems." },
-    { name: "Finance", description: "Financial dashboards, reporting tools, payment systems, and compliance platforms." },
-    { name: "Construction", description: "Project tracking, resource management, scheduling, and site management systems." },
-    { name: "Startups & SaaS", description: "MVP development, SaaS platforms, subscription systems, and scalable product architecture." }
+    {"type":"MVP","investment":"From £8,000","timeline":"Typically 8–16 weeks","bestFor":"Testing essential functionality with real users before investing in a broader feature set"},
+    {"type":"Custom Application","investment":"From £25,000","timeline":"First release typically 3–6 months","bestFor":"Business systems, internal tools, portals and workflow platforms"},
+    {"type":"Enterprise Platform","investment":"From £60,000","timeline":"Scoped during discovery","bestFor":"Complex platforms with multiple user roles, integrations and data migration"}
   ],
   sections: [
     {
@@ -459,19 +451,24 @@ const enterpriseSoftwareDevelopmentOverride = {
   categorySlug: "software-development",
   sectionId: "enterprise-software-development",
   category: "Software Development",
-  title: "Enterprise Software Development Services",
+  title: "Enterprise Software Development UK, Built Around How You Work",
   serviceName: "Enterprise Software Development",
   heroImage: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=1332&auto=format&fit=crop",
-  metaTitle: "Enterprise Software Development Services | Clickmasters",
-  metaKeywords: ["enterprise software development services", "enterprise software development services UK", "enterprise software development", "enterprise software development company", "enterprise software development company UK", "enterprise software development agency", "custom enterprise software development", "enterprise application development", "enterprise application development services", "enterprise software solutions", "custom enterprise software", "enterprise software company UK", "custom ERP development", "custom CRM development", "enterprise business software", "workflow management systems", "business process automation", "employee portal development", "customer portal development", "enterprise dashboards", "enterprise system integration", "role-based access control", "enterprise API integration", "scalable software architecture", "enterprise database development", "business management software", "legacy enterprise software modernisation", "secure enterprise applications", "enterprise reporting systems"],
-  metaDescription: "Clickmasters provides enterprise software development services for businesses that need secure, scalable, and custom-built systems to manage operations, teams, workflows, and growth.",
-  lead: "Clickmasters provides enterprise software development services for businesses that need secure, scalable, and custom-built software systems. We help companies build enterprise platforms that improve operations, connect departments, manage data, and support long-term business growth.",
+  metaTitle: "Enterprise Software Development UK | Clickmasters",
+  metaKeywords: ["enterprise software development UK","enterprise software development company UK","enterprise software development services","custom enterprise software development","enterprise application development","enterprise system integration","legacy enterprise software modernisation","custom ERP development","custom CRM development"],
+  metaDescription: "Build secure enterprise software around your business processes. Clickmasters helps UK organisations plan, integrate and support custom systems.",
+  lead: "Secure, scalable systems for UK enterprises and growing mid-market organisations",
   highlights: [
-    "Internal Business Management",
-    "Department Workflow Systems",
-    "CRM & ERP-Style Platforms",
-    "Reporting & Dashboard Systems",
-    "Secure Data Management"
+    "Fit the Software to You",
+    "Secure From Design",
+    "Integrate Where Feasible",
+    "Deliver in Phases"
+  ],
+  marketStats: [
+    {"value":"200+","label":"Projects delivered"},
+    {"value":"50+","label":"Clients served"},
+    {"value":"10+","label":"Years of experience"},
+    {"value":"12+","label":"Industries"}
   ],
   checklist: [
     { item: "High-availability infrastructure with automated failover", standard: "Enterprise baseline" },
@@ -481,28 +478,26 @@ const enterpriseSoftwareDevelopmentOverride = {
     { item: "Disaster recovery & business continuity planning", standard: "Enterprise baseline" }
   ],
   servicesCards: [
-    { title: "CRM Software", description: "Custom CRM software helps businesses manage leads, customers, sales pipelines, follow-ups, communication, and customer data in one place." },
-    { title: "ERP Software", description: "ERP software connects departments such as sales, finance, inventory, HR, operations, and reporting into one central business system." },
-    { title: "Employee Portals", description: "Employee portals help teams manage tasks, documents, requests, approvals, announcements, and internal communication." },
-    { title: "Customer Portals", description: "Customer portals allow users to log in, manage accounts, submit requests, track progress, access documents, and communicate with your business." },
-    { title: "Admin Dashboards", description: "Admin dashboards give business owners and managers control over users, data, reports, activity, and important business functions." },
-    { title: "Workflow Management Systems", description: "Workflow systems help companies reduce manual work, automate approvals, assign tasks, and track business processes more clearly." }
+    {"title":"Custom Enterprise Software and Workflow Systems","description":"Internal management systems, department workflow systems and approval systems. User role management, workflow automation and custom admin controls decide who sees each task and who signs it off."},
+    {"title":"Integrations and APIs","description":"An API is a set of rules that lets two systems swap data. We build APIs and third-party integrations so new and existing systems share one source of truth."},
+    {"title":"ERP and CRM-Style Business Systems","description":"Generic ERP or CRM packages often force your process to fit their screens. We build ERP-style and CRM-style platforms, inventory and order systems, and booking and scheduling systems around your data structures and roles."},
+    {"title":"AI and Automation Features","description":"AI can analyse information, recognise patterns, generate content or help automate tasks. It depends on clean, well-governed data, so data quality comes before any model."},
+    {"title":"Reporting, Dashboards, Secure Data and Support","description":"Dashboards, reporting, audit logs and activity tracking replace slow, hand-built reports, with role-based access deciding what each person sees, plus support after launch."}
   ],
   differentiators: [
-    { feature: "User Role Management", description: "Secure access control for different users and departments." },
-    { feature: "Workflow Automation", description: "Automate approvals, assignments, and repetitive tasks." },
-    { feature: "Department-Level Dashboards", description: "Clear visibility across teams and operations." },
-    { feature: "Data Reporting", description: "Centralised reporting and analytics for better decisions." },
-    { feature: "API Integrations", description: "Connect enterprise systems and eliminate data silos." },
-    { feature: "Scalable Architecture", description: "Software that grows as your business grows." }
+    {"feature":"Comparable Work","description":"Ask us for anonymised examples closest to your scope."},
+    {"feature":"The Named Team","description":"Know who leads discovery, builds, tests and handles support."},
+    {"feature":"Phase Deliverables","description":"See a sample discovery output before you approve alpha spend."},
+    {"feature":"Clear Contract Terms","description":"Code ownership and support terms agreed and checked before you sign."},
+    {"feature":"Honest Advice","description":"We tell you plainly when building is not the right call, and explain trade-offs before you commit."},
+    {"feature":"Proven Delivery Volume","description":"200+ projects, 50+ clients, 10+ years and 12+ industries."}
   ],
   processPhases: [
-    { phase: "Phase 1", title: "Discovery and Planning", timeline: "Week 1-2", text: "We understand your business, users, workflow, software goals, and technical requirements." },
-    { phase: "Phase 2", title: "Software Architecture", timeline: "Week 2-3", text: "We plan the structure of your enterprise software, including database, modules, user roles, integrations, and scalability." },
-    { phase: "Phase 3", title: "UI/UX Design", timeline: "Week 3-4", text: "We design clean, user-friendly software screens for admins, teams, customers, or department users." },
-    { phase: "Phase 4", title: "Custom Development", timeline: "Week 4 onward", text: "Our developers build the system with secure code, reliable backend logic, user dashboards, APIs, and business features." },
-    { phase: "Phase 5", title: "Testing and QA", timeline: "Ongoing", text: "We test the software for performance, usability, security, bugs, and workflow accuracy." },
-    { phase: "Phase 6", title: "Launch and Support", timeline: "Post-Launch", text: "After launch, we support updates, improvements, maintenance, and future feature development." }
+    {"phase":"Discovery","title":"Research Users and Systems","timeline":"Checkpoint: approve alpha spend","text":"We research your users, workflows and existing systems. You receive findings, an integration list and a proposed scope. Our phased framework is inspired by GOV.UK agile delivery guidance."},
+    {"phase":"Alpha","title":"Test Ideas Cheaply","timeline":"Checkpoint: approve build spend","text":"We test the architecture and prototype the riskiest workflow. You receive the architecture and working prototypes before committing to the full build."},
+    {"phase":"Beta","title":"Build and Test","timeline":"Checkpoint: progress reviews","text":"Usually the longest phase. We build and test in working releases, including integrations and any legacy data migration."},
+    {"phase":"Live","title":"Deploy and Run","timeline":"Checkpoint: ongoing priorities","text":"The system goes live with support and continuous improvement as your team uses it and new requests come in."},
+    {"phase":"Retirement","title":"Switch Off Old Tools","timeline":"Checkpoint: plan sign-off","text":"Old systems are decommissioned once the new one is proven, following an agreed decommissioning plan."}
   ],
   techStackCategories: [
     { layer: "Backend / Services", technologies: "Node.js, Python (Django/FastAPI), Java (Spring Boot), Go, .NET Core" },
@@ -519,21 +514,15 @@ const enterpriseSoftwareDevelopmentOverride = {
     { layer: "Integration", technologies: "REST, GraphQL, gRPC, Apache Kafka, AWS SQS/SNS, MuleSoft where needed" }
   ],
   pricingTiers: [
-    { type: "Enterprise Web / Data Platform", investment: "£40,000 to £100,000", timeline: "4 to 8 months", bestFor: "Discovery, architecture, dev, QA, deployment, 60 day support" },
-    { type: "Custom ERP (Modular)", investment: "£80,000 to £200,000", timeline: "8 to 14 months", bestFor: "Full lifecycle + data migration + parallel run + training" },
-    { type: "Enterprise SaaS Platform", investment: "£60,000 to £180,000", timeline: "6 to 12 months", bestFor: "Multi tenant architecture, billing, auth, API, DevOps setup" },
-    { type: "Legacy Modernization", investment: "£50,000 to £150,000", timeline: "6 to 14 months", bestFor: "Architecture review, re platform/rebuild, data migration, cutover" },
-    { type: "Systems Integration Hub", investment: "£30,000 to £80,000", timeline: "3 to 7 months", bestFor: "API design, middleware, monitoring, error handling, documentation" },
-    { type: "Compliance / Audit Platform", investment: "£40,000 to £120,000", timeline: "5 to 10 months", bestFor: "Framework alignment, audit trail, reporting, access control" },
-    { type: "Dedicated Engineering Team", investment: "£15,000 to £40,000/mo", timeline: "Ongoing", bestFor: "4 to 10 FTE engineers, PM, QA embedded in your product org" }
+    {"type":"Enterprise Software Development","investment":"From £60,000","timeline":"Multi-month, delivered in phases","bestFor":"Systems with integrations, dashboards, several user roles and legacy data; final cost depends on requirements, integrations and data migration"}
   ],
   industryUseCases: [
-    { name: "Healthcare", description: "Patient management platforms, clinical workflow software, telehealth systems, and compliance-grade data management." },
-    { name: "Finance", description: "Financial reporting dashboards, transaction processing, compliance platforms, and portfolio management systems." },
-    { name: "Logistics", description: "Warehouse management, fleet tracking, shipment platforms, and supply chain visibility systems." },
-    { name: "Retail", description: "Multi-channel order management, inventory systems, CRM integrations, and B2B ecommerce platforms." },
-    { name: "Professional Services", description: "Project management, resource planning, client portals, and billing systems." },
-    { name: "Manufacturing", description: "Production scheduling, quality management, supply chain systems, and IoT monitoring platforms." }
+    {"name":"Financial Services & FinTech","description":"Every approval and data change needs a log of who did it and when."},
+    {"name":"Healthcare & Care Providers","description":"Access controlled by user roles, sensitive activity logged, and data exports restricted to authorised users."},
+    {"name":"Retail & E-commerce","description":"Stock kept in step across shops, website and warehouse, with returns designed as their own workflow."},
+    {"name":"Distribution & Wholesale","description":"The order screen reads live warehouse figures, so sales staff don't promise stock that's gone."},
+    {"name":"Multi-Site Service Businesses","description":"Branch managers see their own figures, while head office sees every branch."},
+    {"name":"Suppliers to the Public Sector","description":"Delivery documents and sign-offs line up with the discovery, alpha, beta and live phases."}
   ],
   sections: [
     {
@@ -1819,18 +1808,25 @@ const saasProductDevelopmentOverride = {
   categorySlug: "software-development",
   sectionId: "saas-product-development",
   category: "Software Development",
-  title: "SaaS Product Development Services",
+  title: "SaaS Product Development UK",
   serviceName: "SaaS Product Development",
   heroImage: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=1332&auto=format&fit=crop",
-  metaTitle: "SaaS Product Development Services | Clickmasters",
-  metaKeywords: ["SaaS product development services", "SaaS product development services UK", "SaaS development company", "SaaS development company UK", "SaaS product development company", "SaaS software development", "custom SaaS development", "SaaS application development", "SaaS platform development", "B2B SaaS development", "SaaS MVP development", "SaaS software development company", "subscription software development", "cloud-based software development", "multi-tenant SaaS development", "SaaS dashboard development", "SaaS admin panel development", "SaaS customer portal", "SaaS architecture", "SaaS billing integration", "subscription management", "payment gateway integration", "user authentication", "role-based access", "SaaS API integration", "SaaS product design", "SaaS scalability", "SaaS product maintenance", "SaaS onboarding", "usage tracking", "recurring billing software"],
-  metaDescription: "Clickmasters provides SaaS product development services for startups and businesses that want to build secure, scalable, subscription-based software products.",
-  lead: "Clickmasters provides SaaS product development services for startups, founders, and businesses that want to build scalable subscription-based software products. We help you plan, design, develop, and launch SaaS platforms that are built for users, business goals, and long-term growth.",
+  metaTitle: "SaaS Product Development UK | Clickmasters",
+  metaKeywords: ["SaaS product development UK","SaaS development company UK","custom SaaS product development","B2B SaaS development","SaaS MVP development","multi-tenant SaaS development"],
+  metaDescription: "Build a SaaS product around your business needs. Clickmasters delivers SaaS planning, development and support for UK businesses.",
+  lead: "Build a SaaS product your customers can use and your business can grow.",
   highlights: [
-    "SaaS MVP Development",
-    "Subscription & Billing Systems",
-    "User Dashboards & Admin Panels",
-    "Scalable Cloud Architecture"
+    "Product-Led Planning",
+    "Multi-Tenant Architecture",
+    "Subscription Billing",
+    "API-First Design",
+    "Weekly Demos"
+  ],
+  marketStats: [
+    {"value":"200+","label":"Projects delivered"},
+    {"value":"50+","label":"Clients served"},
+    {"value":"10+","label":"Years of experience"},
+    {"value":"12+","label":"Industries served"}
   ],
   checklist: [
     { item: "Multi-tenant architecture with data isolation", standard: "SaaS engineering baseline" },
@@ -1839,30 +1835,20 @@ const saasProductDevelopmentOverride = {
     { item: "Automated CI/CD pipelines with security scanning", standard: "SaaS engineering baseline" },
     { item: "Scalable infrastructure with auto-scaling configured", standard: "SaaS engineering baseline" }
   ],
-  servicesCards: [
-    { title: "SaaS MVP Development", description: "We build focused SaaS MVPs that help founders test ideas, launch faster, and collect real user feedback before investing in a full platform." },
-    { title: "B2B SaaS Platforms", description: "We develop B2B SaaS platforms for businesses that sell software to other companies, teams, or professional users." },
-    { title: "SaaS Dashboards", description: "We build dashboards that help users manage data, tasks, reports, accounts, projects, or business activities inside your SaaS product." },
-    { title: "Admin Panels", description: "A strong admin panel helps your team manage users, subscriptions, content, payments, plans, reports, and platform activity." },
-    { title: "Subscription-Based Software", description: "We can develop SaaS products with subscription plans, user accounts, recurring access, billing logic, and customer management features." },
-    { title: "Customer Portals", description: "Customer portals allow your SaaS users to log in, manage accounts, view data, submit requests, and use your product features securely." }
-  ],
   differentiators: [
-    { feature: "SaaS-Focused Architecture", description: "Built for multi-tenancy, scalability, and subscription management from day one." },
-    { feature: "MVP to Full Product Path", description: "Start with a focused MVP and scale into a complete SaaS platform." },
-    { feature: "Subscription & Billing Integration", description: "Stripe, Chargebee, and custom billing logic built into your product." },
-    { feature: "Clean UI/UX for SaaS Users", description: "User-friendly dashboards, onboarding flows, and admin panels." },
-    { feature: "Scalable Cloud Infrastructure", description: "AWS, GCP, or Azure with auto-scaling and monitoring." },
-    { feature: "Post-Launch Product Support", description: "Bug fixes, feature updates, performance improvements, and new modules." }
+    {"feature":"A Product-Led Starting Point","description":"We begin by understanding what the product needs to achieve, keeping development focused on the business problem rather than a list of technical features."},
+    {"feature":"Clear Development Stages","description":"Discovery, design and architecture, sprint delivery, weekly demos, testing and production handoff, with regular chances to review progress."},
+    {"feature":"Technical Decisions Linked to Real Needs","description":"Multi-tenancy, billing, usage metering and API design are used where the product needs them, not because they are common SaaS terms."},
+    {"feature":"A Focus Beyond the First Release","description":"Planning for launch, monitoring and future improvements keeps the next stage of the product in view."},
+    {"feature":"Experience Across the UK","description":"Whether you are in London, another UK city or serve customers nationwide, the project starts with your users, requirements and product goals."}
   ],
   processPhases: [
-    { phase: "Phase 1", title: "Product Discovery", timeline: "Week 1-2", text: "We understand your SaaS idea, target users, business model, features, and launch goals." },
-    { phase: "Phase 2", title: "Feature Planning", timeline: "Week 2-3", text: "We define the main features needed for the first version and separate must-have features from future improvements." },
-    { phase: "Phase 3", title: "UI/UX Design", timeline: "Week 3-4", text: "We design user-friendly screens for customers, admins, dashboards, sign-up flows, and product features." },
-    { phase: "Phase 4", title: "SaaS Architecture", timeline: "Week 4-5", text: "We plan the technical structure, database, user roles, subscriptions, integrations, and scalability." },
-    { phase: "Phase 5", title: "SaaS Development", timeline: "Week 5 onward", text: "Our team builds the frontend, backend, database, APIs, dashboards, and SaaS product features." },
-    { phase: "Phase 6", title: "Testing and Launch", timeline: "Per Milestone", text: "We test the SaaS platform for bugs, performance, usability, security, and user flow before launch." },
-    { phase: "Phase 7", title: "Support and Improvements", timeline: "Post-Launch", text: "After launch, we can support new features, bug fixes, performance improvements, and product updates." }
+    {"phase":"Step 1","title":"Discovery & Technical Mapping","timeline":"You receive: requirements summary","text":"We understand your business, customers and the problem the product needs to solve, covering the product idea, key requirements, user needs, commercial model and technical considerations."},
+    {"phase":"Step 2","title":"Experience Design & Architecture","timeline":"You receive: journeys, design direction, architecture","text":"We work out how customers will use the product and how the application should be structured, including user journeys, multi-tenant needs, account architecture, billing requirements and APIs where relevant."},
+    {"phase":"Step 3","title":"Sprint-Based Development","timeline":"You receive: working features each stage","text":"Development is organised into stages so work can be reviewed as the product takes shape, with progress shared through weekly demos."},
+    {"phase":"Step 4","title":"Quality Assurance & Testing","timeline":"You receive: test results and issue record","text":"The product is checked against its agreed requirements to confirm the important parts work as expected and identify issues to fix before release."},
+    {"phase":"Step 5","title":"Launch, Monitoring & Optimisation","timeline":"You receive: production release","text":"The product moves into production under the agreed launch arrangements, with monitoring to identify issues and areas needing attention after release."},
+    {"phase":"Step 6","title":"Support & Product Development","timeline":"You receive: agreed ongoing work","text":"A SaaS product keeps changing after launch. Customer feedback and new requirements lead to the agreed support, maintenance or further development."}
   ],
   techStackCategories: [
     { layer: "Frontend", technologies: "React.js, Next.js, Vue.js, TypeScript, Tailwind CSS" },
@@ -1873,21 +1859,6 @@ const saasProductDevelopmentOverride = {
     { layer: "DevOps", technologies: "Docker, Kubernetes, GitHub Actions, Jenkins, Terraform" },
     { layer: "Billing", technologies: "Stripe, Chargebee, Paddle, Recurly, custom billing engines" },
     { layer: "Security", technologies: "OWASP ASVS, SAST/DAST scanning, Vault (secrets), OAuth 2.0, SSO" }
-  ],
-  pricingTiers: [
-    { type: "SaaS MVP", investment: "£10,000 - £30,000", timeline: "6 - 12 weeks", bestFor: "Founders validating a SaaS idea with real users" },
-    { type: "SaaS Web App", investment: "£20,000 - £80,000", timeline: "3 - 6 months", bestFor: "B2B SaaS with dashboards, billing, and admin panel" },
-    { type: "Full SaaS Platform", investment: "£40,000 - £150,000", timeline: "5 - 10 months", bestFor: "Multi-tenant SaaS with subscriptions, API, and scaling" },
-    { type: "Enterprise SaaS", investment: "£80,000 - £250,000+", timeline: "8 - 14 months", bestFor: "Complex SaaS with compliance, integrations, and dedicated support" },
-    { type: "Dedicated Team", investment: "£10,000 - £30,000/mo", timeline: "Ongoing", bestFor: "SaaS companies needing ongoing product development capacity" }
-  ],
-  industryUseCases: [
-    { name: "Healthcare SaaS", description: "Patient management, telehealth platforms, clinical workflow tools, and HIPAA-compliant SaaS products." },
-    { name: "FinTech SaaS", description: "Payment processing, financial dashboards, KYC/AML platforms, and compliance-grade SaaS systems." },
-    { name: "EdTech SaaS", description: "Learning management systems, course platforms, student portals, and education automation tools." },
-    { name: "HR & Recruitment SaaS", description: "Applicant tracking, onboarding platforms, payroll systems, and workforce management tools." },
-    { name: "Real Estate SaaS", description: "Property management, listing platforms, tenant portals, and lease automation systems." },
-    { name: "Logistics SaaS", description: "Fleet management, shipment tracking, warehouse systems, and delivery optimization platforms." }
   ],
   sections: [
     {
@@ -2252,18 +2223,25 @@ const mvpDevelopmentOverride = {
   categorySlug: "software-development",
   sectionId: "mvp-development",
   category: "Software Development",
-  title: "MVP Development Services",
+  title: "MVP Development UK",
   serviceName: "MVP Development",
   heroImage: "https://images.unsplash.com/photo-1519389950473-47ba0277781c?q=80&w=1332&auto=format&fit=crop",
-  metaTitle: "MVP Development Services UK | Clickmasters",
-  metaKeywords: ["MVP development services", "MVP development services UK", "MVP development company", "MVP development company UK", "MVP software development", "MVP software development company", "minimum viable product development", "MVP product development", "startup MVP development", "custom MVP development", "MVP app development", "MVP application development", "software MVP development", "MVP development agency", "SaaS MVP development", "web app MVP development", "mobile app MVP development", "AI MVP development", "MVP product strategy", "MVP feature prioritisation", "MVP prototyping", "minimum viable product", "MVP validation", "product validation", "startup software development", "MVP UI/UX design", "MVP testing", "MVP launch", "MVP scalability", "proof of concept", "prototype development", "MVP vs prototype", "MVP vs PoC", "product-market validation", "early user feedback", "scalable product architecture"],
-  metaDescription: "Clickmasters provides MVP development services for startups and businesses that want to validate ideas, launch faster, reduce risk, and build scalable software products.",
-  lead: "Clickmasters provides MVP development services for startups, founders, and businesses that want to turn an idea into a working software product. We help you plan, design, build, test, and launch a minimum viable product with the core features needed to validate your idea with real users.",
+  metaTitle: "MVP Development UK | Clickmasters",
+  metaKeywords: ["MVP development UK","MVP development company UK","MVP development agency UK","MVP app development","AI MVP development UK","startup MVP development"],
+  metaDescription: "MVP development from £8,000. Clickmasters helps UK founders and startups test their idea with a working first product in 8–16 weeks.",
+  lead: "Test your idea with a working first product before investing in a full build",
   highlights: [
-    "Idea to Working Product",
-    "Feature Prioritisation",
-    "Scalable Foundation",
-    "Launch Support & Iteration"
+    "From £8,000",
+    "Typically 8–16 Weeks",
+    "Go/No-Go Checkpoints",
+    "Free Scoping Call",
+    "Written IP Terms"
+  ],
+  marketStats: [
+    {"value":"200+","label":"Projects delivered"},
+    {"value":"50+","label":"Clients served"},
+    {"value":"10+","label":"Years of experience"},
+    {"value":"12+","label":"Industries served"}
   ],
   checklist: [
     { item: "Clear MVP scope with prioritised features", standard: "MVP engineering baseline" },
@@ -2273,33 +2251,27 @@ const mvpDevelopmentOverride = {
     { item: "Deployment ready with CI/CD and monitoring", standard: "MVP engineering baseline" }
   ],
   servicesCards: [
-    { title: "MVP Discovery & Product Strategy", description: "We start by understanding your idea, target users, business model, goals, and competition. This helps us define the right MVP scope before development begins." },
-    { title: "Feature Prioritisation", description: "Not every feature belongs in the first version. We help you separate must-have features from future features so your MVP stays focused, lean, and easier to launch." },
-    { title: "UI/UX Design", description: "We design clean user flows, wireframes, and product screens so your MVP is simple to use and easy to understand for early users." },
-    { title: "MVP Web Application Development", description: "We build browser-based MVPs such as dashboards, portals, SaaS platforms, marketplaces, booking systems, and business software." },
-    { title: "MVP Mobile App Development", description: "We develop MVP mobile apps for Android, iOS, or cross-platform use, depending on your users, budget, and launch goals." },
-    { title: "SaaS MVP Development", description: "We build SaaS MVPs with user accounts, dashboards, subscriptions, admin panels, billing flows, and scalable product architecture." },
-    { title: "AI MVP Development", description: "We can build AI-powered MVPs with chatbots, AI agents, document processing, LLM features, automation, and AI integrations where required." },
-    { title: "MVP Testing & QA", description: "Before launch, we test your MVP for usability, bugs, performance, security, and key user flows to make sure it works properly." },
-    { title: "MVP Launch Support", description: "We help prepare your MVP for launch so you can start collecting real feedback, tracking users, and improving the product." }
+    {"title":"Web Application MVPs","description":"Booking platforms, portals, dashboards and business software, used through a browser."},
+    {"title":"Mobile App MVPs","description":"iOS, Android or both, depending on users, features and budget, focused on the main tasks users need to complete."},
+    {"title":"SaaS MVPs","description":"User accounts, a dashboard, subscription payments and an admin area, to test whether users keep paying."},
+    {"title":"Marketplace MVPs","description":"Platforms connecting buyers and sellers, with registration, search and transactions for each side."},
+    {"title":"Internal Tools and Customer Portals","description":"Software that replaces spreadsheets, email tasks or disconnected systems."},
+    {"title":"AI-Powered MVPs","description":"AI for one specific task, such as document processing or customer support."}
   ],
   differentiators: [
-    { feature: "Clear MVP Planning", description: "We define the right scope so you do not overbuild or waste budget." },
-    { feature: "Practical Feature Prioritisation", description: "Must-have features first, improvements after launch." },
-    { feature: "User-Friendly Design", description: "Clean, intuitive interfaces that early users can understand quickly." },
-    { feature: "Scalable Architecture", description: "Built to grow into a full product without rewriting from scratch." },
-    { feature: "Fast Time to Market", description: "Focused development cycles to get your MVP live sooner." },
-    { feature: "Post-Launch Support", description: "Iteration, improvements, and new features based on real user feedback." }
+    {"feature":"Clear Project Scope","description":"Agreed requirements and main features are set out before development."},
+    {"feature":"Defined Deliverables","description":"The work and outputs for each stage are explained."},
+    {"feature":"Regular Progress Reviews","description":"Progress is reviewed at the agreed go/no-go checkpoints."},
+    {"feature":"Agreed Ownership and Handover Terms","description":"The contract sets out ownership, licences and handover."},
+    {"feature":"A Plan for Post-Launch Improvements","description":"User feedback shapes the next stage of work."}
   ],
   processPhases: [
-    { phase: "Phase 1", title: "Idea Review", timeline: "Week 1", text: "We discuss your idea, target audience, product goals, business model, and expected outcome." },
-    { phase: "Phase 2", title: "Research and Planning", timeline: "Week 1-2", text: "We review the market, competitors, users, main features, and technical requirements." },
-    { phase: "Phase 3", title: "MVP Scope Definition", timeline: "Week 2", text: "We define the essential features needed for the first version and remove unnecessary complexity." },
-    { phase: "Phase 4", title: "Wireframing and UI/UX Design", timeline: "Week 2-3", text: "We create user journeys, screens, and clickable prototypes so the MVP structure is clear before coding." },
-    { phase: "Phase 5", title: "Software Development", timeline: "Week 3 onward", text: "Our team builds the MVP using the right frontend, backend, database, API, and integration setup." },
-    { phase: "Phase 6", title: "Testing and Quality Assurance", timeline: "Ongoing", text: "We test the product to make sure the main features work smoothly across users, devices, and workflows." },
-    { phase: "Phase 7", title: "Launch and Feedback", timeline: "Per Milestone", text: "After launch, your MVP can be tested with real users. Feedback, analytics, and user behaviour can guide the next version." },
-    { phase: "Phase 8", title: "Iteration and Scaling", timeline: "Post-Launch", text: "Once the MVP is validated, we help improve features, add new modules, optimise performance, and scale the product." }
+    {"phase":"Stage 1","title":"Discovery","timeline":"Paid (scoping call is free)","text":"We discuss your idea, users and goals, and decide what the MVP needs to test. You receive: a summary of the idea, users and prioritised scope. We need from you: your main goal, first-user details and any research or sketches."},
+    {"phase":"Stage 2","title":"Planning and Design","timeline":"Before build","text":"We plan user journeys and design screens, with a clickable prototype to review the flow. You receive: user flows, screen designs and, where included, a clickable prototype. We need from you: design feedback and access to matching users."},
+    {"phase":"Stage 3","title":"Development","timeline":"With progress reviews","text":"We build the agreed features and connect accounts, dashboards, databases and integrations. You receive: a working MVP with progress reviews. We need from you: timely decisions, approved designs, and content or data for the product."},
+    {"phase":"Stage 4","title":"Testing","timeline":"Before launch","text":"Testing checks the main features work and users can complete essential tasks. You receive: testing feedback and a list of issues. We need from you: testers and agreed measures, such as sign-ups or completed tasks."},
+    {"phase":"Stage 5","title":"Launch","timeline":"Release","text":"We prepare the agreed release for launch and resolve issues found during it. You receive: support with the production release. We need from you: final approval and access to accounts in your business name."},
+    {"phase":"Stage 6","title":"Post-Launch Improvements","timeline":"After launch","text":"User feedback guides the next version. You receive: a prioritised list of improvements. We need from you: feedback, usage information and decisions on what to build next."}
   ],
   techStackCategories: [
     { layer: "Frontend", technologies: "React.js, Next.js, Vue.js, Angular, TypeScript, Tailwind CSS" },
@@ -2312,19 +2284,7 @@ const mvpDevelopmentOverride = {
     { layer: "Security", technologies: "OWASP ASVS, SAST/DAST scanning, OAuth 2.0, JWT" }
   ],
   pricingTiers: [
-    { type: "Simple MVP", investment: "£5,000 - £15,000", timeline: "4 - 8 weeks", bestFor: "Validating a single-feature idea quickly" },
-    { type: "Web App MVP", investment: "£10,000 - £30,000", timeline: "6 - 12 weeks", bestFor: "Browser-based MVP with dashboards and user accounts" },
-    { type: "Mobile App MVP", investment: "£15,000 - £40,000", timeline: "8 - 14 weeks", bestFor: "Cross-platform or native mobile MVP" },
-    { type: "SaaS MVP", investment: "£15,000 - £50,000", timeline: "8 - 16 weeks", bestFor: "SaaS with subscriptions, billing, and admin panel" },
-    { type: "AI MVP", investment: "£20,000 - £60,000", timeline: "10 - 18 weeks", bestFor: "AI-powered product with chatbots, LLM features, or automation" }
-  ],
-  industryUseCases: [
-    { name: "Healthcare MVPs", description: "Patient management, appointment booking, telehealth platforms, and clinical workflow MVPs." },
-    { name: "FinTech MVPs", description: "Payment processing, financial dashboards, budgeting tools, and compliance-grade MVPs." },
-    { name: "EdTech MVPs", description: "Learning platforms, course management, student portals, and education automation MVPs." },
-    { name: "Ecommerce MVPs", description: "Online stores, marketplace platforms, inventory management, and order processing MVPs." },
-    { name: "Real Estate MVPs", description: "Property listing, tenant management, lease automation, and property search MVPs." },
-    { name: "Logistics MVPs", description: "Fleet tracking, shipment management, warehouse systems, and delivery optimization MVPs." }
+    {"type":"MVP Development","investment":"From £8,000","timeline":"Typically 8–16 weeks","bestFor":"The simplest MVP starts here; prices vary by MVP type, features, platforms and technical requirements"}
   ],
   sections: [
     {
@@ -2411,15 +2371,22 @@ const desktopApplicationDevelopmentOverride = {
   title: "Desktop Application Development Services",
   serviceName: "Desktop Application Development",
   heroImage: "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?q=80&w=1332&auto=format&fit=crop",
-  metaTitle: "Desktop Application Development Services | Clickmasters",
-  metaKeywords: ["desktop application development services", "desktop application development services UK", "desktop application development company", "desktop application development company UK", "desktop software development", "desktop software development services", "custom desktop application development", "custom desktop software development", "desktop app development company", "desktop app development services", "Windows application development", "macOS application development", "cross-platform desktop development", "Windows desktop application development", "macOS desktop app development", "Linux desktop application development", "cross-platform desktop applications", "offline desktop software", "enterprise desktop applications", "business desktop software", "desktop admin tools", "desktop reporting systems", "hardware-connected software", "legacy desktop application modernisation", "desktop software integration", "local database applications", "C# desktop development", ".NET desktop development", "WPF development", "Electron desktop development", "Qt desktop development", ".NET MAUI development", "Tauri desktop development", "desktop software maintenance"],
-  metaDescription: "Clickmasters provides desktop application development services for businesses that need secure, custom desktop software for Windows, macOS, Linux, and internal operations.",
-  lead: "Clickmasters provides desktop application development services for businesses that need secure, reliable, and custom-built desktop software. We build desktop applications for Windows, macOS, and cross-platform environments, helping companies manage internal operations, data, workflows, reporting, and business processes from powerful desktop systems.",
+  metaTitle: "Desktop Application Development UK | Clickmasters",
+  metaKeywords: ["desktop application development UK","desktop application development services","custom desktop software development","Windows application development","cross-platform desktop application development","legacy desktop application modernisation"],
+  metaDescription: "Looking for desktop application development in the UK? Clickmasters builds custom desktop software for Windows, macOS and Linux around your business.",
+  lead: "Custom Desktop Software Built Around the Way Your Business Works",
   highlights: [
-    "Windows, macOS & Cross-Platform",
-    "Offline & Hardware-Connected",
-    "Legacy Software Modernisation",
-    "Secure Internal Systems"
+    "Windows, macOS & Linux",
+    "Offline & Local Data",
+    "System & Device Integration",
+    "Legacy Modernisation",
+    "Installation & Updates Planned"
+  ],
+  marketStats: [
+    {"value":"200+","label":"Projects delivered"},
+    {"value":"50+","label":"Clients served"},
+    {"value":"10+","label":"Years of experience"},
+    {"value":"12+","label":"Industries served"}
   ],
   checklist: [
     { item: "Platform-specific performance and compatibility testing", standard: "Desktop engineering baseline" },
@@ -2429,31 +2396,26 @@ const desktopApplicationDevelopmentOverride = {
     { item: "Hardware integration tested with target devices", standard: "Desktop engineering baseline" }
   ],
   servicesCards: [
-    { title: "Business Desktop Software", description: "Custom desktop software for daily business tasks, internal workflows, data management, reporting, and team operations." },
-    { title: "Enterprise Desktop Applications", description: "Secure desktop applications for companies that need advanced workflows, role-based access, integrations, and business control." },
-    { title: "Offline Desktop Applications", description: "Desktop software that can work without constant internet access, using local storage and syncing data when connection is available." },
-    { title: "Desktop Admin Tools", description: "Admin tools for managing records, users, inventory, reports, internal processes, and business activity." },
-    { title: "Desktop Reporting Systems", description: "Reporting software that helps teams manage business data, export reports, track performance, and analyse operational information." },
-    { title: "Hardware-Connected Desktop Software", description: "Desktop applications that connect with devices such as printers, scanners, POS systems, local machines, equipment, or internal hardware where required." },
-    { title: "Legacy Desktop Application Modernisation", description: "Many businesses still depend on old desktop software that is slow, difficult to update, or no longer suitable for modern needs." }
+    {"title":"Windows Desktop Application Development","description":"A good fit if your business mainly uses Windows computers or depends on software and devices designed for that environment."},
+    {"title":"macOS Desktop Application Development","description":"For teams on Apple computers or products aimed at Mac users, with the interface, installation method and system requirements designed in."},
+    {"title":"Linux Desktop Application Development","description":"For Linux workstations or specific technical environments, with the distribution, supported versions and dependencies agreed before development."},
+    {"title":"Cross-Platform Desktop Application Development","description":"For users across Windows, macOS and Linux, reducing the need for separate apps while still testing installation, file access, permissions and UI on each system."}
   ],
   differentiators: [
-    { feature: "Windows, macOS & Cross-Platform", description: "Build for one platform or all, depending on your users and budget." },
-    { feature: "Offline & Hardware-Connected", description: "Software that works without internet and connects with local devices." },
-    { feature: "Legacy Software Modernisation", description: "Improve old desktop software with better UI, performance, and security." },
-    { feature: "Clean UI/UX Design", description: "User-friendly desktop screens that help your team work faster." },
-    { feature: "Secure Database Structure", description: "Local and cloud database architecture built for your data needs." },
-    { feature: "API & System Integrations", description: "Connect desktop software with CRM, ERP, accounting, and other tools." },
-    { feature: "Maintenance & Support", description: "Updates, bug fixes, security patches, and feature improvements after launch." }
+    {"feature":"Understand the Problem First","description":"We look at the business need before choosing the technology."},
+    {"feature":"Build Around Real Users","description":"Screens, forms and workflows reflect how your team actually works."},
+    {"feature":"Explain Technical Choices","description":"Native, cross-platform or web: you see the trade-offs before deciding."},
+    {"feature":"Keep the Scope Clear","description":"Deliverables, exclusions and responsibilities are set out before development."},
+    {"feature":"Consider the Full Lifecycle","description":"Installation, updates, support and future changes are planned, not left until the end."}
   ],
   processPhases: [
-    { phase: "Phase 1", title: "Requirement Discussion", timeline: "Week 1-2", text: "We understand your business problem, users, operating systems, workflows, and desktop software goals." },
-    { phase: "Phase 2", title: "Technical Planning", timeline: "Week 2-3", text: "We define the best platform, architecture, technology stack, database structure, integrations, and security needs." },
-    { phase: "Phase 3", title: "UI/UX Design", timeline: "Week 3-4", text: "We design clean and easy-to-use desktop screens so your team can work faster and avoid confusion." },
-    { phase: "Phase 4", title: "Desktop Application Development", timeline: "Week 4 onward", text: "Our team builds the desktop software with the required features, business logic, database setup, integrations, and user controls." },
-    { phase: "Phase 5", title: "Testing and QA", timeline: "Ongoing", text: "We test the application for performance, usability, bugs, security, platform compatibility, and workflow accuracy." },
-    { phase: "Phase 6", title: "Deployment", timeline: "Per Milestone", text: "We prepare the desktop application for installation, release, updates, and user access." },
-    { phase: "Phase 7", title: "Maintenance and Support", timeline: "Post-Launch", text: "After launch, we can support updates, bug fixes, improvements, security patches, and future feature development." }
+    {"phase":"Step 1","title":"Understand Your Requirements","timeline":"You receive: clear requirements","text":"We discuss the business problem, users, existing software and the tasks the application must support, plus the operating systems, devices and integrations that may affect the project."},
+    {"phase":"Step 2","title":"Plan the Technical Approach","timeline":"You receive: agreed technical direction","text":"We assess the platform, application structure, database needs and integrations, and compare native and cross-platform options."},
+    {"phase":"Step 3","title":"Plan the User Experience","timeline":"You receive: how the app will work","text":"We map how users move through the application and define important screens, forms, reports and user roles, reflecting real working conditions with clear navigation, search, tables and accessible text."},
+    {"phase":"Step 4","title":"Develop the Application","timeline":"You receive: working software","text":"The agreed features are built, including business logic, data handling, user controls and integrations."},
+    {"phase":"Step 5","title":"Test the Software","timeline":"You receive: tested application","text":"Testing checks functionality, usability, performance, security, data handling and each supported operating system, with issues identified before release."},
+    {"phase":"Step 6","title":"Prepare the Release","timeline":"You receive: release for your environment","text":"We prepare the agreed installation and deployment method, including packaging, configuration and update planning."},
+    {"phase":"Step 7","title":"Support and Future Changes","timeline":"You receive: clear next steps","text":"After release, the application may need bug fixes, updates or new features as your business changes. The support arrangement is agreed as part of the project."}
   ],
   techStackCategories: [
     { layer: "Windows", technologies: "C#, .NET, WPF, WinUI, Win32" },
@@ -2464,21 +2426,6 @@ const desktopApplicationDevelopmentOverride = {
     { layer: "Cloud/Integration", technologies: "AWS, Azure, GCP, REST APIs, SOAP, WebSocket" },
     { layer: "Security", technologies: "Data encryption, local keychain, secure storage, role-based access" },
     { layer: "DevOps", technologies: "ClickOnce, MSI installers, auto-update, CI/CD pipelines" }
-  ],
-  pricingTiers: [
-    { type: "Simple Desktop Tool", investment: "£5,000 - £15,000", timeline: "4 - 8 weeks", bestFor: "Basic internal tool with limited features" },
-    { type: "Business Desktop App", investment: "£12,000 - £40,000", timeline: "6 - 12 weeks", bestFor: "Multi-feature business application with database" },
-    { type: "Enterprise Desktop System", investment: "£30,000 - £80,000", timeline: "3 - 6 months", bestFor: "Complex desktop software with integrations and roles" },
-    { type: "Cross-Platform App", investment: "£20,000 - £60,000", timeline: "2 - 5 months", bestFor: "Application needed on Windows, macOS, and Linux" },
-    { type: "Legacy Modernisation", investment: "£15,000 - £50,000", timeline: "2 - 5 months", bestFor: "Upgrading old desktop software to modern standards" }
-  ],
-  industryUseCases: [
-    { name: "Healthcare", description: "Patient management, clinical workflow, appointment scheduling, and compliance-grade desktop systems." },
-    { name: "Finance", description: "Financial reporting, transaction processing, portfolio management, and compliance platforms." },
-    { name: "Manufacturing", description: "Production tracking, quality management, inventory control, and equipment monitoring systems." },
-    { name: "Logistics", description: "Fleet management, shipment tracking, warehouse systems, and delivery optimization tools." },
-    { name: "Retail", description: "Point-of-sale systems, inventory management, customer management, and order processing." },
-    { name: "Education", description: "Student management, course administration, assessment tools, and education platforms." }
   ],
   sections: [
     {
@@ -2546,18 +2493,25 @@ const apiDevelopmentIntegrationOverride = {
   categorySlug: "software-development",
   sectionId: "api-development-integration",
   category: "Software Development",
-  title: "API Development & Integration Services",
+  title: "API Development and Integration Services in the UK",
   serviceName: "API Development & Integration",
   heroImage: "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?q=80&w=1332&auto=format&fit=crop",
-  metaTitle: "API Development & Integration Services | Clickmasters",
-  metaKeywords: ["API development and integration services", "API development and integration services UK", "API development services", "API integration services", "API development company", "API integration company", "API development company UK", "API integration company UK", "custom API development", "custom API integration", "third-party API integration", "software integration services", "system integration services", "API development agency", "REST API development", "GraphQL API development", "SOAP API integration", "API architecture", "API design", "API documentation", "API testing", "API modernisation", "CRM API integration", "ERP API integration", "payment API integration", "SaaS API integration", "database integration", "legacy system integration", "API security", "API authentication", "OAuth integration", "API gateway", "middleware integration", "webhook integration", "data synchronisation", "workflow automation", "real-time data integration", "API maintenance", "API monitoring", "enterprise API integration"],
-  metaDescription: "Clickmasters provides API development and integration services to connect software, automate workflows, exchange data, and build secure business systems.",
-  lead: "Clickmasters provides API development and integration services for businesses that need connected software systems, secure data exchange, and automated workflows. We design, build, integrate, test, and maintain APIs that help your applications, databases, SaaS platforms, CRM, ERP, websites, mobile apps, and internal systems work together.",
+  metaTitle: "API Development & Integration Services UK | Clickmasters",
+  metaKeywords: ["API development and integration services UK","API development company UK","API integration services","third-party API integration","CRM and ERP integration","legacy system integration"],
+  metaDescription: "Connect your business systems with custom API development and integration services from Clickmasters. Build secure APIs and automate data exchange.",
+  lead: "Connect your business systems and automate data exchange.",
   highlights: [
-    "Custom API Development",
-    "Third-Party API Integration",
-    "CRM & ERP Connectivity",
-    "Secure & Scalable Architecture"
+    "Custom APIs",
+    "Third-Party Integrations",
+    "CRM & ERP Sync",
+    "Legacy System Integration",
+    "Secure Data Exchange"
+  ],
+  marketStats: [
+    {"value":"200+","label":"Projects delivered"},
+    {"value":"50+","label":"Clients served"},
+    {"value":"10+","label":"Years of experience"},
+    {"value":"12+","label":"Industries served"}
   ],
   checklist: [
     { item: "Secure authentication (OAuth 2.0, API keys, JWT)", standard: "API engineering baseline" },
@@ -2566,35 +2520,21 @@ const apiDevelopmentIntegrationOverride = {
     { item: "Rate limiting and error handling", standard: "API engineering baseline" },
     { item: "Versioning and backward compatibility", standard: "API engineering baseline" }
   ],
-  servicesCards: [
-    { title: "Custom API Development", description: "We build custom APIs that allow your software to share data, expose features, support integrations, and connect with internal or external systems." },
-    { title: "REST API Development", description: "We develop REST APIs for web applications, mobile apps, SaaS platforms, dashboards, portals, and business software." },
-    { title: "API Architecture and Design", description: "We plan API structure, endpoints, request/response formats, authentication, access levels, versioning, and long-term scalability." },
-    { title: "API Documentation", description: "Clear API documentation helps developers understand how the API works, what endpoints are available, and how to connect with it properly." },
-    { title: "API Testing", description: "We test APIs for functionality, performance, security, error handling, data accuracy, and reliability before deployment." },
-    { title: "API Modernisation", description: "If your existing API is outdated, slow, insecure, or difficult to maintain, we can improve its structure, security, performance, and documentation." },
-    { title: "Third-Party API Integration", description: "We connect your software with third-party platforms such as payment gateways, CRMs, ERPs, marketing tools, booking systems, messaging platforms, and cloud services." },
-    { title: "CRM API Integration", description: "We integrate CRM systems with websites, sales platforms, dashboards, forms, ecommerce stores, and internal business tools." },
-    { title: "ERP API Integration", description: "We connect ERP systems with inventory, orders, finance, warehouse, reporting, customer data, and other operational systems." },
-    { title: "Payment API Integration", description: "We integrate payment gateways and billing systems for ecommerce websites, SaaS platforms, marketplaces, booking systems, and customer portals." },
-    { title: "SaaS API Integration", description: "We connect SaaS products with other tools, data sources, third-party APIs, user dashboards, and business platforms." },
-    { title: "Legacy System Integration", description: "We help businesses connect older software systems with modern applications, APIs, dashboards, cloud platforms, and reporting tools." }
-  ],
   differentiators: [
-    { feature: "Custom API Development", description: "APIs built around your software, data, and business needs." },
-    { feature: "Third-Party API Integration", description: "Connect payment, CRM, ERP, SaaS, and other platforms." },
-    { feature: "Secure API Architecture", description: "Authentication, authorisation, encryption, and access control from the start." },
-    { feature: "Clear API Documentation", description: "Developer-friendly docs with examples and endpoint references." },
-    { feature: "Automated API Testing", description: "Functionality, performance, and security testing before deployment." },
-    { feature: "Ongoing API Maintenance", description: "Monitoring, updates, version handling, and long-term support." }
+    {"feature":"Solutions Built Around Your Systems","description":"We consider your existing software, business processes and requirements before choosing an integration approach."},
+    {"feature":"Custom Development","description":"Our engineers write custom code for your project instead of using a generic solution."},
+    {"feature":"Security Considered From the Start","description":"Authentication, permissions, data validation and secure data transfer are planned for each project."},
+    {"feature":"Clear Project Planning","description":"Systems, data flows and technical requirements are identified before development begins."},
+    {"feature":"Testing and Documentation","description":"We test how integrations behave when requests succeed, fail or repeat, and document the solution for your team."},
+    {"feature":"Experience Across Industries","description":"200+ projects for 50+ clients across 12+ industries in our wider software development work."}
   ],
   processPhases: [
-    { phase: "Phase 1", title: "Discovery and Requirements", timeline: "Week 1-2", text: "We understand your systems, data flow, business process, integration goals, users, and technical requirements." },
-    { phase: "Phase 2", title: "API and System Mapping", timeline: "Week 2-3", text: "We identify which systems need to connect, what data needs to move, how often it should sync, and what rules are required." },
-    { phase: "Phase 3", title: "Architecture and Security Planning", timeline: "Week 3-4", text: "We plan API structure, authentication, authorisation, data validation, error handling, rate limits, and secure access control." },
-    { phase: "Phase 4", title: "Development and Integration", timeline: "Week 4 onward", text: "Our developers build APIs, connect third-party systems, create endpoints, configure data exchange, and implement business logic." },
-    { phase: "Phase 5", title: "Testing and Deployment", timeline: "Per Milestone", text: "We test the integration for accuracy, reliability, performance, security, and real-world workflow behaviour before launch." },
-    { phase: "Phase 6", title: "Monitoring and Maintenance", timeline: "Post-Launch", text: "After launch, we can monitor integrations, fix errors, update APIs, manage version changes, and support long-term reliability." }
+    {"phase":"Step 1","title":"Discovery and Requirements","timeline":"Start","text":"We discuss your business needs, existing software and the systems you want to connect."},
+    {"phase":"Step 2","title":"System and Data Mapping","timeline":"Before design","text":"We identify the information that needs to move, how it should be used and which system owns each record."},
+    {"phase":"Step 3","title":"API Design and Planning","timeline":"Before build","text":"We choose a suitable integration approach and plan the API structure, data formats, security and error handling."},
+    {"phase":"Step 4","title":"Development and Integration","timeline":"Build","text":"Our engineers build the custom API or connect the required third-party services around the agreed scope."},
+    {"phase":"Step 5","title":"Testing and Deployment","timeline":"Before release","text":"We test the main data flows, system communication, error handling and relevant security controls before release."},
+    {"phase":"Step 6","title":"Handover and Support","timeline":"After release","text":"We provide the agreed documentation and handover, with ongoing support and maintenance arranged to suit your requirements."}
   ],
   techStackCategories: [
     { layer: "API Types", technologies: "REST, GraphQL, gRPC, SOAP, WebSocket, Webhooks" },
@@ -2605,21 +2545,6 @@ const apiDevelopmentIntegrationOverride = {
     { layer: "Database", technologies: "PostgreSQL, MySQL, MongoDB, Redis, Elasticsearch" },
     { layer: "Cloud", technologies: "AWS (API Gateway, Lambda, SQS), Google Cloud, Azure" },
     { layer: "Security", technologies: "OWASP ASVS, rate limiting, data encryption, SSL/TLS, WAF" }
-  ],
-  pricingTiers: [
-    { type: "Simple API Integration", investment: "£3,000 - £10,000", timeline: "2 - 4 weeks", bestFor: "Connecting two systems with basic data flow" },
-    { type: "Custom API Development", investment: "£8,000 - £25,000", timeline: "4 - 8 weeks", bestFor: "Building a custom API for your software platform" },
-    { type: "Multi-System Integration", investment: "£15,000 - £50,000", timeline: "6 - 12 weeks", bestFor: "Connecting multiple business systems with middleware" },
-    { type: "Enterprise Integration Hub", investment: "£30,000 - £80,000", timeline: "3 - 6 months", bestFor: "Complex integration layer with multiple systems and rules" },
-    { type: "Ongoing API Support", investment: "£3,000 - £10,000/mo", timeline: "Ongoing", bestFor: "Monitoring, maintenance, versioning, and new integrations" }
-  ],
-  industryUseCases: [
-    { name: "Healthcare", description: "EHR/EMR integrations, HL7 FHIR APIs, patient portal connectivity, and clinical data exchange." },
-    { name: "Finance", description: "Payment gateway integrations, banking API connections, KYC/AML data flows, and financial reporting." },
-    { name: "Ecommerce", description: "Payment processing, inventory sync, order management, shipping, and marketplace integrations." },
-    { name: "SaaS", description: "Multi-platform integrations, webhook systems, third-party API connections, and data synchronisation." },
-    { name: "Enterprise", description: "CRM/ERP connectivity, legacy system modernisation, data warehouse feeds, and internal tool integrations." },
-    { name: "Logistics", description: "Fleet tracking APIs, shipment monitoring, warehouse system connectivity, and delivery optimisation." }
   ],
   sections: [
     {
@@ -2731,44 +2656,37 @@ const backendDevelopmentOverride = {
   serviceName: "Backend Development",
   heroImage: "https://images.unsplash.com/photo-1555066931-4365d14bab8c?q=80&w=1332&auto=format&fit=crop",
   metaTitle: "Backend Development Services UK | Clickmasters",
-  metaKeywords: ["backend development services", "backend development company", "backend development company UK", "backend development services UK", "backend developers UK", "custom backend development", "backend application development", "backend web development services", "server-side development services", "API development", "database development", "application logic", "authentication development", "database integration", "backend architecture", "scalable backend", "cloud backend development", "backend API development", "third-party integrations"],
-  metaDescription: "Backend development services in the UK for secure APIs, databases, integrations and scalable applications. Build reliable backend systems with Clickmasters.",
-  lead: "Build the secure server-side foundation your application depends on. Clickmasters provides backend development services for web applications, SaaS platforms, mobile applications, enterprise systems and custom business software. Our backend developers build application logic, databases, APIs, authentication systems and integrations designed for reliability, performance and future growth.",
+  metaKeywords: ["backend development services UK","backend development company UK","backend API development","database design and development","backend integration services","backend architecture and modernisation"],
+  metaDescription: "Clickmasters provides backend development services in the UK, including APIs, databases, integrations, and server-side systems for business software.",
+  lead: "Build the systems that make your software work.",
   highlights: [
-    "Application Logic",
+    "Backend Architecture",
     "API Development",
     "Database Design",
-    "Authentication & Permissions",
-    "Third-Party Integrations",
-    "Cloud Backend Development"
+    "System Integrations",
+    "Performance Improvements"
   ],
-  servicesCards: [
-    { title: "Custom Backend Development", description: "Server-side functionality developed around the requirements of your application rather than forcing your business logic into a generic structure, for new applications or existing systems." },
-    { title: "API Development", description: "APIs that connect frontend applications, mobile apps and external services with backend functionality, including internal APIs, REST APIs, third-party and partner integrations." },
-    { title: "Database Design & Development", description: "Database structures designed around data relationships, query performance, transactional requirements, scalability, security, reporting and backup." },
-    { title: "Authentication & User Management", description: "User registration, authentication, password management, role-based permissions, session management and secure access controls." },
-    { title: "Third-Party System Integration", description: "Backend integrations with CRM systems, ERP software, payment platforms, ecommerce systems, communication services, finance tools and external APIs." },
-    { title: "Backend Modernisation & Refactoring", description: "Assessment and improvement of existing server-side systems across code structure, performance, APIs, database access, architecture, security and deployment." },
-    { title: "Cloud Backend Development", description: "Applications designed for appropriate cloud infrastructure according to availability, performance and scalability requirements, supported by our [Cloud & DevOps services](/cloud-and-devops)." }
+  marketStats: [
+    {"value":"200+","label":"Projects delivered"},
+    {"value":"50+","label":"Clients served"},
+    {"value":"10+","label":"Years of experience"},
+    {"value":"12+","label":"Industries served"}
   ],
   differentiators: [
-    { feature: "Maintainability", description: "Backend code structured to stay manageable as the application grows." },
-    { feature: "Security", description: "Authentication, authorisation, input validation and secure API design considered throughout development." },
-    { feature: "Data Structure", description: "Data models designed for performance, reliability and future development." },
-    { feature: "Application Performance", description: "Query optimisation, caching and profiling planned as usage grows." },
-    { feature: "Integrations", description: "Clean connections with CRMs, ERPs, payment platforms and external APIs." },
-    { feature: "Scalability", description: "Architecture that can process more requests, users and data over time." },
-    { feature: "Testing", description: "Backend functionality tested for expected behaviour, integrations, errors and performance." },
-    { feature: "Deployment & Beyond", description: "Production-ready deployment plus monitoring and improvement after launch." }
+    {"feature":"Software Built Around Your Requirements","description":"We plan backend functionality around your application, business processes and users instead of adding unnecessary complexity."},
+    {"feature":"Technology Chosen for the Project","description":"Your product, existing systems, data and future plans guide the backend approach."},
+    {"feature":"Clear Communication","description":"Requirements, priorities and development work stay clear so you stay involved in important decisions."},
+    {"feature":"Security Considered From the Start","description":"Security and data protection, including UK GDPR where personal data is involved, are planned during development."},
+    {"feature":"Software Designed to Evolve","description":"Maintainability and future development are considered so new features and integrations are easier to add."},
+    {"feature":"Support Beyond Development","description":"Ongoing maintenance, improvements and further development can be agreed to suit your support needs."}
   ],
   processPhases: [
-    { phase: "Phase 1", title: "Requirements Analysis", text: "We identify what the backend needs to support, including application workflows, users, integrations and data." },
-    { phase: "Phase 2", title: "Architecture Planning", text: "We define application structure, databases, APIs, security and infrastructure requirements." },
-    { phase: "Phase 3", title: "Database & API Design", text: "Data models and application interfaces are established." },
-    { phase: "Phase 4", title: "Backend Development", text: "Our developers implement business logic, integrations, authentication and server-side functionality." },
-    { phase: "Phase 5", title: "Testing", text: "Backend functionality is tested for expected behaviour, integrations, errors and performance." },
-    { phase: "Phase 6", title: "Deployment", text: "The backend is prepared for the appropriate production infrastructure." },
-    { phase: "Phase 7", title: "Monitoring & Improvement", text: "Performance, errors and new requirements can continue to be addressed after deployment." }
+    {"phase":"Step 1","title":"Requirements and Discovery","timeline":"Start","text":"We discuss your business objectives, application features, users and technical requirements, and review any existing backend to understand its condition and limitations."},
+    {"phase":"Step 2","title":"Architecture and Planning","timeline":"Before build","text":"We plan the backend structure, database requirements, APIs and integrations, considering security, technology choices and how the system may need to develop."},
+    {"phase":"Step 3","title":"Backend Development","timeline":"Build","text":"Our engineers build the server-side functionality, application logic, APIs and database components to the agreed scope and priorities."},
+    {"phase":"Step 4","title":"Testing and Review","timeline":"Before deployment","text":"We test backend functionality, data handling, integrations and error conditions, and address identified issues before deployment."},
+    {"phase":"Step 5","title":"Deployment and Handover","timeline":"Release","text":"We prepare the backend for deployment and complete the agreed handover, including relevant technical documentation."},
+    {"phase":"Step 6","title":"Ongoing Improvements","timeline":"After launch","text":"We can discuss maintenance, bug fixes, performance improvements and new backend features to suit your support requirements."}
   ],
   techStackCategories: [
     { layer: "Languages & Frameworks", technologies: "Node.js, Python, PHP, Laravel, Java, .NET" },
@@ -2776,18 +2694,6 @@ const backendDevelopmentOverride = {
     { layer: "APIs", technologies: "REST, GraphQL and appropriate integration patterns" },
     { layer: "Cloud Platforms", technologies: "AWS, Azure, Google Cloud" },
     { layer: "Infrastructure", technologies: "Docker, Kubernetes (where appropriate), CI/CD pipelines" }
-  ],
-  pricingTiers: [
-    { type: "Architecture Review", investment: "£3,000 - £7,000", timeline: "1 - 2 weeks", bestFor: "Performance analysis and improvement roadmap" },
-    { type: "Simple REST API", investment: "£8,000 - £22,000", timeline: "3 - 6 weeks", bestFor: "Up to 25 endpoints, auth, and Supertest suite" },
-    { type: "Full-Scale Platform", investment: "£15,000 - £45,000", timeline: "6 - 10 weeks", bestFor: "Resource model, OAuth 2.0, jobs, and load testing" },
-    { type: "Database Optimization", investment: "£5,000 - £15,000", timeline: "2 - 3 weeks", bestFor: "Schema review, index strategy, and PgBouncer" }
-  ],
-  industryUseCases: [
-    { name: "SaaS & B2B Software", description: "Multi-tenant PostgreSQL with row-level security and enterprise SSO integration." },
-    { name: "Fintech & Payments", description: "Idempotent payment APIs, audit logging, and PCI-aligned service isolation." },
-    { name: "AI/ML Products", description: "FastAPI backends with token-by-token SSE streaming and RAG pipelines." },
-    { name: "Healthcare & MedTech", description: "HIPAA-compliant architecture with PHI isolation and field-level RBAC." }
   ],
   sections: [
     {
@@ -2889,47 +2795,38 @@ const frontendDevelopmentOverride = {
   serviceName: "Frontend Development",
   heroImage: "https://images.unsplash.com/photo-1555066931-4365d14bab8c?q=80&w=1332&auto=format&fit=crop",
   metaTitle: "Frontend Development Services UK | Clickmasters",
-  metaKeywords: ["frontend development services", "frontend development company", "frontend development company UK", "frontend development services UK", "front end development company", "front end development services", "frontend developers UK", "custom frontend development", "web frontend development", "React development", "Next.js development", "Vue.js development", "Angular development", "responsive frontend development", "frontend API integration", "UI development", "accessible frontend development", "frontend performance optimisation"],
-  metaDescription: "Frontend development services in the UK for responsive, accessible and high-performing web applications. Build modern interfaces with Clickmasters.",
-  lead: "Create fast, responsive and intuitive interfaces for modern digital products. Clickmasters provides frontend development services for web applications, SaaS platforms, business software, portals and other interactive digital products. We turn approved designs and product requirements into functional interfaces that connect cleanly with backend systems and work effectively across relevant devices and browsers.",
+  metaKeywords: ["frontend development services UK","frontend development company UK","React frontend development","Next.js development","responsive web development","frontend performance optimisation"],
+  metaDescription: "Clickmasters provides frontend development services in the UK. Build responsive, accessible, and high-performance websites and web applications.",
+  lead: "Build better digital experiences your users can use with ease.",
   highlights: [
     "Usability",
     "Performance",
     "Accessibility",
-    "Responsive Behaviour",
-    "Maintainability",
-    "Visual Consistency",
-    "Browser Compatibility",
+    "Responsive Layouts",
+    "Maintainable Code",
     "Backend Integration"
   ],
-  servicesCards: [
-    { title: "Custom Frontend Development", description: "Application interfaces built around specific product and business requirements, including SaaS dashboards, customer portals, administration systems, business applications, internal platforms and data-driven interfaces." },
-    { title: "React Development", description: "Reusable, component-based interfaces for interactive applications, particularly where functionality is dynamic and needs to be maintained as the product evolves." },
-    { title: "Next.js Development", description: "Modern React-based applications with different rendering strategies and structured application architecture, suitable where frontend performance and server-side rendering requirements need to be considered together." },
-    { title: "Vue.js Development", description: "A flexible approach for building interactive interfaces ranging from specific application components to complete frontend applications." },
-    { title: "Angular Development", description: "Larger structured applications that benefit from an established framework and consistent application architecture." },
-    { title: "Responsive Frontend Development", description: "Responsive experiences developed around navigation, content structure, forms, tables, dashboards, interactive elements and touch behaviour rather than simply shrinking a desktop layout." },
-    { title: "Frontend API Integration", description: "Frontend applications connected with backend services for authentication, user data, workflows, search, reporting, transactions and third-party services." },
-    { title: "Design System & Component Development", description: "Reusable components for buttons, forms, navigation, tables, modals, cards, notifications and application layouts, aligned with an existing design system or developed alongside our [UI/UX design services](/design-ui-ux)." }
+  marketStats: [
+    {"value":"200+","label":"Projects delivered"},
+    {"value":"50+","label":"Clients served"},
+    {"value":"10+","label":"Years of experience"},
+    {"value":"12+","label":"Industries served"}
   ],
   differentiators: [
-    { feature: "Responsive Interfaces", description: "Interfaces that work across appropriate screen sizes, devices and interaction methods." },
-    { feature: "Maintainable Code", description: "Clean, structured frontend code that supports long-term product evolution." },
-    { feature: "Reusable Components", description: "Component-based development that improves consistency across larger products." },
-    { feature: "Application Performance", description: "Optimised bundles, efficient rendering and reduced network requests considered during development." },
-    { feature: "Accessibility", description: "Semantic HTML, keyboard navigation, focus management and screen-reader compatibility." },
-    { feature: "API Integration", description: "Clean connections between your interface and backend services or third-party APIs." },
-    { feature: "Cross-Browser Compatibility", description: "Consistent behaviour across relevant browsers." },
-    { feature: "Scalable Frontend Architecture", description: "Application structure planned around components, routing and state requirements." }
+    {"feature":"Built Around Your Requirements","description":"We develop the agreed frontend features around your product, users and goals rather than standard templates."},
+    {"feature":"Designed to Work With Your Systems","description":"We consider how the frontend connects with backend services, APIs, data and existing business systems."},
+    {"feature":"Performance and Usability Matter","description":"Loading, interaction, responsive layouts and accessibility are considered during development."},
+    {"feature":"Clear Project Communication","description":"Requirements, development activities and feedback stay clear throughout the agreed process."},
+    {"feature":"Ownership and Handover","description":"Project code and deliverables are covered by the project agreement; third-party tools keep their own licence terms."}
   ],
   processPhases: [
-    { phase: "Phase 1", title: "Requirements & Design Review", text: "We review user journeys, designs, functionality and backend requirements." },
-    { phase: "Phase 2", title: "Frontend Architecture", text: "The application structure, components, routing and state requirements are planned." },
-    { phase: "Phase 3", title: "Component Development", text: "Reusable interface components are developed according to the product requirements." },
-    { phase: "Phase 4", title: "API Integration", text: "Frontend functionality is connected with backend services and relevant external APIs." },
-    { phase: "Phase 5", title: "Responsive & Accessibility Testing", text: "Interfaces are checked across required devices, browsers and interaction methods." },
-    { phase: "Phase 6", title: "Performance Optimisation", text: "Frontend performance is reviewed and unnecessary bottlenecks addressed." },
-    { phase: "Phase 7", title: "Deployment & Continuous Improvement", text: "The interface can continue evolving as user feedback and product requirements change." }
+    {"phase":"Step 1","title":"Discovery and Requirements","timeline":"Start","text":"We discuss your business goals, users, existing systems and project needs to understand the problem and the work required."},
+    {"phase":"Step 2","title":"Technical Planning","timeline":"Before build","text":"We consider a suitable frontend approach, including framework selection, application structure, API needs, performance and accessibility."},
+    {"phase":"Step 3","title":"Interface Planning","timeline":"Before build","text":"We review available designs or clarify interface requirements, identifying the screens, components, navigation and interactions in scope."},
+    {"phase":"Step 4","title":"Frontend Development","timeline":"In stages","text":"Our engineers build the agreed interface features and components in manageable stages, reviewing progress along the way."},
+    {"phase":"Step 5","title":"Integration and Testing","timeline":"Before release","text":"We connect the frontend to the required backend services, test the agreed user journeys, responsive behaviour and browser compatibility, and fix identified issues."},
+    {"phase":"Step 6","title":"Deployment and Handover","timeline":"Release","text":"We prepare the completed work for the agreed release process, with handover, code access and documentation handled under the project agreement."},
+    {"phase":"Step 7","title":"Ongoing Support","timeline":"After launch","text":"If support or further development is needed, we agree the next steps based on your application and business needs."}
   ],
   techStackCategories: [
     { layer: "Frameworks", technologies: "React, Next.js, Vue.js, Angular, TypeScript" },
@@ -2938,18 +2835,6 @@ const frontendDevelopmentOverride = {
     { layer: "Testing & QA", technologies: "Vitest, RTL, Playwright, Chromatic, axe-core" },
     { layer: "Design Tools", technologies: "Storybook 8, Figma, Style Dictionary" },
     { layer: "Monitoring", technologies: "Lighthouse CI, Vercel Analytics, Sentry" }
-  ],
-  pricingTiers: [
-    { type: "Frontend Architecture Review", investment: "£3,000 - £7,000", timeline: "1 - 2 weeks", bestFor: "Codebase audit and performance assessment" },
-    { type: "React SPA (Core)", investment: "£8,000 - £22,000", timeline: "4 - 8 weeks", bestFor: "TypeScript-first SPAs with Zustand and Query" },
-    { type: "Next.js Web App", investment: "£12,000 - £35,000", timeline: "5 - 10 weeks", bestFor: "High-performance apps requiring SSR/SEO" },
-    { type: "Storybook Design System", investment: "£10,000 - £30,000", timeline: "4 - 8 weeks", bestFor: "Multi-team product organizations" }
-  ],
-  industryUseCases: [
-    { name: "SaaS Dashboards", description: "Data-dense interfaces with Server Components for fast initial loads and real-time updates." },
-    { name: "Fintech Products", description: "Optimistic UI for transactions and strict TypeScript to prevent financial display bugs." },
-    { name: "Healthcare Portals", description: "WCAG 2.1 AA compliant clinical documentation tools with complex form logic." },
-    { name: "Headless Commerce", description: "Next.js frontends with ISR for sub-second product page loads and high search rankings." }
   ],
   sections: [
     {
@@ -3058,47 +2943,35 @@ const fullStackDevelopmentOverride = {
   serviceName: "Full Stack Development",
   heroImage: "https://images.unsplash.com/photo-1555066931-4365d14bab8c?q=80&w=1332&auto=format&fit=crop",
   metaTitle: "Full Stack Development Services UK | Clickmasters",
-  metaKeywords: ["full stack development services", "full stack development company", "full stack development company UK", "full stack development services UK", "full stack developers UK", "full stack web development", "full stack application development", "custom full stack development", "full stack development agency", "frontend and backend development", "full stack web application development", "SaaS application development", "database development", "API integration", "React Node.js development", "MERN stack development", "end-to-end development", "full stack software development"],
-  metaDescription: "Full stack development services in the UK for complete web applications, SaaS platforms, APIs and databases. Build scalable software with Clickmasters.",
-  lead: "Develop complete applications with frontend and backend engineering working together. Clickmasters provides full stack development services for businesses that need one coordinated development capability across the user interface, backend systems, databases, APIs and application infrastructure. Our full stack development forms part of our wider [software development services](/software-development), allowing businesses to build complete digital products or expand existing applications without separating every development requirement between different suppliers.",
+  metaKeywords: ["full stack development services UK","full stack development company UK","full stack web application development","custom full stack development","React and Node.js development","application modernisation"],
+  metaDescription: "Clickmasters provides full-stack development services in the UK. We build custom web applications with integrated frontend, backend, databases and APIs.",
+  lead: "Web applications where every part works together.",
   highlights: [
-    "Frontend Usability",
-    "Backend Reliability",
-    "Database Design",
+    "Frontend Development",
+    "Backend Development",
+    "Database Development",
     "API Integration",
-    "Application Security",
-    "Performance",
-    "Maintainability",
-    "Testing",
-    "Deployment",
-    "Long-Term Scalability"
+    "Application Modernisation"
   ],
-  servicesCards: [
-    { title: "Full Stack Web Application Development", description: "Complete web applications developed from user-facing interfaces through to server-side functionality and databases, including business platforms, customer portals, SaaS products, internal applications and workflow systems." },
-    { title: "Frontend Development", description: "Responsive interfaces, application components, frontend architecture and backend API integration." },
-    { title: "Backend Development", description: "Application logic, databases, authentication, APIs, integrations and server-side processing." },
-    { title: "Database Development", description: "Structured data storage and retrieval using appropriate relational and non-relational databases depending on application requirements." },
-    { title: "API Development & Integration", description: "Applications connected with third-party services and existing business systems through our [API development and integration services](/software-development/api-development-integration)." },
-    { title: "SaaS Application Development", description: "SaaS products combining interactive user interfaces with substantial backend functionality, including user management, subscriptions, dashboards, reporting, permissions, integrations and administration systems." },
-    { title: "MVP Development", description: "The frontend and backend required for a focused first version of a digital product, with a product-focused approach where validation and initial market release are the main objectives." },
-    { title: "Existing Application Development", description: "Work on established applications by adding functionality, improving interfaces, changing backend services or integrating additional systems." }
+  marketStats: [
+    {"value":"200+","label":"Projects delivered"},
+    {"value":"50+","label":"Clients served"},
+    {"value":"10+","label":"Years of experience"},
+    {"value":"12+","label":"Industries served"}
   ],
   differentiators: [
-    { feature: "Fewer Technical Handoffs", description: "Frontend and backend requirements addressed within the same development workflow." },
-    { feature: "Better Application Integration", description: "Visibility into how interface behaviour, APIs, application logic and data interact." },
-    { feature: "Flexible Development", description: "Teams that can respond to features requiring changes across several layers of the application." },
-    { feature: "Faster Issue Diagnosis", description: "Easier identification of whether an issue originates in the frontend, API, backend or database." },
-    { feature: "Consistent Technical Planning", description: "Architecture decisions made with the complete application in mind." }
+    {"feature":"One Team Across the Application","description":"Frontend, backend and integration work fit together when one team coordinates the connected parts."},
+    {"feature":"Software Built Around Your Business","description":"We consider your requirements before choosing the features and technology for the project."},
+    {"feature":"Clear Technical Choices","description":"React, Next.js, Node.js, Python and .NET are used where they fit, not one stack for every project."},
+    {"feature":"Security Considered From the Start","description":"Where personal data is involved, we consider relevant UK data protection requirements, including UK GDPR."},
+    {"feature":"Support Beyond the First Build","description":"New features, updates and improvements after launch can be agreed to suit your application and business."}
   ],
   processPhases: [
-    { phase: "Phase 1", title: "Discovery", text: "We establish the business requirements, target users and core application functionality." },
-    { phase: "Phase 2", title: "Architecture", text: "Frontend, backend, databases, APIs and infrastructure are planned as connected parts of one application." },
-    { phase: "Phase 3", title: "UX & Interface Planning", text: "User journeys and application interfaces are defined." },
-    { phase: "Phase 4", title: "Frontend & Backend Development", text: "The user-facing application and supporting server-side functionality are developed in coordinated stages." },
-    { phase: "Phase 5", title: "Integration", text: "Databases, APIs and external services are connected." },
-    { phase: "Phase 6", title: "Quality Assurance", text: "Functionality is tested across the complete application rather than evaluating the frontend and backend independently. Our wider [software testing and QA services](/testing-and-qa) can support more extensive testing requirements." },
-    { phase: "Phase 7", title: "Deployment", text: "The application is prepared for production with appropriate infrastructure and deployment processes. Our [Cloud & DevOps services](/cloud-and-devops) can support more complex deployment requirements." },
-    { phase: "Phase 8", title: "Ongoing Development", text: "After launch, applications can continue receiving new functionality, updates and technical improvements." }
+    {"phase":"Step 1","title":"Discovery and Requirements","timeline":"Start","text":"We discuss your business goals, users and software requirements to define what the application needs to do and which features to include."},
+    {"phase":"Step 2","title":"Planning and Technical Design","timeline":"Before build","text":"We plan the application structure, frontend, backend, data requirements and integrations, and agree the project scope and main priorities."},
+    {"phase":"Step 3","title":"Design and Development","timeline":"Build","text":"Our engineers build the agreed components: the user interface, backend logic, database work and required integrations."},
+    {"phase":"Step 4","title":"Testing and Review","timeline":"Before release","text":"We test the application, check its connected parts work as expected, make agreed changes and prepare the software for release."},
+    {"phase":"Step 5","title":"Deployment and Ongoing Support","timeline":"Release & after","text":"We support the release and can discuss maintenance, fixes and future improvements as your requirements change."}
   ],
   techStackCategories: [
     { layer: "Frontend", technologies: "React, Next.js, Vue.js, Angular, TypeScript, JavaScript" },
@@ -3106,18 +2979,6 @@ const fullStackDevelopmentOverride = {
     { layer: "Databases", technologies: "PostgreSQL, MySQL, MongoDB, Redis" },
     { layer: "APIs", technologies: "REST, GraphQL, relevant third-party integrations" },
     { layer: "Cloud & Infrastructure", technologies: "AWS, Microsoft Azure, Google Cloud, Docker, Kubernetes where appropriate, CI/CD" }
-  ],
-  pricingTiers: [
-    { type: "Full Stack Scoping", investment: "£3,000 - £8,000", timeline: "1 - 2 weeks", bestFor: "Architecture, data model, and fixed-price proposal" },
-    { type: "Full Stack MVP", investment: "£20,000 - £55,000", timeline: "8 - 14 weeks", bestFor: "Next.js + Fastify + PostgreSQL + AWS + CI/CD foundation" },
-    { type: "Complete SaaS Product", investment: "£35,000 - £100,000", timeline: "3 - 5 months", bestFor: "Multi-tenancy, Stripe Billing, and full onboarding flow" },
-    { type: "Internal B2B Tool", investment: "£15,000 - £45,000", timeline: "6 - 12 weeks", bestFor: "Data management, approval workflows, and reporting" }
-  ],
-  industryUseCases: [
-    { name: "Multi-Tenant SaaS", description: "PostgreSQL RLS for data isolation, Stripe for subscriptions, and feature flags per pricing tier." },
-    { name: "Fintech & Payments", description: "Idempotent APIs, immutable audit logs, and PCI-aligned service isolation with strict TypeScript." },
-    { name: "Healthcare & MedTech", description: "HIPAA-compliant RLS architecture, encryption at rest/transit, and WCAG 2.1 AA clinical interfaces." },
-    { name: "Headless Commerce", description: "Next.js SSG/ISR for speed, Stripe processing, and BullMQ for order lifecycle events." }
   ],
   sections: [
     {

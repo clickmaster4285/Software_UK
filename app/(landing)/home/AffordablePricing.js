@@ -1,8 +1,8 @@
 'use client';
 
 import { motion } from 'framer-motion';
-import { Phone, Mail, PoundSterling } from 'lucide-react';
-import { startingPrices, costDrivers, CONTACT } from './homeContent';
+import { PoundSterling } from 'lucide-react';
+import { startingPrices, costDrivers } from './homeContent';
 
 export default function AffordablePricing() {
   return (
@@ -49,7 +49,7 @@ export default function AffordablePricing() {
         </p>
 
         {/* Cost drivers */}
-        <div className="grid lg:grid-cols-[0.9fr_1.1fr] gap-12 items-start mb-16">
+        <div className="grid lg:grid-cols-[0.9fr_1.1fr] gap-12 items-start">
           <div>
             <h3 className="font-heading font-bold text-2xl md:text-3xl text-primary mb-5">What drives the cost?</h3>
             <p className="font-body text-text-body leading-relaxed mb-5">
@@ -74,22 +74,6 @@ export default function AffordablePricing() {
                 <p className="font-body text-sm text-text-body leading-relaxed">{d.text}</p>
               </motion.div>
             ))}
-          </div>
-        </div>
-
-        {/* Estimate CTA */}
-        <div className="rounded-[2rem] bg-surface border border-border p-8 md:p-12 text-center">
-          <h3 className="font-heading font-bold text-2xl md:text-3xl text-primary mb-3">Get a tailored estimate.</h3>
-          <p className="font-body text-text-body mb-8">
-            Contact Clickmasters with your requirements. Discuss your project with Clickmasters — call {CONTACT.phoneDisplay} or email {CONTACT.email}.
-          </p>
-          <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <a href={CONTACT.phoneHref} className="inline-flex items-center gap-2 px-8 py-4 bg-accent text-white font-body font-bold rounded-xl hover:bg-accent-hover transition-colors shadow-lg shadow-accent/20">
-              <Phone className="w-5 h-5" /> Call {CONTACT.phoneDisplay}
-            </a>
-            <a href={`mailto:${CONTACT.email}`} className="inline-flex items-center gap-2 px-8 py-4 bg-primary text-white font-body font-bold rounded-xl hover:opacity-90 transition-opacity">
-              <Mail className="w-5 h-5" /> Email your requirements
-            </a>
           </div>
         </div>
       </div>

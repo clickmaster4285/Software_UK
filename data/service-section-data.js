@@ -25,14 +25,14 @@ export const SERVICE_SECTION_DATA = {
       feature('Quality Assurance', 'Comprehensive testing for bug-free delivery', 'ShieldCheck'),
     ],
     pricing: [
-      tier('MVP Build', '£8,000+', 'Startups validating product-market fit', '6–12 weeks', [
-        'Core workflows', 'Auth & admin', 'Staging deployment', '2-week sprints',
+      tier('MVP Development', 'From £8,000', 'Startups testing an idea with the essential features of a first version', 'Typically 8–16 weeks', [
+        'Feature definition', 'Core application development', 'Database & API development', 'Testing & deployment',
       ]),
-      tier('Custom Application', '£25,000+', 'Growing B2B teams scaling operations', '3–6 months', [
-        'Full product build', 'API integrations', 'QA & security review', 'Documentation handover',
+      tier('Custom Application Development', 'From £25,000', 'Business applications built around your workflows and users', 'First release typically 3–6 months', [
+        'Bespoke business logic', 'Third-party integrations', 'Role-based access', 'Testing & handover',
       ]),
-      tier('Enterprise Platform', '£60,000+', 'Complex orgs with compliance needs', '6–18 months', [
-        'Multi-module systems', 'SSO & RBAC', 'Dedicated team', 'SLA & 24/7 support',
+      tier('Enterprise Platform Development', 'From £60,000', 'Complex workflows, multiple user roles and system integrations', 'Scoped during discovery', [
+        'Multi-role workflows', 'System integration', 'Data management', 'Phased delivery',
       ]),
     ],
     faqs: [

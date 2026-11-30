@@ -1,691 +1,208 @@
-# **Meta Keywords** frontend development services  frontend development company frontend development company UK frontend development services UK front end development company front end development services frontend developers UK custom frontend development web frontend development React development Next.js development Vue.js development Angular development responsive frontend development frontend API integration UI development web application interface development accessible frontend development frontend performance optimisation component development  **Meta Title:**  Frontend Development Services UK | ClickMasters
-
-# **Meta Description:**  Frontend development services in the UK for responsive, accessible and high-performing web applications. Build modern interfaces with ClickMasters.  **3\. Frontend Development Page**
-
-**URL:**  
- `https://clickmasterssoftwaredevelopmentcompany.co.uk/software-development/frontend-development`
-
-## 
+# [https://clickmasterssoftwaredevelopmentcompany.co.uk/software-development/frontend-development](https://clickmasterssoftwaredevelopmentcompany.co.uk/software-development/frontend-development)  **Meta Keywords**  Frontend Development Services UK  frontend development company UK  React frontend development  Next.js development  responsive web development  frontend performance optimisation   **Meta Title:** Frontend Development Services UK | Clickmasters  **Meta Description:** Clickmasters provides frontend development services in the UK. Build responsive, accessible, and high-performance websites and web applications.
 
 # **SECTION 01 — HERO**
 
 ## **H1: Frontend Development Services UK**
 
-Create fast, responsive and intuitive interfaces for modern digital products.
+Build better digital experiences with professional frontend development from Clickmasters. We create responsive, user-friendly interfaces for websites and web applications that help people use your products with ease.
 
-Clickmasters provides frontend development services for web applications, SaaS platforms, business software, portals and other interactive digital products.
+Whether you are launching a new application, improving an existing website or replacing an outdated interface, we turn your requirements into working software — with a focus on usability, performance, reliable integrations and code that is easier to maintain. Based in London, we work with startups, SMEs and established businesses across the UK.
 
-With our [**Software Development Services**](https://clickmasterssoftwaredevelopmentcompany.co.uk/software-development), we turn approved designs and product requirements into functional interfaces that connect cleanly with backend systems and work effectively across relevant devices and browsers.
-
-**Primary CTA:** Discuss Your Frontend Development Project  
- **Secondary CTA:** Book a Consultation
+**Primary CTA:** Talk to Our Team About Your Project  
+**Secondary CTA:** Discuss Your Frontend Requirements
 
 ---
 
-# **SECTION 02 — FRONTEND DEVELOPMENT OVERVIEW**
+# **SECTION 02 — ABOUT**
 
-## **Frontend Development Focused on Real Users**
+## **About Clickmasters**
 
-Frontend development is the part of software engineering that users directly experience.
+Clickmasters is a London-based software development company that designs, builds and supports custom software for UK businesses. We work on web applications, mobile apps, AI-powered tools, system integrations and software improvements, and we focus on understanding what your business needs before choosing how to build it.
 
-It covers the interface, interactions and client-side behaviour that allow people to use an application.
-
-Strong frontend development should balance:
-
-* Usability  
-* Performance  
-* Accessibility  
-* Responsive behaviour  
-* Maintainability  
-* Visual consistency  
-* Browser compatibility  
-* Backend integration
-
-An attractive interface is valuable, but it also needs to be reliable and technically well engineered.
+Our 200+ projects, 50+ clients, 10+ years of experience and 12+ industries reflect our wider software development work, not frontend-only project totals. Our engineers write the code, and project ownership is handled under the agreed terms, including any third-party software licences.
 
 ---
 
-# **SECTION 03 — FRONTEND DEVELOPMENT SERVICES**
+# **SECTION 03 — SERVICES**
 
-## **Our Frontend Development Services**
+## **Frontend Development Services We Provide**
+
+We build and improve the parts of websites and applications that people see and interact with — page layouts, navigation, forms, dashboards, buttons and other interface features. Our frontend work can support a new digital product, an existing application or a wider [custom software development](/software-development/custom-software-development) project.
 
 ### **Custom Frontend Development**
 
-We build application interfaces around specific product and business requirements.
+We develop custom interfaces around your product, users and business requirements. Instead of forcing your workflows into a standard template, we build the screens and interactions your application needs. This can include:
 
-This can include:
+* Custom website and web application interfaces  
+* User dashboards and account areas  
+* Forms, menus, navigation and interactive features  
+* Reusable interface components  
+* Layouts based on your approved designs and requirements  
+* Connections to existing backend services
 
-* SaaS dashboards  
-* Customer portals  
-* Administration systems  
-* Business applications  
-* Internal platforms  
-* Interactive web applications  
-* Data-driven interfaces
+### **React Frontend Development**
 
-### **React Development**
+React is a JavaScript library for building interactive user interfaces from reusable components. We use React where it suits the needs and technical requirements of your project, and a well-organised React application makes future changes easier as your product develops. This can include:
 
-React can be used to build reusable, component-based interfaces for interactive applications.
-
-It is particularly useful where the interface contains dynamic functionality and needs to be maintained as the product evolves.
+* Interactive application screens and dashboards  
+* Reusable components and interface elements  
+* Forms, tables and data-driven views  
+* Frontend integration with backend APIs  
+* Improvements to an existing React application  
+* Testing and maintenance of developed features
 
 ### **Next.js Development**
 
-Next.js can support modern React-based applications with different rendering strategies and structured application architecture.
+Next.js is a framework built around React that offers different ways to render and deliver pages. We consider it when a project needs suitable rendering options, structured routing or a React-based web application framework, and choose the approach based on your product, content, performance needs and existing technology. This can include:
 
-The framework can be suitable for projects where frontend performance and server-side rendering requirements need to be considered together.
+* Page and route development  
+* Server-side rendering or static generation where suitable  
+* Reusable React components  
+* API connections and data handling  
+* Page metadata and technical SEO considerations  
+* Improvements to an existing Next.js application
 
-### **Vue.js Development**
+### **Responsive Web Development**
 
-Vue can provide a flexible approach for building interactive interfaces ranging from specific application components to complete frontend applications.
+Your website or application should be easy to use on mobile phones, tablets and desktops — a layout that works on a large monitor may not work on a smaller device. We develop responsive interfaces that adjust to different screen sizes and user needs, for a more consistent experience wherever people access your application. This can include:
 
-### **Angular Development**
+* Flexible page layouts  
+* Mobile-friendly navigation  
+* Forms and buttons designed for touch screens  
+* Tables and dashboards that work across screen sizes  
+* Readable text and clear spacing  
+* Testing across relevant devices and browsers
 
-Angular can be suitable for larger structured applications that benefit from an established framework and consistent application architecture.
+### **UI Development and Reusable Components**
 
-### **Responsive Frontend Development**
+A clear interface helps people understand what to do next, and consistent buttons, menus, forms and layouts make an application easier to use. We turn approved interface requirements and UI/UX designs into working components, and reusable components reduce duplication and make the interface easier to update. This can include:
 
-Interfaces should work across appropriate screen sizes rather than simply shrinking a desktop layout.
-
-We develop responsive experiences around:
-
-* Navigation  
-* Content structure  
-* Forms  
-* Tables  
-* Dashboards  
-* Interactive elements  
-* Touch behaviour
+* Page layouts and interface elements  
+* Navigation, menus and interactive controls  
+* Forms, validation messages and user feedback  
+* Reusable components for common features  
+* Consistent styling across application screens  
+* Connections between interface elements and application data
 
 ### **Frontend API Integration**
 
-Most modern application interfaces rely on backend APIs.
+A frontend often needs to talk to a backend to display information, submit forms or update records. We connect frontend interfaces with suitable [backend development services](/software-development/backend-development) and existing systems, considering how both sides work together so users can complete tasks without confusing steps or broken interactions. This may include:
 
-We connect frontend applications with backend services for functionality including:
+* Connecting screens to REST APIs  
+* Sending and displaying application data  
+* Handling loading states and error messages  
+* Connecting forms to backend processes  
+* Supporting authentication flows  
+* Integrating relevant third-party services
 
-* Authentication  
-* User data  
-* Application workflows  
-* Search  
-* Reporting  
-* Transactions  
-* Third-party services
+### **Frontend Modernisation**
 
-Our [**Backend Development Services**](https://clickmasterssoftwaredevelopmentcompany.co.uk/software-development/backend-development) can support the systems behind the frontend where required.
+An older frontend can become difficult to update, with outdated code, inconsistent layouts, slow pages or features that no longer meet user needs. We assess the existing frontend and plan improvements around your current application — in stages where possible, to limit disruption. This may involve:
 
-### **Design System & Component Development**
+* Reviewing the existing frontend structure  
+* Improving outdated interface components  
+* Reworking layouts and navigation  
+* Updating suitable dependencies  
+* Improving code organisation  
+* Connecting new interfaces to existing backend services  
+* Testing changes before release
 
-Reusable components can improve consistency across larger products.
+### **Frontend Performance Optimisation**
 
-We can develop components for elements such as:
+A slow interface makes it harder for users to complete tasks. Large images, unnecessary JavaScript, heavy scripts and inefficient rendering all affect performance, so we review the relevant issues and identify areas to improve. Depending on the application, this may include:
 
-* Buttons  
-* Forms  
-* Navigation  
-* Tables  
-* Modals  
-* Cards  
-* Notifications  
-* Application layouts
-
-These components can align with an existing design system or be developed alongside our [**UI/UX Design Services**](https://clickmasterssoftwaredevelopmentcompany.co.uk/design-ui-ux).
-
----
-
-# **SECTION 04 — PERFORMANCE OPTIMISATION**
-
-## **Frontend Performance Optimisation**
-
-Interface performance affects how quickly users can begin interacting with an application.
-
-Frontend optimisation can involve:
-
+* Reviewing page loading and rendering  
+* Optimising images and other assets  
 * Reducing unnecessary JavaScript  
-* Optimising application bundles  
-* Efficient component rendering  
-* Image optimisation  
-* Lazy loading  
-* Caching  
-* Code splitting  
-* Appropriate rendering strategies  
-* Reducing unnecessary network requests
+* Using code splitting and lazy loading where suitable  
+* Improving interaction responsiveness  
+* Reviewing Core Web Vitals
 
-Performance requirements should be considered during development rather than addressed only after launch.
+Core Web Vitals — Largest Contentful Paint (LCP), Interaction to Next Paint (INP) and Cumulative Layout Shift (CLS) — help assess loading, interaction and visual stability. Improvements depend on the application and its current technical condition, and we do not promise a particular score or search ranking.
 
----
+### **Frontend Accessibility and Testing**
 
-# **SECTION 05 — ACCESSIBILITY**
+A good interface should be usable by people with different needs and ways of accessing technology, so accessibility is considered during development rather than left until the end. This can include:
 
-## **Accessible Frontend Development**
+* Semantic HTML and meaningful page structure  
+* Keyboard navigation and visible focus states  
+* Clear labels and form instructions  
+* Suitable colour contrast  
+* Helpful error messages  
+* Testing across relevant browsers and screen sizes  
+* Checking interactive features and user journeys
 
-Digital products should be usable by as many people as reasonably possible.
-
-Frontend accessibility considerations can include:
-
-* Semantic HTML  
-* Keyboard navigation  
-* Form labels  
-* Focus management  
-* Screen-reader compatibility  
-* Appropriate contrast implementation  
-* Accessible interactive components
-
-Where specific accessibility standards apply, those requirements should be identified as part of the project scope.
+Where required, we can work to WCAG 2.2 AA as an accessibility target; the exact testing scope and compliance requirements are agreed for each project. For wider quality assurance needs, see our [software testing services](/testing-and-qa/qa-software-testing).
 
 ---
 
-# **SECTION 06 — PRODUCT TYPES / USE CASES**
+# **SECTION 04 — CASE STUDIES**
 
-## **Frontend Development for Different Products**
+## **Frontend Development Case Studies**
 
-### **SaaS Platforms**
+Our wider software work includes projects in fintech and legal technology. These examples identify the frontend technologies documented in the published project information.
 
-Interfaces for dashboards, subscriptions, settings, reporting and application workflows.
+Open Banking AISP Platform — UK FinTech Startup. The published case study identifies a Next.js 14 frontend connected to a Node.js API. The platform was built to aggregate bank account data from multiple UK banks and display personalised financial insights. [View the Open Banking AISP Platform project](/case-studies/open-banking-aisp-platform-fintech).
 
-### **Business Applications**
-
-Interfaces that help employees complete tasks efficiently and access relevant operational information.
-
-### **Customer Portals**
-
-Secure interfaces where customers can manage accounts, access services or interact with business data.
-
-### **Ecommerce Applications**
-
-Responsive interfaces supporting product discovery, purchasing and account experiences.
-
-### **Data & Reporting Platforms**
-
-Dashboards and application interfaces that present complex information clearly.
-
-### **MVPs**
-
-Lean product interfaces focused on validating core workflows before wider development.
+AI-Powered Document Intelligence — UK Law Firm. React is listed in the published technology stack, alongside Python, FastAPI, Ollama, Llama 3.1 70B, Nomic Embed Text, Chroma DB, LangChain, PyMuPDF and an on-premises NVIDIA A100 environment. The case study confirms React as part of the stack but does not detail specific frontend screens or workflows, so we don't claim them here. [View the AI Document Intelligence project](/case-studies/ai-document-intelligence-law-firm).
 
 ---
 
-# **SECTION 07 — DEVELOPMENT PROCESS**
-
-## **Our Frontend Development Process**
-
-### **1\. Requirements & Design Review**
-
-We review user journeys, designs, functionality and backend requirements.
-
-### **2\. Frontend Architecture**
-
-The application structure, components, routing and state requirements are planned.
-
-### **3\. Component Development**
-
-Reusable interface components are developed according to the product requirements.
-
-### **4\. API Integration**
-
-Frontend functionality is connected with backend services and relevant external APIs.
-
-### **5\. Responsive & Accessibility Testing**
-
-Interfaces are checked across required devices, browsers and interaction methods.
-
-### **6\. Performance Optimisation**
-
-Frontend performance is reviewed and unnecessary bottlenecks addressed.
-
-### **7\. Deployment & Continuous Improvement**
-
-The interface can continue evolving as user feedback and product requirements change.
-
----
-
-# **SECTION 08 — TECHNOLOGY STACK**
-
-## **Frontend Technologies**
-
-Depending on the project, our frontend engineering can involve:
-
-* HTML  
-* CSS  
-* JavaScript  
-* TypeScript  
-* React  
-* Next.js  
-* Vue.js  
-* Angular
-
-The technology is selected according to the requirements of the product rather than applying the same framework to every project.
-
----
-
-# **SECTION 09 — SERVICE COMPARISON**
-
-## **Frontend, Backend or Full Stack?**
-
-Frontend development is appropriate when you specifically need the user-facing layer of an application built or improved.
-
-If your project also requires server-side functionality, databases and APIs, our [**Backend Development Services**](https://clickmasterssoftwaredevelopmentcompany.co.uk/software-development/backend-development) can support those requirements.
-
-For coordinated development across both layers, our [**Full Stack Development Services**](https://clickmasterssoftwaredevelopmentcompany.co.uk/software-development/full-stack-development) may be more appropriate.
-
-### **Frontend Development**
-
-Best when the main requirement is:
-
-* User interface implementation  
-* Responsive behaviour  
-* Client-side functionality  
-* Frontend performance  
-* Component development  
-* API-connected interfaces
-
-### **Backend Development**
-
-Best when the requirement focuses on:
-
-* Server-side logic  
-* Databases  
-* APIs  
-* Authentication  
-* Data processing  
-* Backend architecture
-
-### **Full Stack Development**
-
-Best when both frontend and backend application layers need to be developed together.
-
----
-
-# **SECTION 10 — WHY CLICKMASTERS**
+# **SECTION 05 — WHY CLICKMASTERS**
 
 ## **Why Choose Clickmasters for Frontend Development?**
 
-Our approach combines interface implementation with wider software-engineering considerations.
-
-We focus on:
-
-* Responsive interfaces  
-* Maintainable code  
-* Reusable components  
-* Application performance  
-* Accessibility  
-* API integration  
-* Cross-browser compatibility  
-* Scalable frontend architecture
-
-Because frontend engineering sits inside our broader [**Software Development Services**](https://clickmasterssoftwaredevelopmentcompany.co.uk/software-development), we can also work with backend, API, QA and infrastructure requirements where a project needs wider technical support.
+We start by understanding your product, users and business goals, and build the agreed frontend features around your requirements rather than relying on standard templates. Because a frontend is only one part of an application, we also consider how it connects with backend services, APIs, data and your existing business systems.
 
 ---
 
-# **SECTION 11 — FINAL CTA**
+# **SECTION 06 — FINAL CTA**
 
-## **Build a Better Frontend for Your Digital Product**
+## **Ready to Discuss Your Frontend Development Project?**
 
-Whether you need a frontend for a SaaS platform, business application, customer portal, dashboard, MVP or existing digital product, Clickmasters can help turn your product requirements and approved designs into a functional, responsive and maintainable interface.
+Whether you are building a new website, improving an existing application or developing a new digital product, Clickmasters can discuss your frontend requirements and help you plan the next step.
 
-Our frontend development services can support standalone interface work or form part of a wider software development project involving backend systems, APIs, testing and deployment.
+**Primary CTA:** Talk to Our Team About Your Project  
+**Secondary CTA:** Discuss Your Frontend Requirements
 
-**Primary CTA:** Discuss Your Frontend Development Project
+## **FAQs**
 
-## **Frequently Asked Questions**
+### **What are frontend development services?**
 
-### **What is frontend development?**
+Frontend development services cover the visible and interactive parts of a website or web application. This includes page layouts, navigation, forms, dashboards and features that users interact with.
 
-Frontend development involves building the user-facing part of an application, including layouts, navigation, forms, interactive components and client-side functionality.
+### **What is the difference between frontend and backend development?**
 
-### **What is the difference between UI design and frontend development?**
+Frontend development focuses on the user interface and how people use an application. Backend development handles server-side operations, business logic, databases and application services. Both parts work together to deliver a complete product.
 
-UI design defines how an interface should look and behave. Frontend development turns those designs into functional application code.
+### **Which technologies do you use for frontend development?**
 
-### **Which frontend framework is best?**
+The right technology depends on the project. React and Next.js are among the technologies in Clickmasters' software development stack. We consider the product requirements, existing systems and future maintenance needs before selecting an approach.
 
-There is no single best framework for every project. React, Next.js, Vue and Angular each have different strengths, and the choice should depend on the application's requirements and existing technology.
+### **Can you improve an existing website or frontend application?**
 
-### **Can you develop a frontend for an existing backend?**
+Yes, we can discuss improvements to an existing frontend. This may involve reviewing its structure, updating interface components, improving responsive behaviour, addressing performance issues or connecting new features to existing services. The work depends on the condition and requirements of the current application.
 
-Yes. A new frontend can be developed around an existing backend where suitable APIs or integration methods are available.
+### **Can you connect a frontend to our existing backend?**
 
-### **Can you improve an existing frontend application?**
+Yes. A frontend can connect to existing backend services through APIs. We first review the available services, data requirements and authentication needs to understand the integration work involved.
 
-Yes. Existing frontend applications can be reviewed for performance, usability, responsiveness, maintainability and architecture issues.
+### **Do you build responsive frontend applications?**
 
-## **Build a Better Interface for Your Software**
+Responsive development is part of planning an interface for different screen sizes. We consider mobile, tablet and desktop layouts, including navigation, forms, buttons and other interactive features.
 
-Whether you need a completely new application interface or improvements to an existing product, our frontend developers can help create a responsive and maintainable user experience.
+### **How do you improve frontend performance?**
 
-**Discuss Your Frontend Project**
+We first need to understand what is slowing the application down. Depending on the findings, improvements may involve optimising images, reducing unnecessary JavaScript, reviewing rendering, improving loading behaviour and addressing interaction delays.
 
-**Faq Schema**   
-**\<script type="application/ld+json"\>**
+### **How much do frontend development services cost in the UK?**
 
-**{**
+The cost depends on the number of screens, feature complexity, design requirements, integrations, existing code and testing scope. We discuss your requirements before defining the work and its cost. Contact Clickmasters to discuss your project.
 
-  **"@context": "https://schema.org",**
+### **How long does a frontend development project take?**
 
-  **"@type": "FAQPage",**
+There is no single timeline for every project. Delivery depends on the agreed features, design readiness, integrations, testing requirements and feedback process. We can discuss a suitable plan after reviewing your requirements.
 
-  **"@id": "https://clickmasterssoftwaredevelopmentcompany.co.uk/software-development/frontend-development\#faq",**
+### **Who owns the frontend source code after development?**
 
-  **"url": "https://clickmasterssoftwaredevelopmentcompany.co.uk/software-development/frontend-development",**
-
-  **"mainEntity": \[**
-
-    **{**
-
-      **"@type": "Question",**
-
-      **"name": "What is frontend development?",**
-
-      **"acceptedAnswer": {**
-
-        **"@type": "Answer",**
-
-        **"text": "Frontend development involves building the user-facing part of an application, including layouts, navigation, forms, interactive components and client-side functionality."**
-
-      **}**
-
-    **},**
-
-    **{**
-
-      **"@type": "Question",**
-
-      **"name": "What is the difference between UI design and frontend development?",**
-
-      **"acceptedAnswer": {**
-
-        **"@type": "Answer",**
-
-        **"text": "UI design defines how an interface should look and behave. Frontend development turns those designs into functional application code."**
-
-      **}**
-
-    **},**
-
-    **{**
-
-      **"@type": "Question",**
-
-      **"name": "Which frontend framework is best?",**
-
-      **"acceptedAnswer": {**
-
-        **"@type": "Answer",**
-
-        **"text": "There is no single best framework for every project. React, Next.js, Vue and Angular each have different strengths, and the choice should depend on the application's requirements and existing technology."**
-
-      **}**
-
-    **},**
-
-    **{**
-
-      **"@type": "Question",**
-
-      **"name": "Can you develop a frontend for an existing backend?",**
-
-      **"acceptedAnswer": {**
-
-        **"@type": "Answer",**
-
-        **"text": "Yes. A new frontend can be developed around an existing backend where suitable APIs or integration methods are available."**
-
-      **}**
-
-    **},**
-
-    **{**
-
-      **"@type": "Question",**
-
-      **"name": "Can you improve an existing frontend application?",**
-
-      **"acceptedAnswer": {**
-
-        **"@type": "Answer",**
-
-        **"text": "Yes. Existing frontend applications can be reviewed for performance, usability, responsiveness, maintainability and architecture issues."**
-
-      **}**
-
-    **}**
-
-  **\]**
-
-**}**
-
-**\</script\>**
-
-**Service Schema**
-
-\<script type="application/ld+json"\>
-
-{
-
-  "@context": "https://schema.org",
-
-  "@type": "Service",
-
-  "@id": "https://clickmasterssoftwaredevelopmentcompany.co.uk/software-development/frontend-development\#service",
-
-  "name": "Frontend Development Services UK",
-
-  "alternateName": \[
-
-    "Frontend Development Services",
-
-    "Frontend Development Company UK",
-
-    "Front End Development Services",
-
-    "Custom Frontend Development"
-
-  \],
-
-  "url": "https://clickmasterssoftwaredevelopmentcompany.co.uk/software-development/frontend-development",
-
-  "description": "Frontend development services for responsive, accessible and high-performing digital products, including custom interfaces, React, Next.js, Vue, Angular, API integration and frontend optimisation.",
-
-  "serviceType": "Frontend Development Services",
-
-  "category": "Software Development",
-
-  "provider": {
-
-    "@type": "Organization",
-
-    "@id": "https://clickmasterssoftwaredevelopmentcompany.co.uk/\#organization",
-
-    "name": "ClickMasters Software Development Company",
-
-    "url": "https://clickmasterssoftwaredevelopmentcompany.co.uk/"
-
-  },
-
-  "areaServed": {
-
-    "@type": "Country",
-
-    "name": "United Kingdom"
-
-  },
-
-  "audience": {
-
-    "@type": "BusinessAudience",
-
-    "audienceType": "Startups, SMEs and Enterprises"
-
-  },
-
-  "hasOfferCatalog": {
-
-    "@type": "OfferCatalog",
-
-    "name": "Frontend Development Capabilities",
-
-    "itemListElement": \[
-
-      {
-
-        "@type": "Offer",
-
-        "itemOffered": {
-
-          "@type": "Service",
-
-          "name": "Custom Frontend Development"
-
-        }
-
-      },
-
-      {
-
-        "@type": "Offer",
-
-        "itemOffered": {
-
-          "@type": "Service",
-
-          "name": "React Development"
-
-        }
-
-      },
-
-      {
-
-        "@type": "Offer",
-
-        "itemOffered": {
-
-          "@type": "Service",
-
-          "name": "Next.js Development"
-
-        }
-
-      },
-
-      {
-
-        "@type": "Offer",
-
-        "itemOffered": {
-
-          "@type": "Service",
-
-          "name": "Vue.js Development"
-
-        }
-
-      },
-
-      {
-
-        "@type": "Offer",
-
-        "itemOffered": {
-
-          "@type": "Service",
-
-          "name": "Angular Development"
-
-        }
-
-      },
-
-      {
-
-        "@type": "Offer",
-
-        "itemOffered": {
-
-          "@type": "Service",
-
-          "name": "Responsive Frontend Development"
-
-        }
-
-      },
-
-      {
-
-        "@type": "Offer",
-
-        "itemOffered": {
-
-          "@type": "Service",
-
-          "name": "Frontend API Integration"
-
-        }
-
-      },
-
-      {
-
-        "@type": "Offer",
-
-        "itemOffered": {
-
-          "@type": "Service",
-
-          "name": "Frontend Performance Optimisation"
-
-        }
-
-      }
-
-    \]
-
-  },
-
-  "isRelatedTo": \[
-
-    {
-
-      "@type": "Service",
-
-      "name": "Software Development Services",
-
-      "url": "https://clickmasterssoftwaredevelopmentcompany.co.uk/software-development"
-
-    },
-
-    {
-
-      "@type": "Service",
-
-      "name": "Backend Development Services",
-
-      "url": "https://clickmasterssoftwaredevelopmentcompany.co.uk/software-development/backend-development"
-
-    },
-
-    {
-
-      "@type": "Service",
-
-      "name": "Full Stack Development Services",
-
-      "url": "https://clickmasterssoftwaredevelopmentcompany.co.uk/software-development/full-stack-development"
-
-    },
-
-    {
-
-      "@type": "Service",
-
-      "name": "UI/UX Design Services",
-
-      "url": "https://clickmasterssoftwaredevelopmentcompany.co.uk/design-ui-ux"
-
-    }
-
-  \]
-
-}
-
-\</script\>
-
+Ownership and handover are covered by the project agreement. Third-party libraries, frameworks and tools remain subject to their own licences. The agreed terms should make clear which project deliverables are transferred and what third-party restrictions apply.

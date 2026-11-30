@@ -27,7 +27,8 @@ export async function generateMetadata({ params }) {
    const metadata = metadataConfig.serviceDetail(
       serviceData.metaTitle || serviceData.title,
       serviceData.metaDescription || serviceData.description,
-      mainservice
+      mainservice,
+      { exactTitle: Boolean(serviceData.metaTitleExact) }
    );
 
    if (serviceData.metaKeywords) {

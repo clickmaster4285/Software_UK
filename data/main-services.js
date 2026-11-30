@@ -210,19 +210,31 @@ export const mainServicesData = {
     title: 'Software Development',
     slug: 'software-development',
     icon: 'Code2',
-    metaTitle: 'Software Development Services UK',
-    metaDescription: 'UK software development services for custom software, SaaS, enterprise systems, APIs and more. Build secure, scalable software with Clickmasters.',
-    metaKeywords: ["software development", "software development services", "software development services UK"],
-    tagline: 'Build reliable software around the way your business actually works.',
-    description: 'Clickmasters Software Development Company is a UK software development company helping businesses plan, build, modernise and scale digital products and business systems. Our software development services cover everything from bespoke applications and enterprise platforms to SaaS products, APIs, desktop software and complex backend systems.',
-    heroBadge: '10+ Enterprise Solutions Delivered',
+    metaTitle: 'Software Development Services UK | Build Better Software',
+    // Render the SEO title exactly as supplied (no " | Clickmasters" suffix).
+    metaTitleExact: true,
+    metaDescription: 'Bring your idea to life with software development services in UK. Work with a team focused on building software around the way your business works.',
+    metaKeywords: ["software development", "software development services", "software development services UK", "bespoke software development services UK", "AI software development services", "software development services for startups"],
+    tagline: 'Build software around the way your business works.',
+    description: "Clickmasters builds custom applications, digital products and business platforms around your organisation's requirements — from MVPs to bespoke applications and enterprise platforms.",
+    heroBadge: 'Trusted by 50+ UK & international businesses',
     heroImage: 'https://images.unsplash.com/photo-1675627451054-99b6c760b6d2?q=80&w=1332&auto=format&fit=crop',
     stats: [
       { value: "200+", label: "Projects Delivered" },
-      { value: "99.9%", label: "Uptime Guarantee" },
-      { value: "50+", label: "Expert Engineers" },
-      { value: "24/7", label: "Support" }
+      { value: "50+", label: "Clients Served" },
+      { value: "10+", label: "Years Experience" },
+      { value: "12+", label: "Industries Served" }
     ],
+    ctaText: 'Discuss Your Software Project',
+    cta: {
+      primary: {
+        heading: 'Discuss Your Software Development Project',
+        subheading: "Let's Build it Together",
+        description: 'Whether you are planning a new application, building an MVP, modernising an existing system or exploring AI development, the first step is understanding what your software needs to achieve. Share your requirements and we will discuss the functionality, technical considerations and next steps.',
+        buttonText: 'Discuss Your Software Project',
+        buttonUrl: '/contact',
+      },
+    },
     trustedClients: [
       { name: 'TechCorp', industry: 'Manufacturing', icon: 'Cpu' },
       { name: 'LogiFlow', industry: 'Logistics', icon: 'Truck' },

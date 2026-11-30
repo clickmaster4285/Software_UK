@@ -80,59 +80,55 @@ export function buildWhyChooseUsSubtitle(serviceTitle) {
 export const WHY_CHOOSE_US_BY_SLUG = {
   "software-development": {
     subtitle: buildWhyChooseUsSubtitle("Software Development"),
+    subtitle:
+      "Choosing a software development partner means finding a team that understands the business problem as well as the technical work.",
     stats: mapServiceStatsToWhyUs([
       { value: "200+", label: "Projects Delivered" },
-      { value: "99.9%", label: "Uptime Guarantee" },
-      { value: "50+", label: "Expert Engineers" },
+      { value: "50+", label: "Clients Served" },
+      { value: "10+", label: "Years Experience" },
     ]),
     benefits: [
       b(
-        "Building",
-        "Custom Architecture",
-        "Solutions designed around your workflows — not forced templates.",
-        ["Requirements Analysis", "System Design", "Tech Stack Planning", "Roadmaps"],
-        "200+",
-        "Projects Delivered"
+        "Target",
+        "Business-Focused Development",
+        "We begin with your objectives, users and requirements so technical decisions support the purpose of the application.",
+        ["Objectives", "Users", "Requirements"]
       ),
       b(
-        "Rocket",
-        "Agile Development",
-        "Two-week sprints with demos so you always see real progress.",
-        ["Sprint Planning", "CI/CD Pipelines", "Code Reviews", "Weekly Demos"],
-        "2x",
-        "Faster Delivery"
+        "Building",
+        "Bespoke Solutions",
+        "Built around your organisation's workflows and functionality rather than forcing your requirements into a standard product.",
+        ["Your Workflows", "Your Functionality", "No Forced Templates"]
+      ),
+      b(
+        "LayoutDashboard",
+        "Clear Development Planning",
+        "We establish project scope and priorities to support clearer discussions and informed decisions during development.",
+        ["Agreed Scope", "Clear Priorities", "Informed Decisions"]
+      ),
+      b(
+        "Settings2",
+        "Practical Technology Decisions",
+        "We consider the application's technical environment, integrations and maintenance needs before selecting an approach.",
+        ["Technical Environment", "Integrations", "Maintenance Needs"]
+      ),
+      b(
+        "Brain",
+        "AI as Part of Software Engineering",
+        "Where AI is relevant, we consider how it fits into the application, its data requirements, reliability and human oversight.",
+        ["Data Requirements", "Reliability", "Human Oversight"]
       ),
       b(
         "ShieldCheck",
-        "Quality Assurance",
-        "Rigorous testing before every release — fewer bugs, fewer surprises.",
-        ["Unit Tests", "Integration Tests", "UAT Support", "Regression Suites"],
-        "99.9%",
-        "Uptime SLA"
-      ),
-      b(
-        "Code2",
-        "Maintainable Codebase",
-        "Clean, documented code your team can extend for years.",
-        ["SOLID Patterns", "API Documentation", "Handover Sessions", "Linting Standards"],
-        "100%",
-        "IP Ownership"
-      ),
-      b(
-        "Users",
-        "Dedicated Teams",
-        "Engineers and PMs aligned to your goals — an extension of your company.",
-        ["Dedicated PM", "Slack Access", "Timezone Overlap", "Transparent Billing"],
-        "98%",
-        "Client Retention"
+        "Quality and Security Considerations",
+        "We consider testing, access control, data protection and maintainability throughout development.",
+        ["Testing", "Access Control", "Data Protection"]
       ),
       b(
         "Clock",
         "Post-Launch Support",
-        "We do not disappear after go-live — monitoring, fixes, and scaling included.",
-        ["24/7 Monitoring", "Bug Fixes", "Feature Updates", "SLA Options"],
-        "5+",
-        "Years Partnership"
+        "Software may need updates and improvements after release. We can support ongoing maintenance according to the application's requirements.",
+        ["Updates", "Improvements", "Ongoing Maintenance"]
       ),
     ],
   },

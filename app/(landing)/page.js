@@ -59,8 +59,8 @@ export default function Home() {
       <TechSecurity />
       <Pricing />
       <AffordablePricing />
-      <FAQ />
       <FinalCTA />
+      <FAQ />
     </>
   );
 }
