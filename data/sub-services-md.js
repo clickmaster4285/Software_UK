@@ -4739,7 +4739,7 @@ export const subServicesMd = [
     "sections": [
       {
         "heading": "About Clickmasters",
-        "body": "Clickmasters is a London-based software development company working with startups, SMEs and mid-market organisations across the UK. We design, build and support software around the way businesses work. Our backend work supports wider software projects, including web applications, mobile apps, SaaS products, [custom software development](/software-development/custom-software-development) and AI-powered tools, and we work alongside teams delivering [frontend development services](/software-development/frontend-development). We focus on understanding what your software needs to do before choosing how to build it, which leads to practical decisions about architecture, databases, APIs and integrations. We work with technologies such as Node.js, Python,.NET and Java. The right technology depends on your product, existing systems, data requirements and future plans.",
+        "body": "Clickmasters is a London-based software development company working with startups, SMEs and mid-market organisations across the UK. We design, build and support software around the way businesses work. Our backend work supports wider software projects, including web applications, mobile apps, SaaS products, [custom software development](/software-development/custom-software-development) and AI-powered tools, and we work alongside teams delivering [frontend development services](/software-development/frontend-development). We focus on understanding what your software needs to do before choosing how to build it, which leads to practical decisions about architecture, databases, APIs and integrations. We work with technologies such as Node.js, Python, .NET and Java. The right technology depends on your product, existing systems, data requirements and future plans.",
         "items": [],
         "cta": null
       },
@@ -4751,7 +4751,7 @@ export const subServicesMd = [
       },
       {
         "heading": "Custom Backend Development",
-        "body": "We build custom backend systems around your application's features, business rules and data requirements, giving your software the server-side functionality it needs without forcing your processes into an unsuitable solution. This can include:",
+        "body": "We build custom backend systems around your application's features, business rules and data requirements, giving your software the server-side functionality it needs without forcing your processes into an unsuitable solution. The result is a backend designed to support the way your software needs to work. This can include:",
         "items": [
           "Server-side application logic and business rules",
           "User accounts, roles and permissions",
@@ -4853,7 +4853,7 @@ export const subServicesMd = [
       },
       {
         "heading": "Ready to Build a Backend Around Your Business Needs?",
-        "body": "Whether you are developing a new application, connecting existing systems or improving an established product, Clickmasters can discuss the technical requirements and help you plan the next step.",
+        "body": "Whether you are developing a new application, connecting existing systems or improving an established product, Clickmasters can discuss the technical requirements and help you plan the next step. Contact Clickmasters to discuss your backend development project.",
         "items": [],
         "cta": {
           "primary": "Talk to Clickmasters About Your Project",
@@ -4881,7 +4881,7 @@ export const subServicesMd = [
       },
       {
         "question": "Which technologies do you use for backend development?",
-        "answer": "Clickmasters works with technologies including Node.js, Python,.NET and Java. The choice depends on the application's requirements, existing systems, integrations and future development needs."
+        "answer": "Clickmasters works with technologies including Node.js, Python, .NET and Java. The choice depends on the application's requirements, existing systems, integrations and future development needs."
       },
       {
         "question": "How much do backend development services cost in the UK?",
