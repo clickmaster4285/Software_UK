@@ -27575,9 +27575,11 @@ export const subServicesMd = [
       "multi-tenant SaaS development"
     ],
     "intro": [
-      "Have an idea for a SaaS product? Need to turn a business process into subscription software? Or improve a platform that is becoming harder to manage?",
-      "Clickmasters provides SaaS product development for businesses in London and across the UK. We help you plan, design and build software around your customers, business model and product goals — bringing product planning, design, software engineering and testing together.",
-      "From custom SaaS products to B2B SaaS platforms, our work covers cloud-based applications, multi-tenant architecture, subscription billing, usage metering and API-first design, depending on your project requirements."
+      "Have an idea for a SaaS product? Need to turn a business process into subscription software? Do you want to improve a platform that is becoming increasingly difficult to manage?",
+      "Clickmasters provides software development services for SaaS products to businesses in London and across the UK. Our SaaS Product Development UK service helps you plan, design and build software around your customers, business model and product goals.",
+      "From custom SaaS product development to B2B SaaS platforms, we bring product planning, design, software engineering and testing together. The result is software built to solve a real problem and give your business a product it can develop over time.",
+      "Our work covers cloud-based applications, multi-tenant architecture, subscription billing, usage metering and API-first design, based on your project requirements.",
+      "Have a SaaS idea or an existing product to improve?"
     ],
     "sections": [
       {
@@ -27652,7 +27654,7 @@ export const subServicesMd = [
       },
       {
         "heading": "Secure Account Architecture",
-        "body": "Customers need to reach the right parts of your SaaS product and keep their information protected. Account architecture is part of the product's foundation: it shapes how users access the platform and how the application handles customer information. The design considers how users access their accounts, how customer organisations are represented, how user roles and permissions are defined, how access rules control which parts of the product users can reach, and how customer data is kept separate where the product requires it. What you receive: an account and access design setting out user types, account structure, user roles, access rules and data separation requirements.",
+        "body": "Customers need to reach the right parts of your SaaS product and keep their information protected. Account architecture is part of the product's foundation: it shapes how users access the platform and how the application handles customer information. The design considers how users access their accounts, how customer organisations are represented, how user roles and permissions are defined, how access rules control which parts of the product users can reach, how customer data is kept separate where the product requires it, and how account-related requirements fit into the wider application. What you receive: an account and access design setting out user types, account structure, user roles, access rules and data separation requirements.",
         "items": [],
         "cta": null
       },
@@ -27670,7 +27672,7 @@ export const subServicesMd = [
       },
       {
         "heading": "SaaS Products for Different Business Needs",
-        "body": "SaaS is not limited to one type of company or industry. The right product depends on the problem, the users and the way the software will be used.",
+        "body": "SaaS is not limited to one type of company or industry. It can support many different services and business models. The right product depends on the problem, the users and the way the software will be used.",
         "items": [],
         "cta": null
       },
@@ -27747,8 +27749,8 @@ export const subServicesMd = [
         "cta": null
       },
       {
-        "heading": "Ready to Discuss Your SaaS Product?",
-        "body": "You may have a clear product plan, an early idea or an existing SaaS platform that needs further development. Tell Clickmasters what you want to build, who it is for and what problem it should solve, and we can discuss the requirements and next steps. You can reach us by email at sales@clickmasterssoftwaredevelopmentcompany.co.uk or by phone on +44 7988 576086.",
+        "heading": "Let's Discuss Your SaaS Product",
+        "body": "You may have a clear product plan, an early idea or an existing SaaS platform that needs further development. Tell Clickmasters what you want to build, who it is for and what you want it to achieve. We can discuss the requirements and the next steps. You can reach us by email at sales@clickmasterssoftwaredevelopmentcompany.co.uk or by phone on +44 7988 576086. Clickmasters Software Development Company — SaaS product development and software services for businesses in London, across the UK and beyond.",
         "items": [],
         "cta": {
           "primary": "Discuss Your SaaS Project",
@@ -27761,7 +27763,7 @@ export const subServicesMd = [
     "whyChoose": [
       {
         "title": "Why Choose Clickmasters for Your SaaS Product?",
-        "body": "Choosing a SaaS development company is an important decision. You are not only choosing who will write the code — you are choosing a team to help turn your product requirements into working software.\n\nWhether your business operates in London, another UK city or serves customers across the country, the project starts with your users, business requirements and product goals. We support SaaS projects for UK businesses in sectors such as professional services, healthcare, retail and eCommerce, education, real estate and manufacturing.",
+        "body": "Choosing a SaaS development company is an important decision. You are not only choosing who will write the code — you are choosing a team to help turn your product requirements into working software.\n\nClickmasters supports businesses looking to build and improve digital products. Whether your business operates in London, another UK city or serves customers across the country, the project starts with your users, business requirements and product goals. We support SaaS projects for UK businesses in sectors such as professional services, healthcare, retail and eCommerce, education, real estate and manufacturing.\n\nHave a product in mind? Tell us what you want it to do, who will use it and what problem it should solve. [Talk to Clickmasters about your SaaS project](/contact).",
         "items": []
       }
     ],
@@ -27800,7 +27802,7 @@ export const subServicesMd = [
       },
       {
         "question": "Can you add AI features to a SaaS product?",
-        "answer": "AI may be useful when it solves a clear problem for the product's users. It should not be added simply because it is a current trend. The use case, data requirements, expected output, user controls and operating costs should be considered first."
+        "answer": "AI may be useful when it solves a clear problem for the product's users. It should not be added simply because it is a current trend. The use case, data requirements, expected output, user controls and operating expenses should be considered first."
       }
     ],
     "relatedLinks": [

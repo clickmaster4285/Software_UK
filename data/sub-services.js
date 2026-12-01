@@ -1850,6 +1850,8 @@ const saasProductDevelopmentOverride = {
     {"feature":"A Focus Beyond the First Release","description":"Planning for launch, monitoring and future improvements keeps the next stage of the product in view."},
     {"feature":"Experience Across the UK","description":"Whether you are in London, another UK city or serve customers nationwide, the project starts with your users, requirements and product goals."}
   ],
+  processHeading: "Our SaaS Development Process",
+  processIntro: "A clear process shows you what is being built, why, and what you get at each stage.",
   processPhases: [
     {"phase":"Step 1","title":"Discovery & Technical Mapping","timeline":"You receive: requirements summary","text":"We understand your business, customers and the problem the product needs to solve, covering the product idea, key requirements, user needs, commercial model and technical considerations."},
     {"phase":"Step 2","title":"Experience Design & Architecture","timeline":"You receive: journeys, design direction, architecture","text":"We work out how customers will use the product and how the application should be structured, including user journeys, multi-tenant needs, account architecture, billing requirements and APIs where relevant."},
