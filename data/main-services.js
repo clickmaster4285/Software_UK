@@ -223,6 +223,8 @@ export const mainServicesData = {
     hideHeroStats: true,
     // Keep the purple waves below the hero text (no overlap).
     heroWavesBelowContent: true,
+    // Let the hero text column use the empty space on the right.
+    heroWideText: true,
     stats: [
       { value: "200+", label: "Projects Delivered" },
       { value: "50+", label: "Clients Served" },
