@@ -12349,8 +12349,8 @@ export const subServicesMd = [
       "legacy enterprise software modernisation"
     ],
     "intro": [
-      "We help organisations across the UK plan, build, integrate and support secure, scalable enterprise systems — for UK enterprises and growing mid-market organisations, as part of our wider [software development services](/software-development).",
-      "The aim is practical: your staff stop re-keying the same data into three tools and stop chasing approvals by email."
+      "Our Enterprise Software Development UK services help businesses across the UK plan, build, integrate and support secure, scalable systems. We build these systems for UK enterprises and growing mid-market organisations, as part of our wider [software development services](/software-development).",
+      "The aim is practical. Your staff stop re-keying the same data into three tools and stop chasing approvals via email."
     ],
     "sections": [
       {
@@ -12361,7 +12361,7 @@ export const subServicesMd = [
       },
       {
         "heading": "Who Needs Custom Enterprise Software in the UK?",
-        "body": "Custom enterprise software suits UK enterprises and growing mid-market organisations whose processes have outgrown spreadsheets or generic tools. A simple rule applies: if your process is standard and a mature product covers most of it, buy first.",
+        "body": "Custom enterprise software development suits UK enterprises and growing mid-market organisations whose processes have outgrown spreadsheets or generic tools. A simple rule applies: if your process is standard and a mature product covers most of it, buy first.",
         "items": [
           "CTOs and IT directors",
           "Operations directors",
@@ -12423,7 +12423,7 @@ export const subServicesMd = [
       },
       {
         "heading": "How Much Does Enterprise Software Development Cost in the UK?",
-        "body": "Our enterprise projects for UK organisations start at £60,000. The final cost depends on the system's requirements, the number of systems it must connect to, and the amount of old data to transfer. Ask every supplier how their quote is built. A fixed price per phase gives you a firm figure for discovery, then a new figure for the build once the facts are known. Check what's excluded, such as hosting, third-party licences and support after launch. Support is a separate line from the build — agree what it covers before you sign. For wider benchmarks, read our breakdown of [software development costs in the UK](/resource/how-much-does-software-development-cost-uk).",
+        "body": "Our enterprise projects for UK organisations start at £60,000. The final cost depends on the system's requirements, the number of systems it must connect to, and the amount of old data to transfer. Ask every supplier how their quote is built. A fixed price per phase gives you a firm figure for discovery, then a new figure for the build once the facts are known. Check what's excluded, such as hosting, third-party licences and support after launch. Support is a separate line from the build — agree what it covers before you sign. Here are the main cost drivers and how you can keep each one in check. For wider benchmarks, read our breakdown of [software development costs in the UK](/resource/how-much-does-software-development-cost-uk).",
         "items": [],
         "cta": {
           "primary": "Request an Enterprise Software Quote",
@@ -12438,7 +12438,7 @@ export const subServicesMd = [
       },
       {
         "heading": "How Should Current UK Trends Change Your Enterprise Software Scope?",
-        "body": "Cloud and AI adoption should change a handful of concrete decisions in your scope. Total UK business R&D was £55.6 billion in 2024, up 4.5% on 2023, with computer programming, consultancy and related activities performing £7.5 billion (13.4%) of it. Here's how each trend should shape your project: Before you set a budget, our guide to [R&D tax credits for software development](/resource/rd-tax-credits-software-development-uk) is worth reading.",
+        "body": "Cloud and AI adoption should change a handful of concrete decisions in your scope. Software development was the largest product group in UK business R&D in 2024, as the ONS figures above show. Total UK business R&D was £55.6 billion in 2024, up 4.5% on 2023, with computer programming, consultancy and related activities performing £7.5 billion (13.4%) of it. Here's how each trend should shape your project: Before you set a budget, our guide to [R&D tax credits for software development](/resource/rd-tax-credits-software-development-uk) is worth reading.",
         "items": [
           "AI on the roadmap → plan your data now: consistent fields, clear record IDs and a maintained history",
           "AI features → set retention rules for inputs and outputs",
@@ -12558,8 +12558,13 @@ export const subServicesMd = [
     "whyChoose": [
       {
         "title": "Why Choose Clickmasters as Your Enterprise Software Development Company?",
-        "body": "Choose us if you want a team with real delivery volume that will also tell you plainly when building isn't the right call. We define the technical approach per project and explain the trade-offs before you commit.\n\nDon't take headline numbers on trust — ours included. We'll go through comparable work, the named team, phase deliverables and contract terms with you on a consultation call, and you can check contract terms against our [software development contract guide](/resource/uk-software-development-contract-guide).\n\nBuilding a product to sell? Our [SaaS product development](/software-development/saas-product-development) service is the closer fit. You can also [explore our case studies](/case-studies) to see examples of our work.",
-        "items": []
+        "body": "Choose us if you want a team with real delivery volume that will also tell you plainly when building isn't the right call: 200+ projects, 50+ clients, 10+ years and 12+ industries. We define the technical approach per project, and we explain the trade-offs before you commit.\n\nDon't take headline numbers on trust, ours included. Check the points below before you sign — we'll go through all four on a consultation call. You can verify code ownership and support terms against our list of [software development contract red flags](/resource/uk-software-development-contract-guide).\n\nBuilding a product to sell? Our [SaaS product development](/software-development/saas-product-development) service is the closer fit. [Explore our case studies](/case-studies) to see examples of our work.",
+        "items": [
+          "Comparable work: ask for anonymised examples closest to your scope.",
+          "The named team: ask who leads discovery, builds, tests and handles support.",
+          "Phase deliverables: ask for a sample discovery output before you approve the alpha spend.",
+          "Contract terms: verify code ownership and support terms against our list of software development contract red flags."
+        ]
       }
     ],
     "faqs": [

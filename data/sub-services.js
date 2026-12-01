@@ -479,12 +479,14 @@ const enterpriseSoftwareDevelopmentOverride = {
     { item: "Penetration tested & compliance-aligned security", standard: "Enterprise baseline" },
     { item: "Disaster recovery & business continuity planning", standard: "Enterprise baseline" }
   ],
+  servicesHeading: "What Our Enterprise Software Development Services Include",
+  servicesIntro: "Our software development services for enterprises cover five main areas: custom enterprise software, integrations and APIs, ERP and CRM-style business systems, AI features, and reporting, dashboards and support.",
   servicesCards: [
     {"title":"Custom Enterprise Software and Workflow Systems","description":"Internal management systems, department workflow systems and approval systems. User role management, workflow automation and custom admin controls decide who sees each task and who signs it off."},
     {"title":"Integrations and APIs","description":"An API is a set of rules that lets two systems swap data. We build APIs and third-party integrations so new and existing systems share one source of truth."},
     {"title":"ERP and CRM-Style Business Systems","description":"Generic ERP or CRM packages often force your process to fit their screens. We build ERP-style and CRM-style platforms, inventory and order systems, and booking and scheduling systems around your data structures and roles."},
     {"title":"AI and Automation Features","description":"AI can analyse information, recognise patterns, generate content or help automate tasks. It depends on clean, well-governed data, so data quality comes before any model."},
-    {"title":"Reporting, Dashboards, Secure Data and Support","description":"Dashboards, reporting, audit logs and activity tracking replace slow, hand-built reports, with role-based access deciding what each person sees, plus support after launch."}
+    {"title":"Reporting, Dashboards, Secure Data and Support","description":"Reporting and dashboard systems pull data into one view. Role-based access decides what each person sees. Dashboards, reporting, audit logs and activity tracking replace slow, hand-built reports, with support after launch."}
   ],
   differentiators: [
     {"feature":"Comparable Work","description":"Ask us for anonymised examples closest to your scope."},
@@ -494,6 +496,8 @@ const enterpriseSoftwareDevelopmentOverride = {
     {"feature":"Honest Advice","description":"We tell you plainly when building is not the right call, and explain trade-offs before you commit."},
     {"feature":"Proven Delivery Volume","description":"200+ projects, 50+ clients, 10+ years and 12+ industries."}
   ],
+  processHeading: "Our Delivery Process: From Discovery to Launch and Support",
+  processIntro: "We use a phased delivery framework inspired by GOV.UK agile delivery guidance: discovery, alpha, beta, live and retirement.",
   processPhases: [
     {"phase":"Discovery","title":"Research Users and Systems","timeline":"Checkpoint: approve alpha spend","text":"We research your users, workflows and existing systems. You receive findings, an integration list and a proposed scope. Our phased framework is inspired by GOV.UK agile delivery guidance."},
     {"phase":"Alpha","title":"Test Ideas Cheaply","timeline":"Checkpoint: approve build spend","text":"We test the architecture and prototype the riskiest workflow. You receive the architecture and working prototypes before committing to the full build."},
@@ -518,6 +522,8 @@ const enterpriseSoftwareDevelopmentOverride = {
   pricingTiers: [
     {"type":"Enterprise Software Development","investment":"From £60,000","timeline":"Multi-month, delivered in phases","bestFor":"Systems with integrations, dashboards, several user roles and legacy data; final cost depends on requirements, integrations and data migration"}
   ],
+  industriesHeading: "Industries We Work With",
+  industriesIntro: "We've delivered projects across 12+ industries. The sector shapes the design.",
   industryUseCases: [
     {"name":"Financial Services & FinTech","description":"Every approval and data change needs a log of who did it and when."},
     {"name":"Healthcare & Care Providers","description":"Access controlled by user roles, sensitive activity logged, and data exports restricted to authorised users."},

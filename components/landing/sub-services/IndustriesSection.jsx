@@ -35,7 +35,7 @@ const getIcon = (industryName) => {
   return Building2;
 };
 
-export const IndustriesSection = ({ industryUseCases }) => {
+export const IndustriesSection = ({ industryUseCases, heading, intro }) => {
   if (!industryUseCases || industryUseCases.length === 0) return null;
 
   return (
@@ -62,7 +62,7 @@ export const IndustriesSection = ({ industryUseCases }) => {
           viewport={{ once: true }}
           transition={{ duration: 0.5 }}
         >
-          Industry-Specific Expertise
+          {heading || "Industry-Specific Expertise"}
         </motion.h2>
       </div>
 
@@ -73,7 +73,7 @@ export const IndustriesSection = ({ industryUseCases }) => {
         viewport={{ once: true }}
         transition={{ duration: 0.5, delay: 0.2 }}
       >
-        Deep expertise across various sectors with tailored solutions
+        {intro || "Deep expertise across various sectors with tailored solutions"}
       </motion.p>
 
       {/* Square Card Grid - 1:1 aspect ratio */}
