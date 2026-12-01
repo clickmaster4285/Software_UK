@@ -13896,7 +13896,7 @@ export const subServicesMd = [
       },
       {
         "heading": "Backend Development",
-        "body": "The backend handles the work users don't see directly: it processes requests, applies business rules, manages application data and connects the frontend with databases and other services. Depending on the project, we use Node.js, Python and.NET. Our [backend development](/software-development/backend-development) can include:",
+        "body": "The backend handles the work users don't see directly: it processes requests, applies business rules, manages application data and connects the frontend with databases and other services. Depending on the project, we use Node.js, Python and .NET. Our [backend development](/software-development/backend-development) can include:",
         "items": [
           "Server-side application logic",
           "User authentication and access permissions",
@@ -13944,17 +13944,17 @@ export const subServicesMd = [
       },
       {
         "heading": "Full Stack Development Case Studies",
-        "body": "These examples are wider software projects that show relevant technologies and application components. They are not presented as standalone full-stack development engagements. Open Banking AISP Platform — FinTech. A fintech project involving a web-based application and connected financial services. The published stack includes Next.js 14 for the frontend, Node.js and TypeScript, PostgreSQL for data storage, TrueLayer Open Banking, Stripe, and AWS eu-west-2 with Terraform and GitHub Actions — a modern web frontend, backend services, database technology and third-party integrations within one solution. [View the Open Banking AISP Platform case study](/case-studies/open-banking-aisp-platform-fintech). AI Document Intelligence — Law Firm. An AI-powered document intelligence platform for legal document processing. Its published stack includes React, Python, FastAPI, Ollama, Llama, Nomic, Chroma, LangChain and PyMuPDF, with an on-premises NVIDIA A100 environment — showing how a user-facing application can form part of a wider solution involving AI and document-processing components. [View the AI Document Intelligence case study](/case-studies/ai-document-intelligence-law-firm).",
+        "body": "These examples are wider software projects that show relevant technologies and application components. They are not presented as standalone full-stack development engagements. Open Banking AISP Platform — FinTech. A fintech project involving a web-based application and connected financial services. The published stack includes Next.js 14 for the frontend, Node.js and TypeScript, PostgreSQL for data storage, TrueLayer Open Banking, Stripe, and AWS eu-west-2 with Terraform and GitHub Actions — a modern web frontend, backend services, database technology and third-party integrations within one solution. [View the Open Banking AISP Platform case study](/case-studies/open-banking-aisp-platform-fintech). AI Document Intelligence — Law Firm. An AI-powered document intelligence platform for legal document processing. Its published stack includes React, Python, FastAPI, Ollama, Llama, Nomic, Chroma, LangChain and PyMuPDF, with an on-premises NVIDIA A100 environment. React is listed as part of the project technology stack, showing how a user-facing application can form part of a wider solution involving AI and document-processing components. [View the AI Document Intelligence case study](/case-studies/ai-document-intelligence-law-firm).",
         "items": [],
         "cta": null
       },
       {
         "heading": "Ready to Discuss Your Full Stack Development Project?",
-        "body": "Whether you need a new web application, want to connect existing systems or plan to improve software you already use, Clickmasters can help you explore the right development approach. Tell us what you want the application to do, and we can discuss the requirements and next steps.",
+        "body": "Whether you need a new web application, want to connect existing systems or plan to improve software you already use, Clickmasters can help you explore the right development approach. Tell us what you want the application to do, and we can discuss the requirements and possible next steps.",
         "items": [],
         "cta": {
           "primary": "Discuss Your Project",
-          "secondary": "Contact Clickmasters"
+          "secondary": "Contact Clickmasters About Your Project"
         }
       }
     ],
@@ -13982,7 +13982,7 @@ export const subServicesMd = [
       },
       {
         "question": "What technologies do you use for full-stack development?",
-        "answer": "Our confirmed technology experience includes React, Next.js, TypeScript, Node.js, Python and.NET. We choose the technologies that suit the project's requirements."
+        "answer": "Our confirmed technology experience includes React, Next.js, TypeScript, Node.js, Python and .NET. We choose the technologies that suit the project's requirements."
       },
       {
         "question": "Can you build a full-stack application from scratch?",

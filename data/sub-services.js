@@ -2976,16 +2976,17 @@ const fullStackDevelopmentOverride = {
   ],
   differentiators: [
     {"feature":"One Team Across the Application","description":"Frontend, backend and integration work fit together when one team coordinates the connected parts."},
-    {"feature":"Software Built Around Your Business","description":"We consider your requirements before choosing the features and technology for the project."},
+    {"feature":"Software Built Around Your Business","description":"Your application should support the way your business works. We consider your requirements before choosing the features and technology for the project."},
     {"feature":"Clear Technical Choices","description":"React, Next.js, Node.js, Python and .NET are used where they fit, not one stack for every project."},
-    {"feature":"Security Considered From the Start","description":"Where personal data is involved, we consider relevant UK data protection requirements, including UK GDPR."},
+    {"feature":"Security Considered From the Start","description":"Security and data protection are important parts of software development. Where personal data is involved, we consider relevant UK data protection requirements, including UK GDPR."},
     {"feature":"Support Beyond the First Build","description":"New features, updates and improvements after launch can be agreed to suit your application and business."}
   ],
+  processHeading: "Our Full Stack Development Process",
   processPhases: [
     {"phase":"Step 1","title":"Discovery and Requirements","timeline":"Start","text":"We discuss your business goals, users and software requirements to define what the application needs to do and which features to include."},
     {"phase":"Step 2","title":"Planning and Technical Design","timeline":"Before build","text":"We plan the application structure, frontend, backend, data requirements and integrations, and agree the project scope and main priorities."},
     {"phase":"Step 3","title":"Design and Development","timeline":"Build","text":"Our engineers build the agreed components: the user interface, backend logic, database work and required integrations."},
-    {"phase":"Step 4","title":"Testing and Review","timeline":"Before release","text":"We test the application, check its connected parts work as expected, make agreed changes and prepare the software for release."},
+    {"phase":"Step 4","title":"Testing and Review","timeline":"Before release","text":"We test the application, check its connected parts work as expected, make agreed changes and prepare the software for release. Find out more about our [software testing and QA services](/testing-and-qa/qa-software-testing)."},
     {"phase":"Step 5","title":"Deployment and Ongoing Support","timeline":"Release & after","text":"We support the release and can discuss maintenance, fixes and future improvements as your requirements change."}
   ],
   techStackCategories: [
