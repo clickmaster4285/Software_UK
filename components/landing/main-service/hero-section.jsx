@@ -236,7 +236,9 @@ export function HeroSection({ serviceData }) {
 
             {Array.isArray(displayStats) && displayStats.length > 0 && (
               <div
-                className="mt-10 grid grid-cols-2 gap-x-8 gap-y-6 pt-8 border-t border-border/40 md:grid-cols-4 md:gap-x-10"
+                className={`mt-10 grid grid-cols-2 gap-x-8 gap-y-6 pt-8 border-t border-border/40 md:gap-x-10 ${
+                  displayStats.length >= 5 ? 'sm:grid-cols-3 md:grid-cols-5' : 'md:grid-cols-4'
+                }`}
                 role="list"
                 aria-label="Service achievements"
               >

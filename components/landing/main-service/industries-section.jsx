@@ -175,8 +175,14 @@ export function IndustriesSection({ serviceData }) {
             transition={{ delay: 0.2 }}
             className="text-priamry text-lg md:text-xl font-body leading-relaxed"
           >
-            Our domain experts translate complex industry requirements into
-            <span className="text-accent font-semibold"> high-performance digital products</span>.
+            {serviceData?.industriesIntro ? (
+              serviceData.industriesIntro
+            ) : (
+              <>
+                Our domain experts translate complex industry requirements into
+                <span className="text-accent font-semibold"> high-performance digital products</span>.
+              </>
+            )}
           </motion.p>
         </div>
 

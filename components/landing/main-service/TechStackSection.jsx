@@ -201,8 +201,8 @@ export function TechStackSection({ serviceData }) {
             </span>
           </h2>
           <p className="mt-4 text-base text-text-body font-body leading-relaxed sm:text-lg">
-            Proven frameworks and cloud platforms our engineers use to build
-            secure, high-performance products.
+            {serviceData?.techStackIntro ||
+              'Proven frameworks and cloud platforms our engineers use to build secure, high-performance products.'}
           </p>
         </motion.header>
 

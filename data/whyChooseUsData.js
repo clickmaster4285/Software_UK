@@ -79,7 +79,6 @@ export function buildWhyChooseUsSubtitle(serviceTitle) {
 /** Per-service Why Choose Us content (keyed by main service slug) */
 export const WHY_CHOOSE_US_BY_SLUG = {
   "software-development": {
-    subtitle: buildWhyChooseUsSubtitle("Software Development"),
     subtitle:
       "Choosing a software development partner means finding a team that understands the business problem as well as the technical work.",
     stats: mapServiceStatsToWhyUs([
@@ -97,7 +96,7 @@ export const WHY_CHOOSE_US_BY_SLUG = {
       b(
         "Building",
         "Bespoke Solutions",
-        "Built around your organisation's workflows and functionality rather than forcing your requirements into a standard product.",
+        "Our approach to bespoke software development services is based on your organisation's workflows and functionality rather than forcing your requirements into a standard product.",
         ["Your Workflows", "Your Functionality", "No Forced Templates"]
       ),
       b(

@@ -223,8 +223,11 @@ export const mainServicesData = {
       { value: "200+", label: "Projects Delivered" },
       { value: "50+", label: "Clients Served" },
       { value: "10+", label: "Years Experience" },
-      { value: "12+", label: "Industries Served" }
+      { value: "12+", label: "Industries Served" },
+      { value: "99.9%", label: "Uptime" }
     ],
+    techStackIntro: "We select technologies according to the application's functionality, existing systems and long-term maintenance requirements. The right technology stack depends on the project rather than a fixed preference for particular tools.",
+    industriesIntro: 'Our software development capabilities can support organisations across different sectors.',
     ctaText: 'Discuss Your Software Project',
     cta: {
       primary: {
