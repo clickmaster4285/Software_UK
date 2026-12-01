@@ -179,6 +179,12 @@ export function HeroSection({ serviceData }) {
   const heroDescription = getHeroDescription(serviceData);
   const showTagline = shouldShowTagline(h1, tagline, heroDescription);
   const { primaryText, primaryUrl, secondaryText, secondaryUrl } = resolveHeroCtas(serviceData);
+  // Pin the wave artwork to the bottom of the hero and reserve its height as
+  // padding, so hero text always sits on the white area above the waves.
+  const wavesBelowContent = Boolean(serviceData?.heroWavesBelowContent);
+  // Wider text column: the image column is sized to the image (max-w-md = 28rem)
+  // and the hero text fills the rest instead of stopping at max-w-xl.
+  const wideText = Boolean(serviceData?.heroWideText);
 
   return (
     <section
@@ -186,13 +192,24 @@ export function HeroSection({ serviceData }) {
       aria-labelledby="hero-heading"
     >
       <div
-        className="absolute inset-0 z-0 bg-cover bg-center bg-no-repeat"
-        style={{ backgroundImage: "url('/landing/main-services/hero-bg.webp')" }}
+        className={`absolute inset-0 z-0 bg-no-repeat ${wavesBelowContent ? '' : 'bg-cover bg-center'}`}
+        style={{
+          backgroundImage: "url('/landing/main-services/hero-bg.webp')",
+          ...(wavesBelowContent ? { backgroundSize: '100% auto', backgroundPosition: 'center bottom' } : {}),
+        }}
         aria-hidden
       />
 
-      <div className="relative z-10 w-full max-w-[96vw] lg:max-w-[90vw] mx-auto px-4 py-16 lg:py-24">
-        <div className="grid gap-12 lg:grid-cols-[1fr_0.9fr] items-center">
+      <div
+        className={`relative z-10 w-full max-w-[96vw] lg:max-w-[90vw] mx-auto px-4 ${
+          wavesBelowContent ? 'pt-16 lg:pt-24 pb-[36vw] lg:pb-[30vw]' : 'py-16 lg:py-24'
+        }`}
+      >
+        <div
+          className={`grid gap-12 items-center ${
+            wideText ? 'lg:grid-cols-[minmax(0,1fr)_28rem]' : 'lg:grid-cols-[1fr_0.9fr]'
+          }`}
+        >
           <div className="flex flex-col justify-center text-left">
             {serviceData?.heroBadge && (
               <div className="mb-5">
@@ -215,7 +232,9 @@ export function HeroSection({ serviceData }) {
             </div>
 
             <p
-              className="font-body text-base sm:text-lg text-muted-foreground leading-relaxed mb-8 max-w-xl [&_a]:text-accent [&_a]:font-medium [&_a:hover]:underline"
+              className={`font-body text-base sm:text-lg text-muted-foreground leading-relaxed mb-8 ${
+                wideText ? 'max-w-none' : 'max-w-xl'
+              } [&_a]:text-accent [&_a]:font-medium [&_a:hover]:underline`}
               dangerouslySetInnerHTML={{ __html: linkifyMarkdown(heroDescription) }}
             />
 
