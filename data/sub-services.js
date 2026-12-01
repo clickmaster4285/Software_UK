@@ -2537,7 +2537,7 @@ const apiDevelopmentIntegrationOverride = {
     {"feature":"Custom Development","description":"Our engineers write custom code for your project instead of using a generic solution."},
     {"feature":"Security Considered From the Start","description":"Authentication, permissions, data validation and secure data transfer are planned for each project."},
     {"feature":"Clear Project Planning","description":"Systems, data flows and technical requirements are identified before development begins."},
-    {"feature":"Testing and Documentation","description":"We test how integrations behave when requests succeed, fail or repeat, and document the solution for your team."},
+    {"feature":"Testing and Documentation","description":"We consider how the integration behaves when requests succeed, fail or need to be repeated. Documentation helps your team understand and manage the solution."},
     {"feature":"Experience Across Industries","description":"200+ projects for 50+ clients across 12+ industries in our wider software development work."}
   ],
   processPhases: [
@@ -3057,15 +3057,15 @@ const microservicesArchitectureOverride = {
   heroImage: "https://images.unsplash.com/photo-1555066931-4365d14bab8c?q=80&w=1332&auto=format&fit=crop",
   metaTitle: "Microservices Architecture Services UK | Clickmasters",
   metaKeywords: ["microservices architecture services", "microservices development services", "microservices architecture company", "microservices development company", "microservices consulting services", "microservices architecture UK", "microservices development UK", "monolith to microservices migration", "microservices migration services", "microservices design", "distributed architecture", "API-based architecture", "event-driven architecture", "containerised applications", "Docker microservices", "Kubernetes microservices", "service-to-service communication", "scalable software architecture", "application modernisation"],
-  metaDescription: "Build scalable, flexible applications with microservices architecture services in the UK. Clickmasters helps modernise, integrate and optimise complex software.",
-  lead: "Build software systems that can evolve, scale and deploy more independently. Clickmasters provides microservices architecture services for businesses that need to modernise complex applications, separate tightly connected functionality or create scalable systems made up of independently manageable services. We help organisations determine whether microservices are appropriate for their application and design an architecture around real technical and business requirements rather than adopting microservices simply because they are popular.",
+  metaDescription: "Clickmasters provides microservices architecture services for UK businesses. Design, integrate and modernise software with scalable, independent services.",
+  lead: "Build software systems that are easier to manage, update and scale with microservices architecture designed around your business needs.",
   highlights: [
-    "Independent Deployability",
-    "Scalable Systems",
-    "Event-Driven Patterns",
-    "Containerised Deployment",
-    "Gradual Migration",
-    "Monitoring & Observability"
+    "Independent service design and deployment",
+    "Scalable application architecture",
+    "Event-driven communication",
+    "Containerisation and cloud deployment",
+    "Gradual monolith migration",
+    "Monitoring and observability"
   ],
   servicesCards: [
     { title: "Microservices Architecture Design", description: "Service boundaries designed around the responsibilities and workflows within your application, covering service responsibilities, API contracts, data ownership, communication patterns, authentication, infrastructure, deployment strategy and monitoring." },
@@ -3077,21 +3077,23 @@ const microservicesArchitectureOverride = {
     { title: "Monitoring & Observability", description: "Visibility across individual services and the transactions moving between them, including application logging, metrics, tracing, alerts and infrastructure monitoring." }
   ],
   differentiators: [
-    { feature: "Honest Architecture Advice", description: "We assess whether microservices genuinely offer an advantage for your application before adopting them." },
-    { feature: "Appropriate Service Boundaries", description: "Meaningful separation rather than simply dividing one application into unnecessary smaller pieces." },
-    { feature: "Gradual Migration", description: "Phased separation so businesses do not necessarily need to replace the entire application at once." },
-    { feature: "Secure Communication", description: "APIs, messaging, authentication and error handling planned carefully between services." },
-    { feature: "Long-Term Maintainability", description: "Architecture designed for how services will be developed, operated and maintained over time." },
-    { feature: "Operational Visibility", description: "Monitoring and observability built in for distributed applications." }
+    { feature: "Honest Architecture Advice", description: "Microservices are not automatically better than monolithic applications. We assess your requirements before recommending an approach, helping you avoid unnecessary technical complexity." },
+    { feature: "Service Boundaries That Make Sense", description: "Each service should have a clear business purpose. We separate functions where independent development, deployment or scaling offers a real benefit." },
+    { feature: "Gradual Modernisation", description: "You do not always need to replace an entire application. A phased migration can modernise selected components while keeping suitable parts of your existing system in place." },
+    { feature: "Reliable Integration", description: "Services need to exchange information correctly. We consider APIs, messaging, authentication, data ownership and error handling as part of the architecture." },
+    { feature: "Long-Term Maintainability", description: "Clear service responsibilities, documentation, testing and monitoring help the architecture remain understandable after launch and support future changes." },
+    { feature: "Technology Based on Requirements", description: "We consider your existing systems, development needs and infrastructure before selecting technologies, using tools that suit the application." }
   ],
+  processHeading: "Our Microservices Architecture Development Process",
+  processIntro: "We follow a structured process to understand your requirements, design the architecture and develop a solution that supports your business.",
   processPhases: [
-    { phase: "Phase 1", title: "Architecture Assessment", text: "We review your current application, business requirements, technical constraints and expected growth." },
-    { phase: "Phase 2", title: "Service Boundary Definition", text: "We identify logical business capabilities and determine where independent services may make sense." },
-    { phase: "Phase 3", title: "Architecture & Integration Design", text: "APIs, events, databases, security and service communication are defined." },
-    { phase: "Phase 4", title: "Infrastructure Planning", text: "We plan how services will be deployed, monitored and scaled." },
-    { phase: "Phase 5", title: "Development & Migration", text: "New services are developed or existing functionality is gradually extracted from the current application." },
-    { phase: "Phase 6", title: "Testing", text: "Individual services and their integrations are tested to ensure the wider system continues to operate correctly." },
-    { phase: "Phase 7", title: "Deployment & Monitoring", text: "Services are deployed with suitable monitoring and operational visibility." }
+    { phase: "Phase 1", title: "Architecture Assessment", text: "We review your existing application, business requirements, technical challenges and expected growth. This helps us understand whether microservices are suitable and where changes may be needed." },
+    { phase: "Phase 2", title: "Service Boundary Definition", text: "We identify the main business functions within your application and decide which ones may benefit from operating independently. We also consider how services will manage their data and communicate with one another." },
+    { phase: "Phase 3", title: "Architecture and Integration Design", text: "We plan the service structure, APIs, communication methods, databases and security requirements. You get a clearer view of how the proposed system will work before development begins." },
+    { phase: "Phase 4", title: "Infrastructure Planning", text: "We plan where services will run and how they will be deployed, monitored and scaled. This may include containers, cloud infrastructure and automated deployment processes where appropriate." },
+    { phase: "Phase 5", title: "Development and Migration", text: "We build new services or gradually separate suitable functions from your existing application. Development follows the agreed design, with components integrated as the work progresses." },
+    { phase: "Phase 6", title: "Testing", text: "We test individual services and the connections between them. This can include functional, integration, performance and security testing to check how the wider application behaves." },
+    { phase: "Phase 7", title: "Deployment and Monitoring", text: "We prepare the application for deployment and set up suitable monitoring. The handover can include relevant technical documentation and information to help your team understand and maintain the system." }
   ],
   techStackCategories: [
     { layer: "Backend", technologies: "Node.js, Python, Java, .NET, PHP" },
