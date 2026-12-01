@@ -32,12 +32,16 @@ const csp = (frameAncestors) =>
     "default-src 'self'",
     "script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.google-analytics.com",
     "style-src 'self' 'unsafe-inline'",
-    `img-src 'self' data: blob: https://images.unsplash.com https://img.icons8.com https://cdn.jsdelivr.net https://upload.wikimedia.org https://www.transparenttextures.com https://www.googletagmanager.com https://www.google-analytics.com ${cmsApi.origin}`,
+    // https: — images in sections added or pasted in the ERP page editor can
+    // come from any https host (the ERP only allows https image URLs).
+    `img-src 'self' data: blob: https: ${cmsApi.origin}`,
     "font-src 'self'",
+    // <video>/<audio> in ERP custom sections (https only, enforced by the sanitizer).
+    "media-src 'self' https:",
     "connect-src 'self' https://www.googletagmanager.com https://www.google-analytics.com https://region1.google-analytics.com",
     "worker-src 'self' blob:",
-    // YouTube / Vimeo embeds from ERP "video" sections.
-    'frame-src https://www.googletagmanager.com https://www.youtube-nocookie.com https://player.vimeo.com',
+    // YouTube / Vimeo / Google Maps embeds from ERP "video" and custom sections.
+    'frame-src https://www.googletagmanager.com https://www.youtube.com https://www.youtube-nocookie.com https://player.vimeo.com https://www.google.com',
     `frame-ancestors ${frameAncestors}`,
     "base-uri 'self'",
     "form-action 'self'",

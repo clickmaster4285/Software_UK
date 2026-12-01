@@ -9,6 +9,8 @@
 //         rel gets rel="noopener noreferrer". nofollow is never added.
 //   <img> validated src, alt, and the editor's image format/size as inline
 //         styles (width, max-width:100%, height:auto, float, display, margin).
+//   <span> only with font-size and/or a plain colour (multi-colour text from
+//         the ERP editor, span[data-erp-color]); otherwise unwrapped.
 // Unknown tags are unwrapped; script-like tags are dropped with their content.
 import { Fragment } from "react";
 import Link from "next/link";
@@ -58,6 +60,8 @@ function tagClasses(onDark) {
         th: `px-4 py-3 font-heading font-semibold ${strong}`,
         td: `px-4 py-3 align-top ${body}`,
         a: onDark ? LINK_ON_DARK : LINK,
+        // Coloured words/letters: the colour comes from the inline style.
+        span: "",
     };
 }
 /** The site's blog post typography (app/(landing)/blog/[id]). */
@@ -145,6 +149,24 @@ function imageStyle(raw) {
     }
     return Object.keys(style).length ? style : undefined;
 }
+/* Multi-colour text: <span data-erp-color style="color:…; font-size:…">. */
+const SPAN_FONT_SIZE = /^\d{1,3}(\.\d{1,2})?(px|em|rem|%)$/;
+const SPAN_COLOR = /^(#[0-9a-f]{3,8}|(rgb|hsl)a?\([\d\s.,%/]{1,60}\)|[a-z]{3,20})$/i;
+function spanStyle(raw) {
+    const style = {};
+    for (const decl of (raw ?? "").split(";")) {
+        const i = decl.indexOf(":");
+        if (i < 0)
+            continue;
+        const prop = decl.slice(0, i).trim().toLowerCase();
+        const value = decl.slice(i + 1).replace(/!\s*important\s*$/i, "").trim();
+        if (prop === "font-size" && SPAN_FONT_SIZE.test(value))
+            style.fontSize = value;
+        if (prop === "color" && SPAN_COLOR.test(value))
+            style.color = value;
+    }
+    return Object.keys(style).length ? style : undefined;
+}
 const TARGET = /^_(blank|self|parent|top)$/;
 const REL = /^[a-z\s]{1,60}$/i;
 
@@ -218,6 +240,11 @@ function parse(html) {
             if (!node.src)
                 continue;
         }
+        if (name === "span") {
+            node.style = spanStyle(readAttr(attrs, "style"));
+            if (!node.style)
+                node.tag = "";
+        }
         if (name === "th" || name === "td") {
             const span = (n) => {
                 const v = Number(readAttr(attrs, n));
@@ -261,6 +288,9 @@ function render(node, key, classes, anchors = false) {
             return (<div key={key} className="my-6 w-full overflow-x-auto">
           <table className={className.replace("my-6 ", "")}>{children}</table>
         </div>);
+        case "span":
+            // Inline style wins over the prose classes (e.g. link colour on [&_*]).
+            return <span key={key} data-erp-color="" style={node.style}>{children}</span>;
         case "th":
         case "td": {
             const Tag = node.tag;

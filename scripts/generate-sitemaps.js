@@ -86,7 +86,9 @@ function extractObject(filePath, objectName) {
 /**
  * Helper to build XML templates for sitemaps.
  */
-function generateSitemapXml(urls) {
+function generateSitemapXml(allUrls) {
+  // Pages deleted through ERP Page Delete Requests answer 410: leave them out.
+  const urls = allUrls.filter((url) => !isDeletedLoc(url.loc));
   let xml = '<?xml version="1.0" encoding="UTF-8"?>\n';
   xml += '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n';
   for (const url of urls) {
@@ -186,6 +188,42 @@ const STATIC_PAGES = [
   { loc: `${BASE_URL}/testimonials`, changefreq: 'weekly', priority: 0.7 },
   { loc: `${BASE_URL}/faq`, changefreq: 'weekly', priority: 0.7 },
 ];
+
+/* ---------------- ERP Page Delete Requests (deleted URLs) ---------------- */
+// Same source as lib/erp-deleted-pages.js. Fail open: if the ERP can't be
+// reached the sitemaps are written in full (proxy.js still answers 410).
+let DELETED_PATHS = new Set();
+function normalizePath(input) {
+  let p = String(input || '').split(/[?#]/)[0];
+  try { p = decodeURIComponent(p); } catch { /* keep raw */ }
+  p = p.trim().toLowerCase().replace(/\/{2,}/g, '/').replace(/\/+$/, '');
+  return p.startsWith('/') ? p : `/${p}`;
+}
+function isDeletedLoc(loc) {
+  if (!DELETED_PATHS.size) return false;
+  try { return DELETED_PATHS.has(normalizePath(new URL(loc).pathname)); } catch { return false; }
+}
+async function loadDeletedPaths() {
+  try {
+    require('@next/env').loadEnvConfig(path.join(__dirname, '..'));
+  } catch { /* env already set */ }
+  const api = (process.env.CMS_API_URL || 'https://apierp.clickmasters.pk').replace(/\/+$/, '');
+  const domain = (process.env.CMS_SITE_DOMAIN || 'clickmasterssoftwaredevelopmentcompany.co.uk').trim().toLowerCase();
+  try {
+    const res = await fetch(`${api}/public/${encodeURIComponent(domain)}/deleted-pages`, { signal: AbortSignal.timeout(5000) });
+    if (!res.ok) throw new Error(`responded ${res.status}`);
+    const pages = (await res.json())?.data?.pages;
+    if (!Array.isArray(pages)) throw new Error('unexpected response');
+    DELETED_PATHS = new Set(
+      pages
+        .map((page) => (page && typeof page.path === 'string' && /^\/[^\s?#]{1,2047}$/.test(page.path) ? normalizePath(page.path) : ''))
+        .filter((p) => p && p !== '/'),
+    );
+    console.log(`🗑  ${DELETED_PATHS.size} URL(s) deleted in the ERP are left out of the sitemaps.`);
+  } catch (e) {
+    console.warn(`  ⚠ Could not load ERP deleted pages (${e.message}); sitemaps are written in full.`);
+  }
+}
 
 function run() {
   console.log('🤖 Starting programmatic sitemap splitting by category...');
@@ -316,4 +354,4 @@ function run() {
   console.log(`✅ Generated main sitemap index: sitemap.xml listing ${activeSitemaps.length} categories.`);
 }
 
-run();
+loadDeletedPaths().then(run);
