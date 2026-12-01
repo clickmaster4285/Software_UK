@@ -2831,8 +2831,9 @@ const frontendDevelopmentOverride = {
     {"feature":"Designed to Work With Your Systems","description":"We consider how the frontend connects with backend services, APIs, data and existing business systems."},
     {"feature":"Performance and Usability Matter","description":"Loading, interaction, responsive layouts and accessibility are considered during development."},
     {"feature":"Clear Project Communication","description":"Requirements, development activities and feedback stay clear throughout the agreed process."},
-    {"feature":"Ownership and Handover","description":"Project code and deliverables are covered by the project agreement; third-party tools keep their own licence terms."}
+    {"feature":"Ownership and Handover","description":"Project code and deliverables are covered by the project agreement; third-party tools keep their own licence terms. Handover information and support requirements can be agreed as part of the project."}
   ],
+  processHeading: "Our Frontend Development Process",
   processPhases: [
     {"phase":"Step 1","title":"Discovery and Requirements","timeline":"Start","text":"We discuss your business goals, users, existing systems and project needs to understand the problem and the work required."},
     {"phase":"Step 2","title":"Technical Planning","timeline":"Before build","text":"We consider a suitable frontend approach, including framework selection, application structure, API needs, performance and accessibility."},

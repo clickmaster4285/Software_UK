@@ -13574,14 +13574,20 @@ export const subServicesMd = [
       "frontend performance optimisation"
     ],
     "intro": [
-      "Build better digital experiences with professional frontend development from Clickmasters. We create responsive, user-friendly interfaces for websites and web applications that help people use your products with ease.",
-      "Whether you are launching a new application, improving an existing website or replacing an outdated interface, we turn your requirements into working software — with a focus on usability, performance, reliable integrations and code that is easier to maintain. Based in London, we work with startups, SMEs and established businesses across the UK."
+      "Build better digital experiences with professional frontend development services from Clickmasters. We create responsive, user-friendly interfaces for websites and web applications that help people use your products with ease.",
+      "Whether you are launching a new application, improving an existing website or replacing an outdated interface, we can help turn your requirements into working software. Our approach focuses on usability, performance, reliable integrations and code that is easier to maintain.",
+      "Based in London, we work with startups, SMEs and established businesses across the UK. Need a frontend development partner? Talk to our team about your project."
     ],
     "sections": [
       {
         "heading": "About Clickmasters",
-        "body": "Clickmasters is a London-based software development company that designs, builds and supports custom software for UK businesses. We work on web applications, mobile apps, AI-powered tools, system integrations and software improvements, and we focus on understanding what your business needs before choosing how to build it. Our 200+ projects, 50+ clients, 10+ years of experience and 12+ industries reflect our wider software development work, not frontend-only project totals. Our engineers write the code, and project ownership is handled under the agreed terms, including any third-party software licences.",
-        "items": [],
+        "body": "Clickmasters is a London-based software development company that designs, builds and supports custom software for UK businesses. We work on web applications, mobile apps, AI-powered tools, system integrations and software improvements, and we focus on understanding what your business needs before choosing how to build it. We focus on practical solutions, clear communication and software built around the way your business works. Our engineers write the code, and project ownership is handled under the agreed terms, including any third-party software licences. Our company's experience includes the following figures, which reflect our wider software development work, not frontend-only project totals:",
+        "items": [
+          "200+ projects delivered",
+          "50+ clients served",
+          "10+ years of experience",
+          "12+ industries served"
+        ],
         "cta": null
       },
       {
@@ -13592,7 +13598,7 @@ export const subServicesMd = [
       },
       {
         "heading": "Custom Frontend Development",
-        "body": "We develop custom interfaces around your product, users and business requirements. Instead of forcing your workflows into a standard template, we build the screens and interactions your application needs. This can include:",
+        "body": "We develop custom interfaces around your product, users and business requirements. Instead of forcing your workflows into a standard template, we build the screens and interactions your application needs. The result is an interface designed around your users and the way your business operates. This can include:",
         "items": [
           "Custom website and web application interfaces",
           "User dashboards and account areas",
@@ -13697,7 +13703,7 @@ export const subServicesMd = [
       },
       {
         "heading": "Frontend Accessibility and Testing",
-        "body": "A good interface should be usable by people with different needs and ways of accessing technology, so accessibility is considered during development rather than left until the end. This can include: Where required, we can work to WCAG 2.2 AA as an accessibility target; the exact testing scope and compliance requirements are agreed for each project. For wider quality assurance needs, see our [software testing services](/testing-and-qa/qa-software-testing).",
+        "body": "A good interface should be usable by people with different needs and ways of accessing technology, so accessibility is considered during development rather than left until the end. We consider relevant accessibility and quality requirements as part of frontend work. This can include: Where required, we can work to WCAG 2.2 AA as an accessibility target; the exact testing scope and compliance requirements are agreed for each project. For wider quality assurance needs, see our [software testing services](/testing-and-qa/qa-software-testing).",
         "items": [
           "Semantic HTML and meaningful page structure",
           "Keyboard navigation and visible focus states",
@@ -13717,7 +13723,7 @@ export const subServicesMd = [
       },
       {
         "heading": "Ready to Discuss Your Frontend Development Project?",
-        "body": "Whether you are building a new website, improving an existing application or developing a new digital product, Clickmasters can discuss your frontend requirements and help you plan the next step.",
+        "body": "Whether you are building a new website, improving an existing application or developing a new digital product, Clickmasters can discuss your frontend requirements and help you plan the next step. Contact Clickmasters to discuss your frontend project.",
         "items": [],
         "cta": {
           "primary": "Talk to Our Team About Your Project",
