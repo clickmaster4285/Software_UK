@@ -221,6 +221,8 @@ export const mainServicesData = {
     heroImage: 'https://images.unsplash.com/photo-1675627451054-99b6c760b6d2?q=80&w=1332&auto=format&fit=crop',
     // Stats are shown in the page's stats cards; don't repeat them as a hero bar.
     hideHeroStats: true,
+    // Keep the purple waves below the hero text (no overlap).
+    heroWavesBelowContent: true,
     stats: [
       { value: "200+", label: "Projects Delivered" },
       { value: "50+", label: "Clients Served" },
