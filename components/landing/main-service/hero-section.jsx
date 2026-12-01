@@ -171,7 +171,7 @@ function resolveHeroCtas(serviceData) {
 }
 
 export function HeroSection({ serviceData }) {
-  const displayStats = serviceData?.stats;
+  const displayStats = serviceData?.hideHeroStats ? null : serviceData?.stats;
   const heroImageUrl = serviceData?.heroImage;
   // Title = MD H1 (SEO); fallback to curated short title
   const h1 = serviceData?.h1 || serviceData?.title || 'Software Development';

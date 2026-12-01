@@ -296,12 +296,6 @@ const customSoftwareDevelopmentOverride = {
     "Visible Delivery",
     "Maintainable Software"
   ],
-  marketStats: [
-    { value: "200+", label: "Projects delivered" },
-    { value: "50+", label: "Clients served" },
-    { value: "10+", label: "Years of experience" },
-    { value: "12+", label: "Industries" }
-  ],
   checklist: [
     { item: "Clean architecture with clear separation of concerns", standard: "Mandatory engineering baseline" },
     { item: "Full unit and integration test coverage for core logic", standard: "Mandatory engineering baseline" },
@@ -465,12 +459,6 @@ const enterpriseSoftwareDevelopmentOverride = {
     "Secure From Design",
     "Integrate Where Feasible",
     "Deliver in Phases"
-  ],
-  marketStats: [
-    {"value":"200+","label":"Projects delivered"},
-    {"value":"50+","label":"Clients served"},
-    {"value":"10+","label":"Years of experience"},
-    {"value":"12+","label":"Industries"}
   ],
   checklist: [
     { item: "High-availability infrastructure with automated failover", standard: "Enterprise baseline" },
@@ -1830,12 +1818,6 @@ const saasProductDevelopmentOverride = {
     "API-First Design",
     "Weekly Demos"
   ],
-  marketStats: [
-    {"value":"200+","label":"Projects delivered"},
-    {"value":"50+","label":"Clients served"},
-    {"value":"10+","label":"Years of experience"},
-    {"value":"12+","label":"Industries served"}
-  ],
   checklist: [
     { item: "Multi-tenant architecture with data isolation", standard: "SaaS engineering baseline" },
     { item: "Subscription billing and usage-based pricing integration", standard: "SaaS engineering baseline" },
@@ -2247,12 +2229,6 @@ const mvpDevelopmentOverride = {
     "Free Scoping Call",
     "Written IP Terms"
   ],
-  marketStats: [
-    {"value":"200+","label":"Projects delivered"},
-    {"value":"50+","label":"Clients served"},
-    {"value":"10+","label":"Years of experience"},
-    {"value":"12+","label":"Industries served"}
-  ],
   checklist: [
     { item: "Clear MVP scope with prioritised features", standard: "MVP engineering baseline" },
     { item: "User flows validated before development begins", standard: "MVP engineering baseline" },
@@ -2392,12 +2368,6 @@ const desktopApplicationDevelopmentOverride = {
     "Legacy Modernisation",
     "Installation & Updates Planned"
   ],
-  marketStats: [
-    {"value":"200+","label":"Projects delivered"},
-    {"value":"50+","label":"Clients served"},
-    {"value":"10+","label":"Years of experience"},
-    {"value":"12+","label":"Industries served"}
-  ],
   checklist: [
     { item: "Platform-specific performance and compatibility testing", standard: "Desktop engineering baseline" },
     { item: "Offline functionality with data sync when reconnected", standard: "Desktop engineering baseline" },
@@ -2518,12 +2488,6 @@ const apiDevelopmentIntegrationOverride = {
     "CRM & ERP Sync",
     "Legacy System Integration",
     "Secure Data Exchange"
-  ],
-  marketStats: [
-    {"value":"200+","label":"Projects delivered"},
-    {"value":"50+","label":"Clients served"},
-    {"value":"10+","label":"Years of experience"},
-    {"value":"12+","label":"Industries served"}
   ],
   checklist: [
     { item: "Secure authentication (OAuth 2.0, API keys, JWT)", standard: "API engineering baseline" },
@@ -2678,12 +2642,6 @@ const backendDevelopmentOverride = {
     "System Integrations",
     "Performance Improvements"
   ],
-  marketStats: [
-    {"value":"200+","label":"Projects delivered"},
-    {"value":"50+","label":"Clients served"},
-    {"value":"10+","label":"Years of experience"},
-    {"value":"12+","label":"Industries served"}
-  ],
   differentiators: [
     {"feature":"Software Built Around Your Requirements","description":"We plan backend functionality around your application, business processes and users instead of adding unnecessary complexity."},
     {"feature":"Technology Chosen for the Project","description":"Your product, existing systems, data and future plans guide the backend approach."},
@@ -2819,12 +2777,6 @@ const frontendDevelopmentOverride = {
     "Responsive Layouts",
     "Maintainable Code",
     "Backend Integration"
-  ],
-  marketStats: [
-    {"value":"200+","label":"Projects delivered"},
-    {"value":"50+","label":"Clients served"},
-    {"value":"10+","label":"Years of experience"},
-    {"value":"12+","label":"Industries served"}
   ],
   differentiators: [
     {"feature":"Built Around Your Requirements","description":"We develop the agreed frontend features around your product, users and goals rather than standard templates."},
@@ -2967,12 +2919,6 @@ const fullStackDevelopmentOverride = {
     "Database Development",
     "API Integration",
     "Application Modernisation"
-  ],
-  marketStats: [
-    {"value":"200+","label":"Projects delivered"},
-    {"value":"50+","label":"Clients served"},
-    {"value":"10+","label":"Years of experience"},
-    {"value":"12+","label":"Industries served"}
   ],
   differentiators: [
     {"feature":"One Team Across the Application","description":"Frontend, backend and integration work fit together when one team coordinates the connected parts."},

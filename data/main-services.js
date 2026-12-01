@@ -219,6 +219,8 @@ export const mainServicesData = {
     description: "Clickmasters builds custom applications, digital products and business platforms around your organisation's requirements — from MVPs to bespoke applications and enterprise platforms.",
     heroBadge: 'Trusted by 50+ UK & international businesses',
     heroImage: 'https://images.unsplash.com/photo-1675627451054-99b6c760b6d2?q=80&w=1332&auto=format&fit=crop',
+    // Stats are shown in the page's stats cards; don't repeat them as a hero bar.
+    hideHeroStats: true,
     stats: [
       { value: "200+", label: "Projects Delivered" },
       { value: "50+", label: "Clients Served" },
