@@ -2418,6 +2418,8 @@ const desktopApplicationDevelopmentOverride = {
     {"feature":"Keep the Scope Clear","description":"Deliverables, exclusions and responsibilities are set out before development."},
     {"feature":"Consider the Full Lifecycle","description":"Installation, updates, support and future changes are planned, not left until the end."}
   ],
+  processHeading: "Our Desktop Application Development Process",
+  processIntro: "We use a structured approach that starts with your business needs and moves through planning, design, development, testing and release. You know what each stage is intended to achieve and what needs to be agreed before moving forward, keeping the project focused on the business outcome.",
   processPhases: [
     {"phase":"Step 1","title":"Understand Your Requirements","timeline":"You receive: clear requirements","text":"We discuss the business problem, users, existing software and the tasks the application must support, plus the operating systems, devices and integrations that may affect the project."},
     {"phase":"Step 2","title":"Plan the Technical Approach","timeline":"You receive: agreed technical direction","text":"We assess the platform, application structure, database needs and integrations, and compare native and cross-platform options."},
