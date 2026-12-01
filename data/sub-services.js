@@ -329,6 +329,8 @@ const customSoftwareDevelopmentOverride = {
     {"feature":"Visible Delivery","description":"Agreeing scope, priorities and review points so progress is always clear."},
     {"feature":"Maintainability","description":"Considering testing, security and future changes so the system can evolve."}
   ],
+  processHeading: "Our Custom Software Development Process",
+  processIntro: "A clear delivery process helps keep requirements, decisions, risks and progress visible.",
   processPhases: [
     {"phase":"Phase 1","title":"Discovery & Requirements Gathering","timeline":"Before scope is agreed","text":"We discuss the business problem, users, workflows, existing systems, data requirements and constraints to establish priorities and identify questions that need resolving before development."},
     {"phase":"Phase 2","title":"Feasibility & Solution Architecture","timeline":"Before build","text":"We assess the technical approach, application architecture, database design, API requirements, hosting considerations, security needs and dependencies."},

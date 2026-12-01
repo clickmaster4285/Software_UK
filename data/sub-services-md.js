@@ -7727,14 +7727,13 @@ export const subServicesMd = [
       "Custom Software Development London"
     ],
     "intro": [
-      "When spreadsheets, disconnected applications and off-the-shelf tools get in the way, your business may need software designed around its processes, people and goals.",
-      "Clickmasters provides tailored [software development services](/software-development) for UK businesses. Our approach to bespoke software development focuses on building software around your workflows, requirements and goals — from replacing legacy applications to automating manual processes and developing new digital products.",
-      "Whether you're in London or elsewhere in the UK, we can discuss your project requirements and the best approach."
+      "We build custom business software around the way your business works. This can include CRMs, ERPs, booking systems, quoting tools, workflow automation and reporting dashboards. We start with your processes and requirements, then design, build, test and launch the software with your team. It is for startups, SMEs and mid-market organisations across the UK whose spreadsheets, manual work and separate subscriptions are slowing them down. You get software you own, built for your workflows, with security and UK GDPR handled from the start.",
+      "We can discuss your project requirements and the best approach, whether you're in London or elsewhere in the UK."
     ],
     "sections": [
       {
         "heading": "Custom Software Development Services for Real Business Requirements",
-        "body": "Custom software development is the process of planning, designing, building and maintaining software for a particular organisation, product or group of users. Unlike off-the-shelf software, a bespoke application can be designed around your workflows, business rules, data and integrations. Our services cover business applications, internal tools, workflow automation, dashboards, admin panels, portals, database-driven applications, API integrations, legacy modernisation and custom CRM and ERP-style systems. When they are part of a larger project, we can also bring in related [web development](/web-development), [mobile development](/mobile-development), [AI solutions](/artificial-intelligence-ai), [cloud and DevOps](/cloud-and-devops) and [data services](/data-services).",
+        "body": "Custom software development is the process of planning, designing, building and maintaining software for a particular organisation, product or group of users. Unlike off-the-shelf software, a bespoke application can be designed around your workflows, business rules, data and integrations. Our services cover business applications, internal tools, workflow automation, dashboards, admin panels, portals, database-driven applications, API integrations, legacy modernisation and custom CRM and ERP-style systems. We can also discuss related services such as [software development](/software-development), [web development](/web-development), [mobile development](/mobile-development), [AI solutions](/artificial-intelligence-ai), [cloud and DevOps](/cloud-and-devops) and [data services](/data-services), especially when these are part of a larger project.",
         "items": [],
         "cta": {
           "primary": "Discuss Your Software Requirements",
@@ -7857,7 +7856,7 @@ export const subServicesMd = [
       },
       {
         "heading": "Healthcare and Health Technology",
-        "body": "Healthcare-related applications may involve sensitive information, clinical workflows, mobile users and integration with existing health systems. Healthcare software must account for the application's intended use, relevant requirements and appropriate professional oversight. Read our [AI Wound Assessment Platform for UK Community Nursing](/case-studies/medtech-ai-wound-assessment-community) case study.",
+        "body": "Healthcare-related applications may involve sensitive information, clinical workflows, mobile users and integration with existing health systems. Custom healthcare software development services must account for the application's intended use, relevant requirements and appropriate professional oversight. Read our [AI Wound Assessment Platform for UK Community Nursing](/case-studies/medtech-ai-wound-assessment-community) case study.",
         "items": [],
         "cta": null
       },

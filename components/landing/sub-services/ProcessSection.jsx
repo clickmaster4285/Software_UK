@@ -103,7 +103,7 @@ function StepCard({ phase, index, cardRef }) {
 }
 
 /* ─── Main Export ─── */
-export const ProcessSection = ({ serviceName, processPhases, cta }) => {
+export const ProcessSection = ({ serviceName, processPhases, cta, heading, intro }) => {
   const phases = processPhases?.map((phase, index) => ({ ...phase, index })) ?? [];
   const cardRefs = useRef([]);
   const headerRef = useRef(null);
@@ -291,11 +291,15 @@ export const ProcessSection = ({ serviceName, processPhases, cta }) => {
               id="process-section-heading"
               className="font-heading text-3xl font-bold tracking-tight text-text-primary sm:text-4xl"
             >
-              How We Deliver{" "}
-              <span className="text-accent">{serviceName}</span>
+              {heading || (
+                <>
+                  How We Deliver{" "}
+                  <span className="text-accent">{serviceName}</span>
+                </>
+              )}
             </h2>
             <p className="mx-auto mt-4 max-w-2xl text-base leading-relaxed text-text-body">
-              A clear, structured approach — so you always know what happens next and why.
+              {intro || "A clear, structured approach — so you always know what happens next and why."}
             </p>
           </div>
 

@@ -271,6 +271,8 @@ export default async function ServiceByCategoryPage({ params }) {
                 <ProcessSection
                   serviceName={page.serviceName}
                   processPhases={page.processPhases}
+                  heading={page.processHeading}
+                  intro={page.processIntro}
                   cta={page.cta}
                 />
               )}
