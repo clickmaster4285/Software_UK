@@ -4503,14 +4503,21 @@ export const subServicesMd = [
       "legacy system integration"
     ],
     "intro": [
-      "Your business software should work together. When your team has to move information between systems by hand, it wastes time and leads to errors. Clickmasters provides API development and integration services for businesses across the UK, building custom APIs and connecting existing software so your applications share data and support your business processes.",
-      "Whether you need to connect CRM and ERP systems, integrate payment services, link an online store with stock software or connect legacy applications, we develop a solution around your requirements — with a focus on security, reliable data exchange and straightforward maintenance."
+      "Your business software should work together. If your team has to move information between different systems manually, it can waste time and lead to errors.",
+      "Clickmasters provides API development and integration services for businesses across the UK. We build custom APIs and connect existing software to help applications share data and support your business processes.",
+      "Whether you need to connect CRM and ERP systems, integrate payment services, link an online store with stock software or connect legacy applications, we can develop a solution around your requirements.",
+      "Our engineers write the code needed to make your systems work together, with a focus on security, reliable data exchange and effortless maintenance. Need to connect your business systems?"
     ],
     "sections": [
       {
-        "heading": "About Clickmasters as Your API Development Partner",
-        "body": "Clickmasters is a software development company providing custom software to startups, SMEs and larger organisations across the UK. We design, build and support web applications, mobile apps, AI-powered tools and software integrations, starting with your business requirements and the systems you already use. We focus on building software that fits your business processes. Project deliverables, source-code ownership and third-party licences are agreed as part of the project.",
-        "items": [],
+        "heading": "Why Clickmasters Is the Best API Development & Integration Company",
+        "body": "Clickmasters is a software development company providing custom software solutions to startups, SMEs and larger organisations across the UK. We design, build and support web applications, mobile apps, AI-powered tools and software integrations. Our approach starts with understanding your business requirements and the systems you already use. We focus on building software that fits your business processes. Project deliverables, source-code ownership and third-party licences are agreed as part of the project. Our experience includes:",
+        "items": [
+          "200+ projects delivered",
+          "50+ clients served",
+          "10+ years of experience",
+          "12+ industries served"
+        ],
         "cta": null
       },
       {
@@ -4614,7 +4621,7 @@ export const subServicesMd = [
         "cta": null
       },
       {
-        "heading": "Ready to Discuss Your API Development Project?",
+        "heading": "Discuss Your API Development Project",
         "body": "Tell us which systems you need to connect and what you want to achieve. Our team can review your requirements and discuss a suitable solution. You can reach us by email at sales@clickmasterssoftwaredevelopmentcompany.co.uk or by phone on +44 7988 576086. We are based in London, United Kingdom.",
         "items": [],
         "cta": {
@@ -4627,7 +4634,7 @@ export const subServicesMd = [
     "costFactors": [],
     "whyChoose": [
       {
-        "title": "Why Choose Clickmasters for API Development and Integration?",
+        "title": "Why Choose Clickmasters as Your API Development & Integration Company in the UK",
         "body": "We consider your existing software, business processes and requirements before choosing an integration approach, and our engineers write custom code for your project rather than relying on a generic solution. Our 200+ projects, 50+ clients and experience across 12+ industries reflect our wider software development work.\n\nFor related needs, see our [backend development](/software-development/backend-development), [microservices architecture](/software-development/microservices-architecture) and [custom software development](/software-development/custom-software-development) services.",
         "items": []
       }
@@ -4732,7 +4739,7 @@ export const subServicesMd = [
     "sections": [
       {
         "heading": "About Clickmasters",
-        "body": "Clickmasters is a London-based software development company working with startups, SMEs and mid-market organisations across the UK. We design, build and support software around the way businesses work. Our backend work supports wider software projects, including web applications, mobile apps, SaaS products, [custom software development](/software-development/custom-software-development) and AI-powered tools, and we work alongside teams delivering [frontend development services](/software-development/frontend-development). We focus on understanding what your software needs to do before choosing how to build it, which leads to practical decisions about architecture, databases, APIs and integrations. We work with technologies such as Node.js, Python,.NET and Java. The right technology depends on your product, existing systems, data requirements and future plans.",
+        "body": "Clickmasters is a London-based software development company working with startups, SMEs and mid-market organisations across the UK. We design, build and support software around the way businesses work. Our backend work supports wider software projects, including web applications, mobile apps, SaaS products, [custom software development](/software-development/custom-software-development) and AI-powered tools, and we work alongside teams delivering [frontend development services](/software-development/frontend-development). We focus on understanding what your software needs to do before choosing how to build it, which leads to practical decisions about architecture, databases, APIs and integrations. We work with technologies such as Node.js, Python, .NET and Java. The right technology depends on your product, existing systems, data requirements and future plans.",
         "items": [],
         "cta": null
       },
@@ -4744,7 +4751,7 @@ export const subServicesMd = [
       },
       {
         "heading": "Custom Backend Development",
-        "body": "We build custom backend systems around your application's features, business rules and data requirements, giving your software the server-side functionality it needs without forcing your processes into an unsuitable solution. This can include:",
+        "body": "We build custom backend systems around your application's features, business rules and data requirements, giving your software the server-side functionality it needs without forcing your processes into an unsuitable solution. The result is a backend designed to support the way your software needs to work. This can include:",
         "items": [
           "Server-side application logic and business rules",
           "User accounts, roles and permissions",
@@ -4846,7 +4853,7 @@ export const subServicesMd = [
       },
       {
         "heading": "Ready to Build a Backend Around Your Business Needs?",
-        "body": "Whether you are developing a new application, connecting existing systems or improving an established product, Clickmasters can discuss the technical requirements and help you plan the next step.",
+        "body": "Whether you are developing a new application, connecting existing systems or improving an established product, Clickmasters can discuss the technical requirements and help you plan the next step. Contact Clickmasters to discuss your backend development project.",
         "items": [],
         "cta": {
           "primary": "Talk to Clickmasters About Your Project",
@@ -4874,7 +4881,7 @@ export const subServicesMd = [
       },
       {
         "question": "Which technologies do you use for backend development?",
-        "answer": "Clickmasters works with technologies including Node.js, Python,.NET and Java. The choice depends on the application's requirements, existing systems, integrations and future development needs."
+        "answer": "Clickmasters works with technologies including Node.js, Python, .NET and Java. The choice depends on the application's requirements, existing systems, integrations and future development needs."
       },
       {
         "question": "How much do backend development services cost in the UK?",
@@ -7727,14 +7734,13 @@ export const subServicesMd = [
       "Custom Software Development London"
     ],
     "intro": [
-      "When spreadsheets, disconnected applications and off-the-shelf tools get in the way, your business may need software designed around its processes, people and goals.",
-      "Clickmasters provides tailored [software development services](/software-development) for UK businesses. Our approach to bespoke software development focuses on building software around your workflows, requirements and goals — from replacing legacy applications to automating manual processes and developing new digital products.",
-      "Whether you're in London or elsewhere in the UK, we can discuss your project requirements and the best approach."
+      "We build custom business software around the way your business works. This can include CRMs, ERPs, booking systems, quoting tools, workflow automation and reporting dashboards. We start with your processes and requirements, then design, build, test and launch the software with your team. It is for startups, SMEs and mid-market organisations across the UK whose spreadsheets, manual work and separate subscriptions are slowing them down. You get software you own, built for your workflows, with security and UK GDPR handled from the start.",
+      "We can discuss your project requirements and the best approach, whether you're in London or elsewhere in the UK."
     ],
     "sections": [
       {
         "heading": "Custom Software Development Services for Real Business Requirements",
-        "body": "Custom software development is the process of planning, designing, building and maintaining software for a particular organisation, product or group of users. Unlike off-the-shelf software, a bespoke application can be designed around your workflows, business rules, data and integrations. Our services cover business applications, internal tools, workflow automation, dashboards, admin panels, portals, database-driven applications, API integrations, legacy modernisation and custom CRM and ERP-style systems. When they are part of a larger project, we can also bring in related [web development](/web-development), [mobile development](/mobile-development), [AI solutions](/artificial-intelligence-ai), [cloud and DevOps](/cloud-and-devops) and [data services](/data-services).",
+        "body": "Custom software development is the process of planning, designing, building and maintaining software for a particular organisation, product or group of users. Unlike off-the-shelf software, a bespoke application can be designed around your workflows, business rules, data and integrations. Our services cover business applications, internal tools, workflow automation, dashboards, admin panels, portals, database-driven applications, API integrations, legacy modernisation and custom CRM and ERP-style systems. We can also discuss related services such as [software development](/software-development), [web development](/web-development), [mobile development](/mobile-development), [AI solutions](/artificial-intelligence-ai), [cloud and DevOps](/cloud-and-devops) and [data services](/data-services), especially when these are part of a larger project.",
         "items": [],
         "cta": {
           "primary": "Discuss Your Software Requirements",
@@ -7857,7 +7863,7 @@ export const subServicesMd = [
       },
       {
         "heading": "Healthcare and Health Technology",
-        "body": "Healthcare-related applications may involve sensitive information, clinical workflows, mobile users and integration with existing health systems. Healthcare software must account for the application's intended use, relevant requirements and appropriate professional oversight. Read our [AI Wound Assessment Platform for UK Community Nursing](/case-studies/medtech-ai-wound-assessment-community) case study.",
+        "body": "Healthcare-related applications may involve sensitive information, clinical workflows, mobile users and integration with existing health systems. Custom healthcare software development services must account for the application's intended use, relevant requirements and appropriate professional oversight. Read our [AI Wound Assessment Platform for UK Community Nursing](/case-studies/medtech-ai-wound-assessment-community) case study.",
         "items": [],
         "cta": null
       },
@@ -11090,7 +11096,7 @@ export const subServicesMd = [
     "whyChoose": [
       {
         "title": "Why Choose Clickmasters for Desktop Application Development?",
-        "body": "Choosing a development company isn't just about finding people who can write code. You need a team that understands your requirements and explains technical decisions clearly. Clickmasters looks at the business need before choosing the technology, and has delivered 200+ projects for 50+ clients across 12+ industries over 10+ years.\n\nFor broader requirements, see our [software development services](/software-development), [custom software development](/software-development/custom-software-development) and [API development and integration](/software-development/api-development-integration).",
+        "body": "Choosing a development company isn't just about finding people who can write code. You need a team that understands your requirements and explains technical decisions clearly. Clickmasters looks at the business need before choosing the technology, and has delivered 200+ projects for 50+ clients across 12+ industries over 10+ years. Our approach is based on a few practical principles: understand the problem first, build around real users, explain technical choices, keep the scope clear, and consider the full application lifecycle. You can make decisions with a clearer view of the work involved, the available options and the responsibilities on both sides.\n\nFor broader requirements, see our [software development services](/software-development), [custom software development](/software-development/custom-software-development) and [API development and integration](/software-development/api-development-integration).",
         "items": []
       }
     ],
@@ -11109,7 +11115,7 @@ export const subServicesMd = [
       },
       {
         "question": "Which technology is best for desktop application development?",
-        "answer": "There is no single best technology for every project. Options may include.NET, C#, WPF, WinUI, Electron, Tauri, Qt, Flutter or Swift for suitable macOS work. The choice depends on the target systems, performance needs, hardware access and maintenance."
+        "answer": "There is no single best technology for every project. Options may include .NET, C#, WPF, WinUI, Electron, Tauri, Qt, Flutter or Swift for suitable macOS work. The choice depends on the target systems, performance needs, hardware access and maintenance."
       },
       {
         "question": "Can desktop software connect with our existing database or CRM?",
@@ -12350,8 +12356,8 @@ export const subServicesMd = [
       "legacy enterprise software modernisation"
     ],
     "intro": [
-      "We help organisations across the UK plan, build, integrate and support secure, scalable enterprise systems — for UK enterprises and growing mid-market organisations, as part of our wider [software development services](/software-development).",
-      "The aim is practical: your staff stop re-keying the same data into three tools and stop chasing approvals by email."
+      "Our Enterprise Software Development UK services help businesses across the UK plan, build, integrate and support secure, scalable systems. We build these systems for UK enterprises and growing mid-market organisations, as part of our wider [software development services](/software-development).",
+      "The aim is practical. Your staff stop re-keying the same data into three tools and stop chasing approvals via email."
     ],
     "sections": [
       {
@@ -12362,7 +12368,7 @@ export const subServicesMd = [
       },
       {
         "heading": "Who Needs Custom Enterprise Software in the UK?",
-        "body": "Custom enterprise software suits UK enterprises and growing mid-market organisations whose processes have outgrown spreadsheets or generic tools. A simple rule applies: if your process is standard and a mature product covers most of it, buy first.",
+        "body": "Custom enterprise software development suits UK enterprises and growing mid-market organisations whose processes have outgrown spreadsheets or generic tools. A simple rule applies: if your process is standard and a mature product covers most of it, buy first.",
         "items": [
           "CTOs and IT directors",
           "Operations directors",
@@ -12424,7 +12430,7 @@ export const subServicesMd = [
       },
       {
         "heading": "How Much Does Enterprise Software Development Cost in the UK?",
-        "body": "Our enterprise projects for UK organisations start at £60,000. The final cost depends on the system's requirements, the number of systems it must connect to, and the amount of old data to transfer. Ask every supplier how their quote is built. A fixed price per phase gives you a firm figure for discovery, then a new figure for the build once the facts are known. Check what's excluded, such as hosting, third-party licences and support after launch. Support is a separate line from the build — agree what it covers before you sign. For wider benchmarks, read our breakdown of [software development costs in the UK](/resource/how-much-does-software-development-cost-uk).",
+        "body": "Our enterprise projects for UK organisations start at £60,000. The final cost depends on the system's requirements, the number of systems it must connect to, and the amount of old data to transfer. Ask every supplier how their quote is built. A fixed price per phase gives you a firm figure for discovery, then a new figure for the build once the facts are known. Check what's excluded, such as hosting, third-party licences and support after launch. Support is a separate line from the build — agree what it covers before you sign. Here are the main cost drivers and how you can keep each one in check. For wider benchmarks, read our breakdown of [software development costs in the UK](/resource/how-much-does-software-development-cost-uk).",
         "items": [],
         "cta": {
           "primary": "Request an Enterprise Software Quote",
@@ -12439,7 +12445,7 @@ export const subServicesMd = [
       },
       {
         "heading": "How Should Current UK Trends Change Your Enterprise Software Scope?",
-        "body": "Cloud and AI adoption should change a handful of concrete decisions in your scope. Total UK business R&D was £55.6 billion in 2024, up 4.5% on 2023, with computer programming, consultancy and related activities performing £7.5 billion (13.4%) of it. Here's how each trend should shape your project: Before you set a budget, our guide to [R&D tax credits for software development](/resource/rd-tax-credits-software-development-uk) is worth reading.",
+        "body": "Cloud and AI adoption should change a handful of concrete decisions in your scope. Software development was the largest product group in UK business R&D in 2024, as the ONS figures above show. Total UK business R&D was £55.6 billion in 2024, up 4.5% on 2023, with computer programming, consultancy and related activities performing £7.5 billion (13.4%) of it. Here's how each trend should shape your project: Before you set a budget, our guide to [R&D tax credits for software development](/resource/rd-tax-credits-software-development-uk) is worth reading.",
         "items": [
           "AI on the roadmap → plan your data now: consistent fields, clear record IDs and a maintained history",
           "AI features → set retention rules for inputs and outputs",
@@ -12559,8 +12565,13 @@ export const subServicesMd = [
     "whyChoose": [
       {
         "title": "Why Choose Clickmasters as Your Enterprise Software Development Company?",
-        "body": "Choose us if you want a team with real delivery volume that will also tell you plainly when building isn't the right call. We define the technical approach per project and explain the trade-offs before you commit.\n\nDon't take headline numbers on trust — ours included. We'll go through comparable work, the named team, phase deliverables and contract terms with you on a consultation call, and you can check contract terms against our [software development contract guide](/resource/uk-software-development-contract-guide).\n\nBuilding a product to sell? Our [SaaS product development](/software-development/saas-product-development) service is the closer fit. You can also [explore our case studies](/case-studies) to see examples of our work.",
-        "items": []
+        "body": "Choose us if you want a team with real delivery volume that will also tell you plainly when building isn't the right call: 200+ projects, 50+ clients, 10+ years and 12+ industries. We define the technical approach per project, and we explain the trade-offs before you commit.\n\nDon't take headline numbers on trust, ours included. Check the points below before you sign — we'll go through all four on a consultation call. You can verify code ownership and support terms against our list of [software development contract red flags](/resource/uk-software-development-contract-guide).\n\nBuilding a product to sell? Our [SaaS product development](/software-development/saas-product-development) service is the closer fit. [Explore our case studies](/case-studies) to see examples of our work.",
+        "items": [
+          "Comparable work: ask for anonymised examples closest to your scope.",
+          "The named team: ask who leads discovery, builds, tests and handles support.",
+          "Phase deliverables: ask for a sample discovery output before you approve the alpha spend.",
+          "Contract terms: verify code ownership and support terms against our list of software development contract red flags."
+        ]
       }
     ],
     "faqs": [
@@ -13563,14 +13574,20 @@ export const subServicesMd = [
       "frontend performance optimisation"
     ],
     "intro": [
-      "Build better digital experiences with professional frontend development from Clickmasters. We create responsive, user-friendly interfaces for websites and web applications that help people use your products with ease.",
-      "Whether you are launching a new application, improving an existing website or replacing an outdated interface, we turn your requirements into working software — with a focus on usability, performance, reliable integrations and code that is easier to maintain. Based in London, we work with startups, SMEs and established businesses across the UK."
+      "Build better digital experiences with professional frontend development services from Clickmasters. We create responsive, user-friendly interfaces for websites and web applications that help people use your products with ease.",
+      "Whether you are launching a new application, improving an existing website or replacing an outdated interface, we can help turn your requirements into working software. Our approach focuses on usability, performance, reliable integrations and code that is easier to maintain.",
+      "Based in London, we work with startups, SMEs and established businesses across the UK. Need a frontend development partner? Talk to our team about your project."
     ],
     "sections": [
       {
         "heading": "About Clickmasters",
-        "body": "Clickmasters is a London-based software development company that designs, builds and supports custom software for UK businesses. We work on web applications, mobile apps, AI-powered tools, system integrations and software improvements, and we focus on understanding what your business needs before choosing how to build it. Our 200+ projects, 50+ clients, 10+ years of experience and 12+ industries reflect our wider software development work, not frontend-only project totals. Our engineers write the code, and project ownership is handled under the agreed terms, including any third-party software licences.",
-        "items": [],
+        "body": "Clickmasters is a London-based software development company that designs, builds and supports custom software for UK businesses. We work on web applications, mobile apps, AI-powered tools, system integrations and software improvements, and we focus on understanding what your business needs before choosing how to build it. We focus on practical solutions, clear communication and software built around the way your business works. Our engineers write the code, and project ownership is handled under the agreed terms, including any third-party software licences. Our company's experience includes the following figures, which reflect our wider software development work, not frontend-only project totals:",
+        "items": [
+          "200+ projects delivered",
+          "50+ clients served",
+          "10+ years of experience",
+          "12+ industries served"
+        ],
         "cta": null
       },
       {
@@ -13581,7 +13598,7 @@ export const subServicesMd = [
       },
       {
         "heading": "Custom Frontend Development",
-        "body": "We develop custom interfaces around your product, users and business requirements. Instead of forcing your workflows into a standard template, we build the screens and interactions your application needs. This can include:",
+        "body": "We develop custom interfaces around your product, users and business requirements. Instead of forcing your workflows into a standard template, we build the screens and interactions your application needs. The result is an interface designed around your users and the way your business operates. This can include:",
         "items": [
           "Custom website and web application interfaces",
           "User dashboards and account areas",
@@ -13686,7 +13703,7 @@ export const subServicesMd = [
       },
       {
         "heading": "Frontend Accessibility and Testing",
-        "body": "A good interface should be usable by people with different needs and ways of accessing technology, so accessibility is considered during development rather than left until the end. This can include: Where required, we can work to WCAG 2.2 AA as an accessibility target; the exact testing scope and compliance requirements are agreed for each project. For wider quality assurance needs, see our [software testing services](/testing-and-qa/qa-software-testing).",
+        "body": "A good interface should be usable by people with different needs and ways of accessing technology, so accessibility is considered during development rather than left until the end. We consider relevant accessibility and quality requirements as part of frontend work. This can include: Where required, we can work to WCAG 2.2 AA as an accessibility target; the exact testing scope and compliance requirements are agreed for each project. For wider quality assurance needs, see our [software testing services](/testing-and-qa/qa-software-testing).",
         "items": [
           "Semantic HTML and meaningful page structure",
           "Keyboard navigation and visible focus states",
@@ -13706,7 +13723,7 @@ export const subServicesMd = [
       },
       {
         "heading": "Ready to Discuss Your Frontend Development Project?",
-        "body": "Whether you are building a new website, improving an existing application or developing a new digital product, Clickmasters can discuss your frontend requirements and help you plan the next step.",
+        "body": "Whether you are building a new website, improving an existing application or developing a new digital product, Clickmasters can discuss your frontend requirements and help you plan the next step. Contact Clickmasters to discuss your frontend project.",
         "items": [],
         "cta": {
           "primary": "Talk to Our Team About Your Project",
@@ -13879,7 +13896,7 @@ export const subServicesMd = [
       },
       {
         "heading": "Backend Development",
-        "body": "The backend handles the work users don't see directly: it processes requests, applies business rules, manages application data and connects the frontend with databases and other services. Depending on the project, we use Node.js, Python and.NET. Our [backend development](/software-development/backend-development) can include:",
+        "body": "The backend handles the work users don't see directly: it processes requests, applies business rules, manages application data and connects the frontend with databases and other services. Depending on the project, we use Node.js, Python and .NET. Our [backend development](/software-development/backend-development) can include:",
         "items": [
           "Server-side application logic",
           "User authentication and access permissions",
@@ -13927,17 +13944,17 @@ export const subServicesMd = [
       },
       {
         "heading": "Full Stack Development Case Studies",
-        "body": "These examples are wider software projects that show relevant technologies and application components. They are not presented as standalone full-stack development engagements. Open Banking AISP Platform — FinTech. A fintech project involving a web-based application and connected financial services. The published stack includes Next.js 14 for the frontend, Node.js and TypeScript, PostgreSQL for data storage, TrueLayer Open Banking, Stripe, and AWS eu-west-2 with Terraform and GitHub Actions — a modern web frontend, backend services, database technology and third-party integrations within one solution. [View the Open Banking AISP Platform case study](/case-studies/open-banking-aisp-platform-fintech). AI Document Intelligence — Law Firm. An AI-powered document intelligence platform for legal document processing. Its published stack includes React, Python, FastAPI, Ollama, Llama, Nomic, Chroma, LangChain and PyMuPDF, with an on-premises NVIDIA A100 environment — showing how a user-facing application can form part of a wider solution involving AI and document-processing components. [View the AI Document Intelligence case study](/case-studies/ai-document-intelligence-law-firm).",
+        "body": "These examples are wider software projects that show relevant technologies and application components. They are not presented as standalone full-stack development engagements. Open Banking AISP Platform — FinTech. A fintech project involving a web-based application and connected financial services. The published stack includes Next.js 14 for the frontend, Node.js and TypeScript, PostgreSQL for data storage, TrueLayer Open Banking, Stripe, and AWS eu-west-2 with Terraform and GitHub Actions — a modern web frontend, backend services, database technology and third-party integrations within one solution. [View the Open Banking AISP Platform case study](/case-studies/open-banking-aisp-platform-fintech). AI Document Intelligence — Law Firm. An AI-powered document intelligence platform for legal document processing. Its published stack includes React, Python, FastAPI, Ollama, Llama, Nomic, Chroma, LangChain and PyMuPDF, with an on-premises NVIDIA A100 environment. React is listed as part of the project technology stack, showing how a user-facing application can form part of a wider solution involving AI and document-processing components. [View the AI Document Intelligence case study](/case-studies/ai-document-intelligence-law-firm).",
         "items": [],
         "cta": null
       },
       {
         "heading": "Ready to Discuss Your Full Stack Development Project?",
-        "body": "Whether you need a new web application, want to connect existing systems or plan to improve software you already use, Clickmasters can help you explore the right development approach. Tell us what you want the application to do, and we can discuss the requirements and next steps.",
+        "body": "Whether you need a new web application, want to connect existing systems or plan to improve software you already use, Clickmasters can help you explore the right development approach. Tell us what you want the application to do, and we can discuss the requirements and possible next steps.",
         "items": [],
         "cta": {
           "primary": "Discuss Your Project",
-          "secondary": "Contact Clickmasters"
+          "secondary": "Contact Clickmasters About Your Project"
         }
       }
     ],
@@ -13965,7 +13982,7 @@ export const subServicesMd = [
       },
       {
         "question": "What technologies do you use for full-stack development?",
-        "answer": "Our confirmed technology experience includes React, Next.js, TypeScript, Node.js, Python and.NET. We choose the technologies that suit the project's requirements."
+        "answer": "Our confirmed technology experience includes React, Next.js, TypeScript, Node.js, Python and .NET. We choose the technologies that suit the project's requirements."
       },
       {
         "question": "Can you build a full-stack application from scratch?",
@@ -18427,20 +18444,32 @@ export const subServicesMd = [
     "category": "Software Development",
     "title": "Microservices Architecture Page",
     "serviceName": "Microservices Architecture Services UK",
-    "h1": "Microservices Architecture Page",
+    "h1": "Microservices Architecture Services",
     "url": "https://clickmasterssoftwaredevelopmentcompany.co.uk/software-development/microservices-architecture",
-    "metaTitle": "Microservices Architecture Services UK | ClickMasters",
-    "metaDescription": "Build scalable, flexible applications with microservices architecture services in the UK. ClickMasters helps modernise, integrate and optimise complex software. Microservices Architecture Page",
+    "metaTitle": "Microservices Architecture Services UK | Clickmasters",
+    "metaDescription": "Clickmasters provides microservices architecture services for UK businesses. Design, integrate and modernise software with scalable, independent services.",
     "metaKeywords": [
-      "microservices architecture services",
-      "Microservices Architecture Page"
+      "microservices architecture services"
     ],
     "intro": [
-      "Build software systems that can evolve, scale and deploy more independently.",
-      "Clickmasters provides microservices architecture services for businesses that need to modernise complex applications, separate tightly connected functionality or create scalable systems made up of independently manageable services.",
-      "With our [Software Development Services](/software-development), we help organisations determine whether microservices are appropriate for their application and design an architecture around real technical and business requirements rather than adopting microservices simply because they are popular."
+      "Build software systems that are easier to manage, update and scale with microservices architecture designed around your business needs.",
+      "As your application grows, tightly connected components can make development and maintenance harder. A small change may affect other parts of the system. Releases can become slower, and scaling one busy feature may require additional resources across the whole application.",
+      "Microservices architecture helps address these challenges by dividing an application into smaller, independent services. Each service handles a specific business function and can be developed, deployed and scaled separately where appropriate.",
+      "Clickmasters provides Microservices Architecture Services for businesses looking to modernise existing applications or build new software platforms. We assess your requirements, define suitable service boundaries and plan how the different parts of your application will work together.",
+      "Microservices are not the right choice for every project. We focus on finding an architecture that fits your application, team and long-term business goals. Ready to discuss your application?"
     ],
     "sections": [
+      {
+        "heading": "About Our Microservices Architecture Services",
+        "body": "At Clickmasters, we build software around business requirements rather than forcing every application into the same technical approach. Our microservices architecture work starts with understanding your existing systems, business processes and future plans. We look at how your application is structured, where its current limitations are and whether independent services would provide a real advantage. We then plan the architecture around clear business functions, reliable communication, data ownership and suitable infrastructure. For an existing application, the process may involve separating selected components gradually instead of replacing the whole system. For a new platform, it means planning how services will communicate, manage data and handle failures from the start. We aim to help you build software that your business can develop and maintain as its needs change. Our experience includes:",
+        "items": [
+          "10+ years of experience",
+          "200+ projects delivered",
+          "50+ clients served",
+          "12+ industries served"
+        ],
+        "cta": null
+      },
       {
         "heading": "What Is Microservices Architecture?",
         "body": "Microservices architecture structures an application as a collection of smaller services rather than one tightly connected codebase. Each service is responsible for a defined business capability and can communicate with other services through APIs, events or messaging systems. For suitable applications, this approach can make individual parts of the software easier to develop, deploy and scale independently. However, microservices also introduce additional operational complexity. Service communication, monitoring, deployment, data consistency and infrastructure all need to be planned carefully. That is why we begin by assessing whether microservices genuinely offer an advantage for your application.",
@@ -18448,73 +18477,100 @@ export const subServicesMd = [
         "cta": null
       },
       {
+        "heading": "Our Microservices Architecture Services",
+        "body": "We provide architecture design, application migration, API development, integration and supporting engineering services. Each part of the solution is planned around your application's requirements.",
+        "items": [],
+        "cta": null
+      },
+      {
         "heading": "Microservices Architecture Design",
-        "body": "We design service boundaries around the responsibilities and workflows within your application. This can involve defining: The objective is to create meaningful separation rather than simply dividing one application into unnecessary smaller pieces.",
+        "body": "We design independent services around the business functions and workflows within your application. Each service needs a clear responsibility and a well-defined way to communicate with other services. Our design work can include: The goal is to create meaningful separation between services without making the application more complicated than necessary.",
         "items": [
-          "Service responsibilities",
-          "API contracts",
-          "Data ownership",
-          "Communication patterns",
-          "Authentication",
-          "Infrastructure requirements",
-          "Deployment strategy",
-          "Monitoring requirements"
+          "Defining service boundaries and responsibilities",
+          "Planning API contracts and service communication",
+          "Deciding how each service manages its data",
+          "Designing authentication and access controls",
+          "Planning deployment and infrastructure requirements",
+          "Defining monitoring and maintenance needs"
         ],
         "cta": null
       },
       {
-        "heading": "Monolith to Microservices Migration",
-        "body": "Existing monolithic applications can become difficult to change when different parts of the system are heavily dependent on one another. We can assess your existing application and identify which components may benefit from gradual separation into individual services. Migration can be phased so businesses do not necessarily need to replace the entire application at once.",
-        "items": [],
+        "heading": "Monolith-to-Microservices Migration",
+        "body": "A monolithic application can become difficult to maintain when its components depend heavily on one another. Changes may take longer, releases may require wider testing, and different parts of the system may have conflicting requirements. We assess your existing application and identify which components could benefit from independent services. Migration can include: Where appropriate, we can use the Strangler Fig pattern. This approach replaces parts of an existing application gradually while the rest of the system continues to operate.",
+        "items": [
+          "Reviewing existing code, databases and dependencies",
+          "Identifying suitable functions for separation",
+          "Planning a phased migration strategy",
+          "Extracting selected services from the existing application",
+          "Connecting old and new components",
+          "Testing each stage before moving further functionality"
+        ],
         "cta": null
       },
       {
         "heading": "Microservices API Development",
-        "body": "APIs are fundamental to communication between services and external applications. Our [API Development & Integration Services](/software-development/api-development-integration) can support secure service-to-service communication, third-party integrations and clearly defined interfaces between application components.",
-        "items": [],
-        "cta": null
-      },
-      {
-        "heading": "Event-Driven Architecture",
-        "body": "Some systems need services to react to business events without relying on constant synchronous communication. Where appropriate, event-driven patterns can support workflows such as: The architecture is selected according to the requirements of the system rather than automatically applying one communication model everywhere.",
+        "body": "APIs allow individual services and external applications to exchange information. They define how software components request data, share functionality and respond to each other. Our [API Development & Integration Services](/software-development/api-development-integration) support the communication needs of microservices-based applications. This service can include:",
         "items": [
-          "Order processing",
-          "Notifications",
-          "Inventory changes",
-          "Data synchronisation",
-          "Background processing",
-          "Application automation"
+          "REST API development",
+          "GraphQL APIs where suitable",
+          "API gateway design",
+          "Service-to-service communication",
+          "API authentication and access control",
+          "API versioning and documentation",
+          "Third-party application connections"
         ],
-        "cta": null
-      },
-      {
-        "heading": "Containerisation & Deployment",
-        "body": "Microservices commonly benefit from isolated deployment environments. Containers can help package individual services consistently and make them easier to deploy across development, testing and production environments. Where appropriate, our [Cloud & DevOps Services](/cloud-and-devops) can support containerisation, CI/CD, infrastructure automation and deployment.",
-        "items": [],
         "cta": null
       },
       {
         "heading": "Microservices Integration",
-        "body": "Independent services still need to work together as one complete application. We plan integrations carefully around: This helps reduce unexpected dependencies between services.",
+        "body": "Independent services still need to work together as one application. Poorly planned connections can create delays, data errors and unwanted dependencies. We plan integration around: This helps keep service connections clear and makes the wider application easier to manage.",
         "items": [
-          "APIs",
-          "Messaging",
-          "Authentication",
-          "Error handling",
+          "APIs and service contracts",
+          "Messaging and event-based communication",
+          "Authentication and authorisation",
           "Service discovery",
-          "Data exchange",
-          "Resilience"
+          "Data exchange and synchronisation",
+          "Error handling and retry policies",
+          "Reliable communication between services"
         ],
         "cta": null
       },
       {
-        "heading": "Monitoring & Observability",
-        "body": "A distributed application can be harder to troubleshoot than a traditional monolith. Monitoring should therefore provide visibility across individual services and the transactions moving between them. Depending on the architecture, this may include:",
+        "heading": "Event-Driven Architecture",
+        "body": "Some applications need services to respond to events rather than wait for direct requests from other services. For example, when a customer places an order, the system may need to update inventory, start payment processing and send a notification. Event-driven architecture can support workflows such as: Depending on the requirements, messaging tools such as Apache Kafka or RabbitMQ may be suitable.",
+        "items": [
+          "Order processing",
+          "Inventory updates",
+          "Customer notifications",
+          "Payment events",
+          "Data synchronisation",
+          "Background processing"
+        ],
+        "cta": null
+      },
+      {
+        "heading": "Containerisation and Deployment",
+        "body": "Containers package an application service with the components it needs to run. This helps keep its environment consistent across development, testing and production. Our [Cloud & DevOps Services](/cloud-and-devops) can support the infrastructure and deployment requirements of microservices applications. This process may include:",
+        "items": [
+          "Docker containerisation",
+          "Kubernetes orchestration where appropriate",
+          "Cloud infrastructure planning",
+          "CI/CD pipelines for repeatable testing and deployment",
+          "Infrastructure automation",
+          "Deployment configuration and release management"
+        ],
+        "cta": null
+      },
+      {
+        "heading": "Monitoring and Observability",
+        "body": "When an application contains multiple services, finding the cause of a problem can be harder. A request may pass through several components before it reaches its destination. Monitoring and observability help teams understand what is happening across the system. Depending on the application, this can include: These tools help identify issues, understand service behaviour and support reliable application operation.",
         "items": [
           "Application logging",
-          "Metrics",
+          "Performance metrics",
           "Distributed tracing",
-          "Alerts",
+          "Service health checks",
+          "Alerts and error tracking",
           "Infrastructure monitoring"
         ],
         "cta": null
@@ -18562,31 +18618,32 @@ export const subServicesMd = [
         "cta": null
       },
       {
-        "heading": "Technologies for Microservices Development",
-        "body": "Depending on the application, microservices projects can involve technologies across several layers.",
+        "heading": "Technology Stack for Microservices Development",
+        "body": "The right technology stack depends on your application, existing systems, performance needs and infrastructure. Our current technology capabilities include tools and platforms across the following areas.",
         "items": [],
         "cta": null
       },
       {
-        "heading": "Backend",
+        "heading": "Back-end Development",
         "body": "",
         "items": [
           "Node.js",
           "Python",
           "Java",
           ".NET",
-          "PHP"
+          "PHP",
+          "Go"
         ],
         "cta": null
       },
       {
-        "heading": "APIs & Communication",
+        "heading": "APIs and Communication",
         "body": "",
         "items": [
           "REST",
           "GraphQL",
-          "Appropriate service communication patterns",
-          "Messaging and event-based communication where required"
+          "Service-to-service communication",
+          "Messaging and event-based communication"
         ],
         "cta": null
       },
@@ -18597,43 +18654,30 @@ export const subServicesMd = [
           "PostgreSQL",
           "MySQL",
           "MongoDB",
-          "Redis"
+          "Redis",
+          "SQL Server"
         ],
         "cta": null
       },
       {
-        "heading": "Containers",
+        "heading": "Containers and Orchestration",
         "body": "",
         "items": [
-          "Docker"
-        ],
-        "cta": null
-      },
-      {
-        "heading": "Orchestration",
-        "body": "",
-        "items": [
+          "Docker",
           "Kubernetes where appropriate"
         ],
         "cta": null
       },
       {
-        "heading": "Cloud",
-        "body": "",
+        "heading": "Cloud and DevOps",
+        "body": "Technology selection is based on the application's requirements. Not every project needs every tool or platform.",
         "items": [
           "AWS",
           "Microsoft Azure",
-          "Google Cloud"
-        ],
-        "cta": null
-      },
-      {
-        "heading": "DevOps",
-        "body": "Technology selection depends on your existing environment, application requirements, scalability needs and operational model.",
-        "items": [
+          "Google Cloud",
+          "Terraform",
           "CI/CD pipelines",
-          "Infrastructure automation",
-          "Monitoring"
+          "Infrastructure automation"
         ],
         "cta": null
       },
@@ -18721,12 +18765,23 @@ export const subServicesMd = [
         "cta": null
       },
       {
-        "heading": "Build a Microservices Architecture Around Your Application Needs",
-        "body": "If your existing application has become difficult to maintain, scale or deploy, or you are designing a larger platform that may benefit from independently managed services, Clickmasters can help assess the architecture and determine the appropriate approach. We can support architecture planning, monolith-to-microservices migration, API development, service integration, containerisation, deployment and observability.",
+        "heading": "Microservices Architecture Case Studies",
+        "body": "Our software projects involve different business requirements, integrations and technical challenges. The following examples show how we approach complex software systems and connect different parts of an application. These projects are examples of our wider software engineering work, not claims that every solution uses microservices architecture. [Explore all case studies](/case-studies).",
+        "items": [
+          "Open Banking Cash Management Platform — UK SME Lender: We developed an Open Banking AISP platform for a UK SME lender. The solution connected banking data with cash flow analysis and lending workflows. The project involved API integration, data processing and secure handling of financial information. [Read the Open Banking case study](/case-studies/open-banking-cash-management-sme-lender).",
+          "Manufacturing Execution System — UK Aerospace Component Manufacturer: We developed a digital manufacturing execution system to replace paper-based production records. The platform connected production workflows with SAP Business One and supported material traceability. The project involved system integration, operational data and controlled access to production information. [Read the Manufacturing case study](/case-studies/mes-aerospace-component-manufacturer).",
+          "CleanTech Renewable Energy Monitoring Platform — UK Offshore Wind Operator: We developed a monitoring platform that brought together turbine data, maintenance records and environmental reporting. The solution involved data integration, monitoring workflows and predictive maintenance features. [Read the CleanTech case study](/case-studies/cleantech-offshore-wind-monitoring).",
+          "Digital Membership Platform — UK Professional Institution: We developed a digital membership platform with member accounts, subscription management, examination booking and a public professional register. The solution connected several business functions through a central digital platform. [Read the Digital Membership case study](/case-studies/digital-membership-platform-professional-institution)."
+        ],
+        "cta": null
+      },
+      {
+        "heading": "Build a More Flexible Software Architecture",
+        "body": "If your application is becoming difficult to maintain, integrate or scale, the right architecture can help you prepare for future development. Clickmasters can help you assess your requirements, plan suitable service boundaries and explore the right approach to microservices architecture. Whether you are building a new platform or modernising an existing application, let's discuss what your software needs.",
         "items": [],
         "cta": {
           "primary": "Discuss Your Microservices Project",
-          "secondary": null
+          "secondary": "Book a Consultation"
         }
       }
     ],
@@ -18769,45 +18824,65 @@ export const subServicesMd = [
     "whyChoose": [
       {
         "title": "Why Choose Clickmasters for Microservices Architecture?",
-        "body": "Microservices require more than simply creating multiple APIs.\n\nWe consider how services will be developed, integrated, deployed, operated and maintained over the long term.\n\nOur approach focuses on:\n\nMost importantly, we assess whether microservices are actually appropriate for the application before recommending them.\n\nFor wider application engineering requirements, explore our [Software Development Services](/software-development).",
+        "body": "Microservices require more than splitting an application into smaller services. Each service needs to communicate reliably, manage its data and work as part of the wider system.\n\nOur approach focuses on the decisions that make a practical difference to your software:\n\nFor wider application engineering requirements, explore our [Software Development Services](/software-development).",
         "items": [
-          "Appropriate service boundaries",
-          "Maintainable architecture",
-          "Secure communication",
-          "Reliable integrations",
-          "Automated deployment",
-          "Monitoring and observability",
-          "Scalability",
-          "Gradual migration where appropriate",
-          "API design",
-          "Infrastructure planning"
+          "Honest Architecture Advice — Microservices are not automatically better than monolithic applications. We assess your requirements before recommending an approach, helping you avoid unnecessary technical complexity.",
+          "Service Boundaries That Make Sense — Each service should have a clear business purpose. We focus on separating functions where independent development, deployment or scaling offers a real benefit.",
+          "Gradual Modernisation — You do not always need to replace an entire application. A phased migration can help you modernise selected components while keeping suitable parts of your existing system in place.",
+          "Reliable Integration — Services need to exchange information correctly. We consider APIs, messaging, authentication, data ownership and error handling as part of the architecture.",
+          "Long-Term Maintainability — An architecture should remain understandable after launch. Clear service responsibilities, documentation, testing and monitoring help support future changes.",
+          "Technology Based on Requirements — We consider your existing systems, development needs and infrastructure before selecting technologies. The aim is to use tools that suit the application rather than introduce technology without a clear reason."
         ]
       }
     ],
     "faqs": [
       {
+        "question": "What are microservices architecture services?",
+        "answer": "Microservices architecture services help businesses design, develop or modernise applications made up of smaller, independent services. This can include architecture planning, service design, API development, integration, migration, deployment and monitoring."
+      },
+      {
         "question": "What is microservices architecture?",
-        "answer": "Microservices architecture structures an application as multiple smaller services, with each service responsible for a specific capability and communicating with other parts of the application through defined interfaces."
+        "answer": "Microservices architecture is a way of building software as a group of smaller services. Each service handles a specific business function and communicates with other services through APIs or messaging systems."
+      },
+      {
+        "question": "What are the benefits of microservices architecture?",
+        "answer": "The main benefits can include independent development and deployment, scaling individual services when needed, clearer separation of business functions, more flexibility when updating applications, and better alignment between services and business responsibilities. These benefits depend on good design and reliable operations."
       },
       {
         "question": "Are microservices better than a monolithic application?",
-        "answer": "Not always. Smaller applications can benefit from the simplicity of a monolithic architecture. Microservices are generally more appropriate when scale, independent deployment, complex functionality or multiple development teams justify the additional complexity."
+        "answer": "Not always. A monolithic application can be simpler and more cost-effective for smaller products or applications with straightforward requirements. Microservices may be more suitable when different parts of a system need independent development, deployment or scaling. A modular monolith can also provide clear internal structure without the extra operational work of separate services."
       },
       {
         "question": "Can you migrate an existing monolith to microservices?",
-        "answer": "Yes. Migration can often be approached gradually by identifying suitable functions and progressively separating them rather than rebuilding the entire application immediately."
+        "answer": "Yes. An existing monolithic application can be assessed to identify components that may benefit from independent services. Migration can take place in stages. This allows suitable parts of the system to be separated without replacing the entire application at once."
       },
       {
         "question": "Do microservices require APIs?",
-        "answer": "Most microservices architectures use APIs, messaging or event-driven communication so individual services can exchange information while remaining independently managed."
+        "answer": "Microservices need defined ways to communicate, but not every connection has to use a REST API. Services may communicate through REST, gRPC or asynchronous messaging, depending on the application. Event-based communication can be useful when services need to respond to changes without waiting for direct requests."
+      },
+      {
+        "question": "Can microservices share a database?",
+        "answer": "They can, but sharing a database between services can create dependencies and make independent changes harder. A common approach is for each service to own its data and provide controlled access through APIs or events. The right design depends on data consistency, business rules and existing systems."
       },
       {
         "question": "Do you provide DevOps support for microservices?",
-        "answer": "Yes. Microservices projects can also be supported by our Cloud and DevOps capabilities for containers, CI/CD, deployment, infrastructure and monitoring."
+        "answer": "Our microservices work can include containerisation, cloud infrastructure planning, CI/CD pipelines, deployment automation and monitoring. The exact scope depends on the application and the infrastructure requirements."
       },
       {
-        "question": "Build a More Flexible Software Architecture",
-        "answer": "If your existing software has become difficult to scale, deploy or maintain, we can assess whether microservices are the right architecture for your requirements. Discuss Your Microservices Architecture Schemas"
+        "question": "How much do microservices architecture services cost?",
+        "answer": "The cost depends on the project scope, application size, number of services, integrations, infrastructure and security requirements. A new application and a migration from an existing monolith can require very different levels of work. An assessment is needed before providing a reliable estimate."
+      },
+      {
+        "question": "How long does it take to build or migrate a microservices application?",
+        "answer": "There is no single timeline for every project. The work depends on the number of services, application complexity, existing dependencies, data migration and testing requirements. A phased approach can help deliver changes in manageable stages."
+      },
+      {
+        "question": "Are microservices suitable for ecommerce applications?",
+        "answer": "They can be useful for ecommerce platforms with separate requirements for areas such as product catalogues, orders, payments, inventory and customer accounts. However, a smaller ecommerce application may work better as a modular monolith. The right choice depends on its size, traffic, integrations and development needs."
+      },
+      {
+        "question": "How do you secure a microservices application?",
+        "answer": "Security needs to be considered across the full application. This can include service authentication, authorisation, encrypted communication, access controls, secrets management and secure API design. Where personal data is involved, the application should also consider applicable UK GDPR and Data Protection Act 2018 requirements."
       }
     ],
     "relatedLinks": [
@@ -20176,7 +20251,7 @@ export const subServicesMd = [
     "h1": "MVP Development UK",
     "url": "https://clickmasterssoftwaredevelopmentcompany.co.uk/software-development/mvp-development",
     "metaTitle": "MVP Development UK | Clickmasters",
-    "metaDescription": "MVP development from £8,000. Clickmasters helps UK founders and startups test their idea with a working first product in 8–16 weeks.",
+    "metaDescription": "Build and launch your product with MVP development services in the UK. Clickmasters starts at £8,000, with typical projects taking 8–16 weeks.",
     "metaKeywords": [
       "MVP Development UK",
       "MVP development company UK",
@@ -20186,9 +20261,9 @@ export const subServicesMd = [
       "startup MVP development"
     ],
     "intro": [
-      "Clickmasters provides MVP development for UK founders, startups and SMEs. We plan, design, build, test and launch the first version of your software product, with the core features users need to try it and give feedback.",
-      "An MVP helps you test your idea before investing in a full product, so you can learn what customers need and decide what to build next.",
-      "Our MVP development starts from £8,000 for the simplest MVP, with a typical timeline of 8–16 weeks. Prices vary by MVP type, as explained in our [UK MVP development guide](/resource/uk-mvp-development-guide); the final cost and schedule depend on your features, platforms and technical requirements."
+      "Clickmasters provides MVP development for UK founders, startups and SMEs. We plan, design, build, test and launch the first version of your software product, with the core features users need to try it and provide feedback.",
+      "An MVP helps you test your idea before investing in a full product. You can learn what customers need and decide what to build next.",
+      "Our MVP Development UK service starts from £8,000 for the simplest MVP, with a typical project timeline of 8–16 weeks. Prices vary by MVP type, as explained in our [UK MVP development guide](/resource/uk-mvp-development-guide). The final cost and schedule depend on your features, platforms and technical requirements."
     ],
     "sections": [
       {
@@ -20275,7 +20350,7 @@ export const subServicesMd = [
       },
       {
         "heading": "How Much Does MVP Development Cost in the UK?",
-        "body": "MVP development at Clickmasters starts at £8,000 for the simplest MVP. Prices vary by MVP type and the work involved, and the final price depends on scope, features and technical needs. A typical timeline is 8–16 weeks. A fixed-scope project sets out the agreed work and price, while a time-and-materials arrangement charges for time spent and suits changing requirements. To control cost, agree the main goal and keep the first release focused.",
+        "body": "MVP development at Clickmasters starts at £8,000 for the simplest MVP. Prices vary by MVP type and the work involved, and the final price depends on scope, features and technical needs. A typical timeline is 8–16 weeks. A fixed-scope project sets out the agreed work and price, while a time-and-materials arrangement charges for time spent and suits changing requirements. To control cost, agree the main goal and keep the first release focused. The initial consultation and scoping call are free, while the discovery phase is paid. If you proceed with development, the discovery fee is adjusted against the project cost.",
         "items": [],
         "cta": {
           "primary": "Discuss Your MVP Idea",
@@ -20284,7 +20359,7 @@ export const subServicesMd = [
       },
       {
         "heading": "How Long Does It Take to Build an MVP?",
-        "body": "A typical Clickmasters MVP project takes 8–16 weeks. This is a general guide, not a fixed promise: the schedule depends on features, platforms, integrations and decisions. A simple booking tool has a very different scope from a two-sided marketplace with buyer and seller accounts, apps, messaging and split payments. Progress also depends on quick decisions, ready content and data, and third-party approvals. Ask your development partner how progress is shared, when you can review the work and how scope changes are handled.",
+        "body": "A typical Clickmasters MVP project takes 8–16 weeks. This is a general guide, not a fixed promise: the schedule depends on features, platforms, integrations and decisions. The main stages are discovery, planning and design, development, testing, launch and post-launch improvements. A simple booking tool has a very different scope from a two-sided marketplace with buyer and seller accounts, apps, messaging and split payments. Progress also depends on quick decisions, ready content and data, and third-party approvals. Ask your development partner how progress is shared, when you can review the work and how scope changes are handled.",
         "items": [],
         "cta": null
       },
@@ -20348,16 +20423,19 @@ export const subServicesMd = [
       },
       {
         "heading": "Book an MVP Consultation",
-        "body": "A consultation lets you explain your idea and discuss the best way to test it. The right first step may be a proof of concept, a prototype, an MVP or an existing product. To prepare, think about three things: If a custom MVP is suitable, we can use this information to prepare a project estimate.",
+        "body": "A consultation lets you explain your idea and discuss the best way to test it. The right first step may be a proof of concept, a prototype, an MVP or an existing product. To prepare, think about three things: We can use this information to discuss the scope and options. If a custom MVP is suitable, the requirements can be used to prepare a project estimate.",
         "items": [
           "Your main question — what must the product prove? For example, will customers pay to use your booking service?",
           "Your first users — who are they, and how can you reach a small group to test the product?",
           "Your requirements and limits — which features seem essential? Do you need integrations, AI, mobile apps or specific data protection? What budget do you have in mind?"
         ],
-        "cta": null
+        "cta": {
+          "primary": "Discuss Your MVP Idea",
+          "secondary": null
+        }
       },
       {
-        "heading": "Ready to Validate Before You Build?",
+        "heading": "Validate Before You Build",
         "body": "An MVP is a practical way to test a product idea before investing in a complete platform. Keep the scope focused and test demand with real users. Start by writing down the problem your product solves and who needs it.",
         "items": [],
         "cta": {
@@ -27571,9 +27649,11 @@ export const subServicesMd = [
       "multi-tenant SaaS development"
     ],
     "intro": [
-      "Have an idea for a SaaS product? Need to turn a business process into subscription software? Or improve a platform that is becoming harder to manage?",
-      "Clickmasters provides SaaS product development for businesses in London and across the UK. We help you plan, design and build software around your customers, business model and product goals — bringing product planning, design, software engineering and testing together.",
-      "From custom SaaS products to B2B SaaS platforms, our work covers cloud-based applications, multi-tenant architecture, subscription billing, usage metering and API-first design, depending on your project requirements."
+      "Have an idea for a SaaS product? Need to turn a business process into subscription software? Do you want to improve a platform that is becoming increasingly difficult to manage?",
+      "Clickmasters provides software development services for SaaS products to businesses in London and across the UK. Our SaaS Product Development UK service helps you plan, design and build software around your customers, business model and product goals.",
+      "From custom SaaS product development to B2B SaaS platforms, we bring product planning, design, software engineering and testing together. The result is software built to solve a real problem and give your business a product it can develop over time.",
+      "Our work covers cloud-based applications, multi-tenant architecture, subscription billing, usage metering and API-first design, based on your project requirements.",
+      "Have a SaaS idea or an existing product to improve?"
     ],
     "sections": [
       {
@@ -27648,7 +27728,7 @@ export const subServicesMd = [
       },
       {
         "heading": "Secure Account Architecture",
-        "body": "Customers need to reach the right parts of your SaaS product and keep their information protected. Account architecture is part of the product's foundation: it shapes how users access the platform and how the application handles customer information. The design considers how users access their accounts, how customer organisations are represented, how user roles and permissions are defined, how access rules control which parts of the product users can reach, and how customer data is kept separate where the product requires it. What you receive: an account and access design setting out user types, account structure, user roles, access rules and data separation requirements.",
+        "body": "Customers need to reach the right parts of your SaaS product and keep their information protected. Account architecture is part of the product's foundation: it shapes how users access the platform and how the application handles customer information. The design considers how users access their accounts, how customer organisations are represented, how user roles and permissions are defined, how access rules control which parts of the product users can reach, how customer data is kept separate where the product requires it, and how account-related requirements fit into the wider application. What you receive: an account and access design setting out user types, account structure, user roles, access rules and data separation requirements.",
         "items": [],
         "cta": null
       },
@@ -27666,7 +27746,7 @@ export const subServicesMd = [
       },
       {
         "heading": "SaaS Products for Different Business Needs",
-        "body": "SaaS is not limited to one type of company or industry. The right product depends on the problem, the users and the way the software will be used.",
+        "body": "SaaS is not limited to one type of company or industry. It can support many different services and business models. The right product depends on the problem, the users and the way the software will be used.",
         "items": [],
         "cta": null
       },
@@ -27743,8 +27823,8 @@ export const subServicesMd = [
         "cta": null
       },
       {
-        "heading": "Ready to Discuss Your SaaS Product?",
-        "body": "You may have a clear product plan, an early idea or an existing SaaS platform that needs further development. Tell Clickmasters what you want to build, who it is for and what problem it should solve, and we can discuss the requirements and next steps. You can reach us by email at sales@clickmasterssoftwaredevelopmentcompany.co.uk or by phone on +44 7988 576086.",
+        "heading": "Let's Discuss Your SaaS Product",
+        "body": "You may have a clear product plan, an early idea or an existing SaaS platform that needs further development. Tell Clickmasters what you want to build, who it is for and what you want it to achieve. We can discuss the requirements and the next steps. You can reach us by email at sales@clickmasterssoftwaredevelopmentcompany.co.uk or by phone on +44 7988 576086. Clickmasters Software Development Company — SaaS product development and software services for businesses in London, across the UK and beyond.",
         "items": [],
         "cta": {
           "primary": "Discuss Your SaaS Project",
@@ -27757,7 +27837,7 @@ export const subServicesMd = [
     "whyChoose": [
       {
         "title": "Why Choose Clickmasters for Your SaaS Product?",
-        "body": "Choosing a SaaS development company is an important decision. You are not only choosing who will write the code — you are choosing a team to help turn your product requirements into working software.\n\nWhether your business operates in London, another UK city or serves customers across the country, the project starts with your users, business requirements and product goals. We support SaaS projects for UK businesses in sectors such as professional services, healthcare, retail and eCommerce, education, real estate and manufacturing.",
+        "body": "Choosing a SaaS development company is an important decision. You are not only choosing who will write the code — you are choosing a team to help turn your product requirements into working software.\n\nClickmasters supports businesses looking to build and improve digital products. Whether your business operates in London, another UK city or serves customers across the country, the project starts with your users, business requirements and product goals. We support SaaS projects for UK businesses in sectors such as professional services, healthcare, retail and eCommerce, education, real estate and manufacturing.\n\nHave a product in mind? Tell us what you want it to do, who will use it and what problem it should solve. [Talk to Clickmasters about your SaaS project](/contact).",
         "items": []
       }
     ],
@@ -27796,7 +27876,7 @@ export const subServicesMd = [
       },
       {
         "question": "Can you add AI features to a SaaS product?",
-        "answer": "AI may be useful when it solves a clear problem for the product's users. It should not be added simply because it is a current trend. The use case, data requirements, expected output, user controls and operating costs should be considered first."
+        "answer": "AI may be useful when it solves a clear problem for the product's users. It should not be added simply because it is a current trend. The use case, data requirements, expected output, user controls and operating expenses should be considered first."
       }
     ],
     "relatedLinks": [

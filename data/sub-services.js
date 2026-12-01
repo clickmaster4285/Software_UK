@@ -296,12 +296,6 @@ const customSoftwareDevelopmentOverride = {
     "Visible Delivery",
     "Maintainable Software"
   ],
-  marketStats: [
-    { value: "200+", label: "Projects delivered" },
-    { value: "50+", label: "Clients served" },
-    { value: "10+", label: "Years of experience" },
-    { value: "12+", label: "Industries" }
-  ],
   checklist: [
     { item: "Clean architecture with clear separation of concerns", standard: "Mandatory engineering baseline" },
     { item: "Full unit and integration test coverage for core logic", standard: "Mandatory engineering baseline" },
@@ -329,6 +323,8 @@ const customSoftwareDevelopmentOverride = {
     {"feature":"Visible Delivery","description":"Agreeing scope, priorities and review points so progress is always clear."},
     {"feature":"Maintainability","description":"Considering testing, security and future changes so the system can evolve."}
   ],
+  processHeading: "Our Custom Software Development Process",
+  processIntro: "A clear delivery process helps keep requirements, decisions, risks and progress visible.",
   processPhases: [
     {"phase":"Phase 1","title":"Discovery & Requirements Gathering","timeline":"Before scope is agreed","text":"We discuss the business problem, users, workflows, existing systems, data requirements and constraints to establish priorities and identify questions that need resolving before development."},
     {"phase":"Phase 2","title":"Feasibility & Solution Architecture","timeline":"Before build","text":"We assess the technical approach, application architecture, database design, API requirements, hosting considerations, security needs and dependencies."},
@@ -464,12 +460,6 @@ const enterpriseSoftwareDevelopmentOverride = {
     "Integrate Where Feasible",
     "Deliver in Phases"
   ],
-  marketStats: [
-    {"value":"200+","label":"Projects delivered"},
-    {"value":"50+","label":"Clients served"},
-    {"value":"10+","label":"Years of experience"},
-    {"value":"12+","label":"Industries"}
-  ],
   checklist: [
     { item: "High-availability infrastructure with automated failover", standard: "Enterprise baseline" },
     { item: "Role-based access control (RBAC) & SSO integration", standard: "Enterprise baseline" },
@@ -477,12 +467,14 @@ const enterpriseSoftwareDevelopmentOverride = {
     { item: "Penetration tested & compliance-aligned security", standard: "Enterprise baseline" },
     { item: "Disaster recovery & business continuity planning", standard: "Enterprise baseline" }
   ],
+  servicesHeading: "What Our Enterprise Software Development Services Include",
+  servicesIntro: "Our software development services for enterprises cover five main areas: custom enterprise software, integrations and APIs, ERP and CRM-style business systems, AI features, and reporting, dashboards and support.",
   servicesCards: [
     {"title":"Custom Enterprise Software and Workflow Systems","description":"Internal management systems, department workflow systems and approval systems. User role management, workflow automation and custom admin controls decide who sees each task and who signs it off."},
     {"title":"Integrations and APIs","description":"An API is a set of rules that lets two systems swap data. We build APIs and third-party integrations so new and existing systems share one source of truth."},
     {"title":"ERP and CRM-Style Business Systems","description":"Generic ERP or CRM packages often force your process to fit their screens. We build ERP-style and CRM-style platforms, inventory and order systems, and booking and scheduling systems around your data structures and roles."},
     {"title":"AI and Automation Features","description":"AI can analyse information, recognise patterns, generate content or help automate tasks. It depends on clean, well-governed data, so data quality comes before any model."},
-    {"title":"Reporting, Dashboards, Secure Data and Support","description":"Dashboards, reporting, audit logs and activity tracking replace slow, hand-built reports, with role-based access deciding what each person sees, plus support after launch."}
+    {"title":"Reporting, Dashboards, Secure Data and Support","description":"Reporting and dashboard systems pull data into one view. Role-based access decides what each person sees. Dashboards, reporting, audit logs and activity tracking replace slow, hand-built reports, with support after launch."}
   ],
   differentiators: [
     {"feature":"Comparable Work","description":"Ask us for anonymised examples closest to your scope."},
@@ -492,6 +484,8 @@ const enterpriseSoftwareDevelopmentOverride = {
     {"feature":"Honest Advice","description":"We tell you plainly when building is not the right call, and explain trade-offs before you commit."},
     {"feature":"Proven Delivery Volume","description":"200+ projects, 50+ clients, 10+ years and 12+ industries."}
   ],
+  processHeading: "Our Delivery Process: From Discovery to Launch and Support",
+  processIntro: "We use a phased delivery framework inspired by GOV.UK agile delivery guidance: discovery, alpha, beta, live and retirement.",
   processPhases: [
     {"phase":"Discovery","title":"Research Users and Systems","timeline":"Checkpoint: approve alpha spend","text":"We research your users, workflows and existing systems. You receive findings, an integration list and a proposed scope. Our phased framework is inspired by GOV.UK agile delivery guidance."},
     {"phase":"Alpha","title":"Test Ideas Cheaply","timeline":"Checkpoint: approve build spend","text":"We test the architecture and prototype the riskiest workflow. You receive the architecture and working prototypes before committing to the full build."},
@@ -516,6 +510,8 @@ const enterpriseSoftwareDevelopmentOverride = {
   pricingTiers: [
     {"type":"Enterprise Software Development","investment":"From £60,000","timeline":"Multi-month, delivered in phases","bestFor":"Systems with integrations, dashboards, several user roles and legacy data; final cost depends on requirements, integrations and data migration"}
   ],
+  industriesHeading: "Industries We Work With",
+  industriesIntro: "We've delivered projects across 12+ industries. The sector shapes the design.",
   industryUseCases: [
     {"name":"Financial Services & FinTech","description":"Every approval and data change needs a log of who did it and when."},
     {"name":"Healthcare & Care Providers","description":"Access controlled by user roles, sensitive activity logged, and data exports restricted to authorised users."},
@@ -1822,12 +1818,6 @@ const saasProductDevelopmentOverride = {
     "API-First Design",
     "Weekly Demos"
   ],
-  marketStats: [
-    {"value":"200+","label":"Projects delivered"},
-    {"value":"50+","label":"Clients served"},
-    {"value":"10+","label":"Years of experience"},
-    {"value":"12+","label":"Industries served"}
-  ],
   checklist: [
     { item: "Multi-tenant architecture with data isolation", standard: "SaaS engineering baseline" },
     { item: "Subscription billing and usage-based pricing integration", standard: "SaaS engineering baseline" },
@@ -1842,6 +1832,8 @@ const saasProductDevelopmentOverride = {
     {"feature":"A Focus Beyond the First Release","description":"Planning for launch, monitoring and future improvements keeps the next stage of the product in view."},
     {"feature":"Experience Across the UK","description":"Whether you are in London, another UK city or serve customers nationwide, the project starts with your users, requirements and product goals."}
   ],
+  processHeading: "Our SaaS Development Process",
+  processIntro: "A clear process shows you what is being built, why, and what you get at each stage.",
   processPhases: [
     {"phase":"Step 1","title":"Discovery & Technical Mapping","timeline":"You receive: requirements summary","text":"We understand your business, customers and the problem the product needs to solve, covering the product idea, key requirements, user needs, commercial model and technical considerations."},
     {"phase":"Step 2","title":"Experience Design & Architecture","timeline":"You receive: journeys, design direction, architecture","text":"We work out how customers will use the product and how the application should be structured, including user journeys, multi-tenant needs, account architecture, billing requirements and APIs where relevant."},
@@ -2228,7 +2220,7 @@ const mvpDevelopmentOverride = {
   heroImage: "https://images.unsplash.com/photo-1519389950473-47ba0277781c?q=80&w=1332&auto=format&fit=crop",
   metaTitle: "MVP Development UK | Clickmasters",
   metaKeywords: ["MVP development UK","MVP development company UK","MVP development agency UK","MVP app development","AI MVP development UK","startup MVP development"],
-  metaDescription: "MVP development from £8,000. Clickmasters helps UK founders and startups test their idea with a working first product in 8–16 weeks.",
+  metaDescription: "Build and launch your product with MVP development services in the UK. Clickmasters starts at £8,000, with typical projects taking 8–16 weeks.",
   lead: "Test your idea with a working first product before investing in a full build",
   highlights: [
     "From £8,000",
@@ -2236,12 +2228,6 @@ const mvpDevelopmentOverride = {
     "Go/No-Go Checkpoints",
     "Free Scoping Call",
     "Written IP Terms"
-  ],
-  marketStats: [
-    {"value":"200+","label":"Projects delivered"},
-    {"value":"50+","label":"Clients served"},
-    {"value":"10+","label":"Years of experience"},
-    {"value":"12+","label":"Industries served"}
   ],
   checklist: [
     { item: "Clear MVP scope with prioritised features", standard: "MVP engineering baseline" },
@@ -2382,12 +2368,6 @@ const desktopApplicationDevelopmentOverride = {
     "Legacy Modernisation",
     "Installation & Updates Planned"
   ],
-  marketStats: [
-    {"value":"200+","label":"Projects delivered"},
-    {"value":"50+","label":"Clients served"},
-    {"value":"10+","label":"Years of experience"},
-    {"value":"12+","label":"Industries served"}
-  ],
   checklist: [
     { item: "Platform-specific performance and compatibility testing", standard: "Desktop engineering baseline" },
     { item: "Offline functionality with data sync when reconnected", standard: "Desktop engineering baseline" },
@@ -2408,6 +2388,8 @@ const desktopApplicationDevelopmentOverride = {
     {"feature":"Keep the Scope Clear","description":"Deliverables, exclusions and responsibilities are set out before development."},
     {"feature":"Consider the Full Lifecycle","description":"Installation, updates, support and future changes are planned, not left until the end."}
   ],
+  processHeading: "Our Desktop Application Development Process",
+  processIntro: "We use a structured approach that starts with your business needs and moves through planning, design, development, testing and release. You know what each stage is intended to achieve and what needs to be agreed before moving forward, keeping the project focused on the business outcome.",
   processPhases: [
     {"phase":"Step 1","title":"Understand Your Requirements","timeline":"You receive: clear requirements","text":"We discuss the business problem, users, existing software and the tasks the application must support, plus the operating systems, devices and integrations that may affect the project."},
     {"phase":"Step 2","title":"Plan the Technical Approach","timeline":"You receive: agreed technical direction","text":"We assess the platform, application structure, database needs and integrations, and compare native and cross-platform options."},
@@ -2507,12 +2489,6 @@ const apiDevelopmentIntegrationOverride = {
     "Legacy System Integration",
     "Secure Data Exchange"
   ],
-  marketStats: [
-    {"value":"200+","label":"Projects delivered"},
-    {"value":"50+","label":"Clients served"},
-    {"value":"10+","label":"Years of experience"},
-    {"value":"12+","label":"Industries served"}
-  ],
   checklist: [
     { item: "Secure authentication (OAuth 2.0, API keys, JWT)", standard: "API engineering baseline" },
     { item: "Comprehensive API documentation with examples", standard: "API engineering baseline" },
@@ -2525,7 +2501,7 @@ const apiDevelopmentIntegrationOverride = {
     {"feature":"Custom Development","description":"Our engineers write custom code for your project instead of using a generic solution."},
     {"feature":"Security Considered From the Start","description":"Authentication, permissions, data validation and secure data transfer are planned for each project."},
     {"feature":"Clear Project Planning","description":"Systems, data flows and technical requirements are identified before development begins."},
-    {"feature":"Testing and Documentation","description":"We test how integrations behave when requests succeed, fail or repeat, and document the solution for your team."},
+    {"feature":"Testing and Documentation","description":"We consider how the integration behaves when requests succeed, fail or need to be repeated. Documentation helps your team understand and manage the solution."},
     {"feature":"Experience Across Industries","description":"200+ projects for 50+ clients across 12+ industries in our wider software development work."}
   ],
   processPhases: [
@@ -2666,12 +2642,6 @@ const backendDevelopmentOverride = {
     "System Integrations",
     "Performance Improvements"
   ],
-  marketStats: [
-    {"value":"200+","label":"Projects delivered"},
-    {"value":"50+","label":"Clients served"},
-    {"value":"10+","label":"Years of experience"},
-    {"value":"12+","label":"Industries served"}
-  ],
   differentiators: [
     {"feature":"Software Built Around Your Requirements","description":"We plan backend functionality around your application, business processes and users instead of adding unnecessary complexity."},
     {"feature":"Technology Chosen for the Project","description":"Your product, existing systems, data and future plans guide the backend approach."},
@@ -2680,11 +2650,13 @@ const backendDevelopmentOverride = {
     {"feature":"Software Designed to Evolve","description":"Maintainability and future development are considered so new features and integrations are easier to add."},
     {"feature":"Support Beyond Development","description":"Ongoing maintenance, improvements and further development can be agreed to suit your support needs."}
   ],
+  processHeading: "Our Backend Development Process",
+  processIntro: "Every project is different, but our approach follows clear stages to help keep development organised.",
   processPhases: [
     {"phase":"Step 1","title":"Requirements and Discovery","timeline":"Start","text":"We discuss your business objectives, application features, users and technical requirements, and review any existing backend to understand its condition and limitations."},
     {"phase":"Step 2","title":"Architecture and Planning","timeline":"Before build","text":"We plan the backend structure, database requirements, APIs and integrations, considering security, technology choices and how the system may need to develop."},
     {"phase":"Step 3","title":"Backend Development","timeline":"Build","text":"Our engineers build the server-side functionality, application logic, APIs and database components to the agreed scope and priorities."},
-    {"phase":"Step 4","title":"Testing and Review","timeline":"Before deployment","text":"We test backend functionality, data handling, integrations and error conditions, and address identified issues before deployment."},
+    {"phase":"Step 4","title":"Testing and Review","timeline":"Before deployment","text":"We test backend functionality, data handling, integrations and error conditions, and address identified issues before deployment. This work can involve our [software testing and QA services](/testing-and-qa/qa-software-testing)."},
     {"phase":"Step 5","title":"Deployment and Handover","timeline":"Release","text":"We prepare the backend for deployment and complete the agreed handover, including relevant technical documentation."},
     {"phase":"Step 6","title":"Ongoing Improvements","timeline":"After launch","text":"We can discuss maintenance, bug fixes, performance improvements and new backend features to suit your support requirements."}
   ],
@@ -2806,19 +2778,14 @@ const frontendDevelopmentOverride = {
     "Maintainable Code",
     "Backend Integration"
   ],
-  marketStats: [
-    {"value":"200+","label":"Projects delivered"},
-    {"value":"50+","label":"Clients served"},
-    {"value":"10+","label":"Years of experience"},
-    {"value":"12+","label":"Industries served"}
-  ],
   differentiators: [
     {"feature":"Built Around Your Requirements","description":"We develop the agreed frontend features around your product, users and goals rather than standard templates."},
     {"feature":"Designed to Work With Your Systems","description":"We consider how the frontend connects with backend services, APIs, data and existing business systems."},
     {"feature":"Performance and Usability Matter","description":"Loading, interaction, responsive layouts and accessibility are considered during development."},
     {"feature":"Clear Project Communication","description":"Requirements, development activities and feedback stay clear throughout the agreed process."},
-    {"feature":"Ownership and Handover","description":"Project code and deliverables are covered by the project agreement; third-party tools keep their own licence terms."}
+    {"feature":"Ownership and Handover","description":"Project code and deliverables are covered by the project agreement; third-party tools keep their own licence terms. Handover information and support requirements can be agreed as part of the project."}
   ],
+  processHeading: "Our Frontend Development Process",
   processPhases: [
     {"phase":"Step 1","title":"Discovery and Requirements","timeline":"Start","text":"We discuss your business goals, users, existing systems and project needs to understand the problem and the work required."},
     {"phase":"Step 2","title":"Technical Planning","timeline":"Before build","text":"We consider a suitable frontend approach, including framework selection, application structure, API needs, performance and accessibility."},
@@ -2953,24 +2920,19 @@ const fullStackDevelopmentOverride = {
     "API Integration",
     "Application Modernisation"
   ],
-  marketStats: [
-    {"value":"200+","label":"Projects delivered"},
-    {"value":"50+","label":"Clients served"},
-    {"value":"10+","label":"Years of experience"},
-    {"value":"12+","label":"Industries served"}
-  ],
   differentiators: [
     {"feature":"One Team Across the Application","description":"Frontend, backend and integration work fit together when one team coordinates the connected parts."},
-    {"feature":"Software Built Around Your Business","description":"We consider your requirements before choosing the features and technology for the project."},
+    {"feature":"Software Built Around Your Business","description":"Your application should support the way your business works. We consider your requirements before choosing the features and technology for the project."},
     {"feature":"Clear Technical Choices","description":"React, Next.js, Node.js, Python and .NET are used where they fit, not one stack for every project."},
-    {"feature":"Security Considered From the Start","description":"Where personal data is involved, we consider relevant UK data protection requirements, including UK GDPR."},
+    {"feature":"Security Considered From the Start","description":"Security and data protection are important parts of software development. Where personal data is involved, we consider relevant UK data protection requirements, including UK GDPR."},
     {"feature":"Support Beyond the First Build","description":"New features, updates and improvements after launch can be agreed to suit your application and business."}
   ],
+  processHeading: "Our Full Stack Development Process",
   processPhases: [
     {"phase":"Step 1","title":"Discovery and Requirements","timeline":"Start","text":"We discuss your business goals, users and software requirements to define what the application needs to do and which features to include."},
     {"phase":"Step 2","title":"Planning and Technical Design","timeline":"Before build","text":"We plan the application structure, frontend, backend, data requirements and integrations, and agree the project scope and main priorities."},
     {"phase":"Step 3","title":"Design and Development","timeline":"Build","text":"Our engineers build the agreed components: the user interface, backend logic, database work and required integrations."},
-    {"phase":"Step 4","title":"Testing and Review","timeline":"Before release","text":"We test the application, check its connected parts work as expected, make agreed changes and prepare the software for release."},
+    {"phase":"Step 4","title":"Testing and Review","timeline":"Before release","text":"We test the application, check its connected parts work as expected, make agreed changes and prepare the software for release. Find out more about our [software testing and QA services](/testing-and-qa/qa-software-testing)."},
     {"phase":"Step 5","title":"Deployment and Ongoing Support","timeline":"Release & after","text":"We support the release and can discuss maintenance, fixes and future improvements as your requirements change."}
   ],
   techStackCategories: [
@@ -3045,15 +3007,15 @@ const microservicesArchitectureOverride = {
   heroImage: "https://images.unsplash.com/photo-1555066931-4365d14bab8c?q=80&w=1332&auto=format&fit=crop",
   metaTitle: "Microservices Architecture Services UK | Clickmasters",
   metaKeywords: ["microservices architecture services", "microservices development services", "microservices architecture company", "microservices development company", "microservices consulting services", "microservices architecture UK", "microservices development UK", "monolith to microservices migration", "microservices migration services", "microservices design", "distributed architecture", "API-based architecture", "event-driven architecture", "containerised applications", "Docker microservices", "Kubernetes microservices", "service-to-service communication", "scalable software architecture", "application modernisation"],
-  metaDescription: "Build scalable, flexible applications with microservices architecture services in the UK. Clickmasters helps modernise, integrate and optimise complex software.",
-  lead: "Build software systems that can evolve, scale and deploy more independently. Clickmasters provides microservices architecture services for businesses that need to modernise complex applications, separate tightly connected functionality or create scalable systems made up of independently manageable services. We help organisations determine whether microservices are appropriate for their application and design an architecture around real technical and business requirements rather than adopting microservices simply because they are popular.",
+  metaDescription: "Clickmasters provides microservices architecture services for UK businesses. Design, integrate and modernise software with scalable, independent services.",
+  lead: "Build software systems that are easier to manage, update and scale with microservices architecture designed around your business needs.",
   highlights: [
-    "Independent Deployability",
-    "Scalable Systems",
-    "Event-Driven Patterns",
-    "Containerised Deployment",
-    "Gradual Migration",
-    "Monitoring & Observability"
+    "Independent service design and deployment",
+    "Scalable application architecture",
+    "Event-driven communication",
+    "Containerisation and cloud deployment",
+    "Gradual monolith migration",
+    "Monitoring and observability"
   ],
   servicesCards: [
     { title: "Microservices Architecture Design", description: "Service boundaries designed around the responsibilities and workflows within your application, covering service responsibilities, API contracts, data ownership, communication patterns, authentication, infrastructure, deployment strategy and monitoring." },
@@ -3065,21 +3027,23 @@ const microservicesArchitectureOverride = {
     { title: "Monitoring & Observability", description: "Visibility across individual services and the transactions moving between them, including application logging, metrics, tracing, alerts and infrastructure monitoring." }
   ],
   differentiators: [
-    { feature: "Honest Architecture Advice", description: "We assess whether microservices genuinely offer an advantage for your application before adopting them." },
-    { feature: "Appropriate Service Boundaries", description: "Meaningful separation rather than simply dividing one application into unnecessary smaller pieces." },
-    { feature: "Gradual Migration", description: "Phased separation so businesses do not necessarily need to replace the entire application at once." },
-    { feature: "Secure Communication", description: "APIs, messaging, authentication and error handling planned carefully between services." },
-    { feature: "Long-Term Maintainability", description: "Architecture designed for how services will be developed, operated and maintained over time." },
-    { feature: "Operational Visibility", description: "Monitoring and observability built in for distributed applications." }
+    { feature: "Honest Architecture Advice", description: "Microservices are not automatically better than monolithic applications. We assess your requirements before recommending an approach, helping you avoid unnecessary technical complexity." },
+    { feature: "Service Boundaries That Make Sense", description: "Each service should have a clear business purpose. We separate functions where independent development, deployment or scaling offers a real benefit." },
+    { feature: "Gradual Modernisation", description: "You do not always need to replace an entire application. A phased migration can modernise selected components while keeping suitable parts of your existing system in place." },
+    { feature: "Reliable Integration", description: "Services need to exchange information correctly. We consider APIs, messaging, authentication, data ownership and error handling as part of the architecture." },
+    { feature: "Long-Term Maintainability", description: "Clear service responsibilities, documentation, testing and monitoring help the architecture remain understandable after launch and support future changes." },
+    { feature: "Technology Based on Requirements", description: "We consider your existing systems, development needs and infrastructure before selecting technologies, using tools that suit the application." }
   ],
+  processHeading: "Our Microservices Architecture Development Process",
+  processIntro: "We follow a structured process to understand your requirements, design the architecture and develop a solution that supports your business.",
   processPhases: [
-    { phase: "Phase 1", title: "Architecture Assessment", text: "We review your current application, business requirements, technical constraints and expected growth." },
-    { phase: "Phase 2", title: "Service Boundary Definition", text: "We identify logical business capabilities and determine where independent services may make sense." },
-    { phase: "Phase 3", title: "Architecture & Integration Design", text: "APIs, events, databases, security and service communication are defined." },
-    { phase: "Phase 4", title: "Infrastructure Planning", text: "We plan how services will be deployed, monitored and scaled." },
-    { phase: "Phase 5", title: "Development & Migration", text: "New services are developed or existing functionality is gradually extracted from the current application." },
-    { phase: "Phase 6", title: "Testing", text: "Individual services and their integrations are tested to ensure the wider system continues to operate correctly." },
-    { phase: "Phase 7", title: "Deployment & Monitoring", text: "Services are deployed with suitable monitoring and operational visibility." }
+    { phase: "Phase 1", title: "Architecture Assessment", text: "We review your existing application, business requirements, technical challenges and expected growth. This helps us understand whether microservices are suitable and where changes may be needed." },
+    { phase: "Phase 2", title: "Service Boundary Definition", text: "We identify the main business functions within your application and decide which ones may benefit from operating independently. We also consider how services will manage their data and communicate with one another." },
+    { phase: "Phase 3", title: "Architecture and Integration Design", text: "We plan the service structure, APIs, communication methods, databases and security requirements. You get a clearer view of how the proposed system will work before development begins." },
+    { phase: "Phase 4", title: "Infrastructure Planning", text: "We plan where services will run and how they will be deployed, monitored and scaled. This may include containers, cloud infrastructure and automated deployment processes where appropriate." },
+    { phase: "Phase 5", title: "Development and Migration", text: "We build new services or gradually separate suitable functions from your existing application. Development follows the agreed design, with components integrated as the work progresses." },
+    { phase: "Phase 6", title: "Testing", text: "We test individual services and the connections between them. This can include functional, integration, performance and security testing to check how the wider application behaves." },
+    { phase: "Phase 7", title: "Deployment and Monitoring", text: "We prepare the application for deployment and set up suitable monitoring. The handover can include relevant technical documentation and information to help your team understand and maintain the system." }
   ],
   techStackCategories: [
     { layer: "Backend", technologies: "Node.js, Python, Java, .NET, PHP" },

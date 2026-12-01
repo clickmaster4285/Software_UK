@@ -247,6 +247,8 @@ export default async function ServiceByCategoryPage({ params }) {
               <ServicesSection
                 serviceName={page.serviceName}
                 servicesCards={page.servicesCards}
+                heading={page.servicesHeading}
+                intro={page.servicesIntro}
               />
             )}
 
@@ -271,6 +273,8 @@ export default async function ServiceByCategoryPage({ params }) {
                 <ProcessSection
                   serviceName={page.serviceName}
                   processPhases={page.processPhases}
+                  heading={page.processHeading}
+                  intro={page.processIntro}
                   cta={page.cta}
                 />
               )}
@@ -284,7 +288,11 @@ export default async function ServiceByCategoryPage({ params }) {
 
             <div id="industries" className="scroll-mt-20">
               {page.industryUseCases && (
-                <IndustriesSection industryUseCases={page.industryUseCases} />
+                <IndustriesSection
+                  industryUseCases={page.industryUseCases}
+                  heading={page.industriesHeading}
+                  intro={page.industriesIntro}
+                />
               )}
             </div>
 

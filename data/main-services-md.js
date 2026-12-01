@@ -4538,7 +4538,14 @@ export const mainServicesMd = [
     "url": "https://clickmasterssoftwaredevelopmentcompany.co.uk/software-development",
     "metaTitle": "Software Development Services UK | Build Better Software",
     "metaDescription": "Bring your idea to life with software development services in UK. Work with a team focused on building software around the way your business works.",
-    "metaKeywords": [],
+    "metaKeywords": [
+      "software development",
+      "software development services",
+      "software development services UK",
+      "bespoke software development services UK",
+      "AI software development services",
+      "software development services for startups"
+    ],
     "intro": [
       "Looking for reliable software development services to support your business? Clickmasters builds custom applications, digital products and business platforms around your organisation's requirements.",
       "Our software development services cover everything from early-stage product ideas and MVPs to bespoke applications and enterprise platforms. We work with you to understand your objectives, plan the right technical approach and develop software that supports your users and business processes."
@@ -4645,7 +4652,7 @@ export const mainServicesMd = [
       },
       {
         "heading": "Microservices Architecture",
-        "body": "Microservices architecture separates an application into smaller services that can be developed and maintained independently. This approach may suit systems with distinct business capabilities or evolving integration requirements. [Explore our microservices architecture services](/software-development/microservices-architecture).\n\n---",
+        "body": "Microservices architecture separates an application into smaller services that can be developed and maintained independently. This approach may suit systems with distinct business capabilities or evolving integration requirements. [Explore our microservices architecture services](/software-development/microservices-architecture).",
         "items": []
       },
       {
@@ -4660,7 +4667,7 @@ export const mainServicesMd = [
       },
       {
         "heading": "Scalable and Maintainable Software",
-        "body": "Software should be designed around its expected usage and future development needs. We consider application structure, database design, API performance, integrations, infrastructure and ongoing maintenance when planning a solution.\n\nNot every project needs a complex architecture. Our approach is to select a technical solution appropriate to the actual requirements.\n\n---",
+        "body": "Software should be designed around its expected usage and future development needs. We consider application structure, database design, API performance, integrations, infrastructure and ongoing maintenance when planning a solution.\n\nNot every project needs a complex architecture. Our approach is to select a technical solution appropriate to the actual requirements.",
         "items": []
       },
       {
@@ -4670,13 +4677,8 @@ export const mainServicesMd = [
       },
       {
         "heading": "Software Development Pricing",
-        "body": "Software development costs depend on functionality, project scope, integrations and technical complexity. Our published starting prices are from £8,000 for MVP development, from £25,000 for custom application development and from £60,000 for enterprise platform development.\n\nThese are starting prices, not fixed quotes. Final costs depend on the requirements agreed during project discovery and planning.\n\n---",
-        "items": [
-          "Functionality and features",
-          "Project scope",
-          "Integrations with existing systems",
-          "Technical complexity"
-        ]
+        "body": "Software development costs depend on functionality, project scope, integrations and technical complexity. Our published starting prices are from £8,000 for MVP development, from £25,000 for custom application development and from £60,000 for enterprise platform development.\n\nThese are starting prices, not fixed quotes. Final costs depend on the requirements agreed during project discovery and planning.",
+        "items": []
       },
       {
         "heading": "Selected UK Case Studies",
@@ -4845,7 +4847,7 @@ export const mainServicesMd = [
       {
         "step": 7,
         "title": "Maintenance and Support",
-        "description": "After launch, software may need updates, issue resolution and improvements. We can support ongoing maintenance according to the application's needs. ---"
+        "description": "After launch, software may need updates, issue resolution and improvements. We can support ongoing maintenance according to the application's needs."
       }
     ],
     "techStack": [
@@ -4912,7 +4914,7 @@ export const mainServicesMd = [
       },
       {
         "name": "Business and Professional Services",
-        "description": "Business software can help organisations manage operations, information, reporting and customer-facing processes. ---"
+        "description": "Business software can help organisations manage operations, information, reporting and customer-facing processes."
       }
     ],
     "childServices": [],

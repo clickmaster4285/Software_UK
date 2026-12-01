@@ -55,7 +55,7 @@ const cardVariants = {
   }),
 };
 
-export const ServicesSection = ({ serviceName, servicesCards }) => {
+export const ServicesSection = ({ serviceName, servicesCards, heading, intro }) => {
   const gridRef = useRef(null);
   const isInView = useInView(gridRef, { once: true, margin: "-80px" });
 
@@ -73,8 +73,12 @@ export const ServicesSection = ({ serviceName, servicesCards }) => {
           <div className="flex items-start gap-3">
             <div className="mt-1 h-10 w-1 shrink-0 rounded-full bg-accent" />
             <h2 className="font-heading text-2xl font-semibold leading-snug text-text-primary sm:text-3xl">
-              <span className="text-accent">{serviceName}</span> Services We
-              Deliver
+              {heading || (
+                <>
+                  <span className="text-accent">{serviceName}</span> Services We
+                  Deliver
+                </>
+              )}
             </h2>
           </div>
         </div>
@@ -84,12 +88,16 @@ export const ServicesSection = ({ serviceName, servicesCards }) => {
       </div>
 
       <p className="mt-6 max-w-3xl text-lg leading-relaxed text-text-body">
-        Clickmasters operates as a full-stack{" "}
-        <span className="font-semibold text-text-primary">
-          {serviceName.toLowerCase()}
-        </span>{" "}
-        partner — product strategy, UI/UX, engineering, cloud infrastructure,
-        QA, and ongoing support in one delivery model.
+        {intro || (
+          <>
+            Clickmasters operates as a full-stack{" "}
+            <span className="font-semibold text-text-primary">
+              {serviceName.toLowerCase()}
+            </span>{" "}
+            partner — product strategy, UI/UX, engineering, cloud infrastructure,
+            QA, and ongoing support in one delivery model.
+          </>
+        )}
       </p>
 
       <motion.div
