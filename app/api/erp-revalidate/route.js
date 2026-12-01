@@ -1,6 +1,7 @@
 // app/api/erp-revalidate/route.js
 // Called by the ERP right after a created or edited page is published,
-// updated, unpublished or deleted, so the change shows on the next page load.
+// updated, unpublished, deleted or renamed, and for every URL of a Page Delete
+// Request moved to or away from Done, so the change shows on the next page load.
 //   POST /api/erp-revalidate   { "path": "/some-page" }
 //   Header: Authorization: Bearer <ERP_REVALIDATE_SECRET>
 import { timingSafeEqual } from "node:crypto";
@@ -9,6 +10,7 @@ import { NextResponse } from "next/server";
 import { CMS_CACHE_TAG } from "@/lib/cms";
 import { EDITS_CACHE_TAG, EDIT_PATH_REGEX } from "@/lib/erp-edits";
 import { normalizeEditPath } from "@/lib/erp-edits-shared";
+import { clearDeletedPathsCache } from "@/lib/erp-deleted-pages";
 
 export const dynamic = "force-dynamic";
 const noStore = { "Cache-Control": "no-store" };
@@ -45,6 +47,10 @@ export async function POST(request) {
   // Both ERP modules: Page Editing (edits) and Page Creation (lib/cms.js).
   revalidateTag(EDITS_CACHE_TAG, { expire: 0 });
   revalidateTag(CMS_CACHE_TAG, { expire: 0 });
+  revalidateTag("erp-deleted-pages", { expire: 0 });
+  // Page Delete Requests: proxy.js asks the ERP again on the next request
+  // (same Node.js process; otherwise the 30 s TTL is the upper bound).
+  clearDeletedPathsCache();
   // Page HTML (ERP page content, SEO metadata) is cached by ISR too.
   revalidatePath(slug);
   // ERP blog pages are listed on /blog, and every ERP page is in the sitemap.

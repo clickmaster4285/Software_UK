@@ -1,7 +1,8 @@
 'use client';
 // components/cms/ErpPageEdits.jsx
-// Applies published ERP "edited page" instructions (text, rich text, images,
-// styles, section moves/removals/duplicates and added sections) to the current
+// Applies published ERP "edited page" instructions (text, rich text with
+// coloured words, images, styles, section moves/removals/duplicates, added and
+// custom sections, copy & paste and icons) to the current
 // route's DOM in the browser, the same way the ERP's page-edits.js loader does
 // (ERP backend services/digitalOperations/externalPageEdits.service.js). Mounted once in
 // the root layout so it covers code-owned and CMS pages, on first load and on
@@ -16,7 +17,7 @@
 // React's tree is never left inconsistent and nothing leaks into the next page.
 import { usePathname } from 'next/navigation';
 import { useLayoutEffect } from 'react';
-import { isCopyId, isCopySelector, isSafeImageUrl, isSafeStyle, isSafeThemeStyle, normalizeEditPath, } from '@/lib/erp-edits-shared';
+import { isCopyId, isCopySelector, isSafeImageUrl, isSafeStyle, isSafeThemeStyle, normalizeEditPath, safeCustomCss, } from '@/lib/erp-edits-shared';
 import { sanitizeErpHtml } from '@/components/cms/erp-html';
 const CACHE_TTL_MS = 60_000;
 const MAX_HIDE_MS = 1500;
@@ -141,58 +142,39 @@ const MAX_ROOM_DEPTH = 12;
 const TABLE_PART = /^(TABLE|THEAD|TBODY|TFOOT|TR)$/;
 const CELL_PROPERTY = /^(font-family|font-size|font-weight|font-style|line-height|letter-spacing|text-transform|text-align|border-color)$/;
 // Responsive/lazy image attributes that would bring the old file back.
-const LAZY_SRC = ['data-src', 'data-lazy-src', 'data-original', 'data-lazy', 'data-ll-src', 'data-orig-src'];
+const LAZY_SRC = ['data-src', 'data-lazy-src', 'data-original', 'data-lazy', 'data-ll-src', 'data-orig-src', 'data-pagespeed-lazy-src', 'data-actualsrc', 'data-echo'];
 const LAZY_SRCSET = ['data-srcset', 'data-lazy-srcset', 'data-ll-srcset'];
-const LAZY_BACKGROUND = ['data-bg', 'data-background', 'data-bg-image', 'data-background-image'];
+const LAZY_BACKGROUND = ['data-bg', 'data-background', 'data-bg-image', 'data-background-image', 'data-lazy-background', 'data-ll-bg'];
 /*
- * Sections added in the ERP editor ("insert"). The layout rules mirror
- * INSERTED_SECTION_CSS in the ERP (insertedSections.js / page-edits.js), so the
- * live page matches the editor preview; typography comes from each section's
- * `theme` (the site's own fonts, sampled by the editor). Tables, rules and
- * quotes use this site's tokens (var(--accent), var(--border), var(--primary)).
- * Tailwind's preflight resets lists, headings and tables, so they are restored.
+ * Sections added in the ERP editor ("insert") and pasted copies of them.
+ * REFERENCE_SECTION_CSS is addSectionStyle from the ERP's page-edits.js,
+ * copied verbatim (layout, tables, a.erp-btn buttons, .erp-cards grid,
+ * image-left/right), so the live page matches the editor preview. Typography
+ * and button colours come from each section's `theme` (the site's own fonts,
+ * sampled by the editor). SITE_SECTION_CSS only restores what Tailwind's
+ * preflight resets (heading sizes, links, quotes, rules) using this site's
+ * tokens; theme rules are more specific and win over it.
  */
 const SECTION_STYLE_ID = 'erp-section-style';
-const SECTION_CSS = [
-    '.erp-section{box-sizing:border-box;width:100%;max-width:1200px;margin:48px auto;padding:0 20px}',
-    '.erp-section>*:first-child{margin-top:0}',
-    '.erp-section>*:last-child{margin-bottom:0}',
-    '.erp-section p{margin:0 0 12px}',
-    '.erp-section h1,.erp-section h2,.erp-section h3,.erp-section h4{margin:24px 0 12px}',
+const REFERENCE_SECTION_CSS = ".erp-section{box-sizing:border-box;width:100%;max-width:1200px;margin:48px auto;padding:0 20px}.erp-section>*:first-child{margin-top:0}.erp-section p{margin:0 0 12px}.erp-section h2,.erp-section h3,.erp-section h4{margin:24px 0 12px}.erp-section ul,.erp-section ol{margin:12px 0;padding-left:1.5em}.erp-section ul{list-style:disc}.erp-section ol{list-style:decimal}.erp-section img{display:block;max-width:100%;height:auto;margin:16px 0}.erp-section table{width:100%;border-collapse:separate;border-spacing:0;margin:16px 0;border:1px solid rgba(127,127,127,.35);overflow:hidden}.erp-section th,.erp-section td{border:0 solid rgba(127,127,127,.35);border-right-width:1px;border-bottom-width:1px;padding:10px 12px;text-align:left;vertical-align:top}.erp-section tr>:last-child{border-right-width:0}.erp-section tr:last-child>*{border-bottom-width:0}.erp-section th{font-weight:600;background:rgba(127,127,127,.08)}.erp-section td p,.erp-section th p{margin:0}.erp-section a.erp-btn{display:inline-block;margin:8px 12px 8px 0;padding:12px 24px;border:2px solid var(--erp-btn-bg,#ea580c);border-radius:var(--erp-btn-radius,8px);background:var(--erp-btn-bg,#ea580c);color:var(--erp-btn-color,#fff);font-weight:600;line-height:1.2;text-decoration:none;cursor:pointer}.erp-section a.erp-btn:hover{opacity:.88}.erp-section [style*='text-align:center']>a.erp-btn,.erp-section [style*='text-align: center']>a.erp-btn{margin:8px 6px}.erp-section [style*='text-align:right']>a.erp-btn,.erp-section [style*='text-align: right']>a.erp-btn{margin:8px 0 8px 12px}.erp-section a.erp-btn.erp-btn-outline{background:transparent;color:var(--erp-btn-bg,#ea580c)}.erp-section .erp-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px;margin:24px 0}.erp-section .erp-card{box-sizing:border-box;padding:24px;border:1px solid rgba(127,127,127,.25);border-radius:12px;background:rgba(127,127,127,.04)}.erp-section .erp-card>*:first-child{margin-top:0}.erp-section .erp-card>*:last-child{margin-bottom:0}.erp-section .erp-card img{margin:0 0 16px;border-radius:8px}.erp-section.erp-layout-image-left,.erp-section.erp-layout-image-right{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:repeat(var(--erp-text-rows,1),auto) 1fr;column-gap:40px;align-items:start}.erp-layout-image-left>*{grid-column:2}.erp-layout-image-left>img:first-of-type{grid-column:1;grid-row:1/-1}.erp-layout-image-right>*{grid-column:1}.erp-layout-image-right>img:first-of-type{grid-column:2;grid-row:1/-1}.erp-layout-image-left>img:first-of-type,.erp-layout-image-right>img:first-of-type{width:100%;height:auto;margin:0;align-self:center}@media (max-width:767px){.erp-section.erp-layout-image-left,.erp-section.erp-layout-image-right{display:block}.erp-layout-image-left>img:first-of-type,.erp-layout-image-right>img:first-of-type{margin:16px 0}}";
+const SITE_SECTION_CSS = [
+    '.erp-section h1{margin:24px 0 12px;font-size:2.5rem;line-height:1.1}',
     '.erp-section h2{font-size:2.25rem;line-height:1.15}',
     '.erp-section h3{font-size:1.5rem;line-height:1.25}',
     '.erp-section h4{font-size:1.25rem;line-height:1.3}',
-    '.erp-section ul,.erp-section ol{margin:12px 0;padding-left:1.5em}',
-    '.erp-section ul{list-style:disc}',
-    '.erp-section ol{list-style:decimal}',
     '.erp-section li{margin:4px 0}',
     '.erp-section li::marker{color:var(--accent)}',
-    '.erp-section a{color:var(--primary);text-decoration:underline;text-decoration-color:var(--primary);text-underline-offset:4px}',
+    '.erp-section a:not(.erp-btn){color:var(--primary);text-decoration:underline;text-decoration-color:var(--primary);text-underline-offset:4px}',
     '.erp-section strong,.erp-section b{font-weight:600}',
     '.erp-section blockquote{margin:16px 0;padding-left:16px;border-left:4px solid var(--accent)}',
     '.erp-section hr{margin:24px 0;border:0;border-top:1px solid var(--border)}',
-    '.erp-section img{display:block;max-width:100%;height:auto;margin:16px 0;border-radius:16px}',
     '.erp-section figcaption{margin-top:8px;font-size:.875rem;color:#737373}',
-    '.erp-section table{width:100%;border-collapse:separate;border-spacing:0;margin:16px 0;border:1px solid var(--border);border-radius:16px;overflow:hidden;background:#fff;box-shadow:0 20px 25px -5px rgba(0,0,0,.06),0 8px 10px -6px rgba(0,0,0,.06)}',
-    '.erp-section th,.erp-section td{border:0 solid var(--border);border-right-width:1px;border-bottom-width:1px;padding:14px 18px;text-align:left;vertical-align:top}',
-    '.erp-section tr>:last-child{border-right-width:0}',
-    '.erp-section tr:last-child>*{border-bottom-width:0}',
-    '.erp-section th{font-weight:600;background:var(--surface);color:var(--primary)}',
-    '.erp-section td p,.erp-section th p{margin:0}',
-    '.erp-section.erp-layout-image-left,.erp-section.erp-layout-image-right{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:repeat(var(--erp-text-rows,1),auto) 1fr;column-gap:40px;align-items:start}',
-    '.erp-layout-image-left>*{grid-column:2}',
-    '.erp-layout-image-left>img:first-of-type{grid-column:1;grid-row:1/-1}',
-    '.erp-layout-image-right>*{grid-column:1}',
-    '.erp-layout-image-right>img:first-of-type{grid-column:2;grid-row:1/-1}',
-    '.erp-layout-image-left>img:first-of-type,.erp-layout-image-right>img:first-of-type{width:100%;height:auto;margin:0;align-self:center}',
-    '@media (max-width:767px){',
-    '.erp-section{margin:32px auto}',
-    '.erp-section h2{font-size:1.875rem}',
-    '.erp-section table{display:block;overflow-x:auto}',
-    '.erp-section.erp-layout-image-left,.erp-section.erp-layout-image-right{display:block}',
-    '.erp-layout-image-left>img:first-of-type,.erp-layout-image-right>img:first-of-type{margin:16px 0}',
-    '}',
+    // Icons from the ERP icon library keep the size chosen in the editor.
+    '.erp-icon{flex-shrink:0;vertical-align:middle}',
+    '.erp-icon>svg.erp-icon-svg{display:block;width:100%;height:100%;max-width:none}',
+    '@media (max-width:767px){.erp-section h1{font-size:2rem}.erp-section h2{font-size:1.875rem}.erp-section table{display:block;overflow-x:auto}}',
 ].join('');
+const SECTION_CSS = REFERENCE_SECTION_CSS + SITE_SECTION_CSS;
 // Text in cells and list items is wrapped in <p> by the editor; it follows the cell.
 const INHERIT_INNER_PARAGRAPH = 'font-family:inherit;font-size:inherit;font-weight:inherit;font-style:inherit;' +
     'line-height:inherit;letter-spacing:inherit;text-transform:inherit;color:inherit';
@@ -204,29 +186,106 @@ function ensureSectionStyle() {
     style.textContent = SECTION_CSS;
     document.head.appendChild(style);
 }
-/** CSS for one added section's typography, scoped to that section. */
+// "btn" theme: colours and corners become the CSS variables a.erp-btn uses.
+const BUTTON_VARIABLES = {
+    'background-color': '--erp-btn-bg',
+    color: '--erp-btn-color',
+    'border-radius': '--erp-btn-radius',
+};
+const THEME_TAG = /^(h[1-4]|p|li|th|td|btn)$/;
+/** CSS for one added section's typography (and button style), scoped to that section. */
 function sectionThemeCss(edit) {
     if (!isCopyId(edit.id))
         return '';
     const scope = `.erp-section[data-erp-clone="${edit.id}"]`;
+    const declarations = (styles, rename) => styles.map(([property, value]) => `${rename ? rename[property] : property}:${value}`).join(';');
     const rules = edit.theme
-        .map(([tag, styles]) => {
-        const declarations = styles
-            .filter(([property, value]) => isSafeThemeStyle(property, value))
-            .map(([property, value]) => `${property}:${value}`)
-            .join(';');
-        return declarations ? `${scope} ${tag}{${declarations}}` : '';
+        .filter(([tag]) => THEME_TAG.test(tag))
+        .map(([tag, all]) => {
+        const styles = all.filter(([property, value]) => isSafeThemeStyle(property, value));
+        if (!styles.length)
+            return '';
+        if (tag !== 'btn')
+            return `${scope} ${tag}{${declarations(styles)}}`;
+        const colours = styles.filter(([property]) => BUTTON_VARIABLES[property]);
+        const text = styles.filter(([property]) => !BUTTON_VARIABLES[property]);
+        return ((colours.length ? `${scope}{${declarations(colours, BUTTON_VARIABLES)}}` : '') +
+            (text.length ? `${scope} a.erp-btn{${declarations(text)}}` : ''));
     })
         .join('');
     if (!rules)
         return '';
     return `${rules}${scope} th p,${scope} td p,${scope} li p{${INHERIT_INNER_PARAGRAPH}}`;
 }
+const isFixedPosition = (el) => /^(absolute|fixed|sticky)$/.test(getComputedStyle(el).position);
+const isSlider = (node) => typeof node.className === 'string' && SLIDER_CLASS.test(node.className);
+const cloneExists = (id) => !!document.querySelector(`[data-erp-clone="${id}"]`);
+/**
+ * Top of the content around the child: it and the in-flow elements before it.
+ * Mirrors contentTop in the ERP page-edits.js.
+ */
+function contentTop(child) {
+    let top = child.getBoundingClientRect().top;
+    for (let item = child.previousElementSibling; item; item = item.previousElementSibling) {
+        const rect = item.getBoundingClientRect();
+        if (rect.height && !isFixedPosition(item))
+            top = Math.min(top, rect.top);
+    }
+    return top;
+}
+/**
+ * How far down from the top of the node its padding or an overlaid header
+ * (positioned, not part of the content) reaches. Mirrors coveredTop.
+ */
+function coveredTop(node, child) {
+    const box = node.getBoundingClientRect();
+    const style = getComputedStyle(node);
+    let covered = parseFloat(style.paddingTop) + parseFloat(style.borderTopWidth) || 0;
+    const y = box.top + 2;
+    if (y < 0 || y > window.innerHeight || !document.elementsFromPoint)
+        return covered;
+    for (const at of [0.1, 0.5, 0.9]) {
+        for (const element of document.elementsFromPoint(box.left + box.width * at, y)) {
+            if (element.contains(node) || child.contains(element) || element.contains(child))
+                continue;
+            const rect = element.getBoundingClientRect();
+            if (rect.height >= box.height * 0.6 || rect.top > box.top + 2)
+                continue;
+            for (let item = element; item && item !== node; item = item.parentElement) {
+                if (isFixedPosition(item)) {
+                    covered = Math.max(covered, rect.bottom - box.top);
+                    break;
+                }
+            }
+        }
+    }
+    return covered;
+}
+/**
+ * Lowest allowed top for the content holding the element in each ancestor,
+ * taken before the content changes. Mirrors topGaps.
+ */
+function topGaps(element) {
+    const gaps = [];
+    let child = element;
+    let node = element?.parentElement ?? null;
+    for (let depth = 0; node && node !== document.body && depth < MAX_ROOM_DEPTH; depth++) {
+        if (isSlider(node))
+            break;
+        const gap = contentTop(child) - node.getBoundingClientRect().top;
+        gaps.push({ node, child, gap: Math.min(gap, coveredTop(node, child) + 24) });
+        child = node;
+        node = node.parentElement;
+    }
+    return gaps;
+}
 class EditSession {
     // Original style attribute of every element touched (restored last).
     styles = new Map();
     // Structural changes (text, moves, copies), undone in reverse order.
     undo = [];
+    // [element, gaps] that may have outgrown a fixed-height box (makeRoom).
+    grow = [];
     setStyle(el, property, value) {
         if (!this.styles.has(el))
             this.styles.set(el, el.getAttribute('style'));
@@ -254,10 +313,15 @@ class EditSession {
     replaceContent(el, content) {
         const nodes = Array.from(el.childNodes);
         this.undo.push(() => el.replaceChildren(...nodes));
-        if (content instanceof DocumentFragment)
-            el.replaceChildren(content);
-        else
-            el.replaceChildren(...content);
+        // Elements added inside this one by earlier steps (e.g. an icon pasted
+        // into a heading) stay where they were: before or after the new text.
+        const kept = Array.from(el.children).filter((child) => child.hasAttribute('data-erp-clone'));
+        const leading = kept.filter((child) => !Array.from(el.childNodes)
+            .slice(0, Array.prototype.indexOf.call(el.childNodes, child))
+            .some((n) => !kept.includes(n) && (n.nodeType === Node.ELEMENT_NODE || n.nodeValue?.trim())));
+        const trailing = kept.filter((child) => !leading.includes(child));
+        const list = content instanceof DocumentFragment ? Array.from(content.childNodes) : content;
+        el.replaceChildren(...leading, ...list, ...trailing);
     }
     editImage(el, edit) {
         const { image, backgroundImage } = edit;
@@ -291,7 +355,7 @@ class EditSession {
     editElement(el, edit) {
         this.editImage(el, edit);
         if (typeof edit.html === 'string') {
-            // Rich text (links, paragraphs, bold…), sanitized again here.
+            // Rich text (links, paragraphs, bold, coloured words…), sanitized again here.
             this.replaceContent(el, sanitizeErpHtml(edit.html));
         }
         else if (typeof edit.text === 'string') {
@@ -307,47 +371,93 @@ class EditSession {
         for (const [property, value] of edit.styles) {
             if (!isSafeStyle(property, value))
                 continue;
-            this.setStyle(el, property, value);
-            const descendants = property === 'color' || property === 'text-decoration'
-                ? el.querySelectorAll('*')
-                : TABLE_PART.test(el.tagName) && CELL_PROPERTY.test(property)
-                    ? el.querySelectorAll('th,td')
-                    : null;
-            descendants?.forEach((child) => {
-                if ('style' in child)
-                    this.setStyle(child, property, value);
-            });
+            let targets = [el];
+            if (property === 'color' || property === 'text-decoration') {
+                // Colour and decoration also go on descendants so theme rules on inner
+                // links/spans can't override them; words coloured in the text editor
+                // (span[data-erp-color]) keep their own colour.
+                targets = [el, ...el.querySelectorAll('*')].filter((target) => {
+                    if (property !== 'color')
+                        return true;
+                    const coloured = target.closest('[data-erp-color]');
+                    return !(coloured && coloured !== el && el.contains(coloured));
+                });
+            }
+            else if (TABLE_PART.test(el.tagName) && CELL_PROPERTY.test(property)) {
+                targets = [el, ...el.querySelectorAll('th,td')];
+            }
+            for (const target of targets)
+                if ('style' in target)
+                    this.setStyle(target, property, value);
         }
+    }
+    /** Adds a node React doesn't know about; it is always taken out again on cleanup. */
+    place(node, anchor, position) {
+        if (position === 'before')
+            anchor.before(node);
+        else if (position === 'inside')
+            anchor.appendChild(node);
+        else if (position === 'start')
+            anchor.insertBefore(node, anchor.firstChild);
+        else
+            anchor.after(node);
+        this.undo.push(() => node.remove());
+    }
+    addStyle(css, id) {
+        const style = document.createElement('style');
+        style.setAttribute('data-erp-style', id);
+        style.textContent = css;
+        document.head.appendChild(style);
+        this.undo.push(() => style.remove());
     }
     /** New section written in the ERP editor, placed before/after the anchor. */
     insert(anchor, edit) {
-        if (!isCopyId(edit.id) || document.querySelector(`[data-erp-clone="${edit.id}"]`))
+        if (!isCopyId(edit.id) || cloneExists(edit.id))
             return;
         ensureSectionStyle();
+        const custom = edit.kind === 'custom';
         const section = document.createElement('section');
-        section.className = 'erp-section';
+        section.className = custom ? 'erp-section erp-custom' : 'erp-section';
         section.setAttribute('data-erp-clone', edit.id);
         if (edit.layout)
             section.classList.add(`erp-layout-${edit.layout}`);
-        section.append(sanitizeErpHtml(edit.html));
+        section.append(sanitizeErpHtml(edit.html, custom ? 'custom' : 'normal'));
         // Image left/right: the image spans every text row.
         const textRows = section.children.length - (section.querySelector(':scope > img') ? 1 : 0);
         section.style.setProperty('--erp-text-rows', String(Math.max(textRows, 1)));
-        if (edit.position === 'before')
-            anchor.before(section);
-        else
-            anchor.after(section);
-        // React doesn't know about added sections: always take them out on cleanup.
-        this.undo.push(() => section.remove());
-        const css = sectionThemeCss(edit);
-        if (css) {
-            const theme = document.createElement('style');
-            theme.setAttribute('data-erp-theme', edit.id);
-            theme.textContent = css;
-            document.head.appendChild(theme);
-            this.undo.push(() => theme.remove());
+        const gaps = topGaps(anchor);
+        this.place(section, anchor, edit.position);
+        this.grow.push([section, gaps]);
+        const theme = sectionThemeCss(edit);
+        if (theme)
+            this.addStyle(theme, edit.id);
+        // The user's own CSS (validated by the parser), nested in the section's
+        // selector (& is the section), after the theme so it wins.
+        const customCss = custom ? safeCustomCss(edit.css) : '';
+        if (customCss)
+            this.addStyle(`.erp-section[data-erp-clone="${edit.id}"]{${customCss}}`, edit.id);
+    }
+    /** Copy & paste of any element, or an icon from the ERP icon library. */
+    paste(anchor, edit) {
+        if (!isCopyId(edit.id) || cloneExists(edit.id))
+            return;
+        const fragment = sanitizeErpHtml(edit.html, 'custom');
+        const looseText = Array.from(fragment.childNodes).some((n) => n.nodeType === Node.TEXT_NODE && n.nodeValue.trim());
+        let pasted;
+        if (fragment.children.length === 1 && !looseText) {
+            pasted = fragment.firstElementChild;
         }
-        this.makeRoomForCopy(section);
+        else {
+            pasted = document.createElement('div');
+            pasted.appendChild(fragment);
+        }
+        pasted.setAttribute('data-erp-clone', edit.id);
+        // A copy of a section added in the editor keeps its base layout.
+        if (pasted.matches('.erp-section') || pasted.querySelector('.erp-section') || pasted.matches('.erp-icon') || pasted.querySelector('.erp-icon'))
+            ensureSectionStyle();
+        const gaps = topGaps(anchor);
+        this.place(pasted, anchor, edit.position);
+        this.grow.push([pasted, gaps]);
     }
     move(el, target, position) {
         const parent = el.parentNode;
@@ -371,55 +481,121 @@ class EditSession {
             target.after(el);
     }
     duplicate(el, id) {
+        if (!isCopyId(id) || cloneExists(id))
+            return;
         const copy = el.cloneNode(true);
         copy.setAttribute('data-erp-clone', id);
-        el.after(copy);
-        // React doesn't know about copies: always take them out again on cleanup.
-        this.undo.push(() => copy.remove());
-        this.makeRoomForCopy(copy);
+        const gaps = topGaps(el);
+        this.place(copy, el, 'after');
+        this.makeRoomForCopy(copy, gaps);
+    }
+    /* ----- let fixed-height boxes grow (mirrors the ERP page-edits.js) ----- */
+    coverBackground(node) {
+        const style = getComputedStyle(node);
+        if (style.backgroundImage !== 'none' && /^auto/.test(style.backgroundSize))
+            this.setStyle(node, 'background-size', 'cover');
+    }
+    /** Sets height:auto only when that actually makes the box grow. */
+    liftFixedHeight(node) {
+        if (node.style.getPropertyPriority('height') === 'important' && node.style.height !== 'auto')
+            return; // a height set in the editor
+        const height = node.getBoundingClientRect().height;
+        const saved = ['height', 'max-height'].map((p) => [p, node.style.getPropertyValue(p), node.style.getPropertyPriority(p)]);
+        const recorded = this.styles.has(node);
+        this.setStyle(node, 'height', 'auto');
+        this.setStyle(node, 'max-height', 'none');
+        if (node.getBoundingClientRect().height <= height + 1) {
+            // Didn't grow: not a fixed height. Put the inline values back.
+            for (const [p, value, priority] of saved) {
+                if (value)
+                    node.style.setProperty(p, value, priority);
+                else
+                    node.style.removeProperty(p);
+            }
+            if (!recorded)
+                this.styles.delete(node);
+            return;
+        }
+        this.coverBackground(node);
     }
     /**
-     * Lifts fixed heights, no-wrap rows and horizontal clipping on the copy's
-     * ancestors so the copy isn't hidden. Sliders are left alone, and a height is
-     * only lifted when that actually makes the container grow.
+     * A fixed-height hero with centred or bottom-aligned content grows upwards
+     * (under the header) when the content gets longer: grow the box until the
+     * content is clear of the header/padding again. Mirrors keepTopGaps.
      */
-    makeRoomForCopy(copy) {
+    keepTopGaps(gaps) {
+        for (const { node, child, gap } of gaps || []) {
+            if (!node.isConnected || !node.contains(child))
+                continue;
+            if (node.style.getPropertyPriority('height') === 'important' && node.style.height !== 'auto')
+                continue;
+            const lostNow = () => gap - (contentTop(child) - node.getBoundingClientRect().top);
+            let grew = false;
+            // Centred content only moves down by half the extra height.
+            let factor = 1;
+            for (let tries = 0; tries < 4; tries++) {
+                const lost = lostNow();
+                const height = parseFloat(getComputedStyle(node).height);
+                if (lost <= 1 || !Number.isFinite(height))
+                    break;
+                const add = Math.ceil(lost * factor);
+                this.setStyle(node, 'min-height', `${height + add}px`);
+                const moved = lost - lostNow();
+                if (moved <= 0.5)
+                    break;
+                grew = true;
+                factor = Math.min(add / moved, 4);
+            }
+            if (grew)
+                this.coverBackground(node);
+        }
+    }
+    /**
+     * Lifts fixed heights, no-wrap rows and horizontal clipping on the copy and
+     * its ancestors so new or longer content isn't hidden. Sliders are left alone.
+     */
+    makeRoomForCopy(copy, gaps) {
+        this.keepTopGaps(gaps);
+        if (copy !== document.body &&
+            !/auto|scroll/.test(getComputedStyle(copy).overflowY) &&
+            copy.scrollHeight > copy.clientHeight + 1) {
+            this.liftFixedHeight(copy);
+        }
         let node = copy.parentElement;
         for (let depth = 0; node && node !== document.body && depth < MAX_ROOM_DEPTH; depth++, node = node.parentElement) {
-            if (typeof node.className === 'string' && SLIDER_CLASS.test(node.className))
+            if (isSlider(node))
                 break;
             const style = getComputedStyle(node);
             let box = node.getBoundingClientRect();
-            let copyBox = copy.getBoundingClientRect();
             if (style.display.includes('flex') &&
                 style.flexDirection.startsWith('row') &&
                 style.flexWrap === 'nowrap' &&
-                copyBox.right > box.right + 1) {
+                copy.getBoundingClientRect().right > box.right + 1) {
                 this.setStyle(node, 'flex-wrap', 'wrap');
             }
-            copyBox = copy.getBoundingClientRect();
+            const copyBox = copy.getBoundingClientRect();
             box = node.getBoundingClientRect();
-            if (copyBox.bottom > box.bottom + 1) {
-                const saved = ['height', 'max-height'].map((p) => [p, node.style.getPropertyValue(p), node.style.getPropertyPriority(p)]);
-                this.setStyle(node, 'height', 'auto');
-                this.setStyle(node, 'max-height', 'none');
-                if (node.getBoundingClientRect().height <= box.height + 1) {
-                    // Didn't grow: not a fixed height. Put the inline values back.
-                    for (const [p, value, priority] of saved) {
-                        if (value)
-                            node.style.setProperty(p, value, priority);
-                        else
-                            node.style.removeProperty(p);
-                    }
-                }
-            }
-            if (copyBox.right > box.right + 1 && (style.overflowX === 'hidden' || style.overflowX === 'clip')) {
+            if (copyBox.bottom > box.bottom + 1)
+                this.liftFixedHeight(node);
+            if (copyBox.right > box.right + 1 && /hidden|clip/.test(style.overflowX)) {
                 this.setStyle(node, 'width', 'auto');
                 this.setStyle(node, 'max-width', 'none');
             }
         }
     }
+    makeRoom() {
+        for (const [el, gaps] of this.grow)
+            if (el.isConnected)
+                this.makeRoomForCopy(el, gaps);
+    }
     apply(resolved) {
+        const changesText = (edit) => edit.text !== undefined || edit.html !== undefined;
+        // Layout before the text changes, to keep heroes from growing upwards.
+        const gapsFor = new Map();
+        for (const { edit, el } of resolved) {
+            if (edit.type === 'elementEdit' && el && changesText(edit))
+                gapsFor.set(edit, topGaps(el));
+        }
         // 1. Element edits on the original page (text + styles).
         for (const { edit, el } of resolved) {
             if (edit.type !== 'elementEdit' || isCopySelector(edit.selector))
@@ -428,8 +604,8 @@ class EditSession {
             if (live)
                 this.editElement(live, edit);
         }
-        // 2. Moves, removals, duplicates and added sections, in order. Copy
-        //    selectors (copies and added sections) resolve now.
+        // 2. Moves, removals, duplicates, added sections and pastes, in order.
+        //    Copy selectors (copies, added sections, pasted elements) resolve now.
         for (const { edit, el, target } of resolved) {
             if (edit.type === 'elementEdit')
                 continue;
@@ -450,15 +626,30 @@ class EditSession {
             else if (edit.type === 'sectionInsert') {
                 this.insert(live, edit);
             }
+            else if (edit.type === 'sectionPaste') {
+                this.paste(live, edit);
+            }
         }
-        // 3. Last: element edits on copies and added sections (their own text and colours).
+        // 3. Last: element edits on copies, added sections and pasted elements.
         for (const { edit } of resolved) {
             if (edit.type !== 'elementEdit' || !isCopySelector(edit.selector))
                 continue;
             const live = this.live(edit.selector, null);
-            if (live)
-                this.editElement(live, edit);
+            if (!live)
+                continue;
+            if (changesText(edit))
+                gapsFor.set(edit, topGaps(live));
+            this.editElement(live, edit);
         }
+        // 4. Changed text may no longer fit a fixed-height box (e.g. a hero).
+        for (const { edit, el } of resolved) {
+            if (edit.type !== 'elementEdit' || !changesText(edit))
+                continue;
+            const live = this.live(edit.selector, isCopySelector(edit.selector) ? null : el);
+            if (live)
+                this.grow.push([live, gapsFor.get(edit)]);
+        }
+        this.makeRoom();
     }
     revert() {
         // Reverse order: a moved node's recorded sibling may be a copy, and copies
@@ -472,6 +663,7 @@ class EditSession {
                 el.setAttribute('style', original);
         });
         this.undo = [];
+        this.grow = [];
         this.styles.clear();
     }
 }
@@ -510,6 +702,17 @@ export default function ErpPageEdits() {
         let applied = '[]';
         let ready = false;
         let checking = false;
+        // Changed text and added sections are measured again once images and web
+        // fonts have loaded (they can make the content taller).
+        const makeRoom = () => {
+            if (!cancelled)
+                session.makeRoom();
+        };
+        const remeasure = () => {
+            if (document.readyState !== 'complete')
+                window.addEventListener('load', makeRoom, { once: true });
+            document.fonts?.ready?.then(makeRoom).catch(() => { });
+        };
         // When the list is already known (client navigations), hide before paint
         // so the unedited page never flashes. On a first load the list is still
         // loading, and hiding late would flash more than it hides.
@@ -531,6 +734,7 @@ export default function ErpPageEdits() {
             reveal();
             session.apply(resolved);
             applied = JSON.stringify(edits);
+            remeasure();
         })()
             .catch((error) => warn('could not apply edits', error))
             .finally(() => {
@@ -556,6 +760,7 @@ export default function ErpPageEdits() {
                 if (edits.length)
                     session.apply(resolveAll(edits).resolved);
                 applied = signature;
+                remeasure();
             }
             catch (error) {
                 warn('could not check for new edits', error);
@@ -573,6 +778,7 @@ export default function ErpPageEdits() {
             clearInterval(timer);
             document.removeEventListener('visibilitychange', onVisible);
             window.removeEventListener('focus', onVisible);
+            window.removeEventListener('load', makeRoom);
             reveal();
             session.revert();
         };
