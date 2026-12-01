@@ -2238,7 +2238,7 @@ const mvpDevelopmentOverride = {
   heroImage: "https://images.unsplash.com/photo-1519389950473-47ba0277781c?q=80&w=1332&auto=format&fit=crop",
   metaTitle: "MVP Development UK | Clickmasters",
   metaKeywords: ["MVP development UK","MVP development company UK","MVP development agency UK","MVP app development","AI MVP development UK","startup MVP development"],
-  metaDescription: "MVP development from £8,000. Clickmasters helps UK founders and startups test their idea with a working first product in 8–16 weeks.",
+  metaDescription: "Build and launch your product with MVP development services in the UK. Clickmasters starts at £8,000, with typical projects taking 8–16 weeks.",
   lead: "Test your idea with a working first product before investing in a full build",
   highlights: [
     "From £8,000",

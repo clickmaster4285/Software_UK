@@ -20180,7 +20180,7 @@ export const subServicesMd = [
     "h1": "MVP Development UK",
     "url": "https://clickmasterssoftwaredevelopmentcompany.co.uk/software-development/mvp-development",
     "metaTitle": "MVP Development UK | Clickmasters",
-    "metaDescription": "MVP development from £8,000. Clickmasters helps UK founders and startups test their idea with a working first product in 8–16 weeks.",
+    "metaDescription": "Build and launch your product with MVP development services in the UK. Clickmasters starts at £8,000, with typical projects taking 8–16 weeks.",
     "metaKeywords": [
       "MVP Development UK",
       "MVP development company UK",
@@ -20190,9 +20190,9 @@ export const subServicesMd = [
       "startup MVP development"
     ],
     "intro": [
-      "Clickmasters provides MVP development for UK founders, startups and SMEs. We plan, design, build, test and launch the first version of your software product, with the core features users need to try it and give feedback.",
-      "An MVP helps you test your idea before investing in a full product, so you can learn what customers need and decide what to build next.",
-      "Our MVP development starts from £8,000 for the simplest MVP, with a typical timeline of 8–16 weeks. Prices vary by MVP type, as explained in our [UK MVP development guide](/resource/uk-mvp-development-guide); the final cost and schedule depend on your features, platforms and technical requirements."
+      "Clickmasters provides MVP development for UK founders, startups and SMEs. We plan, design, build, test and launch the first version of your software product, with the core features users need to try it and provide feedback.",
+      "An MVP helps you test your idea before investing in a full product. You can learn what customers need and decide what to build next.",
+      "Our MVP Development UK service starts from £8,000 for the simplest MVP, with a typical project timeline of 8–16 weeks. Prices vary by MVP type, as explained in our [UK MVP development guide](/resource/uk-mvp-development-guide). The final cost and schedule depend on your features, platforms and technical requirements."
     ],
     "sections": [
       {
@@ -20279,7 +20279,7 @@ export const subServicesMd = [
       },
       {
         "heading": "How Much Does MVP Development Cost in the UK?",
-        "body": "MVP development at Clickmasters starts at £8,000 for the simplest MVP. Prices vary by MVP type and the work involved, and the final price depends on scope, features and technical needs. A typical timeline is 8–16 weeks. A fixed-scope project sets out the agreed work and price, while a time-and-materials arrangement charges for time spent and suits changing requirements. To control cost, agree the main goal and keep the first release focused.",
+        "body": "MVP development at Clickmasters starts at £8,000 for the simplest MVP. Prices vary by MVP type and the work involved, and the final price depends on scope, features and technical needs. A typical timeline is 8–16 weeks. A fixed-scope project sets out the agreed work and price, while a time-and-materials arrangement charges for time spent and suits changing requirements. To control cost, agree the main goal and keep the first release focused. The initial consultation and scoping call are free, while the discovery phase is paid. If you proceed with development, the discovery fee is adjusted against the project cost.",
         "items": [],
         "cta": {
           "primary": "Discuss Your MVP Idea",
@@ -20288,7 +20288,7 @@ export const subServicesMd = [
       },
       {
         "heading": "How Long Does It Take to Build an MVP?",
-        "body": "A typical Clickmasters MVP project takes 8–16 weeks. This is a general guide, not a fixed promise: the schedule depends on features, platforms, integrations and decisions. A simple booking tool has a very different scope from a two-sided marketplace with buyer and seller accounts, apps, messaging and split payments. Progress also depends on quick decisions, ready content and data, and third-party approvals. Ask your development partner how progress is shared, when you can review the work and how scope changes are handled.",
+        "body": "A typical Clickmasters MVP project takes 8–16 weeks. This is a general guide, not a fixed promise: the schedule depends on features, platforms, integrations and decisions. The main stages are discovery, planning and design, development, testing, launch and post-launch improvements. A simple booking tool has a very different scope from a two-sided marketplace with buyer and seller accounts, apps, messaging and split payments. Progress also depends on quick decisions, ready content and data, and third-party approvals. Ask your development partner how progress is shared, when you can review the work and how scope changes are handled.",
         "items": [],
         "cta": null
       },
@@ -20352,16 +20352,19 @@ export const subServicesMd = [
       },
       {
         "heading": "Book an MVP Consultation",
-        "body": "A consultation lets you explain your idea and discuss the best way to test it. The right first step may be a proof of concept, a prototype, an MVP or an existing product. To prepare, think about three things: If a custom MVP is suitable, we can use this information to prepare a project estimate.",
+        "body": "A consultation lets you explain your idea and discuss the best way to test it. The right first step may be a proof of concept, a prototype, an MVP or an existing product. To prepare, think about three things: We can use this information to discuss the scope and options. If a custom MVP is suitable, the requirements can be used to prepare a project estimate.",
         "items": [
           "Your main question — what must the product prove? For example, will customers pay to use your booking service?",
           "Your first users — who are they, and how can you reach a small group to test the product?",
           "Your requirements and limits — which features seem essential? Do you need integrations, AI, mobile apps or specific data protection? What budget do you have in mind?"
         ],
-        "cta": null
+        "cta": {
+          "primary": "Discuss Your MVP Idea",
+          "secondary": null
+        }
       },
       {
-        "heading": "Ready to Validate Before You Build?",
+        "heading": "Validate Before You Build",
         "body": "An MVP is a practical way to test a product idea before investing in a complete platform. Keep the scope focused and test demand with real users. Start by writing down the problem your product solves and who needs it.",
         "items": [],
         "cta": {
