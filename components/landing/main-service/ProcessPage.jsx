@@ -500,7 +500,7 @@ export function ProcessPage({ serviceData }) {
                     className="bg-accent text-white "
                     type="button"
                     href="/contact">
-                    Get a free quote</Button>
+                    {serviceData?.processCtaText || "Get a free quote"}</Button>
                 </div>
               </motion.div>
             </div>

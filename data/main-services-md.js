@@ -4542,18 +4542,18 @@ export const mainServicesMd = [
       "software development",
       "software development services",
       "software development services UK",
-      "bespoke software development services UK",
+      "custom software development services UK",
       "AI software development services",
       "software development services for startups"
     ],
     "intro": [
       "Looking for reliable software development services to support your business? Clickmasters builds custom applications, digital products and business platforms around your organisation's requirements.",
-      "Our software development services cover everything from early-stage product ideas and MVPs to bespoke applications and enterprise platforms. We work with you to understand your objectives, plan the right technical approach and develop software that supports your users and business processes."
+      "Our software development services cover everything from early-stage product ideas and MVPs to custom applications and enterprise platforms. We work with you to understand your objectives, plan the right technical approach and develop software that supports your users and business processes."
     ],
     "sections": [
       {
         "heading": "Custom Software Development Services",
-        "body": "Off-the-shelf software does not always fit the way a business operates. Our custom software development services focus on building applications around your specific workflows, users and functional requirements. Our bespoke software development services can include:\n\nWhether you need a new business application or want to improve an existing system, we plan the solution around its intended purpose and long-term maintenance needs. [Explore our custom software development services](/software-development/custom-software-development).",
+        "body": "Off-the-shelf software does not always fit the way a business operates. Our custom software development services focus on building applications around your specific workflows, users and functional requirements. Our custom software development services can include:\n\nWhether you need a new business application or want to improve an existing system, we plan the solution around its intended purpose and long-term maintenance needs. [Explore our custom software development services](/software-development/custom-software-development).",
         "items": [
           "Custom business applications",
           "Workflow and process automation",
@@ -4658,7 +4658,8 @@ export const mainServicesMd = [
       {
         "heading": "Our Software Development Process",
         "body": "We use a structured development approach to connect business requirements with technical decisions and deliver software that meets the agreed scope.",
-        "items": []
+        "items": [],
+        "showProcessSteps": true
       },
       {
         "heading": "Software Security, Quality and Reliability",
@@ -4705,10 +4706,6 @@ export const mainServicesMd = [
         "answer": "Software development services include planning, designing, building, testing and maintaining software applications. Depending on your requirements, this can involve custom applications, web and mobile development, API integrations and enterprise platforms."
       },
       {
-        "question": "What is the difference between custom and bespoke software development services?",
-        "answer": "Both custom and bespoke software development services focus on building software around specific business requirements. Rather than relying entirely on off-the-shelf products, the application is designed around your organisation's workflows, users and operational needs."
-      },
-      {
         "question": "Do you provide software development services in the UK?",
         "answer": "Yes. Clickmasters provides software development services in the UK for businesses looking to build custom applications, business platforms and digital products. Our published projects cover financial services, healthcare, public services and other business sectors."
       },
@@ -4729,8 +4726,8 @@ export const mainServicesMd = [
         "answer": "If you are searching for software development services near me, Clickmasters can discuss your project remotely, wherever you are based in the UK. Contact our team to discuss your requirements and explore how we can support your business, even if our team is not physically near you."
       },
       {
-        "question": "How much do bespoke software development services in the UK cost?",
-        "answer": "The cost of bespoke software development services in the UK depends on the project's functionality, complexity, integrations and delivery requirements. Our published starting prices are £8,000 for an MVP, £25,000 for a custom application and £60,000 for an enterprise platform."
+        "question": "How much do custom software development services in the UK cost?",
+        "answer": "The cost of custom software development services in the UK depends on the project's functionality, complexity, integrations and delivery requirements. Our published starting prices are £8,000 for an MVP, £25,000 for a custom application and £60,000 for an enterprise platform."
       },
       {
         "question": "How do I choose a custom software development company in the UK?",

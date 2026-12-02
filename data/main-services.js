@@ -214,9 +214,9 @@ export const mainServicesData = {
     // Render the SEO title exactly as supplied (no " | Clickmasters" suffix).
     metaTitleExact: true,
     metaDescription: 'Bring your idea to life with software development services in UK. Work with a team focused on building software around the way your business works.',
-    metaKeywords: ["software development", "software development services", "software development services UK", "bespoke software development services UK", "AI software development services", "software development services for startups"],
+    metaKeywords: ["software development", "software development services", "software development services UK", "custom software development services UK", "AI software development services", "software development services for startups"],
     tagline: 'Build software around the way your business works.',
-    description: "Clickmasters builds custom applications, digital products and business platforms around your organisation's requirements — from MVPs to bespoke applications and enterprise platforms.",
+    description: "Clickmasters builds custom applications, digital products and business platforms around your organisation's requirements — from MVPs to custom applications and enterprise platforms.",
     heroBadge: 'Trusted by 50+ UK & international businesses',
     heroImage: 'https://images.unsplash.com/photo-1675627451054-99b6c760b6d2?q=80&w=1332&auto=format&fit=crop',
     // Stats are shown in the page's stats cards; don't repeat them as a hero bar.
@@ -225,6 +225,10 @@ export const mainServicesData = {
     heroWavesBelowContent: true,
     // Let the hero text column use the empty space on the right.
     heroWideText: true,
+    // Process section button label (other pages keep the default).
+    processCtaText: 'Get a quote',
+    // Hide the "Details" chapter heading (its cards stay visible).
+    hideDetailsHeading: true,
     stats: [
       { value: "200+", label: "Projects Delivered" },
       { value: "50+", label: "Clients Served" },
