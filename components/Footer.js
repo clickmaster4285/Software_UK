@@ -173,12 +173,6 @@ export default function Footer() {
               </Link>
             ))}
           </div>
-
-          <div className="flex items-center gap-6">
-            <p className="text-white/60 font-body text-sm captitalize  tracking-wide">
-              © 2026 clickmasters software company
-            </p>
-          </div>
         </div>
       </div>
     </footer>
