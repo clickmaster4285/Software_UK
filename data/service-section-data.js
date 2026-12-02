@@ -29,7 +29,7 @@ export const SERVICE_SECTION_DATA = {
         'Feature definition', 'Core application development', 'Database & API development', 'Testing & deployment',
       ]),
       tier('Custom Application Development', 'From £25,000', 'Business applications built around your workflows and users', 'First release typically 3–6 months', [
-        'Bespoke business logic', 'Third-party integrations', 'Role-based access', 'Testing & handover',
+        'Custom business logic', 'Third-party integrations', 'Role-based access', 'Testing & handover',
       ]),
       tier('Enterprise Platform Development', 'From £60,000', 'Complex workflows, multiple user roles and system integrations', 'Scoped during discovery', [
         'Multi-role workflows', 'System integration', 'Data management', 'Phased delivery',

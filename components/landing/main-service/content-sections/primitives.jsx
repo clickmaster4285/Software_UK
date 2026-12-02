@@ -212,6 +212,52 @@ export function ProseBlock({ section, tables, index }) {
   );
 }
 
+/** Full-width section: intro text followed by every process step. */
+export function ProcessStepsBlock({ section, index }) {
+  const steps = section.processSteps || [];
+  return (
+    <article className="w-full scroll-mt-36 rounded-2xl border border-border/70 bg-white p-6 md:p-8 shadow-[0_1px_10px_rgba(0,0,0,0.03)]">
+      <div className="flex items-start gap-3">
+        <span
+          className="mt-1 flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-accent/10 font-heading text-xs font-bold tabular-nums text-accent"
+          aria-hidden
+        >
+          {String(index + 1).padStart(2, '0')}
+        </span>
+        <div className="min-w-0">
+          <h3 className="font-heading text-xl md:text-2xl font-bold text-text-primary leading-snug tracking-tight text-balance">
+            {section.heading}
+          </h3>
+          <div className="mt-4">
+            <RenderedBody body={section.body} cta={section.cta} />
+          </div>
+        </div>
+      </div>
+      <ol className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+        {steps.map((step, i) => (
+          <li
+            key={`${step.title}-${i}`}
+            className="flex h-full flex-col rounded-xl border border-border/70 bg-surface/60 p-5 transition-colors duration-200 hover:border-accent/30"
+          >
+            <span className="font-heading text-xs font-bold uppercase tracking-[0.1em] text-accent">
+              Step {step.step || i + 1}
+            </span>
+            <h4 className="mt-2 font-heading text-base md:text-[1.05rem] font-bold text-text-primary leading-snug tracking-tight">
+              {step.title}
+            </h4>
+            {step.description && (
+              <p
+                className="mt-2 font-body text-sm md:text-[0.95rem] text-text-body leading-snug [&_a]:text-accent [&_a]:font-medium [&_a:hover]:underline"
+                dangerouslySetInnerHTML={{ __html: linkifyMarkdown(step.description) }}
+              />
+            )}
+          </li>
+        ))}
+      </ol>
+    </article>
+  );
+}
+
 /** Default body renderer: compact tiles in a grid, longer copy as prose. */
 export function DefaultGroupBody({ sections, tables = [], gridClassName }) {
   const stream = [];
@@ -219,7 +265,13 @@ export function DefaultGroupBody({ sections, tables = [], gridClassName }) {
   sections.forEach((section, i) => {
     const matchedTables = tables.filter((t) => t.title === section.heading);
     const entry = { section, tables: matchedTables, index: i };
-    if (isCompactSection(section) && matchedTables.length === 0) {
+    if (section.processSteps?.length) {
+      if (buf.length) {
+        stream.push({ type: 'grid', items: buf });
+        buf = [];
+      }
+      stream.push({ type: 'process', ...entry });
+    } else if (isCompactSection(section) && matchedTables.length === 0) {
       buf.push(entry);
     } else {
       if (buf.length) {
@@ -253,6 +305,15 @@ export function DefaultGroupBody({ sections, tables = [], gridClassName }) {
             </div>
           );
         }
+        if (block.type === 'process') {
+          return (
+            <ProcessStepsBlock
+              key={`${block.section.heading}-${block.index}`}
+              section={block.section}
+              index={block.index}
+            />
+          );
+        }
         return (
           <ProseBlock
             key={`${block.section.heading}-${block.index}`}
@@ -273,18 +334,21 @@ export function ChapterShell({
   children,
   orphanTables = [],
   className = '',
+  hideHeading = false,
 }) {
   return (
     <section id={chapterId} data-chapter={label} className={`scroll-mt-36 ${className}`}>
-      <header className="mb-6 md:mb-8 max-w-3xl">
-        <h2
-          className="font-heading text-2xl md:text-3xl font-bold text-text-primary tracking-tight"
-          {...(isFirst ? { id: 'content-sections-heading' } : {})}
-        >
-          {label}
-        </h2>
-        <div className="mt-3 h-1 w-12 rounded-full bg-accent" aria-hidden />
-      </header>
+      {!hideHeading && (
+        <header className="mb-6 md:mb-8 max-w-3xl">
+          <h2
+            className="font-heading text-2xl md:text-3xl font-bold text-text-primary tracking-tight"
+            {...(isFirst ? { id: 'content-sections-heading' } : {})}
+          >
+            {label}
+          </h2>
+          <div className="mt-3 h-1 w-12 rounded-full bg-accent" aria-hidden />
+        </header>
+      )}
 
       {children}
 

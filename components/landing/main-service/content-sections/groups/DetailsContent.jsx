@@ -9,6 +9,7 @@ export default function DetailsContent({
   orphanTables,
   chapterId,
   isFirst,
+  hideHeading,
 }) {
   const total = sections.length;
   const oddLast = total % 2 === 1;
@@ -18,6 +19,7 @@ export default function DetailsContent({
       label="Details"
       chapterId={chapterId}
       isFirst={isFirst}
+      hideHeading={hideHeading}
       orphanTables={orphanTables}
     >
       <div className="grid gap-4 sm:grid-cols-2">

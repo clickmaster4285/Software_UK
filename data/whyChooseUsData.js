@@ -95,8 +95,8 @@ export const WHY_CHOOSE_US_BY_SLUG = {
       ),
       b(
         "Building",
-        "Bespoke Solutions",
-        "Our approach to bespoke software development services is based on your organisation's workflows and functionality rather than forcing your requirements into a standard product.",
+        "Custom Solutions",
+        "Our approach to custom software development services is based on your organisation's workflows and functionality rather than forcing your requirements into a standard product.",
         ["Your Workflows", "Your Functionality", "No Forced Templates"]
       ),
       b(

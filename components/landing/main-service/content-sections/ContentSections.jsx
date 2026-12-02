@@ -30,7 +30,7 @@ export const GROUP_COMPONENTS = {
   Details: DetailsContent,
 };
 
-function ChapterLayout({ orderedGroups, groups, tableGroups }) {
+function ChapterLayout({ orderedGroups, groups, tableGroups, hiddenHeadings = [] }) {
   const reduce = useReducedMotion();
   const baseId = useId();
   const [active, setActive] = useState(orderedGroups[0]);
@@ -109,6 +109,7 @@ function ChapterLayout({ orderedGroups, groups, tableGroups }) {
                 orphanTables={orphanTables}
                 chapterId={`${baseId}-chapter-${slugChapter(label)}`}
                 isFirst={chapterIdx === 0}
+                hideHeading={hiddenHeadings.includes(label)}
               />
             </motion.div>
           );
@@ -153,7 +154,13 @@ export function ContentSections({ serviceData }) {
   const pageCta = normalizePageCta(serviceData?.cta);
 
   // Attach / complete CTAs on closing sections from page-level MD labels
-  const sections = (serviceData?.sections || []).map((s) => {
+  const processSteps = Array.isArray(serviceData?.process) ? serviceData.process : [];
+  const sections = (serviceData?.sections || []).map((raw) => {
+    // Sections flagged in the data show the page's process steps full width.
+    const s =
+      raw.showProcessSteps && processSteps.length > 0
+        ? { ...raw, processSteps }
+        : raw;
     const isClosing =
       /^ready to |^let.?s |final cta|next step|get started|talk to us/i.test(
         s.heading || ''
@@ -213,6 +220,7 @@ export function ContentSections({ serviceData }) {
             orderedGroups={orderedGroups}
             groups={groups}
             tableGroups={tableGroups}
+            hiddenHeadings={serviceData?.hideDetailsHeading ? ['Details'] : []}
           />
         ) : (
           <FlatDocument sections={sections} tables={tables} />
