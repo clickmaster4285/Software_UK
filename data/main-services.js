@@ -214,7 +214,8 @@ export const mainServicesData = {
     // Render the SEO title exactly as supplied (no " | Clickmasters" suffix).
     metaTitleExact: true,
     metaDescription: 'Bring your idea to life with software development services in UK. Work with a team focused on building software around the way your business works.',
-    metaKeywords: ["software development", "software development services", "software development services UK", "custom software development services UK", "AI software development services", "software development services for startups"],
+    // No meta keywords tag on this page.
+    noMetaKeywords: true,
     tagline: 'Build software around the way your business works.',
     description: "Clickmasters builds custom applications, digital products and business platforms around your organisation's requirements — from MVPs to custom applications and enterprise platforms.",
     heroBadge: 'Trusted by 50+ UK & international businesses',
@@ -227,8 +228,14 @@ export const mainServicesData = {
     heroWideText: true,
     // Process section button label (other pages keep the default).
     processCtaText: 'Get a quote',
+    processCtaHref: '/contact',
     // Hide the "Details" chapter heading (its cards stay visible).
     hideDetailsHeading: true,
+    // Number content sections in page order (no restart per chapter).
+    continuousSectionNumbering: true,
+    // Hide the "Recognition / Leading Brands" section.
+    hideTrustedClients: true,
+    caseStudiesHeading: 'Recent success stories',
     stats: [
       { value: "200+", label: "Projects Delivered" },
       { value: "50+", label: "Clients Served" },

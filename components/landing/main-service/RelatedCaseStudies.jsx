@@ -8,7 +8,7 @@ import { filterCaseStudyCardsForService } from '@/lib/case-study-public';
  * Lightweight related case-study links for main-service pages.
  * Always renders static hrefs in the initial HTML for crawlable inlinks.
  */
-export default function RelatedCaseStudies({ serviceName, serviceSlug, limit = 5 }) {
+export default function RelatedCaseStudies({ serviceName, serviceSlug, heading, limit = 5 }) {
   const studies = filterCaseStudyCardsForService(serviceName || serviceSlug, limit);
 
   if (!studies.length) return null;
@@ -19,7 +19,7 @@ export default function RelatedCaseStudies({ serviceName, serviceSlug, limit = 5
         <div className="mb-10 max-w-3xl">
           <span className="section-label">Case Studies</span>
           <h2 className="mt-4 font-heading text-3xl font-bold tracking-tight text-primary md:text-4xl">
-            Related success stories
+            {heading || 'Related success stories'}
           </h2>
           <p className="mt-3 text-base text-text-muted md:text-lg">
             Explore recent projects connected to {serviceName || 'this service'} — outcomes, stack, and delivery approach.

@@ -4538,14 +4538,6 @@ export const mainServicesMd = [
     "url": "https://clickmasterssoftwaredevelopmentcompany.co.uk/software-development",
     "metaTitle": "Software Development Services UK | Build Better Software",
     "metaDescription": "Bring your idea to life with software development services in UK. Work with a team focused on building software around the way your business works.",
-    "metaKeywords": [
-      "software development",
-      "software development services",
-      "software development services UK",
-      "custom software development services UK",
-      "AI software development services",
-      "software development services for startups"
-    ],
     "intro": [
       "Looking for reliable software development services to support your business? Clickmasters builds custom applications, digital products and business platforms around your organisation's requirements.",
       "Our software development services cover everything from early-stage product ideas and MVPs to custom applications and enterprise platforms. We work with you to understand your objectives, plan the right technical approach and develop software that supports your users and business processes."
@@ -4664,32 +4656,38 @@ export const mainServicesMd = [
       {
         "heading": "Software Security, Quality and Reliability",
         "body": "Security and quality need to be considered throughout development. Depending on the application, this can involve authentication, access control, data protection, secure API communication, input validation, testing, monitoring and backup requirements.\n\nFor projects involving personal or sensitive information, relevant data protection responsibilities — including UK GDPR where applicable — should be considered as part of the project requirements.",
-        "items": []
+        "items": [],
+        "fullWidth": true
       },
       {
         "heading": "Scalable and Maintainable Software",
         "body": "Software should be designed around its expected usage and future development needs. We consider application structure, database design, API performance, integrations, infrastructure and ongoing maintenance when planning a solution.\n\nNot every project needs a complex architecture. Our approach is to select a technical solution appropriate to the actual requirements.",
-        "items": []
+        "items": [],
+        "fullWidth": true
       },
       {
         "heading": "Software Development Services in the UK",
         "body": "UK organisations work across different industries, each with its own users, systems and operational requirements. Our published projects demonstrate experience in areas including financial services, public services, healthcare and legal technology. Relevant project considerations can include data protection, accessibility, system integration and the needs of UK users.\n\nExamples include, in financial services, our [Open Banking AISP Platform for a UK FinTech Startup](/case-studies/open-banking-aisp-platform-fintech); in public services, the [GovTech Local Authority Housing Benefits Digital Service](/case-studies/govtech-local-authority-housing-benefits); and in healthcare, the [AI Wound Assessment Platform for UK Community Nursing](/case-studies/medtech-ai-wound-assessment-community).",
-        "items": []
+        "items": [],
+        "fullWidth": true
       },
       {
         "heading": "Software Development Pricing",
         "body": "Software development costs depend on functionality, project scope, integrations and technical complexity. Our published starting prices are from £8,000 for MVP development, from £25,000 for custom application development and from £60,000 for enterprise platform development.\n\nThese are starting prices, not fixed quotes. Final costs depend on the requirements agreed during project discovery and planning.",
-        "items": []
+        "items": [],
+        "fullWidth": true
       },
       {
         "heading": "Selected UK Case Studies",
         "body": "Our published case studies demonstrate software projects across financial services, public services, healthcare and legal technology.\n\nAI-Powered Document Intelligence — UK Law Firm. This project involved developing an AI-powered document intelligence solution for a UK law firm. The work included confidential legal documents, a self-hosted large language model and a retrieval architecture for document-based information retrieval, with human review and auditability built into legal workflows. [Read the AI Document Intelligence case study](/case-studies/ai-document-intelligence-law-firm).\n\nOpen Banking AISP Platform for UK FinTech Startup. This project involved developing an Open Banking AISP platform for a UK FinTech startup. The work addressed Open Banking integration, user consent, data protection and cloud infrastructure considerations. [Read the Open Banking AISP Platform case study](/case-studies/open-banking-aisp-platform-fintech).\n\nGovTech Local Authority Housing Benefits Digital Service. This project involved a digital housing benefits service for a UK local authority. The work considered public-service user journeys, accessibility and integration with relevant government services, including the GOV.UK Design System. [Read the Local Authority Housing Benefits case study](/case-studies/govtech-local-authority-housing-benefits).\n\nAI Wound Assessment Platform — UK Community Nursing. This project involved an AI-assisted wound assessment platform for a UK community nursing context. The solution combined a mobile application, AI-assisted image analysis and healthcare integration considerations while retaining human clinical decision-making. [Read the AI Wound Assessment case study](/case-studies/medtech-ai-wound-assessment-community).",
-        "items": []
+        "items": [],
+        "fullWidth": true
       },
       {
         "heading": "Discuss Your Software Development Project",
         "body": "Whether you are planning a new application, building an MVP, modernising an existing system or exploring AI development, the first step is understanding what your software needs to achieve.\n\nShare your requirements with Clickmasters so we can discuss the functionality, technical considerations and potential next steps. You can reach us by email at sales@clickmasterssoftwaredevelopmentcompany.co.uk or by phone on +44 7988 576086.",
-        "items": []
+        "items": [],
+        "fullWidth": true
       }
     ],
     "tables": [],
@@ -4891,27 +4889,33 @@ export const mainServicesMd = [
     "industries": [
       {
         "name": "Financial Services and FinTech",
-        "description": "Applications can support financial workflows, customer onboarding, secure data exchange and integration with external services."
+        "description": "Applications can support financial workflows, customer onboarding, secure data exchange and integration with external services.",
+        "href": "/industries/fintech-software-development"
       },
       {
         "name": "Healthcare and MedTech",
-        "description": "Healthcare software needs careful consideration of user workflows, information handling, integrations and appropriate human oversight."
+        "description": "Healthcare software needs careful consideration of user workflows, information handling, integrations and appropriate human oversight.",
+        "href": "/industries/healthtech-software-development"
       },
       {
         "name": "Government and Public Services",
-        "description": "Public-service applications need to consider accessibility, service users, operational processes and relevant government systems."
+        "description": "Public-service applications need to consider accessibility, service users, operational processes and relevant government systems.",
+        "href": "/industries/govtech-software-development"
       },
       {
         "name": "Legal Services",
-        "description": "Legal technology can support document workflows, information retrieval and internal processes while considering confidentiality and access controls."
+        "description": "Legal technology can support document workflows, information retrieval and internal processes while considering confidentiality and access controls.",
+        "href": "/industries/legaltech-software-development"
       },
       {
         "name": "Retail and E-commerce",
-        "description": "Retail applications can support product management, customer experiences, order workflows and business system integrations."
+        "description": "Retail applications can support product management, customer experiences, order workflows and business system integrations.",
+        "href": "/industries/ecommerce-software-development"
       },
       {
         "name": "Business and Professional Services",
-        "description": "Business software can help organisations manage operations, information, reporting and customer-facing processes."
+        "description": "Business software can help organisations manage operations, information, reporting and customer-facing processes.",
+        "href": "/industries"
       }
     ],
     "childServices": [],

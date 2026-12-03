@@ -1,6 +1,6 @@
 'use client';
 
-import { ChapterShell, CompactCard } from '../primitives';
+import { ChapterShell, CompactCard, ProseBlock } from '../primitives';
 
 /** Details only — 2-column grid; odd last card spans full width. */
 export default function DetailsContent({
@@ -25,6 +25,14 @@ export default function DetailsContent({
       <div className="grid gap-4 sm:grid-cols-2">
         {sections.map((section, i) => {
           const isLastOdd = oddLast && i === total - 1;
+          const sectionTables = (tables || []).filter((t) => t.title === section.heading);
+          if (section.fullWidth) {
+            return (
+              <div key={`${section.heading}-${i}`} className="sm:col-span-2">
+                <ProseBlock section={section} tables={sectionTables} index={i} />
+              </div>
+            );
+          }
           return (
             <div
               key={`${section.heading}-${i}`}
@@ -32,7 +40,7 @@ export default function DetailsContent({
             >
               <CompactCard
                 section={section}
-                tables={(tables || []).filter((t) => t.title === section.heading)}
+                tables={sectionTables}
                 index={i}
               />
             </div>

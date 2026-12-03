@@ -16,6 +16,7 @@ import {
   Clock,
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import Link from "next/link";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -496,11 +497,19 @@ export function ProcessPage({ serviceData }) {
                   ))}
                 </nav>
                 <div className="pt-2 flex items-center justify-center  ">
-                  <Button
-                    className="bg-accent text-white "
-                    type="button"
-                    href="/contact">
-                    {serviceData?.processCtaText || "Get a free quote"}</Button>
+                  {serviceData?.processCtaHref ? (
+                    <Button asChild className="bg-accent text-white ">
+                      <Link href={serviceData.processCtaHref}>
+                        {serviceData?.processCtaText || "Get a free quote"}
+                      </Link>
+                    </Button>
+                  ) : (
+                    <Button
+                      className="bg-accent text-white "
+                      type="button"
+                      href="/contact">
+                      {serviceData?.processCtaText || "Get a free quote"}</Button>
+                  )}
                 </div>
               </motion.div>
             </div>

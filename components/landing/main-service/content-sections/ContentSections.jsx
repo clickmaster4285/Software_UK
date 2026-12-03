@@ -2,7 +2,14 @@
 
 import { useEffect, useId, useRef, useState } from 'react';
 import { motion, useReducedMotion } from 'framer-motion';
-import { groupServiceContent, slugChapter, normalizePageCta, normalizeCtaLabel } from './lib';
+import {
+  groupServiceContent,
+  slugChapter,
+  normalizePageCta,
+  normalizeCtaLabel,
+  assignGroup,
+  GROUP_ORDER,
+} from './lib';
 import { DefaultGroupBody, ContentCtaButtons } from './primitives';
 import ContentJumpNav from './ContentJumpNav';
 import OverviewContent from './groups/OverviewContent';
@@ -155,7 +162,7 @@ export function ContentSections({ serviceData }) {
 
   // Attach / complete CTAs on closing sections from page-level MD labels
   const processSteps = Array.isArray(serviceData?.process) ? serviceData.process : [];
-  const sections = (serviceData?.sections || []).map((raw) => {
+  const attached = (serviceData?.sections || []).map((raw) => {
     // Sections flagged in the data show the page's process steps full width.
     const s =
       raw.showProcessSteps && processSteps.length > 0
@@ -184,6 +191,18 @@ export function ContentSections({ serviceData }) {
     }
     return s;
   });
+
+  // Optionally number sections in the order they appear on the page
+  // (chapter order, then position within the chapter) instead of
+  // restarting at 01 in every chapter.
+  let sections = attached;
+  if (serviceData?.continuousSectionNumbering) {
+    const pageOrder = attached
+      .map((s, i) => ({ i, g: GROUP_ORDER.indexOf(assignGroup(s.heading || '')) }))
+      .sort((a, b) => a.g - b.g || a.i - b.i);
+    const numberOf = new Map(pageOrder.map((o, n) => [o.i, n + 1]));
+    sections = attached.map((s, i) => ({ ...s, displayNumber: numberOf.get(i) }));
+  }
 
   const hasSections = sections?.length > 0;
   const hasTables = tables?.length > 0;
