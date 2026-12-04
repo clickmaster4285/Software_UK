@@ -51,7 +51,8 @@ export default function BlogListClient({ erpPosts = [] }) {
       </section>
 
       <section className="py-24 bg-surface">
-        <div className="container">
+        {/* Same content width as the service pages (e.g. /software-development) */}
+        <div className="mx-auto max-w-[96vw] lg:max-w-[90vw] px-4 sm:px-6 lg:px-8">
           {isLoading ? (
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
               {[1, 2, 3, 4, 5, 6].map(i => (

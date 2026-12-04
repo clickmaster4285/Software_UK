@@ -121,14 +121,17 @@ function FaqItem({ item, index, isOpen, onToggle }) {
   );
 }
 
-export function FaqSection({ faqs: customFaqs, serviceTitle, subtitle }) {
+// Optional props for reuse outside service pages (e.g. blog posts):
+// `title` overrides the headline, `subtitle={null}` hides the intro line and
+// `showActions={false}` hides the contact / all-FAQs buttons.
+export function FaqSection({ faqs: customFaqs, serviceTitle, subtitle, title, showActions = true }) {
   const displayFaqs =
     customFaqs?.length > 0 ? customFaqs : DEFAULT_FAQS;
   const [openIndex, setOpenIndex] = useState(0);
 
-  const headline = serviceTitle
-    ? `${serviceTitle} — FAQs`
-    : "Frequently asked questions";
+  const headline =
+    title ||
+    (serviceTitle ? `${serviceTitle} — FAQs` : "Frequently asked questions");
 
   return (
     <section
@@ -200,11 +203,14 @@ export function FaqSection({ faqs: customFaqs, serviceTitle, subtitle }) {
               {headline}
             </h2>
 
-            <p className="mt-4 text-base text-white/65 font-body leading-relaxed">
-              {subtitle ||
-                "Straight answers on scope, timelines, and how we work — before you book a call."}
-            </p>
+            {subtitle !== null && (
+              <p className="mt-4 text-base text-white/65 font-body leading-relaxed">
+                {subtitle ||
+                  "Straight answers on scope, timelines, and how we work — before you book a call."}
+              </p>
+            )}
 
+            {showActions && (
             <div className="mt-8 flex flex-col gap-3 sm:flex-row lg:flex-col">
               <Button
                 asChild
@@ -227,6 +233,7 @@ export function FaqSection({ faqs: customFaqs, serviceTitle, subtitle }) {
                 </Link>
               </Button>
             </div>
+            )}
 
             <p className="mt-8 hidden lg:flex items-center gap-2 text-xs text-white/40 font-body">
               <span className="inline-block h-1.5 w-1.5 rounded-full bg-accent" />
