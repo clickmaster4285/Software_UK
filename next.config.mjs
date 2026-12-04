@@ -62,6 +62,13 @@ const nextConfig = {
       { source: '/blockchain-web3/:path*', destination: '/blockchain-and-web3/:path*', permanent: true },
       { source: '/support-outsourcing', destination: '/support-and-outsourcing', permanent: true },
       { source: '/support-outsourcing/:path*', destination: '/support-and-outsourcing/:path*', permanent: true },
+      // Blog post moved to its descriptive URL — explicit 301 (permanent: true would send 308).
+      // trailingSlash is false, so the canonical destination has no trailing slash.
+      {
+        source: '/blog/choose-software-company-uk',
+        destination: '/blog/how-to-choose-a-software-development-company-in-the-uk',
+        statusCode: 301,
+      },
       // Near-duplicate /industries/{slug}-{industry}[-N] aliases → lowest P-number slug
       ...industrySlugRedirects,
     ];
