@@ -2,7 +2,11 @@
 // Static blog post: "How to Choose a Software Development Company in the UK".
 // Takes precedence over the dynamic /blog/[id] route for this slug.
 import Link from 'next/link';
-import { ArrowLeft, Calendar } from 'lucide-react';
+import { Calendar } from 'lucide-react';
+import { FaqSection } from '@/components/landing/main-service/FaqSection';
+
+// Same content width as the service pages (e.g. /software-development).
+const WIDE = 'mx-auto max-w-[96vw] lg:max-w-[90vw] px-4 sm:px-6 lg:px-8';
 
 const SITE = 'https://clickmasterssoftwaredevelopmentcompany.co.uk';
 // The site runs with Next's default trailingSlash: false, so
@@ -282,8 +286,9 @@ export default function ChooseSoftwareCompanyUkPage() {
         </div>
       </section>
 
+      <article>
       <div className="bg-linear-to-b from-white to-slate-50 py-16 md:py-24">
-        <article className="container max-w-4xl">
+        <div className={WIDE}>
           <div className="rounded-3xl border border-slate-200 bg-white p-8 md:p-12 shadow-lg">
             {/* Intro */}
             <p className="font-body text-xl leading-relaxed text-text-body">
@@ -299,7 +304,7 @@ export default function ChooseSoftwareCompanyUkPage() {
               unclear price, or a contract that leaves the code with the supplier.
             </P>
 
-            <H2>Step 1: Define Your Requirements Before You Contact Anyone</H2>
+            <H2>Define Your Requirements Before You Contact Anyone</H2>
             <P>
               Start with the problem, not the technology. Write down what is not working today, who will use
               the new software, and what it must do on day one. A short written brief makes every quote you
@@ -318,7 +323,7 @@ export default function ChooseSoftwareCompanyUkPage() {
               company can ask you sharp questions — and a weak one cannot hide behind a generic proposal.
             </P>
 
-            <H2>Step 2: Build a Shortlist and Check You Are Comparing the Right Type of Company</H2>
+            <H2>Build a Shortlist and Check You Are Comparing the Right Type of Company</H2>
             <P>
               &quot;Software company&quot; covers very different businesses. A product vendor sells the same tool to
               everyone; a software development company builds to one client&apos;s requirements. Shortlist only
@@ -340,10 +345,11 @@ export default function ChooseSoftwareCompanyUkPage() {
               <Link href="/software-development/mvp-development" className={linkClass}>MVP development</Link>{' '}
               when you need a first version to test, SaaS product development for a subscription product, and
               enterprise software development for larger platforms with many users and integrations. Link the
-              type you need to the brief you wrote in Step 1 before you compare prices.
+              type you need to the brief you wrote in Define Your Requirements Before You Contact Anyone
+              before you compare prices.
             </P>
 
-            <H2>Step 3: Check Portfolio, Case Studies and References</H2>
+            <H2>Check Portfolio, Case Studies and References</H2>
             <P>
               Look for evidence, not adjectives. Words such as &quot;experienced&quot;, &quot;trusted&quot; and
               &quot;industry-leading&quot; cost nothing to write. Published case studies, demonstrations of finished
@@ -361,7 +367,7 @@ export default function ChooseSoftwareCompanyUkPage() {
               price should reflect that.
             </P>
 
-            <H2>Step 4: Assess the Delivery Process and Communication</H2>
+            <H2>Assess the Delivery Process and Communication</H2>
             <P>
               Ask the company to walk you through a project from first call to launch, in order. A clear
               process is easy to describe: discovery and requirements, solution design with wireframes or a
@@ -380,7 +386,7 @@ export default function ChooseSoftwareCompanyUkPage() {
               conversation is with a salesperson, note that.
             </P>
 
-            <H2>Step 5: Check Security, Compliance and Accessibility</H2>
+            <H2>Check Security, Compliance and Accessibility</H2>
             <P>
               Security is not a feature to add at the end. The Cyber Security Breaches Survey 2025/26 found
               that 43% of UK businesses identified a breach or attack in the previous 12 months, so ask how the
@@ -413,7 +419,7 @@ export default function ChooseSoftwareCompanyUkPage() {
               developer and which remain with you once the software is live.
             </P>
 
-            <H2>Step 6: Compare Pricing Models and Total Cost</H2>
+            <H2>Compare Pricing Models and Total Cost</H2>
             <P>
               Compare the model as well as the number. The same project can be quoted four ways, and each model
               puts the risk of change in a different place.
@@ -436,7 +442,7 @@ export default function ChooseSoftwareCompanyUkPage() {
               for your brief against the same written requirements.
             </P>
 
-            <H2>Step 7: Confirm Ownership, IP and Handover Before You Sign</H2>
+            <H2>Confirm Ownership, IP and Handover Before You Sign</H2>
             <P>
               Under UK copyright law, the first owner of copyright in code is generally its author, or the
               author&apos;s employer. When an external company builds your software, copyright does not pass to
@@ -454,7 +460,7 @@ export default function ChooseSoftwareCompanyUkPage() {
               plainly in its standard agreement is telling you something about how it works.
             </P>
 
-            <H2>Step 8: Check What Happens After Launch</H2>
+            <H2>Check What Happens After Launch</H2>
             <P>
               Software needs care from the week it goes live: bug fixes, security patches, dependency updates
               and small improvements. Ask what support is included, what it costs after any initial period, how
@@ -488,8 +494,7 @@ export default function ChooseSoftwareCompanyUkPage() {
 
             <H2>Clickmasters: A Worked Example of What to Look For</H2>
             <P>
-              Use the steps above on any company — including this one.{' '}
-              <Link href="/" className={linkClass}>Clickmasters</Link> is a London-based software development
+              Use the steps above on any company — including this one. Clickmasters is a London-based software development
               company that designs, builds and supports custom software for startups, SMEs and mid-market
               organisations across England, Scotland, Wales and Northern Ireland. Workshops are held in person
               in London or remotely. Its services, each described on its own page, are:
@@ -533,7 +538,7 @@ export default function ChooseSoftwareCompanyUkPage() {
               desktop application development and microservices architecture.
             </P>
             <P>
-              Its published process follows the pattern Step 4 describes: discovery, UX and UI design with
+              Its published process follows the pattern Assess the Delivery Process and Communication describes: discovery, UX and UI design with
               clickable prototypes, agile development with working software demonstrated every two weeks,
               quality assurance including security and accessibility testing, a staged launch, and support and
               continuous improvement afterwards. Its stated security approach covers UK GDPR by design,
@@ -550,7 +555,7 @@ export default function ChooseSoftwareCompanyUkPage() {
               <li>
                 Its starting prices are published openly — from £8,000 for an MVP, £25,000 for a custom
                 application and £60,000 for an enterprise platform — so you can test its quote against the brief
-                you wrote in Step 1.
+                you wrote in Define Your Requirements Before You Contact Anyone.
               </li>
             </List>
           </div>
@@ -562,8 +567,9 @@ export default function ChooseSoftwareCompanyUkPage() {
               <h2 className="font-heading text-3xl md:text-4xl font-bold">Discuss Your Project</h2>
               <p className="mt-6 font-body text-lg leading-8 text-white/80">
                 If you are partway through these steps and want a second view on your brief, Clickmasters
-                offers a paid discovery call. Bring the requirements you wrote in Step 1 — the problem, the
-                users and the must-have features — and use the call to test the company against Steps 3 to 8:
+                offers a paid discovery call. Bring the requirements you wrote in Define Your Requirements Before
+                You Contact Anyone — the problem, the users and the must-have features — and use the call to test
+                the company against Check Portfolio, Case Studies and References to Check What Happens After Launch:
                 its evidence, its process, its security answers and its ownership terms. Contact Clickmasters to
                 discuss your project, email{' '}
                 <a
@@ -583,21 +589,15 @@ export default function ChooseSoftwareCompanyUkPage() {
               </p>
             </div>
           </section>
+        </div>
+      </div>
 
-          {/* FAQs */}
-          <section className="mt-16 rounded-3xl bg-linear-to-br from-primary to-primary-mid p-8 md:p-16 text-white">
-            <h2 className="font-heading text-3xl md:text-4xl font-bold mb-10">Frequently Asked Questions</h2>
-            <div className="space-y-4">
-              {faqs.map((faq) => (
-                <div key={faq.question} className="rounded-xl border border-white/15 bg-white/5 px-6 py-5">
-                  <h3 className="font-heading text-lg font-semibold text-white">{faq.question}</h3>
-                  <p className="mt-3 font-body leading-relaxed text-white/75">{faq.answer}</p>
-                </div>
-              ))}
-            </div>
-          </section>
+      {/* FAQs — the site's standard FAQ section, as on /software-development */}
+      <FaqSection faqs={faqs} title="Frequently Asked Questions" subtitle={null} showActions={false} />
 
-          <div className="mt-16 rounded-3xl border border-slate-200 bg-white p-8 md:p-12 shadow-lg">
+      <div className="bg-linear-to-b from-white to-slate-50 py-16 md:py-24">
+        <div className={WIDE}>
+          <div className="rounded-3xl border border-slate-200 bg-white p-8 md:p-12 shadow-lg">
             <H2>Conclusion</H2>
             <P>
               Choosing a software development company in the UK comes down to eight checks: a written brief,
@@ -658,7 +658,7 @@ export default function ChooseSoftwareCompanyUkPage() {
               </li>
               <li>
                 ISO, ISO/IEC 27001 — the international standard for information security management systems
-                behind the certification check in Step 5:{' '}
+                behind the certification check in Check Security, Compliance and Accessibility:{' '}
                 <Ext href="https://www.iso.org/standard/27001">ISO</Ext>
               </li>
               <li>
@@ -667,7 +667,7 @@ export default function ChooseSoftwareCompanyUkPage() {
               </li>
               <li>
                 W3C, Web Content Accessibility Guidelines (WCAG) 2.2 — the accessibility standard behind the AA
-                checks in Step 5: <Ext href="https://www.w3.org/TR/WCAG22/">W3C</Ext>
+                checks in Check Security, Compliance and Accessibility: <Ext href="https://www.w3.org/TR/WCAG22/">W3C</Ext>
               </li>
               <li>
                 Clickmasters&apos; own service pages, prices and contact details were checked live on the site on
@@ -675,17 +675,9 @@ export default function ChooseSoftwareCompanyUkPage() {
               </li>
             </ol>
           </div>
-
-          <div className="mt-16 text-center">
-            <Link
-              href="/blog"
-              className="inline-flex items-center text-sm font-medium text-slate-500 hover:text-primary transition-colors"
-            >
-              <ArrowLeft className="w-4 h-4 mr-2" /> Back to all articles
-            </Link>
-          </div>
-        </article>
+        </div>
       </div>
+      </article>
     </main>
   );
 }
