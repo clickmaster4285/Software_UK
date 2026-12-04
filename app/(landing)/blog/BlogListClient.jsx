@@ -7,7 +7,7 @@ import { BlogHubCard } from './BlogHubCard';
 // Posts built as pages in this repo (app/(landing)/blog/<slug>/page.js).
 const staticPosts = [
   {
-    key: 'static:choose-software-company-uk',
+    key: 'static:how-to-choose-a-software-development-company-in-the-uk',
     title: 'How to Choose a Software Development Company in the UK',
     excerpt:
       'Choosing a software development company is a buying decision, not a search exercise. The UK has thousands of firms that all describe themselves in the same words, yet they differ in what they actually build, how they work, what they charge and who owns the finished software.',
@@ -15,7 +15,7 @@ const staticPosts = [
     image: '/assets/software-development-icon.webp',
     imageFit: 'contain',
     createdAt: '2026-12-03T12:00:00Z',
-    href: '/blog/choose-software-company-uk/',
+    href: '/blog/how-to-choose-a-software-development-company-in-the-uk/',
   },
 ];
 
