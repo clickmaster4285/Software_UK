@@ -2,7 +2,22 @@
 
 import { useBlogList } from '@/hooks/useBlog';
 import { Skeleton } from '@/components/ui/skeleton';
-import { BlogCard } from '@/components/admin/blog-card';
+import { BlogHubCard } from './BlogHubCard';
+
+// Posts built as pages in this repo (app/(landing)/blog/<slug>/page.js).
+const staticPosts = [
+  {
+    key: 'static:choose-software-company-uk',
+    title: 'How to Choose a Software Development Company in the UK',
+    excerpt:
+      'Choosing a software development company is a buying decision, not a search exercise. The UK has thousands of firms that all describe themselves in the same words, yet they differ in what they actually build, how they work, what they charge and who owns the finished software.',
+    category: 'Software Development',
+    image: '/assets/software-development-icon.webp',
+    imageFit: 'contain',
+    createdAt: '2026-12-03T12:00:00Z',
+    href: '/blog/choose-software-company-uk/',
+  },
+];
 
 // Site posts (admin blog, fetched in the browser) merged with published ERP
 // blog pages (erpPosts, rendered on the server by ./page.js), newest first.
@@ -19,9 +34,9 @@ export default function BlogListClient({ erpPosts = [] }) {
     href: `/blog/${post.slug || post._id}`,
   }));
   const seen = new Set(sitePosts.map((p) => p.href));
-  const publishedBlogs = [...sitePosts, ...erpPosts.filter((p) => !seen.has(p.href))]
+  const publishedBlogs = [...staticPosts, ...sitePosts, ...erpPosts.filter((p) => !seen.has(p.href))]
     .sort((a, b) => (Date.parse(b.createdAt) || 0) - (Date.parse(a.createdAt) || 0));
-  const isLoading = loadingSitePosts && erpPosts.length === 0;
+  const isLoading = loadingSitePosts && publishedBlogs.length === 0;
 
   return (
     <main className="bg-white">
@@ -48,11 +63,6 @@ export default function BlogListClient({ erpPosts = [] }) {
                 </div>
               ))}
             </div>
-          ) : publishedBlogs.length === 0 ? (
-            <div className="text-center py-20 bg-white rounded-3xl shadow-sm border border-slate-100">
-              <h3 className="text-2xl font-bold text-slate-900">Our blog is coming soon</h3>
-              <p className="text-slate-500 mt-2">We&apos;re currently writing some amazing content for you. Check back soon!</p>
-            </div>
           ) : (
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
               {publishedBlogs.map((post, index) => (
@@ -61,13 +71,13 @@ export default function BlogListClient({ erpPosts = [] }) {
                   className="opacity-0 animate-fade-up"
                   style={{ animationDelay: `${index * 0.1}s`, animationFillMode: 'forwards' }}
                 >
-                  <BlogCard
+                  <BlogHubCard
                     title={post.title}
                     excerpt={post.excerpt}
                     category={post.category}
                     image={post.image}
+                    imageFit={post.imageFit}
                     createdAt={post.createdAt}
-                    readTime={post.readTime}
                     href={post.href}
                   />
                 </div>
