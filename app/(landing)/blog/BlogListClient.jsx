@@ -17,6 +17,17 @@ const staticPosts = [
     createdAt: '2026-12-03T12:00:00Z',
     href: '/blog/how-to-choose-a-software-development-company-in-the-uk/',
   },
+  {
+    key: 'static:what-is-custom-software-development',
+    title: 'What Is Custom Software Development?',
+    excerpt:
+      "Custom software development is the design and build of software for one organisation's own processes, data and users, instead of a product built for everyone. The software is made around the way that business already works, rather than making the business change to fit the software.",
+    category: 'Software Development',
+    image: '/assets/software-development-icon.webp',
+    imageFit: 'contain',
+    createdAt: '2026-12-04T12:00:00Z',
+    href: '/blog/what-is-custom-software-development/',
+  },
 ];
 
 // Site posts (admin blog, fetched in the browser) merged with published ERP
