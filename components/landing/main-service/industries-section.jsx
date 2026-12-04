@@ -115,6 +115,7 @@ export function IndustriesSection({ serviceData }) {
           slug: typeof ind === 'string'
             ? ind.toLowerCase().replace(/[^a-z0-9]+/g, '-')
             : (ind.slug || title.toLowerCase().replace(/[^a-z0-9]+/g, '-')),
+          href: typeof ind === 'string' ? undefined : ind.href,
         };
       })
     : industries;
@@ -258,9 +259,19 @@ export function IndustriesSection({ serviceData }) {
                         </span>
                       </div>
 
-                      <div className="flex h-10 w-10 items-center justify-center rounded-full bg-surface border border-border group-hover:bg-accent group-hover:border-accent transition-all duration-300">
-                        <ChevronRight className="h-5 w-5 text-text-muted group-hover:text-white transition-colors" />
-                      </div>
+                      {industry.href ? (
+                        <Link
+                          href={industry.href}
+                          aria-label={`Explore ${industry.title}`}
+                          className="flex h-10 w-10 items-center justify-center rounded-full bg-surface border border-border group-hover:bg-accent group-hover:border-accent transition-all duration-300"
+                        >
+                          <ChevronRight className="h-5 w-5 text-text-muted group-hover:text-white transition-colors" />
+                        </Link>
+                      ) : (
+                        <div className="flex h-10 w-10 items-center justify-center rounded-full bg-surface border border-border group-hover:bg-accent group-hover:border-accent transition-all duration-300">
+                          <ChevronRight className="h-5 w-5 text-text-muted group-hover:text-white transition-colors" />
+                        </div>
+                      )}
                     </div>
                   </div>
                 </div>

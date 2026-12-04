@@ -31,7 +31,10 @@ export async function generateMetadata({ params }) {
       { exactTitle: Boolean(serviceData.metaTitleExact) }
    );
 
-   if (serviceData.metaKeywords) {
+   if (serviceData.noMetaKeywords) {
+      // null: no keywords tag at all, instead of inheriting the site-wide ones.
+      metadata.keywords = null;
+   } else if (serviceData.metaKeywords) {
       metadata.keywords = serviceData.metaKeywords;
    }
 

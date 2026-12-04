@@ -71,7 +71,12 @@ export function ComparisonTable({ table }) {
   );
 }
 
-export function RenderedBody({ body, compact, cta }) {
+/** Section number badge: page-order number when provided, else position in its group. */
+function sectionNumber(section, index) {
+  return String(section.displayNumber ?? index + 1).padStart(2, '0');
+}
+
+export function RenderedBody({ body, compact, wide, cta }) {
   if (!body && !cta?.primary && !cta?.secondary) return null;
   const { text, primaryCta, secondaryCta } = stripCtaArtifacts(body || '');
   const primary = normalizeCtaLabel(primaryCta || cta?.primary);
@@ -98,7 +103,7 @@ export function RenderedBody({ body, compact, cta }) {
           className={`space-y-4 font-body text-text-body leading-relaxed [&_a]:text-accent [&_a]:font-medium [&_a:hover]:underline [&_strong]:text-text-primary [&_strong]:font-semibold ${
             compact
               ? 'text-sm md:text-[0.95rem] leading-snug'
-              : 'max-w-[62ch] text-base md:text-lg leading-[1.7]'
+              : `${wide ? '' : 'max-w-[62ch] '}text-base md:text-lg leading-[1.7]`
           }`}
         >
           {parts.map((p, i) => (
@@ -161,7 +166,7 @@ export function CompactCard({ section, tables, index }) {
           className="flex h-7 w-7 shrink-0 items-center justify-center rounded-lg bg-accent/10 font-heading text-[11px] font-bold tabular-nums text-accent"
           aria-hidden
         >
-          {String(index + 1).padStart(2, '0')}
+          {sectionNumber(section, index)}
         </span>
         <h3 className="font-heading text-base md:text-[1.05rem] font-bold text-text-primary leading-snug tracking-tight">
           {section.heading}
@@ -179,21 +184,29 @@ export function CompactCard({ section, tables, index }) {
 }
 
 export function ProseBlock({ section, tables, index }) {
+  // Sections flagged fullWidth span the content area like the process block.
+  const wide = Boolean(section.fullWidth);
   return (
-    <article className="max-w-3xl scroll-mt-36">
+    <article
+      className={
+        wide
+          ? 'w-full scroll-mt-36 rounded-2xl border border-border/70 bg-white p-6 md:p-8 shadow-[0_1px_10px_rgba(0,0,0,0.03)]'
+          : 'max-w-3xl scroll-mt-36'
+      }
+    >
       <div className="flex items-start gap-3">
         <span
           className="mt-1 flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-accent/10 font-heading text-xs font-bold tabular-nums text-accent"
           aria-hidden
         >
-          {String(index + 1).padStart(2, '0')}
+          {sectionNumber(section, index)}
         </span>
-        <div className="min-w-0">
+        <div className="min-w-0 flex-1">
           <h3 className="font-heading text-xl md:text-2xl font-bold text-text-primary leading-snug tracking-tight text-balance">
             {section.heading}
           </h3>
           <div className="mt-4">
-            <RenderedBody body={section.body} cta={section.cta} />
+            <RenderedBody body={section.body} wide={wide} cta={section.cta} />
             <ItemList items={section.items} />
             {tables?.map((t, i) => (
               <div key={i} className="mt-2">
@@ -222,7 +235,7 @@ export function ProcessStepsBlock({ section, index }) {
           className="mt-1 flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-accent/10 font-heading text-xs font-bold tabular-nums text-accent"
           aria-hidden
         >
-          {String(index + 1).padStart(2, '0')}
+          {sectionNumber(section, index)}
         </span>
         <div className="min-w-0">
           <h3 className="font-heading text-xl md:text-2xl font-bold text-text-primary leading-snug tracking-tight text-balance">
@@ -271,7 +284,11 @@ export function DefaultGroupBody({ sections, tables = [], gridClassName }) {
         buf = [];
       }
       stream.push({ type: 'process', ...entry });
-    } else if (isCompactSection(section) && matchedTables.length === 0) {
+    } else if (
+      isCompactSection(section) &&
+      matchedTables.length === 0 &&
+      !section.fullWidth
+    ) {
       buf.push(entry);
     } else {
       if (buf.length) {

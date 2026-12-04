@@ -122,6 +122,7 @@ export default function ServiceClient({ serviceData }) {
       </div>
 
        {/* 11. Social proof */}
+       {!serviceData?.hideTrustedClients && (
        <div className="bg-background">
         <Suspense fallback={<div className="h-64 animate-pulse bg-surface" aria-hidden />}>
           <TrustedClientsSection
@@ -131,6 +132,7 @@ export default function ServiceClient({ serviceData }) {
           />
         </Suspense>
       </div>
+       )}
 
       {/* 6. Process */}
       <div className="bg-background">
@@ -165,6 +167,7 @@ export default function ServiceClient({ serviceData }) {
         <RelatedCaseStudies
           serviceName={serviceData?.title}
           serviceSlug={serviceData?.slug}
+          heading={serviceData?.caseStudiesHeading}
           limit={5}
         />
       </div>
