@@ -28,6 +28,17 @@ const staticPosts = [
     createdAt: '2026-12-04T12:00:00Z',
     href: '/blog/what-is-custom-software-development/',
   },
+  {
+    key: 'static:crm-software-development-build-or-buy',
+    title: 'CRM Software Development: Should Your Business Build or Buy?',
+    excerpt:
+      'Customer relationships decide repeat business, referrals and cash flow, yet many UK firms still track them in spreadsheets and inboxes. A CRM system brings contacts, enquiries, quotes, orders and service history into one record.',
+    category: 'Software Development',
+    image: '/assets/software-development-icon.webp',
+    imageFit: 'contain',
+    createdAt: '2026-12-05T12:00:00Z',
+    href: '/blog/crm-software-development-build-or-buy/',
+  },
 ];
 
 // Site posts (admin blog, fetched in the browser) merged with published ERP
