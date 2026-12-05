@@ -186,6 +186,7 @@ const STATIC_PAGES = [
   { loc: `${BASE_URL}/cookie-policy`, changefreq: 'yearly', priority: 0.3 },
   { loc: `${BASE_URL}/blog/how-to-choose-a-software-development-company-in-the-uk`, changefreq: 'monthly', priority: 0.6 },
   { loc: `${BASE_URL}/blog/what-is-custom-software-development`, changefreq: 'monthly', priority: 0.6 },
+  { loc: `${BASE_URL}/blog/crm-software-development-build-or-buy`, changefreq: 'monthly', priority: 0.6 },
   { loc: `${BASE_URL}/pricing`, changefreq: 'weekly', priority: 0.7 },
   { loc: `${BASE_URL}/projects`, changefreq: 'weekly', priority: 0.7 },
   { loc: `${BASE_URL}/solutions`, changefreq: 'weekly', priority: 0.7 },
