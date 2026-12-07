@@ -1,7 +1,6 @@
 // app/(landing)/blog/custom-software-vs-off-the-shelf-software/page.js
 // Static blog post: "Custom Software vs Off-the-Shelf Software: Which Should Your Business Choose?".
 // Takes precedence over the dynamic /blog/[id] route for this slug.
-// No JSON-LD schema on this page — it is added separately.
 import Link from 'next/link';
 import { Calendar } from 'lucide-react';
 import { FaqSection } from '@/components/landing/main-service/FaqSection';
@@ -29,6 +28,172 @@ export const metadata = {
     url: POST_URL,
     publishedTime: '2026-12-07',
   },
+};
+
+// JSON-LD schema, exactly as supplied.
+const schema = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'Organization',
+      '@id': 'https://clickmasterssoftwaredevelopmentcompany.co.uk/#organization',
+      name: 'Clickmasters Software Development Company',
+      url: 'https://clickmasterssoftwaredevelopmentcompany.co.uk/',
+    },
+    {
+      '@type': 'WebSite',
+      '@id': 'https://clickmasterssoftwaredevelopmentcompany.co.uk/#website',
+      url: 'https://clickmasterssoftwaredevelopmentcompany.co.uk/',
+      name: 'Clickmasters Software Development Company',
+      publisher: {
+        '@id': 'https://clickmasterssoftwaredevelopmentcompany.co.uk/#organization',
+      },
+      inLanguage: 'en-GB',
+    },
+    {
+      '@type': 'BlogPosting',
+      '@id': 'https://clickmasterssoftwaredevelopmentcompany.co.uk/blog/custom-software-vs-off-the-shelf-software/#article',
+      mainEntityOfPage: {
+        '@type': 'WebPage',
+        '@id': 'https://clickmasterssoftwaredevelopmentcompany.co.uk/blog/custom-software-vs-off-the-shelf-software/',
+      },
+      headline: 'Custom Software vs Off-the-Shelf Software: Which Should Your Business Choose?',
+      description:
+        'Compare custom software vs off-the-shelf software across cost, ownership, flexibility, integration and long-term value to make the right choice.',
+      datePublished: '2026-12-07',
+      dateModified: '2026-12-07',
+      url: 'https://clickmasterssoftwaredevelopmentcompany.co.uk/blog/custom-software-vs-off-the-shelf-software/',
+      inLanguage: 'en-GB',
+      author: {
+        '@type': 'Organization',
+        '@id': 'https://clickmasterssoftwaredevelopmentcompany.co.uk/#organization',
+        name: 'Clickmasters Software Development Company',
+      },
+      publisher: {
+        '@id': 'https://clickmasterssoftwaredevelopmentcompany.co.uk/#organization',
+      },
+      isPartOf: {
+        '@id': 'https://clickmasterssoftwaredevelopmentcompany.co.uk/#website',
+      },
+      articleSection: [
+        'Software Development',
+        'Business Software',
+        'Custom Software',
+        'Off-the-Shelf Software',
+      ],
+      keywords: [
+        'Custom Software vs Off-the-Shelf Software',
+        'Custom software',
+        'Off-the-shelf software',
+        'Custom software development',
+        'Ready-made software',
+        'Custom software development UK',
+        'Custom-built business software',
+        'Software ownership',
+        'Business software solutions',
+      ],
+      about: [
+        { '@type': 'Thing', name: 'Custom Software' },
+        { '@type': 'Thing', name: 'Off-the-Shelf Software' },
+        { '@type': 'Thing', name: 'Software Development' },
+        { '@type': 'Thing', name: 'Business Software Solutions' },
+      ],
+    },
+    {
+      '@type': 'BreadcrumbList',
+      '@id': 'https://clickmasterssoftwaredevelopmentcompany.co.uk/blog/custom-software-vs-off-the-shelf-software/#breadcrumb',
+      itemListElement: [
+        {
+          '@type': 'ListItem',
+          position: 1,
+          name: 'Home',
+          item: 'https://clickmasterssoftwaredevelopmentcompany.co.uk/',
+        },
+        {
+          '@type': 'ListItem',
+          position: 2,
+          name: 'Blog',
+          item: 'https://clickmasterssoftwaredevelopmentcompany.co.uk/blog/',
+        },
+        {
+          '@type': 'ListItem',
+          position: 3,
+          name: 'Custom Software vs Off-the-Shelf Software',
+          item: 'https://clickmasterssoftwaredevelopmentcompany.co.uk/blog/custom-software-vs-off-the-shelf-software/',
+        },
+      ],
+    },
+    {
+      '@type': 'FAQPage',
+      '@id': 'https://clickmasterssoftwaredevelopmentcompany.co.uk/blog/custom-software-vs-off-the-shelf-software/#faq',
+      mainEntity: [
+        {
+          '@type': 'Question',
+          name: 'What Is the Difference Between Custom and Off-the-Shelf Software?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Custom software is developed to meet the specific requirements of an individual business, whereas off-the-shelf software is designed for a wider market. Custom applications offer greater control over functionality and integrations, while ready-made products provide established features that businesses can use immediately.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Is Custom Software More Expensive Than Off-the-Shelf Software?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Custom software generally requires a higher initial investment because it involves planning, design, development, testing and deployment. Off-the-shelf software usually has lower initial costs but may involve recurring subscriptions, additional licences and integration expenses. The overall cost depends on long-term requirements and maintenance.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Can Off-the-Shelf Software Be Customised?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: "Many off-the-shelf products offer configuration options, plugins, extensions and integrations. However, customisation depends on the provider and the product's licensing terms. Businesses with specialised requirements may encounter limitations when standard features cannot accommodate their operational processes.",
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Who Owns the Source Code of Custom Software?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Source code ownership depends on the development agreement and intellectual property terms. Businesses should clarify whether copyright is transferred to them or whether they receive a licence to use the application. Contracts should also cover third-party components, documentation, repository access and future maintenance rights.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Is Custom Software More Secure Than Off-the-Shelf Software?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Neither option is automatically more secure. Established providers may offer regular security updates and monitoring, while custom applications can be designed around specific business security requirements. Both models require appropriate access controls, security testing, updates and ongoing maintenance.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Can Businesses Use Custom and Off-the-Shelf Software Together?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Yes. Businesses can use established products for standard functions such as accounting, email and customer communication while introducing custom applications for specialised workflows. Successful integration depends on system compatibility, reliable data exchange and suitable security controls.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Is Custom Software Suitable for Small Businesses?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: "Custom software can suit small businesses when standard products cannot support essential operational requirements. However, development costs and ongoing maintenance should be assessed against the expected business value. Ready-made software may be more practical when existing features meet the organisation's needs.",
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Does Custom Software Require Ongoing Maintenance?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Yes. Custom applications require maintenance to address bugs, security vulnerabilities, compatibility changes and evolving business requirements. Ongoing arrangements may include hosting, monitoring, backups, technical support, security updates and additional development work.',
+          },
+        },
+      ],
+    },
+  ],
 };
 
 // FAQ questions and answers, word for word. The site's FaqSection numbers
@@ -279,6 +444,11 @@ function Table({ head, rows }) {
 export default function CustomSoftwareVsOffTheShelfPage() {
   return (
     <main className="bg-white">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(schema).replace(/</g, '\\u003c') }}
+      />
+
       {/* Hero */}
       <section className="page-hero h-auto! min-h-[45vh] pt-32 pb-16">
         <div className="container max-w-4xl">
