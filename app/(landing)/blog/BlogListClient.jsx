@@ -39,6 +39,17 @@ const staticPosts = [
     createdAt: '2026-12-05T12:00:00Z',
     href: '/blog/crm-software-development-build-or-buy/',
   },
+  {
+    key: 'static:custom-software-vs-off-the-shelf-software',
+    title: 'Custom Software vs Off-the-Shelf Software: Which Should Your Business Choose?',
+    excerpt:
+      'Choosing between custom software and off-the-shelf software is an important business decision. Custom software is developed around the specific requirements of an organisation, while off-the-shelf software is a ready-made product designed for a wider range of users.',
+    category: 'Software Development',
+    image: '/assets/software-development-icon.webp',
+    imageFit: 'contain',
+    createdAt: '2026-12-07T12:00:00Z',
+    href: '/blog/custom-software-vs-off-the-shelf-software/',
+  },
 ];
 
 // Site posts (admin blog, fetched in the browser) merged with published ERP
