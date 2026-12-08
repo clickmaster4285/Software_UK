@@ -20,6 +20,10 @@ import ArtificialIntelligencePage, {
    AI_META_TITLE,
    AI_META_DESCRIPTION,
 } from '@/components/landing/main-service/ArtificialIntelligencePage';
+import MachineLearningPage, {
+   ML_META_TITLE,
+   ML_META_DESCRIPTION,
+} from '@/components/landing/main-service/MachineLearningPage';
 
 // /web-development has its own supplied content, metadata and JSON-LD. The slug
 // still resolves through main-services so its sub-service pages keep working.
@@ -30,6 +34,8 @@ const MOBILE_DEVELOPMENT_SLUG = 'mobile-development';
 const DESIGN_UI_UX_SLUG = 'design-ui-ux';
 // Same for /artificial-intelligence-ai.
 const ARTIFICIAL_INTELLIGENCE_SLUG = 'artificial-intelligence-ai';
+// Same for /machine-learning-ml.
+const MACHINE_LEARNING_SLUG = 'machine-learning-ml';
 
 // Slugs that are not a service category fall back to pages created in the ERP
 // (rendered on demand). ERP publishes refresh instantly via /api/erp-revalidate;
@@ -86,6 +92,15 @@ export async function generateMetadata({ params }) {
       );
    }
 
+   if (mainservice === MACHINE_LEARNING_SLUG) {
+      return withEditedPageSeo(
+         `/${mainservice}`,
+         metadataConfig.serviceDetail(ML_META_TITLE, ML_META_DESCRIPTION, mainservice, {
+            exactTitle: true,
+         })
+      );
+   }
+
    const metadata = metadataConfig.serviceDetail(
       serviceData.metaTitle || serviceData.title,
       serviceData.metaDescription || serviceData.description,
@@ -134,6 +149,11 @@ export default async function ServicePage({ params }) {
    if (mainservice === ARTIFICIAL_INTELLIGENCE_SLUG) {
       // Renders only its own supplied schema (WebPage, Service, BreadcrumbList, FAQPage).
       return <ArtificialIntelligencePage />;
+   }
+
+   if (mainservice === MACHINE_LEARNING_SLUG) {
+      // Renders only its own supplied schema (WebPage, Service, BreadcrumbList, FAQPage).
+      return <MachineLearningPage />;
    }
 
    const pageUrl = `${siteConfig.url}/${mainservice}`;
