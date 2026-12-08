@@ -44,6 +44,10 @@ import TestingQaPage, {
    TESTING_QA_META_TITLE,
    TESTING_QA_META_DESCRIPTION,
 } from '@/components/landing/main-service/TestingQaPage';
+import BlockchainWeb3Page, {
+   BLOCKCHAIN_WEB3_META_TITLE,
+   BLOCKCHAIN_WEB3_META_DESCRIPTION,
+} from '@/components/landing/main-service/BlockchainWeb3Page';
 
 // /web-development has its own supplied content, metadata and JSON-LD. The slug
 // still resolves through main-services so its sub-service pages keep working.
@@ -66,6 +70,8 @@ const CLOUD_DEVOPS_SLUG = 'cloud-and-devops';
 const CYBERSECURITY_SLUG = 'cybersecurity';
 // Same for /testing-and-qa.
 const TESTING_QA_SLUG = 'testing-and-qa';
+// Same for /blockchain-and-web3.
+const BLOCKCHAIN_WEB3_SLUG = 'blockchain-and-web3';
 
 // Slugs that are not a service category fall back to pages created in the ERP
 // (rendered on demand). ERP publishes refresh instantly via /api/erp-revalidate;
@@ -176,6 +182,15 @@ export async function generateMetadata({ params }) {
       );
    }
 
+   if (mainservice === BLOCKCHAIN_WEB3_SLUG) {
+      return withEditedPageSeo(
+         `/${mainservice}`,
+         metadataConfig.serviceDetail(BLOCKCHAIN_WEB3_META_TITLE, BLOCKCHAIN_WEB3_META_DESCRIPTION, mainservice, {
+            exactTitle: true,
+         })
+      );
+   }
+
    const metadata = metadataConfig.serviceDetail(
       serviceData.metaTitle || serviceData.title,
       serviceData.metaDescription || serviceData.description,
@@ -254,6 +269,11 @@ export default async function ServicePage({ params }) {
    if (mainservice === TESTING_QA_SLUG) {
       // Renders only its own supplied schema (WebPage, Service, BreadcrumbList, FAQPage).
       return <TestingQaPage />;
+   }
+
+   if (mainservice === BLOCKCHAIN_WEB3_SLUG) {
+      // Renders only its own supplied schema (WebPage, Service, BreadcrumbList, FAQPage).
+      return <BlockchainWeb3Page />;
    }
 
    const pageUrl = `${siteConfig.url}/${mainservice}`;
