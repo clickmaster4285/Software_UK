@@ -6,9 +6,9 @@
 import Link from 'next/link';
 import { ChevronDown, ChevronRight } from 'lucide-react';
 
-export const DESIGN_UI_UX_META_TITLE = 'UI/UX Design Services UK | Clickmasters';
+export const DESIGN_UI_UX_META_TITLE = 'UI/UX Design Services UK | ClickMasters';
 export const DESIGN_UI_UX_META_DESCRIPTION =
-  'Clickmasters provides UI/UX design services in UK, designing clear, consistent interfaces and user experiences for websites, mobile apps and software products.';
+  'ClickMasters provides UI/UX design services in UK, designing clear, consistent interfaces and user experiences for websites, mobile apps and software products.';
 
 // JSON-LD schema, exactly as supplied (Organization / WebSite already come from the root layout).
 export const designUiUxSchema = {
@@ -24,12 +24,12 @@ export const designUiUxSchema = {
         '@id': 'https://clickmasterssoftwaredevelopmentcompany.co.uk/design-ui-ux#breadcrumb',
       },
       description:
-        'Clickmasters provides UI/UX design services in UK, designing clear, consistent interfaces and user experiences for websites, mobile apps and software products.',
+        'ClickMasters provides UI/UX design services in UK, designing clear, consistent interfaces and user experiences for websites, mobile apps and software products.',
       inLanguage: 'en-GB',
       isPartOf: {
         '@id': 'https://clickmasterssoftwaredevelopmentcompany.co.uk/#website',
       },
-      name: 'UI/UX Design Services UK | Clickmasters',
+      name: 'UI/UX Design Services UK | ClickMasters',
       url: 'https://clickmasterssoftwaredevelopmentcompany.co.uk/design-ui-ux',
     },
     {
@@ -40,7 +40,7 @@ export const designUiUxSchema = {
         name: 'United Kingdom',
       },
       description:
-        'Clickmasters provides UI/UX design services for UK businesses, including UI design, UX design, UX research and product discovery, wireframing and prototyping, website and mobile app design, SaaS and software product design, design systems and developer handoff, and usability and accessibility considerations.',
+        'ClickMasters provides UI/UX design services for UK businesses, including UI design, UX design, UX research and product discovery, wireframing and prototyping, website and mobile app design, SaaS and software product design, design systems and developer handoff, and usability and accessibility considerations.',
       hasOfferCatalog: {
         '@type': 'OfferCatalog',
         itemListElement: [
@@ -198,7 +198,7 @@ export const designUiUxSchema = {
           '@type': 'Question',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'The published Clickmasters service covers SaaS and software product design, including dashboards, admin panels, reporting, forms, tables and workflows.',
+            text: 'The published ClickMasters service covers SaaS and software product design, including dashboards, admin panels, reporting, forms, tables and workflows.',
           },
           name: 'Do you design SaaS platforms and business dashboards?',
         },
@@ -371,30 +371,30 @@ const services = [
 
 const reasons = [
   {
-    title: 'Design with software implementation in mind',
+    title: 'Design with Software Implementation in Mind',
     text: 'Our software development background helps us consider how interface designs relate to functionality, application requirements and technical implementation. This can support clearer communication between design and development.',
   },
   {
-    title: 'Understand the business behind the product.',
+    title: 'Understand the Business Behind the Product',
     text: 'A digital product needs to support more than its visual appearance. We consider the business requirements, important workflows and user tasks that the design needs to address.',
   },
   {
-    title: 'Plan the work around your requirements.',
+    title: 'Plan the Work Around Your Requirements',
     text: 'A small website redesign and a complex SaaS platform do not need the same design scope. We discuss the product, priorities and expected deliverables before defining the work.',
   },
   {
-    title: 'Keep design decisions clear.',
+    title: 'Keep Design Decisions Clear',
     text: 'Wireframes, prototypes and interface specifications can help stakeholders review the proposed experience before development begins. This gives teams a clearer basis for discussing changes and priorities.',
   },
   {
-    title: 'Consider usability and accessibility.',
+    title: 'Consider Usability and Accessibility',
     text: 'Clear navigation, consistent components, readable content and helpful feedback all contribute to a more usable interface. Accessibility considerations should be part of design decisions rather than an afterthought.',
   },
   {
-    title: 'Connect design with wider development needs',
+    title: 'Connect Design with Wider Development Needs',
     text: (
       <>
-        If your project also requires engineering, Clickmasters can discuss the related{' '}
+        If your project also requires engineering, ClickMasters can discuss the related{' '}
         <Link href="/software-development/custom-software-development" className={linkClass}>
           software development services
         </Link>
@@ -431,7 +431,7 @@ const processSteps = [
   },
   {
     title: '7. Design Preparation and Handoff',
-    text: 'We prepare the agreed design files, specifications and supporting information for implementation. If Clickmasters is also handling development, the design can inform the next engineering stage.',
+    text: 'We prepare the agreed design files, specifications and supporting information for implementation. If ClickMasters is also handling development, the design can inform the next engineering stage.',
   },
 ];
 
@@ -442,7 +442,7 @@ const caseStudyRows = [
   },
   {
     label: 'Solution:',
-    text: 'The service was designed around GDS service design principles using the GOV.UK Design System. The 28-question application was split into 28 one-thing-per-page screens, so applicants answer one question at a time. The interface meets WCAG 2.1 AA accessibility standards.',
+    text: 'The service was designed around GDS service design principles using the GOV.UK Design System. The application was split into 28 one-thing-per-page screens, so applicants answer one question at a time. The interface meets WCAG 2.1 AA accessibility standards.',
   },
   {
     label: 'Deliverables:',
@@ -492,12 +492,12 @@ const faqs = [
   {
     question: '7. Do UI/UX design services include development?',
     answer:
-      'Design and development are related but separate activities. UI/UX work defines the experience and interface, while developers implement the approved designs. Clickmasters can also discuss the software development requirements for your project.',
+      'Design and development are related but separate activities. UI/UX work defines the experience and interface, while developers implement the approved designs. ClickMasters can also discuss the software development requirements for your project.',
   },
   {
     question: '8. Do you design SaaS platforms and business dashboards?',
     answer:
-      "The published Clickmasters service covers SaaS and software product design, including dashboards, admin panels, reporting, forms, tables and workflows. The exact scope depends on your product's functionality and user requirements.",
+      "The published ClickMasters service covers SaaS and software product design, including dashboards, admin panels, reporting, forms, tables and workflows. The exact scope depends on your product's functionality and user requirements.",
   },
 ];
 
@@ -577,7 +577,7 @@ export default function DesignUiUxPage() {
             <p className="mt-5 font-body text-lg leading-8 text-white/80">
               Planning a new project or improving an existing product?{' '}
               <Link href="/contact" className={lightLinkClass}>
-                Contact Clickmasters
+                Contact ClickMasters
               </Link>{' '}
               to discuss your UI/UX design requirements.
             </p>
@@ -585,13 +585,13 @@ export default function DesignUiUxPage() {
         </div>
       </section>
 
-      {/* About Clickmasters */}
+      {/* About ClickMasters */}
       <section className="bg-background py-16 md:py-24">
         <div className={WIDE}>
           <div className="max-w-5xl">
-            <H2>About Clickmasters</H2>
+            <H2>About ClickMasters</H2>
             <P>
-              Clickmasters is a London-based software development company providing digital solutions for businesses
+              ClickMasters is a London-based software development company providing digital solutions for businesses
               across the UK. With 10+ years of company experience, 200+ projects delivered, 50+ clients served and
               experience across 12+ industries, we understand the importance of building software around real business
               requirements.
@@ -645,10 +645,10 @@ export default function DesignUiUxPage() {
         </div>
       </section>
 
-      {/* Why Choose Clickmasters */}
+      {/* Why Choose ClickMasters */}
       <section className="bg-background py-16 md:py-24">
         <div className={WIDE}>
-          <H2>Why Choose Clickmasters?</H2>
+          <H2>Why Choose ClickMasters?</H2>
           <div className="mt-10 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
             {reasons.map((r) => (
               <div key={r.title} className="rounded-2xl border border-slate-200 bg-white p-7 shadow-sm">
@@ -668,18 +668,18 @@ export default function DesignUiUxPage() {
           <P className="max-w-4xl">
             The exact process depends on your project, but a typical engagement can follow these stages:
           </P>
-          <ol className="mt-10 relative border-l-2 border-accent/30 ml-3 space-y-8">
+          <div className="mt-10 relative border-l-2 border-accent/30 ml-3 space-y-8">
             {processSteps.map((step) => (
-              <li key={step.title} className="relative pl-8">
+              <div key={step.title} className="relative pl-8">
                 <span
                   className="absolute -left-[9px] top-2 h-4 w-4 rounded-full border-2 border-white bg-accent shadow"
                   aria-hidden
                 />
                 <h3 className="font-heading text-xl md:text-2xl font-bold text-primary">{step.title}</h3>
                 <p className="mt-3 max-w-4xl font-body text-base md:text-lg leading-7 text-slate-600">{step.text}</p>
-              </li>
+              </div>
             ))}
-          </ol>
+          </div>
         </div>
       </section>
 
@@ -742,7 +742,7 @@ export default function DesignUiUxPage() {
           <p className="mx-auto mt-5 max-w-3xl font-body text-lg leading-8 text-white/85">
             Tell us about your project and what you want to design.{' '}
             <Link href="/contact" className={lightLinkClass}>
-              Contact Clickmasters
+              Contact ClickMasters
             </Link>{' '}
             to discuss your requirements and the next steps.
           </p>

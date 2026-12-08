@@ -6,9 +6,9 @@
 import Link from 'next/link';
 import { ChevronDown, ChevronRight } from 'lucide-react';
 
-export const CYBERSECURITY_META_TITLE = 'Cyber Security Services UK | Clickmasters';
+export const CYBERSECURITY_META_TITLE = 'Cybersecurity Services UK | ClickMasters';
 export const CYBERSECURITY_META_DESCRIPTION =
-  'Cyber security services in UK for businesses that need stronger network, endpoint, email and data protection. Discuss your requirements with Clickmasters.';
+  'Cybersecurity services in the UK for businesses that need stronger network, endpoint, email and data protection. Discuss your requirements with ClickMasters.';
 
 // JSON-LD schema, exactly as supplied (Organization / WebSite already come from the root layout).
 export const cybersecuritySchema = {
@@ -18,9 +18,9 @@ export const cybersecuritySchema = {
       '@type': 'WebPage',
       '@id': 'https://clickmasterssoftwaredevelopmentcompany.co.uk/cybersecurity#webpage',
       url: 'https://clickmasterssoftwaredevelopmentcompany.co.uk/cybersecurity',
-      name: 'Cyber Security Services UK | Clickmasters',
+      name: 'Cybersecurity Services UK | ClickMasters',
       description:
-        'Cyber security services in UK for businesses that need stronger network, endpoint, email and data protection. Discuss your requirements with Clickmasters.',
+        'Cybersecurity services in the UK for businesses that need stronger network, endpoint, email and data protection. Discuss your requirements with ClickMasters.',
       isPartOf: { '@id': 'https://clickmasterssoftwaredevelopmentcompany.co.uk/#website' },
       about: { '@id': 'https://clickmasterssoftwaredevelopmentcompany.co.uk/cybersecurity#service' },
       inLanguage: 'en-GB',
@@ -28,16 +28,16 @@ export const cybersecuritySchema = {
     {
       '@type': 'Service',
       '@id': 'https://clickmasterssoftwaredevelopmentcompany.co.uk/cybersecurity#service',
-      name: 'Cyber Security Services',
-      serviceType: 'Cyber Security Services',
+      name: 'Cybersecurity Services',
+      serviceType: 'Cybersecurity Services',
       url: 'https://clickmasterssoftwaredevelopmentcompany.co.uk/cybersecurity',
       description:
-        'Cyber security services in UK for businesses that need stronger network, endpoint, email and data protection. Discuss your requirements with Clickmasters.',
+        'Cybersecurity services in the UK for businesses that need stronger network, endpoint, email and data protection. Discuss your requirements with ClickMasters.',
       provider: { '@id': 'https://clickmasterssoftwaredevelopmentcompany.co.uk/#organization' },
       areaServed: { '@type': 'Country', name: 'United Kingdom' },
       hasOfferCatalog: {
         '@type': 'OfferCatalog',
-        name: 'Cyber Security Services',
+        name: 'Cybersecurity Services',
         itemListElement: [
           { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Next-Generation Firewall Services' } },
           { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Unified Threat Management (UTM)' } },
@@ -67,7 +67,7 @@ export const cybersecuritySchema = {
         {
           '@type': 'ListItem',
           position: 2,
-          name: 'Cyber Security Services',
+          name: 'Cybersecurity Services',
           item: 'https://clickmasterssoftwaredevelopmentcompany.co.uk/cybersecurity',
         },
       ],
@@ -78,15 +78,15 @@ export const cybersecuritySchema = {
       mainEntity: [
         {
           '@type': 'Question',
-          name: 'What cyber security services does Clickmasters provide in the UK?',
+          name: 'What cybersecurity services does ClickMasters provide in the UK?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Clickmasters provides cyber security services through T-Tech Solutions. These include next-generation firewall services, unified threat management, network security and segmentation, endpoint protection, EDR/XDR, email security, data loss prevention, industrial IoT network security and managed detection and response under a separate arrangement.',
+            text: 'ClickMasters provides cybersecurity services through T-Tech Solutions. These include next-generation firewall services, unified threat management, network security and segmentation, endpoint protection, EDR/XDR, email security, data loss prevention, industrial IoT network security and managed detection and response under a separate arrangement.',
           },
         },
         {
           '@type': 'Question',
-          name: 'Do small businesses need cyber security services?',
+          name: 'Do small businesses need cybersecurity services?',
           acceptedAnswer: {
             '@type': 'Answer',
             text: 'Yes. Small businesses use email, computers, servers and networks that can be targeted by cyber threats. A phishing email, malware infection or compromised account can disrupt daily work and put business information at risk. The right protection depends on your systems, the information you handle and the risks you face.',
@@ -121,7 +121,7 @@ export const cybersecuritySchema = {
           name: 'Do you provide 24/7 monitoring or a managed SOC?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'No. Clickmasters does not offer a managed SOC or include 24/7 monitoring as a standard service. Managed detection and response can be discussed as a separate arrangement. Its monitoring scope, service hours, response responsibilities and escalation process must be agreed before the service begins.',
+            text: 'No. ClickMasters does not offer a managed SOC or include 24/7 monitoring as a standard service. Managed detection and response can be discussed as a separate arrangement. Its monitoring scope, service hours, response responsibilities and escalation process must be agreed before the service begins.',
           },
         },
         {
@@ -134,7 +134,7 @@ export const cybersecuritySchema = {
         },
         {
           '@type': 'Question',
-          name: 'How much do cyber security services cost?',
+          name: 'How much do cybersecurity services cost?',
           acceptedAnswer: {
             '@type': 'Answer',
             text: 'The cost depends on the services required and the size and complexity of your environment. Factors may include the number of sites and devices, existing network equipment, the type of protection needed and whether a separate managed detection and response arrangement is required. We discuss your requirements during a paid discovery call. If you proceed with the project, the discovery fee is adjusted against the project cost. You will receive a proposal based on the agreed scope before work begins.',
@@ -381,13 +381,13 @@ const processSteps = [
 
 const faqs = [
   {
-    question: '1. What cyber security services does Clickmasters provide in the UK?',
+    question: '1. What cybersecurity services does ClickMasters provide in the UK?',
     answer: [
-      'Clickmasters provides cyber security services through T-Tech Solutions. These include next-generation firewall services, unified threat management, network security and segmentation, endpoint protection, EDR/XDR, email security, data loss prevention, industrial IoT network security and managed detection and response under a separate arrangement.',
+      'ClickMasters provides cybersecurity services through T-Tech Solutions. These include next-generation firewall services, unified threat management, network security and segmentation, endpoint protection, EDR/XDR, email security, data loss prevention, industrial IoT network security and managed detection and response under a separate arrangement.',
     ],
   },
   {
-    question: '2. Do small businesses need cyber security services?',
+    question: '2. Do small businesses need cybersecurity services?',
     answer: [
       'Yes. Small businesses use email, computers, servers and networks that can be targeted by cyber threats. A phishing email, malware infection or compromised account can disrupt daily work and put business information at risk. The right protection depends on your systems, the information you handle and the risks you face.',
     ],
@@ -413,7 +413,7 @@ const faqs = [
   {
     question: '6. Do you provide 24/7 monitoring or a managed SOC?',
     answer: [
-      'No. Clickmasters does not offer a managed SOC or include 24/7 monitoring as a standard service. Managed detection and response can be discussed as a separate arrangement. Its monitoring scope, service hours, response responsibilities and escalation process must be agreed before the service begins.',
+      'No. ClickMasters does not offer a managed SOC or include 24/7 monitoring as a standard service. Managed detection and response can be discussed as a separate arrangement. Its monitoring scope, service hours, response responsibilities and escalation process must be agreed before the service begins.',
     ],
   },
   {
@@ -423,7 +423,7 @@ const faqs = [
     ],
   },
   {
-    question: '8. How much do cyber security services cost?',
+    question: '8. How much do cybersecurity services cost?',
     answer: [
       'The cost depends on the services required and the size and complexity of your environment. Factors may include the number of sites and devices, existing network equipment, the type of protection needed and whether a separate managed detection and response arrangement is required.',
       'We discuss your requirements during a paid discovery call. If you proceed with the project, the discovery fee is adjusted against the project cost. You will receive a proposal based on the agreed scope before work begins.',
@@ -476,7 +476,7 @@ export default function CybersecurityPage() {
               Home
             </Link>
             <ChevronRight className="h-4 w-4 text-border" aria-hidden />
-            <span className="text-foreground font-heading font-semibold">Cyber Security Services</span>
+            <span className="text-foreground font-heading font-semibold">Cybersecurity Services</span>
           </nav>
         </div>
       </div>
@@ -494,14 +494,14 @@ export default function CybersecurityPage() {
         <div className={`${WIDE} relative`}>
           <div className="max-w-4xl">
             <h1 className="font-heading text-4xl md:text-5xl lg:text-6xl font-bold leading-tight text-white">
-              Cyber Security Services for UK Businesses
+              Cybersecurity Services for UK Businesses
             </h1>
             <p className="mt-6 font-body text-lg md:text-xl leading-8 text-white/85">
               Protect your business from cyber threats with practical security services built around your network,
               devices, email and data.
             </p>
             <p className="mt-5 font-body text-lg leading-8 text-white/80">
-              Clickmasters provides cybersecurity services for UK businesses through T-Tech Solutions, its cybersecurity
+              ClickMasters provides cybersecurity services for UK businesses through T-Tech Solutions, its cybersecurity
               operation. We help businesses strengthen their network protection, reduce risks from phishing and malware,
               protect company devices and control how sensitive information is shared.
             </p>
@@ -521,24 +521,24 @@ export default function CybersecurityPage() {
             </p>
             {/* CTA label as supplied; the brief gives no URL for the hero CTA, so it is not a link. */}
             <p className="mt-6 inline-block rounded-full bg-accent px-7 py-3 font-heading text-base md:text-lg font-semibold text-white shadow-lg">
-              Discuss Your Cyber Security Requirements
+              Discuss Your Cybersecurity Requirements
             </p>
           </div>
         </div>
       </section>
 
-      {/* Cyber Security Support Built Around Your Business */}
+      {/* Cybersecurity Support Built Around Your Business */}
       <section className="bg-background py-16 md:py-24">
         <div className={WIDE}>
           <div className="max-w-5xl">
-            <H2>Cyber Security Support Built Around Your Business</H2>
+            <H2>Cybersecurity Support Built Around Your Business</H2>
             <P>
               Cybersecurity is not only a concern for large companies. A small business can face serious problems if an
               employee opens a harmful email, a device becomes infected or an unauthorised person gains access to its
               network.
             </P>
             <P>
-              Clickmasters helps UK businesses take a practical approach to these risks. Through T-Tech Solutions, we
+              ClickMasters helps UK businesses take a practical approach to these risks. Through T-Tech Solutions, we
               provide security services that focus on protecting the systems, devices, networks and information
               businesses rely on every day.
             </P>
@@ -564,7 +564,7 @@ export default function CybersecurityPage() {
       <section className="bg-surface py-16 md:py-24">
         <div className={WIDE}>
           <div className="max-w-5xl">
-            <H2>Cyber Security Services That Protect Your Business</H2>
+            <H2>Cybersecurity Services That Protect Your Business</H2>
             <P>
               We provide a range of network, device, email and data security services. You can discuss an individual
               requirement or explore a combination of services based on your business environment.
@@ -624,15 +624,15 @@ export default function CybersecurityPage() {
       <section className="bg-surface py-16 md:py-24">
         <div className={WIDE}>
           <div className="max-w-5xl">
-            <H2>A Clear Process for Improving Your Cyber Security</H2>
+            <H2>A Clear Process for Improving Your Cybersecurity</H2>
             <P>
               Good security work starts with understanding your environment. We use a straightforward process so you know
               what is being considered, what has been agreed and what happens next.
             </P>
           </div>
-          <ol className="mt-10 relative border-l-2 border-accent/30 ml-3 space-y-8">
+          <div className="mt-10 relative border-l-2 border-accent/30 ml-3 space-y-8">
             {processSteps.map((step) => (
-              <li key={step.title} className="relative pl-8">
+              <div key={step.title} className="relative pl-8">
                 <span
                   className="absolute -left-[9px] top-2 h-4 w-4 rounded-full border-2 border-white bg-accent shadow"
                   aria-hidden
@@ -643,16 +643,16 @@ export default function CybersecurityPage() {
                     {t}
                   </p>
                 ))}
-              </li>
+              </div>
             ))}
-          </ol>
+          </div>
         </div>
       </section>
 
       {/* FAQs — native <details> so every answer is in the server-rendered HTML */}
       <section className="bg-background py-16 md:py-24">
         <div className={WIDE}>
-          <H2>Cyber Security Services FAQs</H2>
+          <H2>Cybersecurity Services FAQs</H2>
           <div className="mt-10 max-w-5xl space-y-4">
             {faqs.map((f, i) => (
               <details
@@ -684,7 +684,7 @@ export default function CybersecurityPage() {
       <section className="relative overflow-hidden py-16 md:py-24" style={heroGradient}>
         <div className={`${WIDE} relative text-center`}>
           <h2 className="font-heading text-3xl md:text-4xl font-bold text-white">
-            Discuss Your Cyber Security Requirements
+            Discuss Your Cybersecurity Requirements
           </h2>
           <p className="mx-auto mt-5 max-w-3xl font-body text-lg leading-8 text-white/85">
             Cyber threats can affect your network, employee devices, email accounts and business information. The right
@@ -707,7 +707,7 @@ export default function CybersecurityPage() {
             href="/contact"
             className="mt-8 inline-flex items-center gap-2 rounded-full bg-accent px-8 py-4 font-heading text-base md:text-lg font-semibold text-white shadow-lg transition hover:brightness-110"
           >
-            Contact Clickmasters
+            Contact ClickMasters
             <ChevronRight className="h-5 w-5" aria-hidden />
           </Link>
         </div>

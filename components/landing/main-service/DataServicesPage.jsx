@@ -6,9 +6,9 @@
 import Link from 'next/link';
 import { ChevronDown, ChevronRight } from 'lucide-react';
 
-export const DATA_SERVICES_META_TITLE = 'Data Management Services UK | Clickmasters';
+export const DATA_SERVICES_META_TITLE = 'Data Management Services UK | ClickMasters';
 export const DATA_SERVICES_META_DESCRIPTION =
-  'Clickmasters provides data management services in UK, including data quality, integration, migration and database design.';
+  'ClickMasters provides data management services in the UK, including data quality, integration, migration and database design.';
 
 // JSON-LD schema, exactly as supplied (Organization / WebSite already come from the root layout).
 export const dataServicesSchema = {
@@ -18,9 +18,9 @@ export const dataServicesSchema = {
       '@type': 'WebPage',
       '@id': 'https://clickmasterssoftwaredevelopmentcompany.co.uk/data-services#webpage',
       url: 'https://clickmasterssoftwaredevelopmentcompany.co.uk/data-services',
-      name: 'Data Management Services UK | Clickmasters',
+      name: 'Data Management Services UK | ClickMasters',
       description:
-        'Clickmasters provides data management services in UK, including data quality, integration, migration and database design.',
+        'ClickMasters provides data management services in the UK, including data quality, integration, migration and database design.',
       isPartOf: { '@id': 'https://clickmasterssoftwaredevelopmentcompany.co.uk/#website' },
       about: { '@id': 'https://clickmasterssoftwaredevelopmentcompany.co.uk/data-services#service' },
       inLanguage: 'en-GB',
@@ -32,7 +32,7 @@ export const dataServicesSchema = {
       serviceType: 'Data Management Services',
       url: 'https://clickmasterssoftwaredevelopmentcompany.co.uk/data-services',
       description:
-        'Clickmasters provides data management services in UK, including data quality, integration, migration and database design.',
+        'ClickMasters provides data management services in the UK, including data quality, integration, migration and database design.',
       provider: { '@id': 'https://clickmasterssoftwaredevelopmentcompany.co.uk/#organization' },
       areaServed: { '@type': 'Country', name: 'United Kingdom' },
       hasOfferCatalog: {
@@ -121,7 +121,7 @@ export const dataServicesSchema = {
           name: 'How much do data management services cost in the UK?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'The cost depends on the scope, data volume, existing systems, technical complexity and required deliverables. Clickmasters uses a paid discovery phase to understand the requirements before defining the proposed work and project cost.',
+            text: 'The cost depends on the scope, data volume, existing systems, technical complexity and required deliverables. ClickMasters uses a paid discovery phase to understand the requirements before defining the proposed work and project cost.',
           },
         },
         {
@@ -246,7 +246,7 @@ const reasons = [
   },
   {
     title: 'UK-focused project discussions',
-    text: 'Clickmasters is based in London and works with UK businesses. Project discussions can take place remotely.',
+    text: 'ClickMasters is based in London and works with UK businesses. Project discussions can take place remotely.',
   },
 ];
 
@@ -311,7 +311,7 @@ const faqs = [
   {
     question: '7. How much do data management services cost in the UK?',
     answer:
-      'The cost depends on the scope, data volume, existing systems, technical complexity and required deliverables. Clickmasters uses a paid discovery phase to understand the requirements before defining the proposed work and project cost.',
+      'The cost depends on the scope, data volume, existing systems, technical complexity and required deliverables. ClickMasters uses a paid discovery phase to understand the requirements before defining the proposed work and project cost.',
   },
   {
     question: '8. Who owns the software developed for my project?',
@@ -383,8 +383,11 @@ export default function DataServicesPage() {
         <div className={`${WIDE} relative`}>
           <div className="max-w-4xl">
             <h1 className="font-heading text-4xl md:text-5xl lg:text-6xl font-bold leading-tight text-white">
-              Turn Disorganised Business Data into a Valuable Business Asset
+              Data Management Services for UK Businesses
             </h1>
+            <p className="mt-5 font-heading text-xl md:text-2xl font-semibold leading-snug text-white/90">
+              Turn Disorganised Business Data into a Valuable Business Asset
+            </p>
             <p className="mt-6 font-body text-lg md:text-xl leading-8 text-white/85">
               Business data is only useful when it is accurate, organised and accessible. But when information is
               spread across spreadsheets, databases, CRM platforms and business applications, it can become difficult
@@ -392,7 +395,7 @@ export default function DataServicesPage() {
               information instead of using it.
             </p>
             <p className="mt-5 font-body text-lg leading-8 text-white/80">
-              Clickmasters provides data management solutions to help UK businesses improve how their information is
+              ClickMasters provides Data Management Services to help UK businesses improve how their information is
               organised, maintained and shared. We can help you address data quality problems, connect business
               systems and plan data improvements around your operational needs.
             </p>
@@ -407,13 +410,13 @@ export default function DataServicesPage() {
         </div>
       </section>
 
-      {/* About Clickmasters */}
+      {/* About ClickMasters */}
       <section className="bg-background py-16 md:py-24">
         <div className={WIDE}>
           <div className="max-w-5xl">
-            <H2>About Clickmasters</H2>
+            <H2>About ClickMasters</H2>
             <P>
-              Clickmasters is a London-based software development company working with businesses across the UK. With
+              ClickMasters is a London-based software development company working with businesses across the UK. With
               10+ years of experience, 200+ projects delivered, 50+ clients served and 12+ industries served, we bring
               software development experience to business technology challenges.
             </P>
@@ -473,10 +476,10 @@ export default function DataServicesPage() {
         </div>
       </section>
 
-      {/* Why Choose Clickmasters */}
+      {/* Why Choose ClickMasters */}
       <section className="bg-background py-16 md:py-24">
         <div className={WIDE}>
-          <H2>Why Choose Clickmasters</H2>
+          <H2>Why Choose ClickMasters</H2>
           <div className="mt-10 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
             {reasons.map((r) => (
               <div key={r.title} className="rounded-2xl border border-slate-200 bg-white p-7 shadow-sm">
@@ -493,18 +496,18 @@ export default function DataServicesPage() {
       <section className="bg-surface py-16 md:py-24">
         <div className={WIDE}>
           <H2>Our Process</H2>
-          <ol className="mt-10 relative border-l-2 border-accent/30 ml-3 space-y-8">
+          <div className="mt-10 relative border-l-2 border-accent/30 ml-3 space-y-8">
             {processSteps.map((step) => (
-              <li key={step.title} className="relative pl-8">
+              <div key={step.title} className="relative pl-8">
                 <span
                   className="absolute -left-[9px] top-2 h-4 w-4 rounded-full border-2 border-white bg-accent shadow"
                   aria-hidden
                 />
                 <h3 className="font-heading text-xl md:text-2xl font-bold text-primary">{step.title}</h3>
                 <p className="mt-3 max-w-4xl font-body text-base md:text-lg leading-7 text-slate-600">{step.text}</p>
-              </li>
+              </div>
             ))}
-          </ol>
+          </div>
         </div>
       </section>
 
@@ -527,7 +530,7 @@ export default function DataServicesPage() {
                 government services.
               </p>
               <p className={cardText}>
-                <strong className="text-primary">Solution:</strong> Clickmasters built a digital service integrating
+                <strong className="text-primary">Solution:</strong> ClickMasters built a digital service integrating
                 the DWP Housing Benefit API, HMRC PAYE API and VOA Local Housing Allowance Rate API, so claim data could
                 move between systems without manual re-entry.
               </p>
@@ -591,7 +594,7 @@ export default function DataServicesPage() {
               href="/contact"
               className="font-semibold text-white underline decoration-white/50 underline-offset-4 hover:decoration-white transition-colors"
             >
-              Contact Clickmasters
+              Contact ClickMasters
             </Link>{' '}
             to arrange a paid discovery call.
           </p>

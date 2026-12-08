@@ -6,9 +6,9 @@
 import Link from 'next/link';
 import { ArrowRight, ChevronDown, ChevronRight } from 'lucide-react';
 
-export const WEB_DEV_META_TITLE = 'Web Development Services UK | Clickmasters';
+export const WEB_DEV_META_TITLE = 'Web Development Services UK | ClickMasters';
 export const WEB_DEV_META_DESCRIPTION =
-  'Clickmasters provides web development services in UK, building custom websites, web applications and business platforms around your needs.';
+  'ClickMasters provides web development services in UK, building custom websites, web applications and business platforms around your needs.';
 
 // JSON-LD schema, exactly as supplied (Organization / WebSite already come from the root layout).
 export const webDevelopmentSchema = {
@@ -18,9 +18,9 @@ export const webDevelopmentSchema = {
       '@type': 'WebPage',
       '@id': 'https://clickmasterssoftwaredevelopmentcompany.co.uk/web-development#webpage',
       url: 'https://clickmasterssoftwaredevelopmentcompany.co.uk/web-development',
-      name: 'Web Development Services UK | Clickmasters',
+      name: 'Web Development Services UK | ClickMasters',
       description:
-        'Clickmasters provides web development services in UK, building custom websites, web applications and business platforms around your needs.',
+        'ClickMasters provides web development services in UK, building custom websites, web applications and business platforms around your needs.',
       isPartOf: { '@id': 'https://clickmasterssoftwaredevelopmentcompany.co.uk/#website' },
       mainEntity: { '@id': 'https://clickmasterssoftwaredevelopmentcompany.co.uk/web-development#service' },
       breadcrumb: { '@id': 'https://clickmasterssoftwaredevelopmentcompany.co.uk/web-development#breadcrumb' },
@@ -30,7 +30,7 @@ export const webDevelopmentSchema = {
       '@id': 'https://clickmasterssoftwaredevelopmentcompany.co.uk/web-development#service',
       name: 'Web Development Services',
       description:
-        'Clickmasters builds custom websites, web applications and business platforms for UK businesses, including frontend and backend development, APIs, system integration and ongoing support.',
+        'ClickMasters builds custom websites, web applications and business platforms for UK businesses, including frontend and backend development, APIs, system integration and ongoing support.',
       serviceType: 'Web Development Services',
       provider: { '@id': 'https://clickmasterssoftwaredevelopmentcompany.co.uk/#organization' },
       areaServed: { '@type': 'Country', name: 'United Kingdom' },
@@ -119,7 +119,7 @@ export const webDevelopmentSchema = {
           name: 'Which technologies do you use for web development?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'The right technology depends on what your project needs. Clickmasters works with technologies including React, Next.js, Node.js, Python and .NET. We consider the features, existing systems and technical requirements before choosing an approach.',
+            text: 'The right technology depends on what your project needs. ClickMasters works with technologies including React, Next.js, Node.js, Python and .NET. We consider the features, existing systems and technical requirements before choosing an approach.',
           },
         },
         {
@@ -429,7 +429,7 @@ const faqs = [
   {
     question: '6. Which technologies do you use for web development?',
     answer: [
-      'The right technology depends on what your project needs. Clickmasters works with technologies including React, Next.js, Node.js, Python and .NET.',
+      'The right technology depends on what your project needs. ClickMasters works with technologies including React, Next.js, Node.js, Python and .NET.',
       'We consider the features, existing systems and technical requirements before choosing an approach.',
     ],
   },
@@ -515,7 +515,7 @@ export default function WebDevelopmentPage() {
               Custom Websites and Web Applications for UK Businesses
             </h1>
             <p className="mt-6 font-body text-lg md:text-xl leading-8 text-white/85">
-              Need a website or web application that does more for your business? Clickmasters builds websites,
+              Need a website or web application that does more for your business? ClickMasters builds websites,
               customer portals, web applications and digital platforms for UK businesses. We create solutions around
               your goals, your customers and the way your team works.
             </p>
@@ -545,7 +545,7 @@ export default function WebDevelopmentPage() {
           <div className="max-w-5xl">
             <H2>Web Development Built Around Your Business</H2>
             <P>
-              Clickmasters is a London-based software development company. We provide web development services to
+              ClickMasters is a London-based software development company. We provide web development services to
               businesses across the UK. With 10+ years of experience, 200+ projects delivered, 50+ clients served and
               experience across 12+ industries, we help organisations build software that supports their daily work
               and customer needs.
@@ -610,10 +610,10 @@ export default function WebDevelopmentPage() {
         </div>
       </section>
 
-      {/* Why Choose Clickmasters */}
+      {/* Why Choose ClickMasters */}
       <section className="bg-background py-16 md:py-24">
         <div className={WIDE}>
-          <H2>Why Choose Clickmasters for Web Development?</H2>
+          <H2>Why Choose ClickMasters for Web Development?</H2>
           <div className="mt-10 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
             {reasons.map((r) => (
               <div key={r.title} className="rounded-2xl border border-slate-200 bg-white p-7 shadow-sm">
@@ -630,9 +630,9 @@ export default function WebDevelopmentPage() {
       <section className="bg-surface py-16 md:py-24">
         <div className={WIDE}>
           <H2>Our Web Development Process</H2>
-          <ol className="mt-10 relative border-l-2 border-accent/30 ml-3 space-y-8">
+          <div className="mt-10 relative border-l-2 border-accent/30 ml-3 space-y-8">
             {processSteps.map((step) => (
-              <li key={step.title} className="relative pl-8">
+              <div key={step.title} className="relative pl-8">
                 <span
                   className="absolute -left-[9px] top-2 h-4 w-4 rounded-full border-2 border-white bg-accent shadow"
                   aria-hidden
@@ -643,9 +643,9 @@ export default function WebDevelopmentPage() {
                     {t}
                   </p>
                 ))}
-              </li>
+              </div>
             ))}
-          </ol>
+          </div>
         </div>
       </section>
 
@@ -735,7 +735,7 @@ export default function WebDevelopmentPage() {
             href="/contact"
             className="mt-8 inline-flex items-center gap-2 rounded-full bg-accent px-7 py-3.5 font-heading font-semibold text-white shadow-lg transition hover:opacity-90"
           >
-            Contact Clickmasters
+            Contact ClickMasters
             <ArrowRight className="h-4 w-4" aria-hidden />
           </Link>
           <div className="mt-8 flex flex-col items-center gap-2 font-body text-white/85 sm:flex-row sm:justify-center sm:gap-8">

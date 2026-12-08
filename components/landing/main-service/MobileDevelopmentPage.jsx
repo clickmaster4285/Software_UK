@@ -6,9 +6,9 @@
 import Link from 'next/link';
 import { ArrowRight, ChevronDown, ChevronRight } from 'lucide-react';
 
-export const MOBILE_DEV_META_TITLE = 'Mobile App Development Services UK | Clickmasters';
+export const MOBILE_DEV_META_TITLE = 'Mobile App Development Services UK | ClickMasters';
 export const MOBILE_DEV_META_DESCRIPTION =
-  'Clickmasters provides mobile app development services in UK, building custom iOS, Android and cross-platform apps around your business needs.';
+  'ClickMasters provides mobile app development services in UK, building custom iOS, Android and cross-platform apps around your business needs.';
 
 // JSON-LD schema, exactly as supplied (Organization / WebSite already come from the root layout).
 export const mobileDevelopmentSchema = {
@@ -24,12 +24,12 @@ export const mobileDevelopmentSchema = {
         '@id': 'https://clickmasterssoftwaredevelopmentcompany.co.uk/mobile-development#breadcrumb',
       },
       description:
-        'Clickmasters provides mobile app development services in UK, building custom iOS, Android and cross-platform apps around your business needs.',
+        'ClickMasters provides mobile app development services in UK, building custom iOS, Android and cross-platform apps around your business needs.',
       inLanguage: 'en-GB',
       isPartOf: {
         '@id': 'https://clickmasterssoftwaredevelopmentcompany.co.uk/#website',
       },
-      name: 'Mobile App Development Services UK | Clickmasters',
+      name: 'Mobile App Development Services UK | ClickMasters',
       url: 'https://clickmasterssoftwaredevelopmentcompany.co.uk/mobile-development',
     },
     {
@@ -40,7 +40,7 @@ export const mobileDevelopmentSchema = {
         name: 'United Kingdom',
       },
       description:
-        'Clickmasters provides custom mobile app development for UK businesses, including iOS and Android apps, cross-platform apps, UI and UX design, backend and API integration, testing, deployment and maintenance.',
+        'ClickMasters provides custom mobile app development for UK businesses, including iOS and Android apps, cross-platform apps, UI and UX design, backend and API integration, testing, deployment and maintenance.',
       hasOfferCatalog: {
         '@type': 'OfferCatalog',
         itemListElement: [
@@ -177,7 +177,7 @@ export const mobileDevelopmentSchema = {
           '@type': 'Question',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'The client owns the mobile app and its source code, as defined in the project contract. Clickmasters\' standard position is that you own everything we build.',
+            text: 'The client owns the mobile app and its source code, as defined in the project contract. ClickMasters\' standard position is that you own everything we build.',
           },
           name: 'Who owns the mobile app source code?',
         },
@@ -290,7 +290,7 @@ const services = [
 const reasons = [
   {
     title: 'Experience in Custom Software Development',
-    text: 'With 10+ years of experience and 200+ projects delivered, Clickmasters understands the importance of building software around real business requirements. This wider development experience helps inform decisions about application functionality, integrations and supporting systems.',
+    text: 'With 10+ years of experience and 200+ projects delivered, ClickMasters understands the importance of building software around real business requirements. This wider development experience helps inform decisions about application functionality, integrations and supporting systems.',
   },
   {
     title: 'Solutions Based on Your Requirements',
@@ -349,7 +349,7 @@ const faqs = [
   {
     question: '1. How much does mobile app development cost in the UK?',
     answer:
-      "The cost depends on the app's features, design, platforms, integrations and technical requirements. A focused first version will usually require a different level of investment from a complex application with multiple user roles and connected business systems. Clickmasters can discuss your requirements to help define the project scope before costs are estimated.",
+      "The cost depends on the app's features, design, platforms, integrations and technical requirements. A focused first version will usually require a different level of investment from a complex application with multiple user roles and connected business systems. ClickMasters can discuss your requirements to help define the project scope before costs are estimated.",
   },
   {
     question: '2. How long does it take to develop a mobile app?',
@@ -393,7 +393,7 @@ const faqs = [
   {
     question: '8. Who owns the mobile app source code?',
     answer:
-      "The client owns the mobile app and its source code, as defined in the project contract. Clickmasters' standard position is that you own everything we build. Third-party software and components may remain subject to their own licences.",
+      "The client owns the mobile app and its source code, as defined in the project contract. ClickMasters' standard position is that you own everything we build. Third-party software and components may remain subject to their own licences.",
   },
 ];
 
@@ -458,10 +458,13 @@ export default function MobileDevelopmentPage() {
         <div className={`${WIDE} relative`}>
           <div className="max-w-4xl">
             <h1 className="font-heading text-4xl md:text-5xl lg:text-6xl font-bold leading-tight text-white">
-              Build a Mobile app around the way your customers and teams work.
+              Mobile App Development Services for UK Businesses
             </h1>
+            <p className="mt-5 font-heading text-xl md:text-2xl font-semibold leading-snug text-white/90">
+              Build a Mobile app around the way your customers and teams work.
+            </p>
             <p className="mt-6 font-body text-lg md:text-xl leading-8 text-white/85">
-              Clickmasters provides custom mobile app development for UK businesses, helping turn business ideas and
+              ClickMasters provides custom mobile app development for UK businesses, helping turn business ideas and
               requirements into practical digital products.
             </p>
             <p className="mt-5 font-body text-lg leading-8 text-white/80">
@@ -476,7 +479,7 @@ export default function MobileDevelopmentPage() {
             <p className="mt-5 font-body text-lg leading-8 text-white/80">
               Planning a mobile app project?{' '}
               <Link href="/contact" className={lightLinkClass}>
-                Contact Clickmasters
+                Contact ClickMasters
               </Link>{' '}
               to discuss your requirements and the next steps.
             </p>
@@ -484,13 +487,13 @@ export default function MobileDevelopmentPage() {
         </div>
       </section>
 
-      {/* About Clickmasters */}
+      {/* About ClickMasters */}
       <section className="bg-background py-16 md:py-24">
         <div className={WIDE}>
           <div className="max-w-5xl">
-            <H2>About Clickmasters</H2>
+            <H2>About ClickMasters</H2>
             <P>
-              Clickmasters is a London-based software development company working with startups, SMEs and established
+              ClickMasters is a London-based software development company working with startups, SMEs and established
               businesses across the UK. We have over 10 years of experience, with 200+ projects delivered, 50+ clients
               served and experience across 12+ industries.
             </P>
@@ -548,10 +551,10 @@ export default function MobileDevelopmentPage() {
         </div>
       </section>
 
-      {/* Why Choose Clickmasters */}
+      {/* Why Choose ClickMasters */}
       <section className="bg-background py-16 md:py-24">
         <div className={WIDE}>
-          <H2>Why Choose Clickmasters?</H2>
+          <H2>Why Choose ClickMasters?</H2>
           <div className="mt-10 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
             {reasons.map((r) => (
               <div key={r.title} className="rounded-2xl border border-slate-200 bg-white p-7 shadow-sm">
@@ -568,18 +571,18 @@ export default function MobileDevelopmentPage() {
       <section className="bg-surface py-16 md:py-24">
         <div className={WIDE}>
           <H2>Our Mobile App Development Process</H2>
-          <ol className="mt-10 relative border-l-2 border-accent/30 ml-3 space-y-8">
+          <div className="mt-10 relative border-l-2 border-accent/30 ml-3 space-y-8">
             {processSteps.map((step) => (
-              <li key={step.title} className="relative pl-8">
+              <div key={step.title} className="relative pl-8">
                 <span
                   className="absolute -left-[9px] top-2 h-4 w-4 rounded-full border-2 border-white bg-accent shadow"
                   aria-hidden
                 />
                 <h3 className="font-heading text-xl md:text-2xl font-bold text-primary">{step.title}</h3>
                 <p className="mt-3 max-w-4xl font-body text-base md:text-lg leading-7 text-slate-600">{step.text}</p>
-              </li>
+              </div>
             ))}
-          </ol>
+          </div>
         </div>
       </section>
 
@@ -596,7 +599,9 @@ export default function MobileDevelopmentPage() {
             </p>
             <p className="mt-4 font-body text-base md:text-lg leading-7 text-slate-600">
               The platform was built with React Native, Python/FastAPI and MobileNetV3, with FHIR R4 integration. The
-              project involved MHRA Class IIa SaMD, DTAC and the NHS DSP Toolkit.
+              project involved MHRA (Medicines and Healthcare products Regulatory Agency) Class IIa SaMD (Software as a
+              Medical Device), DTAC (Digital Technology Assessment Criteria) and the NHS DSP (Data Security and
+              Protection) Toolkit.
             </p>
             <p className="mt-4 font-body text-base md:text-lg leading-7 text-slate-600">
               The platform reduced nurse-reported wound assessment documentation time from 8.4 minutes to 3.1 minutes.
@@ -647,7 +652,7 @@ export default function MobileDevelopmentPage() {
           <p className="mx-auto mt-5 max-w-3xl font-body text-lg leading-8 text-white/85">
             Tell us about your mobile app requirements and what you want to build.{' '}
             <Link href="/contact" className={lightLinkClass}>
-              Contact Clickmasters
+              Contact ClickMasters
             </Link>{' '}
             to discuss the project and next steps.
           </p>

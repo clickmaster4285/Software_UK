@@ -6,9 +6,9 @@
 import Link from 'next/link';
 import { ChevronDown, ChevronRight } from 'lucide-react';
 
-export const AI_META_TITLE = 'Artificial Intelligence Development Services UK | Clickmasters';
+export const AI_META_TITLE = 'Artificial Intelligence Development Services UK | ClickMasters';
 export const AI_META_DESCRIPTION =
-  'Clickmasters provides artificial intelligence development services in UK, building custom AI applications and integrations for UK businesses.';
+  'ClickMasters provides artificial intelligence development services in the UK, building custom AI applications and integrations for UK businesses.';
 
 // JSON-LD schema, exactly as supplied (Organization / WebSite already come from the root layout).
 export const artificialIntelligenceSchema = {
@@ -18,9 +18,9 @@ export const artificialIntelligenceSchema = {
       '@type': 'WebPage',
       '@id': 'https://clickmasterssoftwaredevelopmentcompany.co.uk/artificial-intelligence-ai#webpage',
       url: 'https://clickmasterssoftwaredevelopmentcompany.co.uk/artificial-intelligence-ai',
-      name: 'Artificial Intelligence Development Services UK | Clickmasters',
+      name: 'Artificial Intelligence Development Services UK | ClickMasters',
       description:
-        'Clickmasters provides artificial intelligence development services in UK, building custom AI applications and integrations for UK businesses.',
+        'ClickMasters provides artificial intelligence development services in the UK, building custom AI applications and integrations for UK businesses.',
       isPartOf: { '@id': 'https://clickmasterssoftwaredevelopmentcompany.co.uk/#website' },
       about: { '@id': 'https://clickmasterssoftwaredevelopmentcompany.co.uk/artificial-intelligence-ai#service' },
       inLanguage: 'en-GB',
@@ -32,7 +32,7 @@ export const artificialIntelligenceSchema = {
       serviceType: 'Artificial Intelligence Development Services',
       url: 'https://clickmasterssoftwaredevelopmentcompany.co.uk/artificial-intelligence-ai',
       description:
-        'Clickmasters provides artificial intelligence development services in UK, building custom AI applications and integrations for UK businesses.',
+        'ClickMasters provides artificial intelligence development services in the UK, building custom AI applications and integrations for UK businesses.',
       provider: { '@id': 'https://clickmasterssoftwaredevelopmentcompany.co.uk/#organization' },
       areaServed: { '@type': 'Country', name: 'United Kingdom' },
       hasOfferCatalog: {
@@ -87,7 +87,7 @@ export const artificialIntelligenceSchema = {
           name: 'How much do AI development services cost in the UK?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'The cost depends on the project scope, data requirements, integrations, technical complexity and ongoing support. Clickmasters provides paid discovery. If development goes ahead, the discovery fee is adjusted against the project cost. We can discuss an estimate once we understand your requirements.',
+            text: 'The cost depends on the project scope, data requirements, integrations, technical complexity and ongoing support. ClickMasters provides paid discovery. If development goes ahead, the discovery fee is adjusted against the project cost. We can discuss an estimate once we understand your requirements.',
           },
         },
         {
@@ -309,11 +309,11 @@ const caseStudyRows = [
   },
   {
     label: 'Solution:',
-    text: 'Clickmasters built an AI-powered document intelligence application using Python, Ollama (Llama 3.1 70B), LangChain, FastAPI and React, deployed on-premise on an A100 GPU.',
+    text: 'ClickMasters built an AI-powered document intelligence application using Python, Ollama (Llama 3.1 70B), LangChain, FastAPI and React, deployed on-premise on an A100 GPU.',
   },
   {
     label: 'Deliverables:',
-    text: 'AI document review application; on-premise deployment; compliance with LPP, UK GDPR, SRA and Cyber Essentials.',
+    text: 'AI document review application; on-premise deployment; compliance with UK GDPR, SRA and Cyber Essentials.',
   },
   {
     label: 'Technology:',
@@ -321,7 +321,7 @@ const caseStudyRows = [
   },
   {
     label: 'Outcome:',
-    text: "Document review time reduced from 3.2 hours to 42 minutes per transaction (87% reduction). Delivered in 12 weeks for £108,000 (under the £120,000 budget). Zero client data left the firm's infrastructure.",
+    text: "Document review time reduced from 3.2 hours to 42 minutes per transaction (78% reduction). Delivered in 12 weeks for £108,000 (under the £120,000 budget). Zero client data left the firm's infrastructure.",
   },
 ];
 
@@ -334,7 +334,7 @@ const faqs = [
   {
     question: '2. How much do AI development services cost in the UK?',
     answer:
-      'The cost depends on the project scope, data requirements, integrations, technical complexity and ongoing support. Clickmasters provides paid discovery. If development goes ahead, the discovery fee is adjusted against the project cost. We can discuss an estimate once we understand your requirements.',
+      'The cost depends on the project scope, data requirements, integrations, technical complexity and ongoing support. ClickMasters provides paid discovery. If development goes ahead, the discovery fee is adjusted against the project cost. We can discuss an estimate once we understand your requirements.',
   },
   {
     question: '3. How long does custom AI development take?',
@@ -436,7 +436,7 @@ export default function ArtificialIntelligencePage() {
               Artificial Intelligence Development Services UK
             </h1>
             <p className="mt-6 font-body text-lg md:text-xl leading-8 text-white/85">
-              Build smarter business applications with artificial intelligence development services from Clickmasters.
+              Build smarter business applications with artificial intelligence development services from ClickMasters.
               We help UK businesses plan, build and connect AI-powered software around their needs.
             </p>
             <p className="mt-5 font-body text-lg leading-8 text-white/80">
@@ -445,7 +445,7 @@ export default function ArtificialIntelligencePage() {
               users before recommending an approach.
             </p>
             <p className="mt-5 font-body text-lg leading-8 text-white/80">
-              Clickmasters is a London-based software development company working with businesses across the UK. Speak
+              ClickMasters is a London-based software development company working with businesses across the UK. Speak
               with our team to discuss your requirements and explore how AI could support your organisation.
             </p>
             <p className="mt-8 inline-block rounded-2xl border border-white/20 bg-white/10 px-5 py-3 font-body text-base md:text-lg text-white backdrop-blur-sm">
@@ -456,13 +456,13 @@ export default function ArtificialIntelligencePage() {
         </div>
       </section>
 
-      {/* About Clickmasters */}
+      {/* About ClickMasters */}
       <section className="bg-background py-16 md:py-24">
         <div className={WIDE}>
           <div className="max-w-5xl">
-            <H2>About Clickmasters</H2>
+            <H2>About ClickMasters</H2>
             <P>
-              Clickmasters is a London-based software development company with 10+ years of experience, 200+ projects
+              ClickMasters is a London-based software development company with 10+ years of experience, 200+ projects
               delivered, 50+ clients served and experience across 12+ industries. We design, build and support custom
               software for UK businesses, including web applications, mobile applications, AI-powered tools and system
               integrations.
@@ -532,10 +532,10 @@ export default function ArtificialIntelligencePage() {
         </div>
       </section>
 
-      {/* Why Choose Clickmasters */}
+      {/* Why Choose ClickMasters */}
       <section className="bg-background py-16 md:py-24">
         <div className={WIDE}>
-          <H2>Why Choose Clickmasters?</H2>
+          <H2>Why Choose ClickMasters?</H2>
           <div className="mt-10 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
             {reasons.map((r) => (
               <div key={r.title} className="rounded-2xl border border-slate-200 bg-white p-7 shadow-sm">
@@ -552,18 +552,18 @@ export default function ArtificialIntelligencePage() {
       <section className="bg-surface py-16 md:py-24">
         <div className={WIDE}>
           <H2>Our AI Development Process</H2>
-          <ol className="mt-10 relative border-l-2 border-accent/30 ml-3 space-y-8">
+          <div className="mt-10 relative border-l-2 border-accent/30 ml-3 space-y-8">
             {processSteps.map((step) => (
-              <li key={step.title} className="relative pl-8">
+              <div key={step.title} className="relative pl-8">
                 <span
                   className="absolute -left-[9px] top-2 h-4 w-4 rounded-full border-2 border-white bg-accent shadow"
                   aria-hidden
                 />
                 <h3 className="font-heading text-xl md:text-2xl font-bold text-primary">{step.title}</h3>
                 <p className="mt-3 max-w-4xl font-body text-base md:text-lg leading-7 text-slate-600">{step.text}</p>
-              </li>
+              </div>
             ))}
-          </ol>
+          </div>
         </div>
       </section>
 
@@ -625,7 +625,7 @@ export default function ArtificialIntelligencePage() {
           </h2>
           <p className="mx-auto mt-5 max-w-3xl font-body text-lg leading-8 text-white/85">
             Looking to build an AI-powered application or connect AI with your existing software? Speak with
-            Clickmasters about your business requirements and the options worth exploring.
+            ClickMasters about your business requirements and the options worth exploring.
           </p>
           <div className="mt-8 flex flex-col items-center gap-2 font-body text-white/85 sm:flex-row sm:justify-center sm:gap-8">
             <p>
