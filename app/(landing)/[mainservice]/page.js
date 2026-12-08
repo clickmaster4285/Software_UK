@@ -36,6 +36,10 @@ import CloudDevopsPage, {
    CLOUD_DEVOPS_META_TITLE,
    CLOUD_DEVOPS_META_DESCRIPTION,
 } from '@/components/landing/main-service/CloudDevopsPage';
+import CybersecurityPage, {
+   CYBERSECURITY_META_TITLE,
+   CYBERSECURITY_META_DESCRIPTION,
+} from '@/components/landing/main-service/CybersecurityPage';
 
 // /web-development has its own supplied content, metadata and JSON-LD. The slug
 // still resolves through main-services so its sub-service pages keep working.
@@ -54,6 +58,8 @@ const NLP_COMPUTER_VISION_SLUG = 'nlp-computer-vision';
 const DATA_SERVICES_SLUG = 'data-services';
 // Same for /cloud-and-devops.
 const CLOUD_DEVOPS_SLUG = 'cloud-and-devops';
+// Same for /cybersecurity.
+const CYBERSECURITY_SLUG = 'cybersecurity';
 
 // Slugs that are not a service category fall back to pages created in the ERP
 // (rendered on demand). ERP publishes refresh instantly via /api/erp-revalidate;
@@ -146,6 +152,15 @@ export async function generateMetadata({ params }) {
       );
    }
 
+   if (mainservice === CYBERSECURITY_SLUG) {
+      return withEditedPageSeo(
+         `/${mainservice}`,
+         metadataConfig.serviceDetail(CYBERSECURITY_META_TITLE, CYBERSECURITY_META_DESCRIPTION, mainservice, {
+            exactTitle: true,
+         })
+      );
+   }
+
    const metadata = metadataConfig.serviceDetail(
       serviceData.metaTitle || serviceData.title,
       serviceData.metaDescription || serviceData.description,
@@ -214,6 +229,11 @@ export default async function ServicePage({ params }) {
    if (mainservice === CLOUD_DEVOPS_SLUG) {
       // Renders only its own supplied schema (WebPage, Service, BreadcrumbList, FAQPage).
       return <CloudDevopsPage />;
+   }
+
+   if (mainservice === CYBERSECURITY_SLUG) {
+      // Renders only its own supplied schema (WebPage, Service, BreadcrumbList, FAQPage).
+      return <CybersecurityPage />;
    }
 
    const pageUrl = `${siteConfig.url}/${mainservice}`;
