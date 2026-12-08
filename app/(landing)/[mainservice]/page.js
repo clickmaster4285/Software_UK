@@ -16,6 +16,10 @@ import DesignUiUxPage, {
    DESIGN_UI_UX_META_TITLE,
    DESIGN_UI_UX_META_DESCRIPTION,
 } from '@/components/landing/main-service/DesignUiUxPage';
+import ArtificialIntelligencePage, {
+   AI_META_TITLE,
+   AI_META_DESCRIPTION,
+} from '@/components/landing/main-service/ArtificialIntelligencePage';
 
 // /web-development has its own supplied content, metadata and JSON-LD. The slug
 // still resolves through main-services so its sub-service pages keep working.
@@ -24,6 +28,8 @@ const WEB_DEVELOPMENT_SLUG = 'web-development';
 const MOBILE_DEVELOPMENT_SLUG = 'mobile-development';
 // Same for /design-ui-ux.
 const DESIGN_UI_UX_SLUG = 'design-ui-ux';
+// Same for /artificial-intelligence-ai.
+const ARTIFICIAL_INTELLIGENCE_SLUG = 'artificial-intelligence-ai';
 
 // Slugs that are not a service category fall back to pages created in the ERP
 // (rendered on demand). ERP publishes refresh instantly via /api/erp-revalidate;
@@ -66,6 +72,15 @@ export async function generateMetadata({ params }) {
       return withEditedPageSeo(
          `/${mainservice}`,
          metadataConfig.serviceDetail(DESIGN_UI_UX_META_TITLE, DESIGN_UI_UX_META_DESCRIPTION, mainservice, {
+            exactTitle: true,
+         })
+      );
+   }
+
+   if (mainservice === ARTIFICIAL_INTELLIGENCE_SLUG) {
+      return withEditedPageSeo(
+         `/${mainservice}`,
+         metadataConfig.serviceDetail(AI_META_TITLE, AI_META_DESCRIPTION, mainservice, {
             exactTitle: true,
          })
       );
@@ -114,6 +129,11 @@ export default async function ServicePage({ params }) {
    if (mainservice === DESIGN_UI_UX_SLUG) {
       // Renders only its own supplied schema (WebPage, Service, BreadcrumbList, FAQPage).
       return <DesignUiUxPage />;
+   }
+
+   if (mainservice === ARTIFICIAL_INTELLIGENCE_SLUG) {
+      // Renders only its own supplied schema (WebPage, Service, BreadcrumbList, FAQPage).
+      return <ArtificialIntelligencePage />;
    }
 
    const pageUrl = `${siteConfig.url}/${mainservice}`;
