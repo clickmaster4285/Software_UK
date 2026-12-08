@@ -172,7 +172,7 @@ export default async function CaseStudiesPage({ searchParams }) {
               : `Case Studies${safePage > 1 ? ` — Page ${safePage} of ${totalPages}` : ''}`}
           </h1>
           <p className="text-lg md:text-xl text-white/70 max-w-2xl mx-auto">
-            {filtered.length} projects delivered across {sectors.length} sectors — each one a measurable business outcome.
+            {activeSector || searchQuery.trim() ? filtered.length : '200+'} projects delivered across {sectors.length} sectors — each one a measurable business outcome.
           </p>
         </div>
       </section>

@@ -51,6 +51,14 @@ const csp = (frameAncestors) =>
 const nextConfig = {
   async redirects() {
     return [
+      // www → non-www (301). Takes effect once the www host reaches this app
+      // (DNS record + TLS certificate for www must exist at the host/proxy).
+      {
+        source: '/:path*',
+        has: [{ type: 'host', value: 'www.clickmasterssoftwaredevelopmentcompany.co.uk' }],
+        destination: 'https://clickmasterssoftwaredevelopmentcompany.co.uk/:path*',
+        statusCode: 301,
+      },
       // CSU-01 / P0 — legacy paths still discovered by crawlers & old inlinks
       { source: '/contact-us', destination: '/contact', permanent: true },
       { source: '/software-solutions', destination: '/case-studies', permanent: true },

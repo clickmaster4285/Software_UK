@@ -608,7 +608,7 @@ export default function CloudDevopsPage() {
               </p>
               <p className={cardText}>
                 <strong className="text-primary">Solution:</strong> ClickMasters built the service on AWS cloud
-                infrastructure (eu-west-2), integrating the DWP Housing Benefit API, HMRC PAYE API and VOA Local Housing
+                infrastructure (eu-west-2), integrating the Housing Benefit API, HMRC PAYE API and VOA Local Housing
                 Allowance Rate API with GOV.UK One Login, GOV.UK Pay and GOV.UK Notify.
               </p>
               <p className={`${cardText} font-semibold text-primary`}>Reported results:</p>
@@ -616,8 +616,8 @@ export default function CloudDevopsPage() {
                 items={[
                   'Processing time reduced from 28.4 to 11.2 days.',
                   'Digital completion 72.4%, compared with 38% for the legacy service.',
-                  'DWP Housing Benefit API 100% automated.',
-                  'Local Housing Allowance accuracy: 99.8% (CIPFA audit).',
+                  'Housing Benefit API 100% automated.',
+                  'Local Housing Allowance accuracy: 99.8%.',
                   'Live at 24 weeks for £128,000 (under the £140,000 budget).',
                 ]}
               />
