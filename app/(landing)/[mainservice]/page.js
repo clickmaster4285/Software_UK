@@ -48,6 +48,10 @@ import BlockchainWeb3Page, {
    BLOCKCHAIN_WEB3_META_TITLE,
    BLOCKCHAIN_WEB3_META_DESCRIPTION,
 } from '@/components/landing/main-service/BlockchainWeb3Page';
+import SupportOutsourcingPage, {
+   SUPPORT_OUTSOURCING_META_TITLE,
+   SUPPORT_OUTSOURCING_META_DESCRIPTION,
+} from '@/components/landing/main-service/SupportOutsourcingPage';
 
 // /web-development has its own supplied content, metadata and JSON-LD. The slug
 // still resolves through main-services so its sub-service pages keep working.
@@ -72,6 +76,8 @@ const CYBERSECURITY_SLUG = 'cybersecurity';
 const TESTING_QA_SLUG = 'testing-and-qa';
 // Same for /blockchain-and-web3.
 const BLOCKCHAIN_WEB3_SLUG = 'blockchain-and-web3';
+// Same for /support-and-outsourcing.
+const SUPPORT_OUTSOURCING_SLUG = 'support-and-outsourcing';
 
 // Slugs that are not a service category fall back to pages created in the ERP
 // (rendered on demand). ERP publishes refresh instantly via /api/erp-revalidate;
@@ -191,6 +197,15 @@ export async function generateMetadata({ params }) {
       );
    }
 
+   if (mainservice === SUPPORT_OUTSOURCING_SLUG) {
+      return withEditedPageSeo(
+         `/${mainservice}`,
+         metadataConfig.serviceDetail(SUPPORT_OUTSOURCING_META_TITLE, SUPPORT_OUTSOURCING_META_DESCRIPTION, mainservice, {
+            exactTitle: true,
+         })
+      );
+   }
+
    const metadata = metadataConfig.serviceDetail(
       serviceData.metaTitle || serviceData.title,
       serviceData.metaDescription || serviceData.description,
@@ -274,6 +289,11 @@ export default async function ServicePage({ params }) {
    if (mainservice === BLOCKCHAIN_WEB3_SLUG) {
       // Renders only its own supplied schema (WebPage, Service, BreadcrumbList, FAQPage).
       return <BlockchainWeb3Page />;
+   }
+
+   if (mainservice === SUPPORT_OUTSOURCING_SLUG) {
+      // Renders only its own supplied schema (WebPage, Service, BreadcrumbList, FAQPage).
+      return <SupportOutsourcingPage />;
    }
 
    const pageUrl = `${siteConfig.url}/${mainservice}`;
