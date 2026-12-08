@@ -385,7 +385,7 @@ const caseStudies = [
     href: '/case-studies/govtech-housing-benefits-digital-service',
     paragraphs: [
       'A UK metropolitan local authority processing 42,000 Housing Benefit claims per year needed to modernise its legacy Civica system with a GDS-compliant digital service.',
-      'The published project describes a web-based service built with Next.js 14, Node.js/Fastify and PostgreSQL, with GOV.UK One Login, GOV.UK Pay and GOV.UK Notify, plus DWP Housing Benefit API, HMRC PAYE API and VOA LHA Rate API integrations.',
+      'The published project describes a web-based service built with Next.js 14, Node.js/Fastify and PostgreSQL, with GOV.UK One Login, GOV.UK Pay and GOV.UK Notify, plus Housing Benefit API, HMRC PAYE API and VOA LHA Rate API integrations.',
     ],
   },
 ];

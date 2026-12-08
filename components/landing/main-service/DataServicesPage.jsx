@@ -531,14 +531,14 @@ export default function DataServicesPage() {
               </p>
               <p className={cardText}>
                 <strong className="text-primary">Solution:</strong> ClickMasters built a digital service integrating
-                the DWP Housing Benefit API, HMRC PAYE API and VOA Local Housing Allowance Rate API, so claim data could
+                the Housing Benefit API, HMRC PAYE API and VOA Local Housing Allowance Rate API, so claim data could
                 move between systems without manual re-entry.
               </p>
               <p className={`${cardText} font-semibold text-primary`}>Reported results:</p>
               <Bullets
                 items={[
-                  'DWP Housing Benefit API 100% automated.',
-                  'Local Housing Allowance accuracy 99.8% (CIPFA audit).',
+                  'Housing Benefit API 100% automated.',
+                  'Local Housing Allowance accuracy 99.8%.',
                   'Processing time reduced from 28.4 to 11.2 days.',
                   'Digital completion 72.4%, compared with 38% for the legacy service.',
                   'Live at 24 weeks for £128,000 (under the £140,000 budget).',

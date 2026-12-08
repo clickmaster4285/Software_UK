@@ -8,10 +8,8 @@ export const siteConfig = {
   telephone: '+447988576086',
   address: {
     '@type': 'PostalAddress',
-    streetAddress: 'Main PWD Rd',
-    addressLocality: 'Islamabad',
-    addressRegion: 'Punjab',
-    addressCountry: 'Pakistan',
+    addressCountry: 'GB',
+    addressLocality: 'London',
   },
 };
 

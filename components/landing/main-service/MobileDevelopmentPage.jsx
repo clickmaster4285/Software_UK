@@ -595,13 +595,12 @@ export default function MobileDevelopmentPage() {
               MedTech AI Wound Assessment Platform — UK Community Nursing
             </h3>
             <p className="mt-4 font-body text-base md:text-lg leading-7 text-slate-600">
-              The project involved UK community nursing and an NHS Community Trust serving 84,000 patients.
+              The project involved UK community nursing and a community trust serving 84,000 patients.
             </p>
             <p className="mt-4 font-body text-base md:text-lg leading-7 text-slate-600">
               The platform was built with React Native, Python/FastAPI and MobileNetV3, with FHIR R4 integration. The
-              project involved MHRA (Medicines and Healthcare products Regulatory Agency) Class IIa SaMD (Software as a
-              Medical Device), DTAC (Digital Technology Assessment Criteria) and the NHS DSP (Data Security and
-              Protection) Toolkit.
+              project involved Class IIa SaMD (Software as a Medical Device), DTAC (Digital Technology Assessment
+              Criteria) and the DSP (Data Security and Protection) Toolkit.
             </p>
             <p className="mt-4 font-body text-base md:text-lg leading-7 text-slate-600">
               The platform reduced nurse-reported wound assessment documentation time from 8.4 minutes to 3.1 minutes.

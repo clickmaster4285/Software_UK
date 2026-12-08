@@ -574,7 +574,7 @@ export default function NlpComputerVisionPage() {
               </p>
               <p className={cardText}>
                 <strong className="text-primary">Solution:</strong> The project used a MobileNetV3 machine learning
-                model trained using 42,000 licensed annotated wound images and 8,000 NHS images. On-device inference was
+                model trained using 42,000 licensed annotated wound images and 8,000 additional images. On-device inference was
                 implemented using Core ML and TensorFlow Lite.
               </p>
               <p className={`${cardText} font-semibold text-primary`}>Reported results:</p>

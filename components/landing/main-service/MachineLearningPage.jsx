@@ -618,7 +618,7 @@ export default function MachineLearningPage() {
               </h3>
               <p className={cardText}>
                 This healthcare project used a MobileNetV3 machine learning model to support wound assessment. The model
-                was developed using 42,000 licensed, annotated wound images and 8,000 NHS images.
+                was developed using 42,000 licensed, annotated wound images and 8,000 additional images.
               </p>
               <p className={cardText}>
                 The solution supports on-device processing, using Core ML and TensorFlow Lite. This allows the model to

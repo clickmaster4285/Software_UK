@@ -450,7 +450,7 @@ const caseStudyRows = [
   },
   {
     label: 'Technology:',
-    text: 'Next.js 14, Node.js/Fastify, PostgreSQL, GOV.UK One Login, GOV.UK Pay, GOV.UK Notify, DWP Housing Benefit API, HMRC PAYE API, VOA LHA Rate API.',
+    text: 'Next.js 14, Node.js/Fastify, PostgreSQL, GOV.UK One Login, GOV.UK Pay, GOV.UK Notify, Housing Benefit API, HMRC PAYE API, VOA LHA Rate API.',
   },
   {
     label: 'Outcome:',
