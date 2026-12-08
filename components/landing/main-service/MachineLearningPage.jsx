@@ -6,9 +6,9 @@
 import Link from 'next/link';
 import { ChevronDown, ChevronRight } from 'lucide-react';
 
-export const ML_META_TITLE = 'Machine Learning Development Services UK | Clickmasters';
+export const ML_META_TITLE = 'Machine Learning Development Services UK | ClickMasters';
 export const ML_META_DESCRIPTION =
-  'Clickmasters provides machine learning development services in UK, including custom ML models, predictive analytics, software integration and deployment.';
+  'ClickMasters provides machine learning development services in UK, including custom ML models, predictive analytics, software integration and deployment.';
 
 // JSON-LD schema, exactly as supplied (Organization / WebSite already come from the root layout).
 export const machineLearningSchema = {
@@ -18,9 +18,9 @@ export const machineLearningSchema = {
       '@type': 'WebPage',
       '@id': 'https://clickmasterssoftwaredevelopmentcompany.co.uk/machine-learning-ml#webpage',
       url: 'https://clickmasterssoftwaredevelopmentcompany.co.uk/machine-learning-ml',
-      name: 'Machine Learning Development Services UK | Clickmasters',
+      name: 'Machine Learning Development Services UK | ClickMasters',
       description:
-        'Clickmasters provides machine learning development services in UK, including custom ML models, predictive analytics, software integration and deployment.',
+        'ClickMasters provides machine learning development services in UK, including custom ML models, predictive analytics, software integration and deployment.',
       isPartOf: { '@id': 'https://clickmasterssoftwaredevelopmentcompany.co.uk/#website' },
       about: { '@id': 'https://clickmasterssoftwaredevelopmentcompany.co.uk/machine-learning-ml#service' },
       inLanguage: 'en-GB',
@@ -32,7 +32,7 @@ export const machineLearningSchema = {
       serviceType: 'Machine Learning Development Services',
       url: 'https://clickmasterssoftwaredevelopmentcompany.co.uk/machine-learning-ml',
       description:
-        'Clickmasters provides machine learning development services in UK, including custom ML models, predictive analytics, software integration and deployment.',
+        'ClickMasters provides machine learning development services in UK, including custom ML models, predictive analytics, software integration and deployment.',
       provider: { '@id': 'https://clickmasterssoftwaredevelopmentcompany.co.uk/#organization' },
       areaServed: { '@type': 'Country', name: 'United Kingdom' },
       hasOfferCatalog: {
@@ -90,7 +90,7 @@ export const machineLearningSchema = {
           name: 'How much do machine learning development services cost in the UK?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'The cost depends on the business problem, data quality, model complexity, software connections and deployment needs. A proof of concept will have a different scope from a complete production system. Clickmasters can discuss your requirements and prepare a project proposal.',
+            text: 'The cost depends on the business problem, data quality, model complexity, software connections and deployment needs. A proof of concept will have a different scope from a complete production system. ClickMasters can discuss your requirements and prepare a project proposal.',
           },
         },
         {
@@ -189,7 +189,7 @@ const services = [
   {
     title: 'Deep Learning Development',
     intro: [
-      'Deep learning is a type of machine learning that uses connected layers of artificial neurones to find complex patterns in data. It can be useful for projects involving images, language and other information that is difficult to analyse with simpler methods.',
+      'Deep learning is a type of machine learning that uses connected layers of artificial neurons to find complex patterns in data. It can be useful for projects involving images, language and other information that is difficult to analyse with simpler methods.',
     ],
     lead: 'Depending on the project, development can include:',
     items: [
@@ -357,7 +357,7 @@ const faqs = [
   {
     question: '2. How much do machine learning development services cost in the UK?',
     answer:
-      'The cost depends on the business problem, data quality, model complexity, software connections and deployment needs. A proof of concept will have a different scope from a complete production system. Clickmasters can discuss your requirements and prepare a project proposal.',
+      'The cost depends on the business problem, data quality, model complexity, software connections and deployment needs. A proof of concept will have a different scope from a complete production system. ClickMasters can discuss your requirements and prepare a project proposal.',
   },
   {
     question: '3. How long does it take to develop a machine learning solution?',
@@ -457,7 +457,7 @@ export default function MachineLearningPage() {
               Machine Learning Development That Turns Business Data into Action
             </h1>
             <p className="mt-6 font-body text-lg md:text-xl leading-8 text-white/85">
-              Build machine learning software that helps your business get more value from its data. Clickmasters
+              Build machine learning software that helps your business get more value from its data. ClickMasters
               provides machine learning development services for UK businesses. We help with data preparation, model
               training, predictions, software integration and deployment.
             </p>
@@ -471,20 +471,20 @@ export default function MachineLearningPage() {
               data, careful testing and software that works with your existing systems.
             </p>
             <p className="mt-8 inline-block rounded-2xl border border-white/20 bg-white/10 px-5 py-3 font-body text-base md:text-lg text-white backdrop-blur-sm">
-              Looking for a machine learning development company in the UK? Contact Clickmasters to discuss your
+              Looking for a machine learning development company in the UK? Contact ClickMasters to discuss your
               project.
             </p>
           </div>
         </div>
       </section>
 
-      {/* About Clickmasters */}
+      {/* About ClickMasters */}
       <section className="bg-background py-16 md:py-24">
         <div className={WIDE}>
           <div className="max-w-5xl">
-            <H2>About Clickmasters</H2>
+            <H2>About ClickMasters</H2>
             <P>
-              Clickmasters is a London-based software development company helping UK businesses plan, build and
+              ClickMasters is a London-based software development company helping UK businesses plan, build and
               improve custom digital solutions. Our work covers software development, artificial intelligence and
               machine learning. You can also explore our{' '}
               <Link href="/artificial-intelligence-ai" className={linkClass}>
@@ -541,10 +541,10 @@ export default function MachineLearningPage() {
         </div>
       </section>
 
-      {/* Why Choose Clickmasters */}
+      {/* Why Choose ClickMasters */}
       <section className="bg-background py-16 md:py-24">
         <div className={WIDE}>
-          <H2>Why Choose Clickmasters</H2>
+          <H2>Why Choose ClickMasters</H2>
           <div className="mt-10 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
             {reasons.map((r) => (
               <div key={r.title} className="rounded-2xl border border-slate-200 bg-white p-7 shadow-sm">
@@ -565,18 +565,18 @@ export default function MachineLearningPage() {
             Each project has its own requirements. A clear process helps keep the technical work focused on the
             business goal.
           </P>
-          <ol className="mt-10 relative border-l-2 border-accent/30 ml-3 space-y-8">
+          <div className="mt-10 relative border-l-2 border-accent/30 ml-3 space-y-8">
             {processSteps.map((step) => (
-              <li key={step.title} className="relative pl-8">
+              <div key={step.title} className="relative pl-8">
                 <span
                   className="absolute -left-[9px] top-2 h-4 w-4 rounded-full border-2 border-white bg-accent shadow"
                   aria-hidden
                 />
                 <h3 className="font-heading text-xl md:text-2xl font-bold text-primary">{step.title}</h3>
                 <p className="mt-3 max-w-4xl font-body text-base md:text-lg leading-7 text-slate-600">{step.text}</p>
-              </li>
+              </div>
             ))}
-          </ol>
+          </div>
         </div>
       </section>
 
@@ -601,7 +601,7 @@ export default function MachineLearningPage() {
               </p>
               <p className={cardText}>
                 <strong className="text-primary">Outcome:</strong> Document review time reduced from 3.2 hours to 42
-                minutes per transaction (87% reduction). Delivered in 12 weeks for £108,000 (under the £120,000
+                minutes per transaction (78% reduction). Delivered in 12 weeks for £108,000 (under the £120,000
                 budget). Zero client data left the firm&apos;s infrastructure.
               </p>
               <p className="mt-6 font-body text-base md:text-lg leading-7 text-slate-600">
@@ -621,7 +621,7 @@ export default function MachineLearningPage() {
                 was developed using 42,000 licensed, annotated wound images and 8,000 NHS images.
               </p>
               <p className={cardText}>
-                The solution supports on-device processing, using CoreML and TensorFlow Lite. This allows the model to
+                The solution supports on-device processing, using Core ML and TensorFlow Lite. This allows the model to
                 run on a device rather than requiring every image to be sent to a remote server.
               </p>
               <p className={`${cardText} font-semibold text-primary`}>Reported project results include:</p>
@@ -686,7 +686,7 @@ export default function MachineLearningPage() {
               href="/contact"
               className="font-semibold text-white underline decoration-white/60 underline-offset-4 hover:decoration-white transition-colors"
             >
-              Contact Clickmasters
+              Contact ClickMasters
             </Link>{' '}
             to arrange a paid discovery call. We will discuss your requirements and the work needed to assess your
             project.

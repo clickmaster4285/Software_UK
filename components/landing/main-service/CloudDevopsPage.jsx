@@ -6,9 +6,9 @@
 import Link from 'next/link';
 import { ChevronDown, ChevronRight } from 'lucide-react';
 
-export const CLOUD_DEVOPS_META_TITLE = 'Cloud DevOps Services UK | Clickmasters';
+export const CLOUD_DEVOPS_META_TITLE = 'Cloud DevOps Services UK | ClickMasters';
 export const CLOUD_DEVOPS_META_DESCRIPTION =
-  'Clickmasters provides cloud DevOps services in UK, including cloud migration, CI/CD pipelines, infrastructure automation and monitoring.';
+  'ClickMasters provides Cloud DevOps services in the UK, including cloud migration, CI/CD pipelines, infrastructure automation and monitoring.';
 
 // JSON-LD schema, exactly as supplied (Organization / WebSite already come from the root layout).
 export const cloudDevopsSchema = {
@@ -18,9 +18,9 @@ export const cloudDevopsSchema = {
       '@type': 'WebPage',
       '@id': 'https://clickmasterssoftwaredevelopmentcompany.co.uk/cloud-and-devops#webpage',
       url: 'https://clickmasterssoftwaredevelopmentcompany.co.uk/cloud-and-devops',
-      name: 'Cloud DevOps Services UK | Clickmasters',
+      name: 'Cloud DevOps Services UK | ClickMasters',
       description:
-        'Clickmasters provides cloud DevOps services in UK, including cloud migration, CI/CD pipelines, infrastructure automation and monitoring.',
+        'ClickMasters provides Cloud DevOps services in the UK, including cloud migration, CI/CD pipelines, infrastructure automation and monitoring.',
       isPartOf: { '@id': 'https://clickmasterssoftwaredevelopmentcompany.co.uk/#website' },
       about: { '@id': 'https://clickmasterssoftwaredevelopmentcompany.co.uk/cloud-and-devops#service' },
       inLanguage: 'en-GB',
@@ -32,7 +32,7 @@ export const cloudDevopsSchema = {
       serviceType: 'Cloud DevOps Services',
       url: 'https://clickmasterssoftwaredevelopmentcompany.co.uk/cloud-and-devops',
       description:
-        'Clickmasters provides cloud DevOps services in UK, including cloud migration, CI/CD pipelines, infrastructure automation and monitoring.',
+        'ClickMasters provides Cloud DevOps services in the UK, including cloud migration, CI/CD pipelines, infrastructure automation and monitoring.',
       provider: { '@id': 'https://clickmasterssoftwaredevelopmentcompany.co.uk/#organization' },
       areaServed: { '@type': 'Country', name: 'United Kingdom' },
       hasOfferCatalog: {
@@ -88,7 +88,7 @@ export const cloudDevopsSchema = {
           name: 'Which cloud platforms do you work with?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'The technologies listed by Clickmasters include Amazon Web Services (AWS), Microsoft Azure and Google Cloud. The appropriate platform depends on your application, existing systems, integrations, security requirements and budget.',
+            text: 'The technologies listed by ClickMasters include Amazon Web Services (AWS), Microsoft Azure and Google Cloud. The appropriate platform depends on your application, existing systems, integrations, security requirements and budget.',
           },
         },
         {
@@ -117,7 +117,7 @@ export const cloudDevopsSchema = {
         },
         {
           '@type': 'Question',
-          name: 'How long does a cloud DevOps project take?',
+          name: 'How long does a Cloud DevOps project take?',
           acceptedAnswer: {
             '@type': 'Answer',
             text: 'Timing depends on the work involved. A pipeline improvement may have a different scope from a cloud migration or infrastructure redesign. We review the existing environment and requirements before proposing a project timeline.',
@@ -125,10 +125,10 @@ export const cloudDevopsSchema = {
         },
         {
           '@type': 'Question',
-          name: 'How much do cloud DevOps services cost in the UK?',
+          name: 'How much do Cloud DevOps services cost in the UK?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Costs depend on the cloud platform, infrastructure, application complexity, migration requirements, automation, security needs and ongoing support scope. Clickmasters uses a paid discovery phase to understand the requirements before preparing a project proposal.',
+            text: 'Costs depend on the cloud platform, infrastructure, application complexity, migration requirements, automation, security needs and ongoing support scope. ClickMasters uses a paid discovery phase to understand the requirements before preparing a project proposal.',
           },
         },
         {
@@ -353,7 +353,7 @@ const faqs = [
   {
     question: '2. Which cloud platforms do you work with?',
     answer:
-      'The technologies listed by Clickmasters include Amazon Web Services (AWS), Microsoft Azure and Google Cloud. The appropriate platform depends on your application, existing systems, integrations, security requirements and budget.',
+      'The technologies listed by ClickMasters include Amazon Web Services (AWS), Microsoft Azure and Google Cloud. The appropriate platform depends on your application, existing systems, integrations, security requirements and budget.',
   },
   {
     question: '3. Can you migrate an existing application to the cloud?',
@@ -371,14 +371,14 @@ const faqs = [
       'Security requirements are considered alongside architecture and configuration. Relevant areas include identity and access management, permissions, secure configuration, application security, monitoring and data protection. The exact controls depend on the cloud services and the information being processed.',
   },
   {
-    question: '6. How long does a cloud DevOps project take?',
+    question: '6. How long does a Cloud DevOps project take?',
     answer:
       'Timing depends on the work involved. A pipeline improvement may have a different scope from a cloud migration or infrastructure redesign. We review the existing environment and requirements before proposing a project timeline.',
   },
   {
-    question: '7. How much do cloud DevOps services cost in the UK?',
+    question: '7. How much do Cloud DevOps services cost in the UK?',
     answer:
-      'Costs depend on the cloud platform, infrastructure, application complexity, migration requirements, automation, security needs and ongoing support scope. Clickmasters uses a paid discovery phase to understand the requirements before preparing a project proposal.',
+      'Costs depend on the cloud platform, infrastructure, application complexity, migration requirements, automation, security needs and ongoing support scope. ClickMasters uses a paid discovery phase to understand the requirements before preparing a project proposal.',
   },
   {
     question: '8. Who owns the software developed for my project?',
@@ -460,7 +460,7 @@ export default function CloudDevopsPage() {
             </h1>
             <p className="mt-6 font-body text-lg md:text-xl leading-8 text-white/85">
               Build and run business software with cloud infrastructure and more reliable delivery processes.
-              Clickmasters provides cloud devOps services for UK businesses, covering cloud architecture, migration,
+              ClickMasters provides Cloud DevOps services for UK businesses, covering cloud architecture, migration,
               deployment automation, infrastructure management and monitoring.
             </p>
             <p className="mt-5 font-body text-lg leading-8 text-white/80">
@@ -484,13 +484,13 @@ export default function CloudDevopsPage() {
         </div>
       </section>
 
-      {/* About Clickmasters */}
+      {/* About ClickMasters */}
       <section className="bg-background py-16 md:py-24">
         <div className={WIDE}>
           <div className="max-w-5xl">
-            <H2>About Clickmasters</H2>
+            <H2>About ClickMasters</H2>
             <P>
-              Clickmasters is a London-based software development company working with businesses across the UK. We
+              ClickMasters is a London-based software development company working with businesses across the UK. We
               design, build and support software around business requirements, including the infrastructure and
               delivery processes needed to run it.
             </P>
@@ -529,7 +529,7 @@ export default function CloudDevopsPage() {
             <H2>Our Cloud DevOps Services</H2>
             <P>
               Cloud infrastructure provides the environment where applications run. DevOps practices help teams build,
-              test, deploy and operate those applications in a more consistent way. Clickmasters brings these areas
+              test, deploy and operate those applications in a more consistent way. ClickMasters brings these areas
               together through the following services.
             </P>
           </div>
@@ -559,10 +559,10 @@ export default function CloudDevopsPage() {
         </div>
       </section>
 
-      {/* Why Choose Clickmasters */}
+      {/* Why Choose ClickMasters */}
       <section className="bg-background py-16 md:py-24">
         <div className={WIDE}>
-          <H2>Why Choose Clickmasters</H2>
+          <H2>Why Choose ClickMasters</H2>
           <div className="mt-10 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
             {reasons.map((r) => (
               <div key={r.title} className="rounded-2xl border border-slate-200 bg-white p-7 shadow-sm">
@@ -579,18 +579,18 @@ export default function CloudDevopsPage() {
       <section className="bg-surface py-16 md:py-24">
         <div className={WIDE}>
           <H2>Our Process</H2>
-          <ol className="mt-10 relative border-l-2 border-accent/30 ml-3 space-y-8">
+          <div className="mt-10 relative border-l-2 border-accent/30 ml-3 space-y-8">
             {processSteps.map((step) => (
-              <li key={step.title} className="relative pl-8">
+              <div key={step.title} className="relative pl-8">
                 <span
                   className="absolute -left-[9px] top-2 h-4 w-4 rounded-full border-2 border-white bg-accent shadow"
                   aria-hidden
                 />
                 <h3 className="font-heading text-xl md:text-2xl font-bold text-primary">{step.title}</h3>
                 <p className="mt-3 max-w-4xl font-body text-base md:text-lg leading-7 text-slate-600">{step.text}</p>
-              </li>
+              </div>
             ))}
-          </ol>
+          </div>
         </div>
       </section>
 
@@ -607,7 +607,7 @@ export default function CloudDevopsPage() {
                 service.
               </p>
               <p className={cardText}>
-                <strong className="text-primary">Solution:</strong> Clickmasters built the service on AWS cloud
+                <strong className="text-primary">Solution:</strong> ClickMasters built the service on AWS cloud
                 infrastructure (eu-west-2), integrating the DWP Housing Benefit API, HMRC PAYE API and VOA Local Housing
                 Allowance Rate API with GOV.UK One Login, GOV.UK Pay and GOV.UK Notify.
               </p>
@@ -673,7 +673,7 @@ export default function CloudDevopsPage() {
               href="/contact"
               className="font-semibold text-white underline decoration-white/50 underline-offset-4 hover:decoration-white transition-colors"
             >
-              Clickmasters
+              ClickMasters
             </Link>{' '}
             to arrange a paid discovery call.
           </p>

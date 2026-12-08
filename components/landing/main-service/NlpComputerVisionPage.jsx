@@ -6,9 +6,9 @@
 import Link from 'next/link';
 import { ChevronDown, ChevronRight } from 'lucide-react';
 
-export const NLP_CV_META_TITLE = 'NLP & Computer Vision Development Services UK | Clickmasters';
+export const NLP_CV_META_TITLE = 'NLP & Computer Vision Development Services UK | ClickMasters';
 export const NLP_CV_META_DESCRIPTION =
-  'Clickmasters provides NLP and computer vision development services in UK, including document processing, chatbots, image analysis and video analytics.';
+  'ClickMasters provides NLP and computer vision development services in the UK, including document processing, chatbots, image analysis and video analytics.';
 
 // JSON-LD schema, exactly as supplied (Organization / WebSite already come from the root layout).
 export const nlpComputerVisionSchema = {
@@ -18,9 +18,9 @@ export const nlpComputerVisionSchema = {
       '@type': 'WebPage',
       '@id': 'https://clickmasterssoftwaredevelopmentcompany.co.uk/nlp-computer-vision#webpage',
       url: 'https://clickmasterssoftwaredevelopmentcompany.co.uk/nlp-computer-vision',
-      name: 'NLP & Computer Vision Development Services UK | Clickmasters',
+      name: 'NLP & Computer Vision Development Services UK | ClickMasters',
       description:
-        'Clickmasters provides NLP and computer vision development services in UK, including document processing, chatbots, image analysis and video analytics.',
+        'ClickMasters provides NLP and computer vision development services in the UK, including document processing, chatbots, image analysis and video analytics.',
       isPartOf: { '@id': 'https://clickmasterssoftwaredevelopmentcompany.co.uk/#website' },
       about: { '@id': 'https://clickmasterssoftwaredevelopmentcompany.co.uk/nlp-computer-vision#service' },
       inLanguage: 'en-GB',
@@ -32,7 +32,7 @@ export const nlpComputerVisionSchema = {
       serviceType: 'NLP & Computer Vision Development Services',
       url: 'https://clickmasterssoftwaredevelopmentcompany.co.uk/nlp-computer-vision',
       description:
-        'Clickmasters provides NLP and computer vision development services in UK, including document processing, chatbots, image analysis and video analytics.',
+        'ClickMasters provides NLP and computer vision development services in the UK, including document processing, chatbots, image analysis and video analytics.',
       provider: { '@id': 'https://clickmasterssoftwaredevelopmentcompany.co.uk/#organization' },
       areaServed: { '@type': 'Country', name: 'United Kingdom' },
       hasOfferCatalog: {
@@ -443,7 +443,7 @@ export default function NlpComputerVisionPage() {
             </h1>
             <p className="mt-6 font-body text-lg md:text-xl leading-8 text-white/85">
               Turn business text, documents, images and video into useful information with custom NLP and computer
-              vision solutions. Clickmasters develops AI-powered software to help UK businesses process information,
+              vision solutions. ClickMasters develops AI-powered software to help UK businesses process information,
               automate manual tasks and improve how their applications use data.
             </p>
             <p className="mt-5 font-body text-lg leading-8 text-white/80">
@@ -452,20 +452,20 @@ export default function NlpComputerVisionPage() {
               capabilities into existing business applications and workflows.
             </p>
             <p className="mt-8 inline-block rounded-2xl border border-white/20 bg-white/10 px-5 py-3 font-body text-base md:text-lg text-white backdrop-blur-sm">
-              Discuss your NLP or computer vision project with Clickmasters. Arrange a paid discovery call to discuss
+              Discuss your NLP or computer vision project with ClickMasters. Arrange a paid discovery call to discuss
               your requirements, data, technical options and next steps.
             </p>
           </div>
         </div>
       </section>
 
-      {/* About Clickmasters */}
+      {/* About ClickMasters */}
       <section className="bg-background py-16 md:py-24">
         <div className={WIDE}>
           <div className="max-w-5xl">
-            <H2>About Clickmasters</H2>
+            <H2>About ClickMasters</H2>
             <P>
-              Clickmasters is a London-based software development company working with businesses across the UK. We
+              ClickMasters is a London-based software development company working with businesses across the UK. We
               design, build and support custom software,{' '}
               <Link href="/artificial-intelligence-ai" className={linkClass}>
                 AI-powered applications
@@ -522,10 +522,10 @@ export default function NlpComputerVisionPage() {
         </div>
       </section>
 
-      {/* Why Choose Clickmasters */}
+      {/* Why Choose ClickMasters */}
       <section className="bg-background py-16 md:py-24">
         <div className={WIDE}>
-          <H2>Why Choose Clickmasters</H2>
+          <H2>Why Choose ClickMasters</H2>
           <div className="mt-10 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
             {reasons.map((r) => (
               <div key={r.title} className="rounded-2xl border border-slate-200 bg-white p-7 shadow-sm">
@@ -542,18 +542,18 @@ export default function NlpComputerVisionPage() {
       <section className="bg-surface py-16 md:py-24">
         <div className={WIDE}>
           <H2>Our Process</H2>
-          <ol className="mt-10 relative border-l-2 border-accent/30 ml-3 space-y-8">
+          <div className="mt-10 relative border-l-2 border-accent/30 ml-3 space-y-8">
             {processSteps.map((step) => (
-              <li key={step.title} className="relative pl-8">
+              <div key={step.title} className="relative pl-8">
                 <span
                   className="absolute -left-[9px] top-2 h-4 w-4 rounded-full border-2 border-white bg-accent shadow"
                   aria-hidden
                 />
                 <h3 className="font-heading text-xl md:text-2xl font-bold text-primary">{step.title}</h3>
                 <p className="mt-3 max-w-4xl font-body text-base md:text-lg leading-7 text-slate-600">{step.text}</p>
-              </li>
+              </div>
             ))}
-          </ol>
+          </div>
         </div>
       </section>
 
@@ -586,7 +586,7 @@ export default function NlpComputerVisionPage() {
                 ]}
               />
               <p className={cardText}>
-                This project demonstrates Clickmasters&apos; experience with image-based machine learning, computer
+                This project demonstrates ClickMasters&apos; experience with image-based machine learning, computer
                 vision and on-device inference.
               </p>
             </article>
@@ -607,7 +607,7 @@ export default function NlpComputerVisionPage() {
               </p>
               <p className={cardText}>
                 <strong className="text-primary">Outcome:</strong> Document review time fell from 3.2 hours to 42
-                minutes per transaction, an 87% reduction. The project was delivered in 12 weeks for £108,000, below the
+                minutes per transaction, a 78% reduction. The project was delivered in 12 weeks for £108,000, below the
                 £120,000 budget. Zero client data left the firm&apos;s infrastructure.
               </p>
               <p className={cardText}>
@@ -654,7 +654,7 @@ export default function NlpComputerVisionPage() {
           </h2>
           <p className="mx-auto mt-5 max-w-3xl font-body text-lg leading-8 text-white/85">
             If you want to automate document processing, analyse images or video, or add language understanding to an
-            existing application, speak with Clickmasters about your requirements.
+            existing application, speak with ClickMasters about your requirements.
           </p>
           <p className="mx-auto mt-5 max-w-3xl font-body text-lg leading-8 text-white/85">
             Arrange a paid discovery call to discuss the problem, available data and a suitable development approach.
@@ -663,7 +663,7 @@ export default function NlpComputerVisionPage() {
             href="/contact"
             className="mt-8 inline-flex items-center gap-2 rounded-full bg-white px-8 py-4 font-heading text-base font-semibold text-primary shadow-lg transition hover:bg-white/90"
           >
-            Contact Clickmasters
+            Contact ClickMasters
             <ChevronRight className="h-5 w-5" aria-hidden />
           </Link>
         </div>

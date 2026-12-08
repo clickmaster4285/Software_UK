@@ -6,9 +6,9 @@
 import Link from 'next/link';
 import { ChevronDown, ChevronRight } from 'lucide-react';
 
-export const SUPPORT_OUTSOURCING_META_TITLE = 'Software Support & Outsourcing Services UK | Clickmasters';
+export const SUPPORT_OUTSOURCING_META_TITLE = 'Software Support & Outsourcing Services UK | ClickMasters';
 export const SUPPORT_OUTSOURCING_META_DESCRIPTION =
-  'Software support and outsourcing services in UK for application maintenance, technical support, dedicated teams and staff augmentation.';
+  'Software support and outsourcing services in the UK for application maintenance, technical support, dedicated teams and staff augmentation.';
 
 // JSON-LD schema, exactly as supplied (Organization / WebSite already come from the root layout).
 export const supportOutsourcingSchema = {
@@ -18,9 +18,9 @@ export const supportOutsourcingSchema = {
       '@type': 'WebPage',
       '@id': 'https://clickmasterssoftwaredevelopmentcompany.co.uk/support-and-outsourcing#webpage',
       url: 'https://clickmasterssoftwaredevelopmentcompany.co.uk/support-and-outsourcing',
-      name: 'Software Support & Outsourcing Services UK | Clickmasters',
+      name: 'Software Support & Outsourcing Services UK | ClickMasters',
       description:
-        'Software support and outsourcing services in UK for application maintenance, technical support, dedicated teams and staff augmentation.',
+        'Software support and outsourcing services in the UK for application maintenance, technical support, dedicated teams and staff augmentation.',
       isPartOf: { '@id': 'https://clickmasterssoftwaredevelopmentcompany.co.uk/#website' },
       about: { '@id': 'https://clickmasterssoftwaredevelopmentcompany.co.uk/support-and-outsourcing#service' },
       inLanguage: 'en-GB',
@@ -32,7 +32,7 @@ export const supportOutsourcingSchema = {
       serviceType: 'Software Support and Outsourcing Services',
       url: 'https://clickmasterssoftwaredevelopmentcompany.co.uk/support-and-outsourcing',
       description:
-        'Software support and outsourcing services in UK for application maintenance, technical support, dedicated teams and staff augmentation.',
+        'Software support and outsourcing services in the UK for application maintenance, technical support, dedicated teams and staff augmentation.',
       provider: { '@id': 'https://clickmasterssoftwaredevelopmentcompany.co.uk/#organization' },
       areaServed: { '@type': 'Country', name: 'United Kingdom' },
       hasOfferCatalog: {
@@ -105,7 +105,7 @@ export const supportOutsourcingSchema = {
           name: 'How much do software support and maintenance services cost?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: "Costs depend on the application's size, complexity, technology, codebase condition, integrations, and the amount of work required. Team-based outsourcing costs also depend on the roles, skills, and engagement duration. Clickmasters uses a paid discovery phase to understand requirements before agreeing on the scope and cost.",
+            text: "Costs depend on the application's size, complexity, technology, codebase condition, integrations, and the amount of work required. Team-based outsourcing costs also depend on the roles, skills, and engagement duration. ClickMasters uses a paid discovery phase to understand requirements before agreeing on the scope and cost.",
           },
         },
         {
@@ -121,7 +121,7 @@ export const supportOutsourcingSchema = {
           name: 'Can you improve an older or legacy application?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Older applications may be suitable for maintenance, targeted improvements, or modernization. The appropriate option depends on the technology, code quality, dependencies, security considerations, and business requirements. An assessment helps determine the practical next step.',
+            text: 'Older applications may be suitable for maintenance, targeted improvements, or modernisation. The appropriate option depends on the technology, code quality, dependencies, security considerations, and business requirements. An assessment helps determine the practical next step.',
           },
         },
         {
@@ -129,7 +129,7 @@ export const supportOutsourcingSchema = {
           name: 'Who owns the software and source code?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Ownership and intellectual property rights are defined by contract. Third-party libraries, software, platforms, and external services may have separate license terms. These arrangements should be understood before development or support work begins.',
+            text: 'Ownership and intellectual property rights are defined by contract. Third-party libraries, software, platforms, and external services may have separate licence terms. These arrangements should be understood before development or support work begins.',
           },
         },
       ],
@@ -175,7 +175,7 @@ const services = [
     ],
     lead: 'Depending on the issue and agreed scope, support may cover:',
     items: [
-      { label: 'Application troubleshooting', text: 'Investigating errors, unexpected behavior, and failed features.' },
+      { label: 'Application troubleshooting', text: 'Investigating errors, unexpected behaviour, and failed features.' },
       {
         label: 'API issues',
         text: 'Looking into failed requests, integration errors, and communication between systems.',
@@ -186,7 +186,7 @@ const services = [
       },
       {
         label: 'Login and authentication issues',
-        text: 'Examining problems that prevent authorized users from accessing an application.',
+        text: 'Examining problems that prevent authorised users from accessing an application.',
       },
       {
         label: 'Performance problems',
@@ -244,7 +244,7 @@ const services = [
 const reasons = [
   {
     title: 'Experience across software projects',
-    text: 'Clickmasters has 10+ years of experience and has delivered more than 200 projects for over 50 clients across 12+ industries. This wider software development experience helps us understand the technical and business considerations involved in building and improving applications.',
+    text: 'ClickMasters has 10+ years of experience and has delivered more than 200 projects for over 50 clients across 12+ industries. This wider software development experience helps us understand the technical and business considerations involved in building and improving applications.',
   },
   {
     title: 'Support based on your existing software',
@@ -264,7 +264,7 @@ const reasons = [
   },
   {
     title: 'Security and ownership considerations',
-    text: 'Access to source code, systems, and business data should be handled carefully. Ownership and intellectual property rights are defined by contract; third-party software and services may have separate license terms.',
+    text: 'Access to source code, systems, and business data should be handled carefully. Ownership and intellectual property rights are defined by contract; third-party software and services may have separate licence terms.',
   },
 ];
 
@@ -319,7 +319,7 @@ const faqs = [
   {
     question: '5. How much do software support and maintenance services cost?',
     answer:
-      "Costs depend on the application's size, complexity, technology, codebase condition, integrations, and the amount of work required. Team-based outsourcing costs also depend on the roles, skills, and engagement duration. Clickmasters uses a paid discovery phase to understand requirements before agreeing on the scope and cost.",
+      "Costs depend on the application's size, complexity, technology, codebase condition, integrations, and the amount of work required. Team-based outsourcing costs also depend on the roles, skills, and engagement duration. ClickMasters uses a paid discovery phase to understand requirements before agreeing on the scope and cost.",
   },
   {
     question: '6. How do you protect our software and business data?',
@@ -329,12 +329,12 @@ const faqs = [
   {
     question: '7. Can you improve an older or legacy application?',
     answer:
-      'Older applications may be suitable for maintenance, targeted improvements, or modernization. The appropriate option depends on the technology, code quality, dependencies, security considerations, and business requirements. An assessment helps determine the practical next step.',
+      'Older applications may be suitable for maintenance, targeted improvements, or modernisation. The appropriate option depends on the technology, code quality, dependencies, security considerations, and business requirements. An assessment helps determine the practical next step.',
   },
   {
     question: '8. Who owns the software and source code?',
     answer:
-      'Ownership and intellectual property rights are defined by contract. Third-party libraries, software, platforms, and external services may have separate license terms. These arrangements should be understood before development or support work begins.',
+      'Ownership and intellectual property rights are defined by contract. Third-party libraries, software, platforms, and external services may have separate licence terms. These arrangements should be understood before development or support work begins.',
   },
 ];
 
@@ -411,7 +411,7 @@ export default function SupportOutsourcingPage() {
             </h1>
             <p className="mt-6 font-body text-lg leading-8 text-white/80">
               Keep your business software working, resolve technical problems, and get the development support your team
-              needs. Clickmasters provides software support and outsourcing services for UK businesses that need help
+              needs. ClickMasters provides software support and outsourcing services for UK businesses that need help
               maintaining existing applications, fixing issues, or extending their engineering capacity.
             </p>
             <p className="mt-5 font-body text-lg leading-8 text-white/80">
@@ -424,7 +424,7 @@ export default function SupportOutsourcingPage() {
               development without having to build every capability in-house.
             </p>
             <p className="mt-8 font-body text-lg leading-8 text-white">
-              Discuss your software support requirements with Clickmasters. Start with a{' '}
+              Discuss your software support requirements with ClickMasters. Start with a{' '}
               <Link
                 href="/contact"
                 className="font-semibold text-white underline decoration-white/60 underline-offset-4 hover:decoration-white transition-colors"
@@ -443,7 +443,7 @@ export default function SupportOutsourcingPage() {
           <div className="max-w-5xl">
             <H2>About Us</H2>
             <P>
-              Clickmasters is a London-based{' '}
+              ClickMasters is a London-based{' '}
               <Link href="/software-development" className={linkClass}>
                 software development company
               </Link>{' '}
@@ -528,18 +528,18 @@ export default function SupportOutsourcingPage() {
       <section className="bg-surface py-16 md:py-24">
         <div className={WIDE}>
           <H2>Our Process</H2>
-          <ol className="mt-10 relative border-l-2 border-accent/30 ml-3 space-y-8">
+          <div className="mt-10 relative border-l-2 border-accent/30 ml-3 space-y-8">
             {processSteps.map((step) => (
-              <li key={step.title} className="relative pl-8">
+              <div key={step.title} className="relative pl-8">
                 <span
                   className="absolute -left-[9px] top-2 h-4 w-4 rounded-full border-2 border-white bg-accent shadow"
                   aria-hidden
                 />
                 <h3 className="font-heading text-xl md:text-2xl font-bold text-primary">{step.title}</h3>
                 <p className="mt-3 max-w-4xl font-body text-base md:text-lg leading-7 text-slate-600">{step.text}</p>
-              </li>
+              </div>
             ))}
-          </ol>
+          </div>
         </div>
       </section>
 
