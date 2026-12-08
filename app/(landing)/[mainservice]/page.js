@@ -4,6 +4,14 @@ import { metadataConfig, breadcrumbSchema, faqSchema, serviceSchema, siteConfig 
 import ServiceClient from './main-service';
 import CmsRoute, { cmsPath, cmsRouteMetadata } from '@/components/cms/CmsRoute';
 import { withEditedPageSeo } from '@/lib/erp-edits';
+import WebDevelopmentPage, {
+   WEB_DEV_META_TITLE,
+   WEB_DEV_META_DESCRIPTION,
+} from '@/components/landing/main-service/WebDevelopmentPage';
+
+// /web-development has its own supplied content, metadata and JSON-LD. The slug
+// still resolves through main-services so its sub-service pages keep working.
+const WEB_DEVELOPMENT_SLUG = 'web-development';
 
 // Slugs that are not a service category fall back to pages created in the ERP
 // (rendered on demand). ERP publishes refresh instantly via /api/erp-revalidate;
@@ -22,6 +30,15 @@ export async function generateMetadata({ params }) {
 
    if (!serviceData) {
       return cmsRouteMetadata(cmsPath([mainservice]));
+   }
+
+   if (mainservice === WEB_DEVELOPMENT_SLUG) {
+      return withEditedPageSeo(
+         `/${mainservice}`,
+         metadataConfig.serviceDetail(WEB_DEV_META_TITLE, WEB_DEV_META_DESCRIPTION, mainservice, {
+            exactTitle: true,
+         })
+      );
    }
 
    const metadata = metadataConfig.serviceDetail(
@@ -52,6 +69,11 @@ export default async function ServicePage({ params }) {
    if (!mainData) {
       // Not a service category: a page created in the ERP, or the normal 404.
       return <CmsRoute path={cmsPath([mainservice])} />;
+   }
+
+   if (mainservice === WEB_DEVELOPMENT_SLUG) {
+      // Renders only its own supplied schema (WebPage, Service, BreadcrumbList, FAQPage).
+      return <WebDevelopmentPage />;
    }
 
    const pageUrl = `${siteConfig.url}/${mainservice}`;
