@@ -145,6 +145,11 @@ export default async function CaseStudiesPage({ searchParams }) {
   }
   filtered.sort((a, b) => a.id.localeCompare(b.id));
 
+  // Public-facing total: the settled company figure is "200+", so the full
+  // listing (or any view of 200 or more entries) never shows the raw count.
+  const isFilteredView = Boolean(activeSector) || Boolean(searchQuery.trim());
+  const displayTotal = !isFilteredView || filtered.length >= 200 ? '200+' : filtered.length;
+
   const totalPages = Math.ceil(filtered.length / ITEMS_PER_PAGE);
   const safePage = Math.min(Math.max(1, currentPage), totalPages || 1);
   const paginatedStudies = filtered.slice(
@@ -172,7 +177,9 @@ export default async function CaseStudiesPage({ searchParams }) {
               : `Case Studies${safePage > 1 ? ` — Page ${safePage} of ${totalPages}` : ''}`}
           </h1>
           <p className="text-lg md:text-xl text-white/70 max-w-2xl mx-auto">
-            {activeSector || searchQuery.trim() ? filtered.length : '200+'} projects delivered across {sectors.length} sectors — each one a measurable business outcome.
+            {isFilteredView
+              ? `${displayTotal} projects delivered — each one a measurable business outcome.`
+              : '200+ projects delivered across 12+ industries — each one a measurable business outcome.'}
           </p>
         </div>
       </section>
@@ -198,7 +205,7 @@ export default async function CaseStudiesPage({ searchParams }) {
             <>
               <div className="flex items-center justify-between mb-8">
                 <p className="text-sm text-text-muted">
-                  Showing <span className="font-semibold text-text-primary">{(safePage - 1) * ITEMS_PER_PAGE + 1}–{Math.min(safePage * ITEMS_PER_PAGE, filtered.length)}</span> of <span className="font-semibold text-text-primary">{filtered.length}</span> case studies
+                  Showing <span className="font-semibold text-text-primary">{(safePage - 1) * ITEMS_PER_PAGE + 1}–{Math.min(safePage * ITEMS_PER_PAGE, filtered.length)}</span> of <span className="font-semibold text-text-primary">{displayTotal}</span> case studies
                   {activeSector && <span className="ml-1">in <span className="font-semibold text-accent">{activeSector}</span></span>}
                 </p>
               </div>
