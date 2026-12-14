@@ -38,6 +38,12 @@ import WebsiteDevelopmentPage, {
   WEBSITE_DEV_META_DESCRIPTION,
   websiteDevFaqSchemaItems,
 } from '@/components/landing/sub-services/WebsiteDevelopmentPage';
+import ProgressiveWebAppDevelopmentPage, {
+  PWA_DEV_SLUG,
+  PWA_DEV_META_TITLE,
+  PWA_DEV_META_DESCRIPTION,
+  pwaDevFaqSchemaItems,
+} from '@/components/landing/sub-services/ProgressiveWebAppDevelopmentPage';
 
 // Sub-services with dedicated, supplied content: SEO title and meta are used
 // verbatim and the FAQPage schema mirrors the page's visible FAQs.
@@ -53,6 +59,12 @@ const DEDICATED_PAGES = {
     description: WEBSITE_DEV_META_DESCRIPTION,
     faqs: websiteDevFaqSchemaItems,
     Component: WebsiteDevelopmentPage,
+  },
+  [PWA_DEV_SLUG]: {
+    title: PWA_DEV_META_TITLE,
+    description: PWA_DEV_META_DESCRIPTION,
+    faqs: pwaDevFaqSchemaItems,
+    Component: ProgressiveWebAppDevelopmentPage,
   },
 };
 
