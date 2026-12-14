@@ -26,6 +26,71 @@ import { WhyChooseUs } from '@/components/landing/sub-services/WhyChooseUs';
 import { ClientScrollWheel } from './ClientScrollWheel';
 import CmsRoute, { cmsPath, cmsRouteMetadata } from '@/components/cms/CmsRoute';
 import { withEditedPageSeo } from '@/lib/erp-edits';
+import WebApplicationDevelopmentPage, {
+  WEB_APP_DEV_SLUG,
+  WEB_APP_DEV_META_TITLE,
+  WEB_APP_DEV_META_DESCRIPTION,
+  webAppDevFaqSchemaItems,
+} from '@/components/landing/sub-services/WebApplicationDevelopmentPage';
+import WebsiteDevelopmentPage, {
+  WEBSITE_DEV_SLUG,
+  WEBSITE_DEV_META_TITLE,
+  WEBSITE_DEV_META_DESCRIPTION,
+  websiteDevFaqSchemaItems,
+} from '@/components/landing/sub-services/WebsiteDevelopmentPage';
+import ProgressiveWebAppDevelopmentPage, {
+  PWA_DEV_SLUG,
+  PWA_DEV_META_TITLE,
+  PWA_DEV_META_DESCRIPTION,
+  pwaDevFaqSchemaItems,
+} from '@/components/landing/sub-services/ProgressiveWebAppDevelopmentPage';
+import HeadlessCmsDevelopmentPage, {
+  HEADLESS_CMS_DEV_SLUG,
+  HEADLESS_CMS_DEV_META_TITLE,
+  HEADLESS_CMS_DEV_META_DESCRIPTION,
+  headlessCmsDevFaqSchemaItems,
+} from '@/components/landing/sub-services/HeadlessCmsDevelopmentPage';
+import JamstackDevelopmentPage, {
+  JAMSTACK_DEV_SLUG,
+  JAMSTACK_DEV_META_TITLE,
+  JAMSTACK_DEV_META_DESCRIPTION,
+  jamstackDevFaqSchemaItems,
+} from '@/components/landing/sub-services/JamstackDevelopmentPage';
+
+// Sub-services with dedicated, supplied content: SEO title and meta are used
+// verbatim and the FAQPage schema mirrors the page's visible FAQs.
+const DEDICATED_PAGES = {
+  [WEB_APP_DEV_SLUG]: {
+    title: WEB_APP_DEV_META_TITLE,
+    description: WEB_APP_DEV_META_DESCRIPTION,
+    faqs: webAppDevFaqSchemaItems,
+    Component: WebApplicationDevelopmentPage,
+  },
+  [WEBSITE_DEV_SLUG]: {
+    title: WEBSITE_DEV_META_TITLE,
+    description: WEBSITE_DEV_META_DESCRIPTION,
+    faqs: websiteDevFaqSchemaItems,
+    Component: WebsiteDevelopmentPage,
+  },
+  [PWA_DEV_SLUG]: {
+    title: PWA_DEV_META_TITLE,
+    description: PWA_DEV_META_DESCRIPTION,
+    faqs: pwaDevFaqSchemaItems,
+    Component: ProgressiveWebAppDevelopmentPage,
+  },
+  [HEADLESS_CMS_DEV_SLUG]: {
+    title: HEADLESS_CMS_DEV_META_TITLE,
+    description: HEADLESS_CMS_DEV_META_DESCRIPTION,
+    faqs: headlessCmsDevFaqSchemaItems,
+    Component: HeadlessCmsDevelopmentPage,
+  },
+  [JAMSTACK_DEV_SLUG]: {
+    title: JAMSTACK_DEV_META_TITLE,
+    description: JAMSTACK_DEV_META_DESCRIPTION,
+    faqs: jamstackDevFaqSchemaItems,
+    Component: JamstackDevelopmentPage,
+  },
+};
 
 // Dynamically import heavy below-the-fold components
 const ProcessSection = dynamic(() => import('@/components/landing/sub-services/ProcessSection').then(mod => mod.ProcessSection));
@@ -74,8 +139,14 @@ export async function generateMetadata({ params }) {
   if (!page) return cmsRouteMetadata(cmsPath([mainservice, subservice]));
   if (page.categorySlug !== mainservice) return { title: 'Service' };
 
-  const description = clampDescription(page.metaDescription);
-  const title = withBrandSuffix(page.metaTitle || `${page.title} Services`);
+  // Dedicated pages use their supplied SEO title and meta verbatim.
+  const dedicated = DEDICATED_PAGES[page.slug];
+  const description = dedicated
+    ? dedicated.description
+    : clampDescription(page.metaDescription);
+  const title = dedicated
+    ? dedicated.title
+    : withBrandSuffix(page.metaTitle || `${page.title} Services`);
   const canonicalPath = getCanonicalPath(page);
   const canonical = `${siteConfig.url}${canonicalPath}`;
 
@@ -120,6 +191,50 @@ export default async function ServiceByCategoryPage({ params }) {
   // If the category slug doesn't match, redirect to the correct one (canonical URL)
   if (page.categorySlug !== mainservice) {
     redirect(`/${page.categorySlug}/${page.slug}`);
+  }
+
+  const dedicated = DEDICATED_PAGES[page.slug];
+  if (dedicated) {
+    // Supplied content only; same schema structure as other sub-services
+    // (Service, FAQPage with the page's 8 FAQs, BreadcrumbList).
+    const { Component } = dedicated;
+    const dedicatedPath = getCanonicalPath(page);
+    const dedicatedUrl = `${siteConfig.url}${dedicatedPath}`;
+    return (
+      <>
+        <Script
+          id={`service-schema-${page.slug}`}
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(
+              serviceSchema(page.serviceName, dedicated.description, dedicatedUrl)
+            ),
+          }}
+        />
+        <Script
+          id={`faq-schema-${page.slug}`}
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(faqSchema(dedicated.faqs)),
+          }}
+        />
+        <Script
+          id={`breadcrumb-${page.slug}`}
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(
+              breadcrumbSchema([
+                { name: 'Home', url: '/' },
+                { name: 'Services', url: '/services' },
+                { name: page.category, url: `/${page.categorySlug}` },
+                { name: page.serviceName, url: dedicatedPath },
+              ])
+            ),
+          }}
+        />
+        <Component />
+      </>
+    );
   }
 
   const sections = page.sections || [];
