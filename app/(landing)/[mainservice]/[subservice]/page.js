@@ -44,6 +44,12 @@ import ProgressiveWebAppDevelopmentPage, {
   PWA_DEV_META_DESCRIPTION,
   pwaDevFaqSchemaItems,
 } from '@/components/landing/sub-services/ProgressiveWebAppDevelopmentPage';
+import HeadlessCmsDevelopmentPage, {
+  HEADLESS_CMS_DEV_SLUG,
+  HEADLESS_CMS_DEV_META_TITLE,
+  HEADLESS_CMS_DEV_META_DESCRIPTION,
+  headlessCmsDevFaqSchemaItems,
+} from '@/components/landing/sub-services/HeadlessCmsDevelopmentPage';
 
 // Sub-services with dedicated, supplied content: SEO title and meta are used
 // verbatim and the FAQPage schema mirrors the page's visible FAQs.
@@ -65,6 +71,12 @@ const DEDICATED_PAGES = {
     description: PWA_DEV_META_DESCRIPTION,
     faqs: pwaDevFaqSchemaItems,
     Component: ProgressiveWebAppDevelopmentPage,
+  },
+  [HEADLESS_CMS_DEV_SLUG]: {
+    title: HEADLESS_CMS_DEV_META_TITLE,
+    description: HEADLESS_CMS_DEV_META_DESCRIPTION,
+    faqs: headlessCmsDevFaqSchemaItems,
+    Component: HeadlessCmsDevelopmentPage,
   },
 };
 
