@@ -50,6 +50,17 @@ const staticPosts = [
     createdAt: '2026-12-07T12:00:00Z',
     href: '/blog/custom-software-vs-off-the-shelf-software/',
   },
+  {
+    key: 'static:how-to-write-a-software-requirements-brief',
+    title: 'How to Write a Software Requirements Brief',
+    excerpt:
+      'A software requirements brief turns a business problem into a project that a software development company can assess, price and plan. It explains what the business needs, who will use the software, which systems it must connect to and what success should look like.',
+    category: 'Software Development',
+    image: '/assets/software-development-icon.webp',
+    imageFit: 'contain',
+    createdAt: '2026-12-14T12:00:00Z',
+    href: '/blog/how-to-write-a-software-requirements-brief',
+  },
 ];
 
 // Site posts (admin blog, fetched in the browser) merged with published ERP
