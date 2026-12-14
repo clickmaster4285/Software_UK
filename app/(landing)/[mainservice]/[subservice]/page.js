@@ -50,6 +50,12 @@ import HeadlessCmsDevelopmentPage, {
   HEADLESS_CMS_DEV_META_DESCRIPTION,
   headlessCmsDevFaqSchemaItems,
 } from '@/components/landing/sub-services/HeadlessCmsDevelopmentPage';
+import JamstackDevelopmentPage, {
+  JAMSTACK_DEV_SLUG,
+  JAMSTACK_DEV_META_TITLE,
+  JAMSTACK_DEV_META_DESCRIPTION,
+  jamstackDevFaqSchemaItems,
+} from '@/components/landing/sub-services/JamstackDevelopmentPage';
 
 // Sub-services with dedicated, supplied content: SEO title and meta are used
 // verbatim and the FAQPage schema mirrors the page's visible FAQs.
@@ -77,6 +83,12 @@ const DEDICATED_PAGES = {
     description: HEADLESS_CMS_DEV_META_DESCRIPTION,
     faqs: headlessCmsDevFaqSchemaItems,
     Component: HeadlessCmsDevelopmentPage,
+  },
+  [JAMSTACK_DEV_SLUG]: {
+    title: JAMSTACK_DEV_META_TITLE,
+    description: JAMSTACK_DEV_META_DESCRIPTION,
+    faqs: jamstackDevFaqSchemaItems,
+    Component: JamstackDevelopmentPage,
   },
 };
 
