@@ -62,6 +62,12 @@ import EcommerceDevelopmentPage, {
   ECOMMERCE_DEV_META_DESCRIPTION,
   ecommerceDevFaqSchemaItems,
 } from '@/components/landing/sub-services/EcommerceDevelopmentPage';
+import HeadlessEcommerceDevelopmentPage, {
+  HEADLESS_ECOMMERCE_DEV_SLUG,
+  HEADLESS_ECOMMERCE_DEV_META_TITLE,
+  HEADLESS_ECOMMERCE_DEV_META_DESCRIPTION,
+  headlessEcommerceDevFaqSchemaItems,
+} from '@/components/landing/sub-services/HeadlessEcommerceDevelopmentPage';
 
 // Sub-services with dedicated, supplied content: SEO title and meta are used
 // verbatim and the FAQPage schema mirrors the page's visible FAQs.
@@ -101,6 +107,12 @@ const DEDICATED_PAGES = {
     description: ECOMMERCE_DEV_META_DESCRIPTION,
     faqs: ecommerceDevFaqSchemaItems,
     Component: EcommerceDevelopmentPage,
+  },
+  [HEADLESS_ECOMMERCE_DEV_SLUG]: {
+    title: HEADLESS_ECOMMERCE_DEV_META_TITLE,
+    description: HEADLESS_ECOMMERCE_DEV_META_DESCRIPTION,
+    faqs: headlessEcommerceDevFaqSchemaItems,
+    Component: HeadlessEcommerceDevelopmentPage,
   },
 };
 
