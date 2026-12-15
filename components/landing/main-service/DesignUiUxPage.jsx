@@ -300,7 +300,7 @@ const services = [
   },
   {
     title: 'Mobile App UI/UX Design',
-    href: '/mobile-development',
+    href: '/mobile-development/mobile-app-development',
     intro:
       'Mobile interfaces need to work within smaller screens and support touch-based interaction. Their navigation, content and controls should be designed around the way people use mobile devices.',
     lead: 'Depending on your requirements, mobile app design can include:',

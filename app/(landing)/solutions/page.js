@@ -21,7 +21,7 @@ const solutionHubs = [
   },
   {
     title: 'Mobile App Development',
-    href: '/mobile-development',
+    href: '/mobile-development/mobile-app-development',
     icon: Smartphone,
     summary:
       'Native and cross-platform iOS and Android apps using React Native and Flutter, from MVP validation to production scale.',

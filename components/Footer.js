@@ -18,7 +18,7 @@ const footerLinks = {
   services: [
     { name: "Custom Software", href: "/software-development" },
     { name: "Web Development", href: "/web-development" },
-    { name: "Mobile Apps", href: "/mobile-development" },
+    { name: "Mobile Apps", href: "/mobile-development/mobile-app-development" },
     { name: "AI Solutions", href: "/artificial-intelligence-ai" },
   ],
   company: [

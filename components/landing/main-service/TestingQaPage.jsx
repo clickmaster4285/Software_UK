@@ -235,7 +235,7 @@ const services = [
       <>
         We test mobile applications across iOS, Android, multiple devices and browsers. This can support projects
         involving{' '}
-        <Link href="/mobile-development" className={linkClass}>
+        <Link href="/mobile-development/mobile-app-development" className={linkClass}>
           Mobile App Development Services
         </Link>
         .
