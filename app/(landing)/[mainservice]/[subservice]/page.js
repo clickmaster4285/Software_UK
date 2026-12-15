@@ -56,6 +56,12 @@ import JamstackDevelopmentPage, {
   JAMSTACK_DEV_META_DESCRIPTION,
   jamstackDevFaqSchemaItems,
 } from '@/components/landing/sub-services/JamstackDevelopmentPage';
+import EcommerceDevelopmentPage, {
+  ECOMMERCE_DEV_SLUG,
+  ECOMMERCE_DEV_META_TITLE,
+  ECOMMERCE_DEV_META_DESCRIPTION,
+  ecommerceDevFaqSchemaItems,
+} from '@/components/landing/sub-services/EcommerceDevelopmentPage';
 
 // Sub-services with dedicated, supplied content: SEO title and meta are used
 // verbatim and the FAQPage schema mirrors the page's visible FAQs.
@@ -89,6 +95,12 @@ const DEDICATED_PAGES = {
     description: JAMSTACK_DEV_META_DESCRIPTION,
     faqs: jamstackDevFaqSchemaItems,
     Component: JamstackDevelopmentPage,
+  },
+  [ECOMMERCE_DEV_SLUG]: {
+    title: ECOMMERCE_DEV_META_TITLE,
+    description: ECOMMERCE_DEV_META_DESCRIPTION,
+    faqs: ecommerceDevFaqSchemaItems,
+    Component: EcommerceDevelopmentPage,
   },
 };
 
