@@ -11,7 +11,7 @@ export default function Process() {
       <div className="relative max-w-[96vw] lg:max-w-[90vw] mx-auto px-6">
         <div className="text-center mb-16">
           <h2 className="font-heading font-bold text-3xl md:text-5xl text-white tracking-tight">
-            How We Work: <span className="text-accent">Our Software Development Process</span>
+            How We Work: <span className="text-accent-on-dark">Our Software Development Process</span>
           </h2>
         </div>
 

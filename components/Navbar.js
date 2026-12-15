@@ -6,9 +6,7 @@ import Image from "next/image";
 import { usePathname } from "next/navigation";
 import MegaMenu from "./MegaMenu";
 import HomeLogoLink from "./HomeLogoLink";
-import { serviceMenuSections } from "@/data/main-services";
 import { ChevronDown } from "lucide-react";
-import { caseStudyListings } from "@/data/case-studies";
 
 const ResourcesMegaMenu = lazy(() => import("./ResourcesMegaMenu"));
 
@@ -20,13 +18,13 @@ const navLinks = [
   { name: "Contact", href: "/contact" },
 ];
 
-// Slugs for service categories to identify service routes dynamically
-const serviceCategorySlugs = serviceMenuSections.map((s) => s.slug);
-
 // Other specific routes that should always have a white background
 const forceWhiteBgRoutes = [];
 
-export default function Navbar() {
+// serviceMenuSections and caseStudyItems are built on the server (see
+// app/(landing)/layout.js) and passed in as props. Importing the data modules
+// here put ~1.4 MB of service and case-study content into every page's JS.
+export default function Navbar({ serviceMenuSections = [], caseStudyItems }) {
   const pathname = usePathname();
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [isScrolled, setIsScrolled] = useState(false);
@@ -47,29 +45,13 @@ export default function Navbar() {
     if (pathSegments.length > 0) {
       const rootSegment = pathSegments[0];
       // If the first part of the URL is a service category
-      if (serviceCategorySlugs.includes(rootSegment)) return true;
+      if (serviceMenuSections.some((s) => s.slug === rootSegment)) return true;
     }
 
     // Check against other explicitly defined white-background routes
     return forceWhiteBgRoutes.some(route => pathname === route || pathname.startsWith(`${route}/`));
-  }, [isScrolled, pathname]);
+  }, [isScrolled, pathname, serviceMenuSections]);
 
-  const caseStudyItems = useMemo(() => ({
-    label: "Case Studies",
-    viewAllHref: "/case-studies",
-    items: caseStudyListings.slice(0, 2).map(cs => ({
-      type: "case-study",
-      title: cs.title,
-      excerpt: cs.metaDesc,
-      category: cs.sector?.split('/')[0]?.replace(/[\uD800-\uDFFF]/g, '').trim() || "Project",
-      thumbnail: null,
-      href: `/case-studies/${cs.slug}`,
-      emoji: "📁",
-      sectorColor: "bg-slate-400",
-      country: cs.country,
-      technologies: cs.technologies?.slice(0, 4),
-    }))
-  }), []);
 
   return (
     <nav className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${hasWhiteBg

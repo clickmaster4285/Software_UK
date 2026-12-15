@@ -200,7 +200,7 @@ Implemented in `data/main-services.js` + small component fixes:
 
 **Status:** Phase A–D + F + G complete — **E deferred** (4 remaining MD files)  
 **Next workstream:** [`plan-sub-services-extraction.md`](./plan-sub-services-extraction.md)  
-**Main Reference:** [`Clickmasterssoftwaredevelopmentcompany.co.uk/agent.md`](./Clickmasterssoftwaredevelopmentcompany.co.uk/agent.md)
+**Main Reference:** [`docs/agent.md`](./docs/agent.md)
 
 ---
 

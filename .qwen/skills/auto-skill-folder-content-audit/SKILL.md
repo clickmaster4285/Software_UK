@@ -42,7 +42,7 @@ Write a quick script (`scripts/audit-<folder>-files.js`) that:
 // Pseudocode
 const fs = require('fs');
 const path = require('path');
-const dir = '../Clickmasterssoftwaredevelopmentcompany.co.uk/<Folder>/';
+const dir = '../docs/<Folder>/';
 const files = fs.readdirSync(dir).filter(f => f.endsWith('.docx'));
 
 const categories = {};

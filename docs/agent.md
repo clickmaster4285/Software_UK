@@ -45,7 +45,7 @@
 ## 3. Folder Structure
 
 ```
-Clickmasterssoftwaredevelopmentcompany.co.uk/
+docs/
 ├── agent.md                    ← main reference
 ├── plan.md                     ← execution plan
 ├── ClickMasters_Master_Index.csv

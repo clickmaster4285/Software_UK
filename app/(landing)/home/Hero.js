@@ -1,26 +1,15 @@
-"use client";
-
 import Link from "next/link";
 import Image from "next/image";
 import { Phone, Mail, MapPin } from "lucide-react";
 import { CONTACT } from "./homeContent";
+import HeroVideo from "./HeroVideo";
 
 export default function Hero() {
    return (
       <section className="relative min-h-[95vh] flex items-center overflow-hidden">
-         {/* Background Video */}
-         <div className="absolute inset-0 z-0">
-            <video
-               autoPlay
-               loop
-               muted
-               playsInline
-               preload="metadata"
-               className="absolute inset-0 w-full h-full object-cover"
-            >
-               <source src="/vedios/bg-video.webm" type="video/webm" />
-               <source src="/vedios/bg-video-final.mp4" type="video/mp4" />
-            </video>
+         {/* Background: dark base everywhere; the video is added on desktop only, after the page has loaded */}
+         <div className="absolute inset-0 z-0 bg-primary">
+            <HeroVideo />
             {/* Overlay for readability */}
             <div className="absolute inset-0 bg-black/60 z-10" />
          </div>
@@ -74,8 +63,12 @@ export default function Hero() {
                         src="/landing/hero-home-image-1.webp"
                         alt="Clickmasters software development specialist"
                         width={600}
-                        height={800}
-                        priority
+                        height={467}
+                        sizes="512px"
+                        // Hidden below lg: lazy so phones never download it; on desktop it is
+                        // in the first viewport, so it still loads immediately.
+                        loading="lazy"
+                        fetchPriority="high"
                         className="w-full h-auto"
                      />
                   </div>

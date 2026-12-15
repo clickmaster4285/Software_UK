@@ -26,7 +26,7 @@ const fs = require('fs');
 const path = require('path');
 const mammoth = require('C:/Users/PC-24/Desktop/Software uk/node_modules/mammoth');
 
-const INDUSTRIES_DIR = path.join(__dirname, '..', 'Clickmasterssoftwaredevelopmentcompany.co.uk', 'Industries');
+const INDUSTRIES_DIR = path.join(__dirname, '..', 'docs', 'Industries');
 const OUTPUT_FILE = path.join(__dirname, '..', 'data', 'industries.js');
 
 // ─── Helpers ────────────────────────────────────────────────────────────────

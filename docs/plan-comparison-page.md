@@ -19,7 +19,7 @@
 
 ### What We're Doing Now: Comparison Pages
 
-- **177 DOCX files** in `Clickmasterssoftwaredevelopmentcompany.co.uk/Comparison-Page/`
+- **177 DOCX files** in `docs/Comparison-Page/`
 - **Pattern:** `ClickMasters_P{ID}_comparison_{topic}_{subtopic}_uk.docx`
 - **Goal:** Generate `data/comparisons.js` → Create route `/comparison/[slug]/`
 
@@ -151,7 +151,7 @@ ClickMasters_P1113_comparison_uk_software_agency_vs_offshore_uk.docx
 
 ## 4. Current State (Post-Conversion)
 
-- **177 DOCX files** located under `Clickmasterssoftwaredevelopmentcompany.co.uk/Comparison-Page/`
+- **177 DOCX files** located under `docs/Comparison-Page/`
 - No database will be queried.
 - ✅ Data file `data/comparisons.js` generated (141 unique entries)
 - ✅ Routes `/comparison` and `/comparison/[slug]` created and live
@@ -273,7 +273,7 @@ app/(landing)/
 
 ### File Locations
 ```
-Clickmasterssoftwaredevelopmentcompany.co.uk/
+docs/
 ├── Comparison-Page/               # 177 .docx files
 │   ├── ClickMasters_P102_comparison_aws_vs_azure_uk.docx
 │   └── ...

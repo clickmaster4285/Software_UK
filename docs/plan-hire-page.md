@@ -17,7 +17,7 @@
 
 ### What We're Doing Now: Hire Page
 
-- **300 DOCX files** in `Clickmasterssoftwaredevelopmentcompany.co.uk/Hire-Page/`
+- **300 DOCX files** in `docs/Hire-Page/`
 - **Pattern:** `ClickMasters_P{ID}_hire_{role}_{city}.docx`
 - **Goal:** Generate `data/hire-pages.js` → Create route `/hire/[role]/[city]/`
 
@@ -219,7 +219,7 @@ app/(landing)/
 ### File Locations
 
 ```
-Clickmasterssoftwaredevelopmentcompany.co.uk/
+docs/
 ├── Hire-Page/                     # 300 .docx files
 │   ├── ClickMasters_P52_hire_react-developer_london.docx
 │   └── ...

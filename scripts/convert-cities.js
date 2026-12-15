@@ -11,7 +11,7 @@ const fs = require('fs');
 const path = require('path');
 const mammoth = require('C:/Users/PC-24/Desktop/Software uk/node_modules/mammoth');
 
-const CITIES_DIR = path.join(__dirname, '..', 'Clickmasterssoftwaredevelopmentcompany.co.uk', 'International-City');
+const CITIES_DIR = path.join(__dirname, '..', 'docs', 'International-City');
 const OUTPUT_FILE = path.join(__dirname, '..', 'data', 'cities.js');
 
 function stripHtml(html) {

@@ -43,33 +43,33 @@ export function TechStackSection() {
       <motion.img
         initial={{ opacity: 0, x: -50 }}
         whileInView={{ opacity: 0.8, x: 0 }}
-        animate={{ y: [0, 10, 0] }}
-        transition={{ 
-          x: { duration: 1 }, 
-          y: { duration: 4, repeat: Infinity, ease: "easeInOut" } 
-        }}
+        transition={{ x: { duration: 1 } }}
         viewport={{ once: ANIMATE_ONCE }}
         src="/landing/man_coding.webp"
-        alt="Developer Illustration"
+        alt=""
+        aria-hidden="true"
+        loading="lazy"
+        decoding="async"
         width={288}
-        height={288}
-        className="absolute top-40 md:top-96 left-10 w-48 md:w-72 h-auto pointer-events-none z-0 hidden lg:block"
+        height={204}
+        style={{ "--float-y": "10px", "--float-dur": "4s" }}
+        className="float-loop absolute top-40 md:top-96 left-10 w-48 md:w-72 h-auto pointer-events-none z-0 hidden lg:block"
       />
 
       <motion.img
         initial={{ opacity: 0, x: 50 }}
         whileInView={{ opacity: 0.8, x: 0 }}
-        animate={{ y: [0, -10, 0] }}
-        transition={{ 
-          x: { duration: 1 }, 
-          y: { duration: 5, repeat: Infinity, ease: "easeInOut" } 
-        }}
+        transition={{ x: { duration: 1 } }}
         viewport={{ once: ANIMATE_ONCE }}
         src="/landing/coding-illustration.webp"
-        alt="Coding Illustration"
+        alt=""
+        aria-hidden="true"
+        loading="lazy"
+        decoding="async"
         width={384}
-        height={384}
-        className="absolute bottom-10 right-10 w-64 md:w-96 h-auto pointer-events-none z-0 hidden lg:block"
+        height={321}
+        style={{ "--float-y": "-10px", "--float-dur": "5s" }}
+        className="float-loop absolute bottom-10 right-10 w-64 md:w-96 h-auto pointer-events-none z-0 hidden lg:block"
       />
 
       <div className="mx-auto max-w-7xl px-6 relative z-10 text-center mb-24">
@@ -158,11 +158,7 @@ export function TechStackSection() {
               TECH ENGINE
             </span>
           </div>
-          <motion.div 
-            animate={{ scale: [1, 1.2, 1], opacity: [0.1, 0.25, 0.1] }}
-            transition={{ duration: 6, repeat: Infinity }}
-            className="absolute inset-0 bg-accent/40 blur-3xl rounded-xl -z-10" 
-          />
+          <div className="glow-pulse absolute inset-0 bg-accent/40 blur-3xl rounded-xl -z-10" />
         </motion.div>
 
         <div className="absolute inset-0 flex items-center justify-center pointer-events-none">
@@ -188,10 +184,9 @@ export function TechStackSection() {
                 className="absolute pointer-events-auto group"
               >
                 <div className="relative">
-                  <motion.div 
-                    animate={{ y: [0, -6, 0], x: [0, 4, 0] }}
-                    transition={{ duration: 4 + (i % 3), repeat: Infinity, ease: "easeInOut" }}
-                    className="w-10 h-10 md:w-18 md:h-18 bg-primary/90 backdrop-blur-xl border border-white/5 rounded-full flex items-center justify-center p-1.5 group-hover:border-accent group-hover:bg-accent/10 group-hover:shadow-[0_0_20px_rgba(212,160,23,0.3)] transition-all duration-500"
+                  <div
+                    style={{ "--float-x": "4px", "--float-y": "-6px", "--float-dur": `${4 + (i % 3)}s` }}
+                    className="float-loop w-10 h-10 md:w-18 md:h-18 bg-primary/90 border border-white/5 rounded-full flex items-center justify-center p-1.5 group-hover:border-accent group-hover:bg-accent/10 group-hover:shadow-[0_0_20px_rgba(212,160,23,0.3)] transition-all duration-500"
                   >
                     <Image
                       src={item.image}
@@ -201,7 +196,7 @@ export function TechStackSection() {
                       className="w-full h-full object-contain transition-all duration-500 group-hover:scale-115"
                       unoptimized
                     />
-                  </motion.div>
+                  </div>
                   
                   <div className="absolute -bottom-7 left-1/2 -translate-x-1/2 opacity-0 group-hover:opacity-100 transition-all duration-300 bg-gray-900/90 border border-accent/20 text-white text-[8px] font-bold px-1.5 py-0.5 rounded-md whitespace-nowrap shadow-2xl backdrop-blur-sm z-50">
                     {item.name}

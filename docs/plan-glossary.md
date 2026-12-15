@@ -146,7 +146,7 @@ ClickMasters_P109_glossary_saas_definition.docx
 
 ## 4. Current State
 
-- **200 DOCX files** located under `Clickmasterssoftwaredevelopmentcompany.co.uk/Glossary/`
+- **200 DOCX files** located under `docs/Glossary/`
 - Data file `data/glossary.js` — ✅ 200 terms, 10,065 lines, lightweight helpers included
 - Routes `/glossary` and `/glossary/[term]` — ✅ listing + detail + filter client, build verified
 - Script: `scripts/convert-glossary.js` — ✅ handles all 200 files, dedup by lowest P-number
