@@ -51,7 +51,7 @@ export const TechStack = ({ techStack }) => {
           if (!items.length) return null;
           return (
             <div key={category}>
-              <p className="mb-3 pl-1 text-[10px] font-semibold uppercase tracking-widest text-slate-400 sm:mb-5 sm:text-xs">
+              <p className="mb-3 pl-1 text-[10px] font-semibold uppercase tracking-widest text-slate-600 sm:mb-5 sm:text-xs">
                 {category}
               </p>
               <div className="grid grid-cols-3 gap-4 rounded-2xl border border-slate-200 bg-white p-4 sm:grid-cols-4 sm:gap-6 sm:p-6 md:grid-cols-6 lg:grid-cols-8">

@@ -94,8 +94,11 @@ function Counter({
 }
 
 // Animation variants
+// The hero copy is the LCP element on every service page. Starting it at
+// opacity 0 kept it invisible until JS had loaded and run, so the hero only
+// slides in — it is visible from the first paint.
 const fadeInUp = {
-  hidden: { opacity: 0, y: 24 },
+  hidden: { y: 24 },
   visible: {
     opacity: 1,
     y: 0,
@@ -113,7 +116,7 @@ const fadeInRight = {
 };
 
 const staggerContainer = {
-  hidden: { opacity: 0 },
+  hidden: {},
   visible: {
     opacity: 1,
     transition: { staggerChildren: 0.1, delayChildren: 0.15 },

@@ -322,7 +322,7 @@ export default function IndustriesListingPage() {
                 {categories.length} Industries
               </span>
             </h2>
-            <p className="mt-5 text-lg text-slate-500 leading-relaxed">
+            <p className="mt-5 text-lg text-slate-600 leading-relaxed">
               Each industry has unique regulatory requirements. We understand the nuances —
               from PCI-DSS in fintech to IEC 62304 in medtech.
             </p>
@@ -360,7 +360,7 @@ export default function IndustriesListingPage() {
                         </svg>
                       )}
                     </div>
-                    <span className="inline-flex items-center gap-1.5 rounded-full bg-slate-100 px-2.5 py-0.5 text-[11px] font-bold text-slate-500">
+                    <span className="inline-flex items-center gap-1.5 rounded-full bg-slate-100 px-2.5 py-0.5 text-[11px] font-bold text-slate-600">
                       <svg className="h-3 w-3" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
                         <path strokeLinecap="round" strokeLinejoin="round" d="M3.75 13.5l10.5-11.25L12 10.5h8.25L9.75 21.75 12 13.5H3.75z" />
                       </svg>
@@ -371,7 +371,7 @@ export default function IndustriesListingPage() {
                   <h3 className="relative mt-6 text-xl font-bold text-slate-900 transition-colors group-hover:text-accent">
                     {label}
                   </h3>
-                  <p className="relative mt-2 text-sm leading-relaxed text-slate-500 line-clamp-3">
+                  <p className="relative mt-2 text-sm leading-relaxed text-slate-600 line-clamp-3">
                     {desc}
                   </p>
 
@@ -381,7 +381,7 @@ export default function IndustriesListingPage() {
                       {firstItem.badges.slice(0, 3).map((badge, bi) => (
                         <span
                           key={bi}
-                          className="inline-block rounded-md bg-slate-50 px-2 py-0.5 text-[10px] font-medium text-slate-500 border border-slate-100"
+                          className="inline-block rounded-md bg-slate-50 px-2 py-0.5 text-[10px] font-medium text-slate-600 border border-slate-100"
                         >
                           {badge}
                         </span>
@@ -413,7 +413,7 @@ export default function IndustriesListingPage() {
               All Industry{' '}
               <span className="text-accent">Solutions</span>
             </h2>
-            <p className="mt-5 text-lg text-slate-500 leading-relaxed">
+            <p className="mt-5 text-lg text-slate-600 leading-relaxed">
               Browse every industry-service combination. Each page includes compliance details,
               pricing ranges, and a tailored technical approach.
             </p>
@@ -441,12 +441,12 @@ export default function IndustriesListingPage() {
                         <h3 className="text-2xl font-bold text-slate-900">
                           {label}
                         </h3>
-                        <span className="text-sm font-medium text-slate-400">
+                        <span className="text-sm font-medium text-slate-600">
                           {items.length} service{items.length !== 1 ? 's' : ''}
                         </span>
                       </div>
                       {desc && (
-                        <p className="mt-1.5 max-w-2xl text-sm text-slate-500 leading-relaxed">
+                        <p className="mt-1.5 max-w-2xl text-sm text-slate-600 leading-relaxed">
                           {desc}
                         </p>
                       )}
@@ -475,13 +475,13 @@ export default function IndustriesListingPage() {
                               {ind.badges.slice(0, 2).map((badge, bi) => (
                                 <span
                                   key={bi}
-                                  className="inline-block rounded bg-slate-100 px-1.5 py-0.5 text-[9px] font-medium text-slate-500"
+                                  className="inline-block rounded bg-slate-100 px-1.5 py-0.5 text-[9px] font-medium text-slate-600"
                                 >
                                   {badge}
                                 </span>
                               ))}
                               {ind.badges.length > 2 && (
-                                <span className="inline-block bg-slate-100 px-1.5 py-0.5 text-[9px] font-medium text-slate-400">
+                                <span className="inline-block bg-slate-100 px-1.5 py-0.5 text-[9px] font-medium text-slate-600">
                                   +{ind.badges.length - 2}
                                 </span>
                               )}
@@ -508,7 +508,7 @@ export default function IndustriesListingPage() {
         <div className="mx-auto max-w-[96vw] lg:max-w-[90vw] px-5 py-16 md:px-8">
           <div className="flex flex-col items-center gap-10 md:flex-row md:justify-between">
             <div className="text-center md:text-left">
-              <div className="inline-flex items-center gap-2 rounded-full bg-accent/10 px-3 py-1 text-xs font-semibold text-accent mb-2">
+              <div className="inline-flex items-center gap-2 rounded-full bg-accent/10 px-3 py-1 text-xs font-semibold text-accent-strong mb-2">
                 <svg className="h-3.5 w-3.5" fill="currentColor" viewBox="0 0 20 20">
                   <path fillRule="evenodd" d="M16.704 4.153a.75.75 0 0 1 .143 1.052l-8 10.5a.75.75 0 0 1-1.127.075l-4.5-4.5a.75.75 0 0 1 1.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 0 1 1.05-.143Z" clipRule="evenodd" />
                 </svg>

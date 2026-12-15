@@ -333,9 +333,9 @@ export default function ResourceGuideDetailClient({ guide, relatedGuides }) {
                     className="group flex flex-col justify-between p-5 bg-white rounded-xl border border-border hover:border-accent/30 transition-all duration-300 hover:shadow-[0_4px_16px_rgba(0,0,0,0.06)]"
                   >
                     <div>
-                      <h4 className="font-heading text-base font-bold text-text-primary group-hover:text-accent transition-colors line-clamp-2 mb-2">
+                      <h3 className="font-heading text-base font-bold text-text-primary group-hover:text-accent transition-colors line-clamp-2 mb-2">
                         {rg.title.length > 70 ? rg.title.substring(0, 67) + '...' : rg.title}
-                      </h4>
+                      </h3>
                       {rg.metaDesc && (
                         <p className="text-xs text-text-muted line-clamp-2 font-body">
                           {rg.metaDesc}

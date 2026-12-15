@@ -49,7 +49,7 @@ export default function BlogPostClient() {
         </nav>
 
         {/* Header */}
-        <header className="mb-16 opacity-0 animate-fade-up" style={{ animationFillMode: 'forwards' }}>
+        <header className="mb-16 hero-rise">
           <div className="flex items-center gap-4 mb-8">
             <Badge className="bg-accent text-primary hover:bg-accent/90 px-4 py-2 text-sm font-bold">
               {post.category || 'Insights'}

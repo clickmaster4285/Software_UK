@@ -44,9 +44,9 @@ export function BlogHubCard({ title, excerpt, category, image, imageFit = 'cover
         {category && (
           <span className="text-xs font-bold uppercase tracking-[0.2em] text-accent">{category}</span>
         )}
-        <h3 className="mt-3 font-heading text-xl font-bold leading-tight text-primary">
+        <h2 className="mt-3 font-heading text-xl font-bold leading-tight text-primary">
           <Link href={href} className="hover:text-accent transition-colors">{title}</Link>
-        </h3>
+        </h2>
         {excerpt && (
           <p className="mt-4 text-sm leading-relaxed text-slate-600 line-clamp-4">{excerpt}</p>
         )}

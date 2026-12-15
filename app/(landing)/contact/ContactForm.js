@@ -71,8 +71,10 @@ export default function ContactForm() {
     <form onSubmit={handleSubmit} className="space-y-6">
       <div className="grid md:grid-cols-2 gap-6">
         <div className="space-y-2">
-          <label className={labelClass}>Full Name</label>
+          <label htmlFor="contact-name" className={labelClass}>Full Name</label>
           <input
+            id="contact-name"
+            autoComplete="name"
             type="text"
             placeholder="John Doe"
             value={form.name}
@@ -82,8 +84,10 @@ export default function ContactForm() {
           />
         </div>
         <div className="space-y-2">
-          <label className={labelClass}>Work Email</label>
+          <label htmlFor="contact-email" className={labelClass}>Work Email</label>
           <input
+            id="contact-email"
+            autoComplete="email"
             type="email"
             placeholder="john@company.com"
             value={form.email}
@@ -96,8 +100,10 @@ export default function ContactForm() {
 
       <div className="grid md:grid-cols-2 gap-6">
         <div className="space-y-2">
-          <label className={labelClass}>Phone (optional)</label>
+          <label htmlFor="contact-phone" className={labelClass}>Phone (optional)</label>
           <input
+            id="contact-phone"
+            autoComplete="tel"
             type="tel"
             placeholder="+1 (555) 000-0000"
             value={form.phone}
@@ -106,8 +112,9 @@ export default function ContactForm() {
           />
         </div>
         <div className="space-y-2">
-          <label className={labelClass}>Estimated Budget (optional)</label>
+          <label htmlFor="contact-budget" className={labelClass}>Estimated Budget (optional)</label>
           <select
+            id="contact-budget"
             value={form.budget}
             onChange={e => setForm({ ...form, budget: e.target.value })}
             className={inputClass}
@@ -122,8 +129,9 @@ export default function ContactForm() {
       </div>
 
       <div className="space-y-2">
-        <label className={labelClass}>What would you like to build?</label>
+        <label htmlFor="contact-message" className={labelClass}>What would you like to build?</label>
         <textarea
+          id="contact-message"
           placeholder="Describe your project, goals, and timeline..."
           value={form.message}
           onChange={e => setForm({ ...form, message: e.target.value })}

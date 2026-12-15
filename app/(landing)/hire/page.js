@@ -243,7 +243,7 @@ export default function HirePage() {
                 {i < 3 && (
                   <div className="hidden md:block absolute top-6 left-[calc(50%+30px)] w-[calc(100%-60px)] h-px bg-border" />
                 )}
-                <div className="inline-flex items-center justify-center w-12 h-12 rounded-full bg-accent/10 text-accent font-heading font-bold text-lg mb-4">
+                <div className="inline-flex items-center justify-center w-12 h-12 rounded-full bg-accent/10 text-accent-strong font-heading font-bold text-lg mb-4">
                   {item.step}
                 </div>
                 <h3 className="font-heading text-lg font-semibold text-text-primary mb-2">

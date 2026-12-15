@@ -30,12 +30,8 @@ export default function ContactPageContent() {
         </div>
 
         <div className="relative z-10 container mx-auto max-w-7xl px-6 py-20">
-          <motion.div
-            initial={{ opacity: 0, y: 30 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8 }}
-            className="max-w-4xl mx-auto text-left"
-          >
+          {/* CSS slide-in, no opacity fade: this text is the LCP element */}
+          <div className="hero-fade-in max-w-4xl mx-auto text-left">
             <h1 className="text-5xl xl:text-[4.7rem] font-bold mb-6 tracking-tight font-heading">
               <span className="text-white">Let&apos;s Talk About Your</span>
               <span className="text-accent block mt-2">Software Project</span>
@@ -63,7 +59,7 @@ export default function ContactPageContent() {
                 </Button>
               </a>
             </div>
-          </motion.div>
+          </div>
         </div>
       </section>
 
@@ -75,7 +71,7 @@ export default function ContactPageContent() {
 
         <div className="container mx-auto max-w-[96vw] lg:max-w-[90vw] px-6 relative z-10">
           <div className="text-center mb-16 max-w-3xl mx-auto">
-            <span className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-accent/10 text-accent font-medium text-sm mb-6 border border-accent/20">
+            <span className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-accent/10 text-accent-strong font-medium text-sm mb-6 border border-accent/20">
               Get Started
             </span>
             <h2 className="text-4xl md:text-5xl font-bold text-foreground mb-6 font-heading">
@@ -174,7 +170,7 @@ export default function ContactPageContent() {
 
         <div className="container mx-auto max-w-[96vw] lg:max-w-[90vw] px-6 relative z-10">
           <div className="text-center mb-24 relative">
-            <span className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-accent/10 text-accent font-medium text-sm mb-6 border border-accent/20">
+            <span className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-accent/10 text-accent-strong font-medium text-sm mb-6 border border-accent/20">
               Our Process
             </span>
             <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold text-foreground mb-6 font-heading">

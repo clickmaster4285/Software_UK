@@ -131,7 +131,7 @@ export function CaseStudyCard({
   );
 
   return href ? (
-    <Link href={href} className="block h-full" aria-label={`Read case study: ${title}`}>
+    <Link href={href} className="block h-full">
       {content}
     </Link>
   ) : (
