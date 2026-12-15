@@ -56,6 +56,30 @@ import JamstackDevelopmentPage, {
   JAMSTACK_DEV_META_DESCRIPTION,
   jamstackDevFaqSchemaItems,
 } from '@/components/landing/sub-services/JamstackDevelopmentPage';
+import EcommerceDevelopmentPage, {
+  ECOMMERCE_DEV_SLUG,
+  ECOMMERCE_DEV_META_TITLE,
+  ECOMMERCE_DEV_META_DESCRIPTION,
+  ecommerceDevFaqSchemaItems,
+} from '@/components/landing/sub-services/EcommerceDevelopmentPage';
+import HeadlessEcommerceDevelopmentPage, {
+  HEADLESS_ECOMMERCE_DEV_SLUG,
+  HEADLESS_ECOMMERCE_DEV_META_TITLE,
+  HEADLESS_ECOMMERCE_DEV_META_DESCRIPTION,
+  headlessEcommerceDevFaqSchemaItems,
+} from '@/components/landing/sub-services/HeadlessEcommerceDevelopmentPage';
+import ShopifyDevelopmentPage, {
+  SHOPIFY_DEV_SLUG,
+  SHOPIFY_DEV_META_TITLE,
+  SHOPIFY_DEV_META_DESCRIPTION,
+  shopifyDevFaqSchemaItems,
+} from '@/components/landing/sub-services/ShopifyDevelopmentPage';
+import WooCommerceDevelopmentPage, {
+  WOOCOMMERCE_DEV_SLUG,
+  WOOCOMMERCE_DEV_META_TITLE,
+  WOOCOMMERCE_DEV_META_DESCRIPTION,
+  wooCommerceDevFaqSchemaItems,
+} from '@/components/landing/sub-services/WooCommerceDevelopmentPage';
 
 // Sub-services with dedicated, supplied content: SEO title and meta are used
 // verbatim and the FAQPage schema mirrors the page's visible FAQs.
@@ -89,6 +113,30 @@ const DEDICATED_PAGES = {
     description: JAMSTACK_DEV_META_DESCRIPTION,
     faqs: jamstackDevFaqSchemaItems,
     Component: JamstackDevelopmentPage,
+  },
+  [ECOMMERCE_DEV_SLUG]: {
+    title: ECOMMERCE_DEV_META_TITLE,
+    description: ECOMMERCE_DEV_META_DESCRIPTION,
+    faqs: ecommerceDevFaqSchemaItems,
+    Component: EcommerceDevelopmentPage,
+  },
+  [HEADLESS_ECOMMERCE_DEV_SLUG]: {
+    title: HEADLESS_ECOMMERCE_DEV_META_TITLE,
+    description: HEADLESS_ECOMMERCE_DEV_META_DESCRIPTION,
+    faqs: headlessEcommerceDevFaqSchemaItems,
+    Component: HeadlessEcommerceDevelopmentPage,
+  },
+  [SHOPIFY_DEV_SLUG]: {
+    title: SHOPIFY_DEV_META_TITLE,
+    description: SHOPIFY_DEV_META_DESCRIPTION,
+    faqs: shopifyDevFaqSchemaItems,
+    Component: ShopifyDevelopmentPage,
+  },
+  [WOOCOMMERCE_DEV_SLUG]: {
+    title: WOOCOMMERCE_DEV_META_TITLE,
+    description: WOOCOMMERCE_DEV_META_DESCRIPTION,
+    faqs: wooCommerceDevFaqSchemaItems,
+    Component: WooCommerceDevelopmentPage,
   },
 };
 
