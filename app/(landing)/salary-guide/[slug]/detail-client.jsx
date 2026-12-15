@@ -382,9 +382,9 @@ export function SalaryGuideDetailClient({ guide, relatedGuides }) {
                           {rg.year}
                         </span>
                       </div>
-                      <h4 className="font-heading text-base font-bold text-text-primary group-hover:text-accent transition-colors line-clamp-2 mb-2">
+                      <h3 className="font-heading text-base font-bold text-text-primary group-hover:text-accent transition-colors line-clamp-2 mb-2">
                         {rg.title.replace(/— Permanent.*/, '')}
-                      </h4>
+                      </h3>
                       <p className="text-xs text-text-muted line-clamp-2 font-body">
                         {rg.metaDesc}
                       </p>

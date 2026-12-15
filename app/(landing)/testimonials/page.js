@@ -91,13 +91,13 @@ export default function TestimonialsPage() {
               Don&apos;t just take our word for it. Hear directly from the amazing clients we&apos;ve had the privilege to work with.
             </p>
             <div className="flex flex-wrap gap-4 justify-center">
-              <div className="bg-white/10 backdrop-blur-sm rounded-xl px-6 py-3 border border-white/20">
-                <div className="text-3xl font-bold text-accent">{activeTestimonials.length}</div>
-                <div className="text-sm text-white/70">Happy Clients</div>
+              <div className="bg-primary rounded-xl px-6 py-3 border border-white/20">
+                <div className="text-3xl font-bold text-accent-on-dark">{activeTestimonials.length}</div>
+                <div className="text-sm text-white/85">Happy Clients</div>
               </div>
-              <div className="bg-white/10 backdrop-blur-sm rounded-xl px-6 py-3 border border-white/20">
-                <div className="text-3xl font-bold text-accent">4.9</div>
-                <div className="text-sm text-white/70">Average Rating</div>
+              <div className="bg-primary rounded-xl px-6 py-3 border border-white/20">
+                <div className="text-3xl font-bold text-accent-on-dark">4.9</div>
+                <div className="text-sm text-white/85">Average Rating</div>
               </div>
             </div>
           </div>
@@ -148,12 +148,12 @@ export default function TestimonialsPage() {
               <div className="w-24 h-24 bg-slate-100 rounded-full flex items-center justify-center mx-auto mb-6">
                 <Quote className="w-12 h-12 text-slate-300" />
               </div>
-              <h3 className="text-2xl font-bold text-slate-900 mb-4">No Testimonials Yet</h3>
+              <h2 className="text-2xl font-bold text-slate-900 mb-4">No Testimonials Yet</h2>
               <p className="text-slate-600 mb-8 max-w-md mx-auto">
                 We&apos;re just getting started! Check back soon to hear from our amazing clients.
               </p>
               <Link href="/contact">
-                <Button className="bg-primary text-accent hover:bg-primary/90">
+                <Button className="bg-primary text-accent-on-dark hover:bg-primary/90">
                   Be Our First Client
                 </Button>
               </Link>

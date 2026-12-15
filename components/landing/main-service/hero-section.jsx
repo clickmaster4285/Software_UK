@@ -5,7 +5,10 @@ import Link from 'next/link';
 import { Button } from '@/components/ui/button';
 import { ArrowRight, FileText } from 'lucide-react';
 import Image from 'next/image';
+import { preload } from 'react-dom';
 import { linkifyMarkdown } from '@/lib/subservice-utils';
+
+const HERO_BG = '/landing/main-services/hero-bg.webp';
 
 function usePrefersReducedMotion() {
   const [reduced, setReduced] = useState(false);
@@ -171,6 +174,9 @@ function resolveHeroCtas(serviceData) {
 }
 
 export function HeroSection({ serviceData }) {
+  // The hero background is the LCP element. As a CSS background it is only
+  // discovered after the stylesheet loads; preloading puts it in the HTML head.
+  preload(HERO_BG, { as: 'image', fetchPriority: 'high' });
   const displayStats = serviceData?.hideHeroStats ? null : serviceData?.stats;
   const heroImageUrl = serviceData?.heroImage;
   // Title = MD H1 (SEO); fallback to curated short title
@@ -194,7 +200,7 @@ export function HeroSection({ serviceData }) {
       <div
         className={`absolute inset-0 z-0 bg-no-repeat ${wavesBelowContent ? '' : 'bg-cover bg-center'}`}
         style={{
-          backgroundImage: "url('/landing/main-services/hero-bg.webp')",
+          backgroundImage: `url('${HERO_BG}')`,
           ...(wavesBelowContent ? { backgroundSize: '100% auto', backgroundPosition: 'center bottom' } : {}),
         }}
         aria-hidden

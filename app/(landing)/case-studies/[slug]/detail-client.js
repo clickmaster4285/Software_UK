@@ -232,10 +232,10 @@ function ApproachSection({ approach }) {
             key={idx}
             className="bg-white rounded-2xl border border-blue-100/80 p-6 md:p-7 shadow-[0_2px_16px_rgba(0,0,0,0.03)] hover:shadow-[0_4px_20px_rgba(0,0,0,0.06)] transition-shadow duration-300"
           >
-            <h4 className="font-heading text-sm font-bold text-blue-600 mb-3 flex items-center gap-2.5">
+            <h3 className="font-heading text-sm font-bold text-blue-600 mb-3 flex items-center gap-2.5">
               <span className="w-2 h-2 rounded-full bg-blue-400 ring-4 ring-blue-100" />
               {sec.label}
-            </h4>
+            </h3>
             {bullets.length > 1 ? (
               <ul className="space-y-2.5">
                 {bullets.map((b, bIdx) => (
@@ -409,11 +409,11 @@ export function CaseStudyDetailClient({ study, relatedStudies }) {
                 </span>
               )}
               <div className="flex items-center gap-2 ml-auto">
-                <button className="w-8 h-8 rounded-lg flex items-center justify-center text-white/40 hover:text-white hover:bg-white/10 transition-all">
-                  <Share2 className="w-4 h-4" />
+                <button type="button" aria-label="Share this case study" className="w-8 h-8 rounded-lg flex items-center justify-center text-white/70 hover:text-white hover:bg-white/10 transition-all">
+                  <Share2 aria-hidden="true" className="w-4 h-4" />
                 </button>
-                <button onClick={() => window.print()} className="w-8 h-8 rounded-lg flex items-center justify-center text-white/40 hover:text-white hover:bg-white/10 transition-all">
-                  <Printer className="w-4 h-4" />
+                <button type="button" onClick={() => window.print()} aria-label="Print this case study" className="w-8 h-8 rounded-lg flex items-center justify-center text-white/70 hover:text-white hover:bg-white/10 transition-all">
+                  <Printer aria-hidden="true" className="w-4 h-4" />
                 </button>
               </div>
             </div>
@@ -529,7 +529,7 @@ export function CaseStudyDetailClient({ study, relatedStudies }) {
                   <Target className="w-5 h-5 text-red-500" />
                 </div>
                 <div>
-                  <span className="text-[10px] font-bold uppercase tracking-[0.16em] text-red-400 font-heading">Step 01</span>
+                  <span className="text-[10px] font-bold uppercase tracking-[0.16em] text-red-700 font-heading">Step 01</span>
                   <h2 className="font-heading text-xl md:text-2xl font-bold text-text-primary">The Challenge</h2>
                 </div>
               </div>
@@ -547,7 +547,7 @@ export function CaseStudyDetailClient({ study, relatedStudies }) {
                   <Lightbulb className="w-5 h-5 text-blue-500" />
                 </div>
                 <div>
-                  <span className="text-[10px] font-bold uppercase tracking-[0.16em] text-blue-400 font-heading">Step 02</span>
+                  <span className="text-[10px] font-bold uppercase tracking-[0.16em] text-blue-700 font-heading">Step 02</span>
                   <h2 className="font-heading text-xl md:text-2xl font-bold text-text-primary">Our Approach</h2>
                 </div>
               </div>
@@ -563,7 +563,7 @@ export function CaseStudyDetailClient({ study, relatedStudies }) {
                   <TrendingUp className="w-5 h-5 text-emerald-500" />
                 </div>
                 <div>
-                  <span className="text-[10px] font-bold uppercase tracking-[0.16em] text-emerald-500 font-heading">Step 03</span>
+                  <span className="text-[10px] font-bold uppercase tracking-[0.16em] text-emerald-700 font-heading">Step 03</span>
                   <h2 className="font-heading text-xl md:text-2xl font-bold text-text-primary">The Results</h2>
                 </div>
               </div>

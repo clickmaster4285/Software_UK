@@ -351,9 +351,9 @@ export default function GlossaryDetailClient({ term, relatedTerms }) {
                           <div className="w-8 h-8 rounded-lg bg-accent/10 flex items-center justify-center mb-3 group-hover:bg-accent/20 transition-colors">
                             <BookOpen className="w-3.5 h-3.5 text-accent" />
                           </div>
-                          <h4 className="font-heading text-base font-bold text-text-primary group-hover:text-accent transition-colors mb-1">
+                          <h3 className="font-heading text-base font-bold text-text-primary group-hover:text-accent transition-colors mb-1">
                             {rt.termDisplay}
-                          </h4>
+                          </h3>
                           {rt.metaDesc && (
                             <p className="text-xs text-text-muted line-clamp-2 font-body leading-relaxed">
                               {rt.metaDesc}

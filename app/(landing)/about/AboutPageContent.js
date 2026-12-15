@@ -57,12 +57,8 @@ export default function AboutPageContent() {
         </div>
 
         <div className="relative z-10 container mx-auto max-w-[96vw] lg:max-w-[90vw] px-6 py-20 text-center">
-          <motion.div
-            initial={{ opacity: 0, y: 30 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8 }}
-            className="max-w-4xl mx-auto"
-          >
+          {/* CSS slide-in, no opacity fade: this text is the LCP element */}
+          <div className="hero-rise max-w-4xl mx-auto">
             <h1 className="text-5xl xl:text-7xl font-bold mb-6 tracking-tight font-heading text-white">
               About Clickmasters
             </h1>
@@ -80,7 +76,7 @@ export default function AboutPageContent() {
                 </Button>
               </Link>
             </div>
-          </motion.div>
+          </div>
         </div>
       </section>
 
@@ -321,7 +317,7 @@ export default function AboutPageContent() {
                 <div className="w-32 h-32 mx-auto bg-surface rounded-full mb-6 border-4 border-white shadow-md relative overflow-hidden">
                   <Image src={member.image} alt={member.name} fill sizes="128px" quality={70} className="object-cover" />
                 </div>
-                <h4 className="font-bold text-lg mb-1">{member.name}</h4>
+                <h3 className="font-bold text-lg mb-1">{member.name}</h3>
                 <p className="text-accent text-sm mb-4">{member.role}</p>
                 <p className="text-sm text-muted-foreground mb-6 line-clamp-3">
                   Implementation note: Add your real leadership/team members here with name, role, photograph, 2–3 line professional biography.

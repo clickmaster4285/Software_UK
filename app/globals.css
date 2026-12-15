@@ -14,6 +14,8 @@
   --accent-light: oklch(0.5675 0.2072 318.97);
   /* Accent for text on dark (primary) backgrounds: the base accent is only 2.9:1 there */
   --accent-on-dark: oklch(0.74 0.16 318.97);
+  /* Accent for small text on light accent tints (bg-accent/10): base accent is ~4.1:1 there */
+  --accent-strong: oklch(0.48 0.19 318.97);
 
   --white: oklch(1 0 0);
   --surface: oklch(0.97 0.01 250);
@@ -86,6 +88,7 @@
   --color-accent-hover: var(--accent-hover);
   --color-accent-light: var(--accent-light);
   --color-accent-on-dark: var(--accent-on-dark);
+  --color-accent-strong: var(--accent-strong);
   --color-white: var(--white);
   --color-surface: var(--surface);
   --color-surface-2: var(--surface-2);
@@ -572,6 +575,17 @@
 }
 .hero-fade-in {
   animation: hero-fade-in 0.8s ease-out both;
+}
+/* Vertical variant for page heroes — also no opacity fade (LCP-safe). */
+@keyframes hero-rise {
+  from { transform: translateY(24px); }
+  to   { transform: translateY(0); }
+}
+.hero-rise {
+  animation: hero-rise 0.6s ease-out both;
+}
+@media (prefers-reduced-motion: reduce) {
+  .hero-fade-in, .hero-rise { animation: none; }
 }
 .hero-image-enter {
   animation: hero-image-enter 1s ease-out both;
