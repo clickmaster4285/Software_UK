@@ -11,7 +11,7 @@ const fs = require('fs');
 const path = require('path');
 const mammoth = require('mammoth');
 
-const CASE_STUDIES_DIR = path.join(__dirname, '..', 'Clickmasterssoftwaredevelopmentcompany.co.uk', 'Case-Study');
+const CASE_STUDIES_DIR = path.join(__dirname, '..', 'docs', 'Case-Study');
 const OUTPUT_FILE = path.join(__dirname, '..', 'data', 'case-studies.js');
 
 // ─── Helpers ────────────────────────────────────────────────────────

@@ -12,6 +12,8 @@
   --accent: oklch(0.5675 0.2072 318.97);
   --accent-hover: oklch(0.5675 0.2072 318.97);
   --accent-light: oklch(0.5675 0.2072 318.97);
+  /* Accent for text on dark (primary) backgrounds: the base accent is only 2.9:1 there */
+  --accent-on-dark: oklch(0.74 0.16 318.97);
 
   --white: oklch(1 0 0);
   --surface: oklch(0.97 0.01 250);
@@ -19,7 +21,7 @@
   --border: oklch(0.91 0.01 250);
   --text-primary: oklch(0.28 0.02 250);
   --text-body: oklch(0.42 0.02 250);
-  --text-muted: oklch(0.55 0.02 250);
+  --text-muted: oklch(0.5 0.02 250); /* 0.55 failed WCAG AA (4.4:1) on surface backgrounds */
   --text-light: oklch(1 0 0);
 
   --background: oklch(1 0 0);
@@ -83,6 +85,7 @@
   --color-accent: var(--accent);
   --color-accent-hover: var(--accent-hover);
   --color-accent-light: var(--accent-light);
+  --color-accent-on-dark: var(--accent-on-dark);
   --color-white: var(--white);
   --color-surface: var(--surface);
   --color-surface-2: var(--surface-2);
@@ -518,13 +521,45 @@
 .wave-fast  { animation: wave-fast  7s ease-in-out infinite; }
 .blob-drift { animation: blob-drift 18s ease-in-out infinite; }
 
+/* ── Ambient loops (replace framer-motion `repeat: Infinity`) ──
+   CSS animations of translate/scale/opacity run on the compositor, so they
+   do not keep the main thread busy the way per-frame JS animations do.
+   `translate`/`scale` are separate from `transform`, so they combine with
+   framer-motion entrance animations on the same element. */
+@keyframes float-loop {
+  0%, 100% { translate: 0 0; }
+  50%      { translate: var(--float-x, 0px) var(--float-y, -10px); }
+}
+.float-loop {
+  animation: float-loop var(--float-dur, 5s) ease-in-out infinite;
+}
+@keyframes glow-pulse {
+  0%, 100% { scale: 1;   opacity: var(--glow-from, 0.1); }
+  50%      { scale: 1.2; opacity: var(--glow-to, 0.25); }
+}
+.glow-pulse {
+  animation: glow-pulse var(--glow-dur, 6s) ease-in-out infinite;
+}
+@keyframes drift-loop {
+  0%, 100% { transform: translateX(0) scale(var(--drift-s0, 1)); }
+  50%      { transform: translateX(var(--drift-x, 100px)) scale(var(--drift-s1, 1.2)); }
+}
+.drift-loop {
+  animation: drift-loop var(--drift-dur, 20s) linear infinite;
+}
+@media (prefers-reduced-motion: reduce) {
+  .float-loop, .glow-pulse, .drift-loop, .hero-float { animation: none; }
+}
+
 /* ── Hero: infinite float (replaces framer-motion animate) ── */
 @keyframes hero-float {
   0%, 100% { transform: translateY(0); }
   50%      { transform: translateY(-20px); }
 }
+/* No opacity fade: the hero text is the mobile LCP element, and text at
+   opacity 0 is not counted as painted until the animation ends. */
 @keyframes hero-fade-in {
-  from { opacity: 0; transform: translateX(-50px); }
+  from { transform: translateX(-24px); }
   to   { opacity: 1; transform: translateX(0); }
 }
 @keyframes hero-image-enter {

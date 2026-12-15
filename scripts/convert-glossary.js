@@ -29,7 +29,7 @@ const fs = require('fs');
 const path = require('path');
 const mammoth = require('C:/Users/PC-24/Desktop/Software uk/node_modules/mammoth');
 
-const GLOSSARY_DIR = path.join(__dirname, '..', 'Clickmasterssoftwaredevelopmentcompany.co.uk', 'Glossary');
+const GLOSSARY_DIR = path.join(__dirname, '..', 'docs', 'Glossary');
 const OUTPUT_FILE = path.join(__dirname, '..', 'data', 'glossary.js');
 
 // ─── Helpers ────────────────────────────────────────────────────────────────

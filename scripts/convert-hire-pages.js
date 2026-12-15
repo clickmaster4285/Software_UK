@@ -11,7 +11,7 @@ const fs = require('fs');
 const path = require('path');
 const mammoth = require('mammoth');
 
-const HIRE_PAGES_DIR = path.join(__dirname, '..', 'Clickmasterssoftwaredevelopmentcompany.co.uk', 'Hire-Page');
+const HIRE_PAGES_DIR = path.join(__dirname, '..', 'docs', 'Hire-Page');
 const OUTPUT_FILE = path.join(__dirname, '..', 'data', 'hire-pages.js');
 
 // ─── Helpers ────────────────────────────────────────────────────────────────

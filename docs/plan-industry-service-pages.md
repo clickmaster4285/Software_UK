@@ -151,7 +151,7 @@ ClickMasters_P1002_healthtech_qa-testing.docx
 
 ## 5. Current State
 
-- **215 DOCX files** located under `Clickmasterssoftwaredevelopmentcompany.co.uk/Industry-Service-Page/`
+- **215 DOCX files** located under `docs/Industry-Service-Page/`
 - Data file `data/industry-services.js` — does not exist yet
 - Existing route `app/(landing)/[mainservice]/[subservice]/page.js` — exists but uses `data/sub-services.js` (manually created data, not from DOCX)
 - Need to: create conversion script → generate data → update existing route

@@ -2,7 +2,6 @@
 
 import Link from "next/link";
 import { ArrowRight, Phone, Mail, MapPin, Globe, Building2, CheckCircle2 } from "lucide-react";
-import { motion } from "framer-motion";
 import { CONTACT } from "./homeContent";
 
 export default function FinalCTA() {
@@ -17,15 +16,12 @@ export default function FinalCTA() {
   return (
     <section className="py-24 relative overflow-hidden bg-primary">
       <div className="absolute inset-0 overflow-hidden pointer-events-none">
-        <motion.div
-          animate={{ scale: [1, 1.2, 1], rotate: [0, 90, 0], x: [0, 100, 0] }}
-          transition={{ duration: 20, repeat: Infinity, ease: "linear" }}
-          className="absolute top-[-20%] right-[-10%] w-[60%] h-[60%] bg-accent/20 rounded-full blur-[120px]"
+        <div
+          className="drift-loop absolute top-[-20%] right-[-10%] w-[60%] h-[60%] bg-accent/20 rounded-full blur-[120px]"
         />
-        <motion.div
-          animate={{ scale: [1.2, 1, 1.2], rotate: [0, -90, 0], x: [0, -100, 0] }}
-          transition={{ duration: 25, repeat: Infinity, ease: "linear" }}
-          className="absolute bottom-[-20%] left-[-10%] w-[60%] h-[60%] bg-white/5 rounded-full blur-[120px]"
+        <div
+          style={{ "--drift-x": "-100px", "--drift-s0": 1.2, "--drift-s1": 1, "--drift-dur": "25s" }}
+          className="drift-loop absolute bottom-[-20%] left-[-10%] w-[60%] h-[60%] bg-white/5 rounded-full blur-[120px]"
         />
       </div>
 
@@ -33,7 +29,7 @@ export default function FinalCTA() {
         <div className="grid lg:grid-cols-[1.2fr_0.8fr] gap-12 items-center">
           <div className="text-center lg:text-left">
             <h2 className="font-heading font-bold text-4xl md:text-6xl text-white mb-6 tracking-tight">
-              Ready to Talk About <span className="text-accent">Your Project?</span>
+              Ready to Talk About <span className="text-accent-on-dark">Your Project?</span>
             </h2>
             <p className="text-white/80 font-body text-lg md:text-xl leading-relaxed mb-10">
               Tell us what you are trying to fix, whether that is a slow manual process, an ageing system or a product idea. You will get a straight answer on whether bespoke software is the right fit, a rough budget range in GBP, and what we would do first. There is no obligation and no hard sell.
@@ -74,7 +70,7 @@ export default function FinalCTA() {
                   <Icon className="w-5 h-5" />
                 </div>
                 <div className="min-w-0">
-                  <div className="text-white/50 font-body text-xs uppercase tracking-widest mb-0.5">{label}</div>
+                  <div className="text-white/70 font-body text-xs uppercase tracking-widest mb-0.5">{label}</div>
                   {href ? (
                     <a href={href} className="text-white font-body font-bold break-all hover:text-accent transition-colors">{value}</a>
                   ) : (

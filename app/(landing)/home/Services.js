@@ -65,7 +65,7 @@ export default function Services() {
 
         <div className="mt-16 rounded-[2rem] bg-primary text-white p-8 md:p-10 flex flex-col lg:flex-row items-center justify-between gap-6 shadow-2xl shadow-primary/20">
           <p className="font-heading text-xl md:text-2xl font-bold text-center lg:text-left">
-            Ready to discuss your project? <span className="text-accent">Book a free 30-minute discovery call.</span>
+            Ready to discuss your project? <span className="text-accent-on-dark">Book a free 30-minute discovery call.</span>
           </p>
           <div className="flex flex-col sm:flex-row gap-4 shrink-0">
             <a href={CONTACT.phoneHref} className="inline-flex items-center justify-center gap-2 px-6 py-3 bg-accent rounded-xl font-body font-bold hover:bg-accent-hover transition-colors">

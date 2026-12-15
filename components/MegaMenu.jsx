@@ -8,7 +8,7 @@ import { CaseStudyCard } from '@/components/admin/case-study-card';
 import { TestimonialCard } from '@/components/admin/testimonial-card';
 import { FAQCard } from '@/components/admin/faq-card';
 
-import { slugify } from '@/data/main-services';
+import { slugify } from '@/lib/slugify';
 
 export default function MegaMenu({ categories, trigger }) {
    const [hoveredCategory, setHoveredCategory] = useState(null);

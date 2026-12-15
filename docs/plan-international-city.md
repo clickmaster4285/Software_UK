@@ -20,7 +20,7 @@
 
 ### What We're Doing Now: International City Pages
 
-- **179 DOCX files** in `Clickmasterssoftwaredevelopmentcompany.co.uk/International-City/`
+- **179 DOCX files** in `docs/International-City/`
 - **Pattern:** `ClickMasters_P{ID}_custom_software_development_{city}.docx`
 - **Goal:** Generate `data/cities.js` → Create route `/cities/[slug]/`
 
@@ -141,7 +141,7 @@ ClickMasters_P1119_custom_software_development_tallinn_fintech_focus.docx
 
 ## 4. Current State
 
-- **179 DOCX files** located under `Clickmasterssoftwaredevelopmentcompany.co.uk/International-City/`
+- **179 DOCX files** located under `docs/International-City/`
 - Data file `data/cities.js` — not yet created
 - Routes `/cities` and `/cities/[slug]` — not yet created
 

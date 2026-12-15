@@ -1,8 +1,8 @@
 # Clickmasters — Master Project Guide & Style System
 
-> **Main reference:** [`Clickmasterssoftwaredevelopmentcompany.co.uk/agent.md`](./Clickmasterssoftwaredevelopmentcompany.co.uk/agent.md) — content migration, data layer, routes, performance audit
-> **Execution plan:** [`Clickmasterssoftwaredevelopmentcompany.co.uk/plan.md`](./Clickmasterssoftwaredevelopmentcompany.co.uk/plan.md) — full conversion plan for 1,785 DOCX files
-> **SEO audit fixes (Nov 2026):** [`Clickmasterssoftwaredevelopmentcompany.co.uk/seo-audit-fixes-2026-11.md`](./Clickmasterssoftwaredevelopmentcompany.co.uk/seo-audit-fixes-2026-11.md) — CSU-01…04 + 5/6 Nov re-crawl issues
+> **Main reference:** [`docs/agent.md`](./docs/agent.md) — content migration, data layer, routes, performance audit
+> **Execution plan:** [`docs/plan.md`](./docs/plan.md) — full conversion plan for 1,785 DOCX files
+> **SEO audit fixes (Nov 2026):** [`docs/seo-audit-fixes-2026-11.md`](./docs/seo-audit-fixes-2026-11.md) — CSU-01…04 + 5/6 Nov re-crawl issues
 
 ---
 
@@ -38,7 +38,7 @@
 
 ## 3. CONTENT INVENTORY & ROUTES
 
-> Full details in [`agent.md` §2-3](./Clickmasterssoftwaredevelopmentcompany.co.uk/agent.md)
+> Full details in [`agent.md` §2-3](./docs/agent.md)
 
 | Category | DOCX | Unique | Route | Data File | Status |
 |----------|-----:|-------:|-------|-----------|--------|
@@ -62,22 +62,22 @@
 ### Master Files
 | File | Purpose |
 |------|---------|
-| [`Clickmasterssoftwaredevelopmentcompany.co.uk/agent.md`](./Clickmasterssoftwaredevelopmentcompany.co.uk/agent.md) | Main reference — content inventory, routes, performance audit, animation architecture |
-| [`Clickmasterssoftwaredevelopmentcompany.co.uk/plan.md`](./Clickmasterssoftwaredevelopmentcompany.co.uk/plan.md) | Master execution plan — all 1,785 DOCX files, conversion strategy, duplicate handling |
-| [`Clickmasterssoftwaredevelopmentcompany.co.uk/ClickMasters_Master_Index.csv`](./Clickmasterssoftwaredevelopmentcompany.co.uk/ClickMasters_Master_Index.csv) | CSV index of all 1,785 files with P-numbers, slugs, categories |
+| [`docs/agent.md`](./docs/agent.md) | Main reference — content inventory, routes, performance audit, animation architecture |
+| [`docs/plan.md`](./docs/plan.md) | Master execution plan — all 1,785 DOCX files, conversion strategy, duplicate handling |
+| [`docs/ClickMasters_Master_Index.csv`](./docs/ClickMasters_Master_Index.csv) | CSV index of all 1,785 files with P-numbers, slugs, categories |
 
 ### Category-Specific Plans
 | Plan File | Category | Route | Status |
 |-----------|----------|-------|--------|
-| [`plan-cities-page.md`](./Clickmasterssoftwaredevelopmentcompany.co.uk/plan-cities-page.md) | International Cities | `/locations/[slug]/` | ✅ |
-| [`plan-comparison-page.md`](./Clickmasterssoftwaredevelopmentcompany.co.uk/plan-comparison-page.md) | Comparisons | `/comparison/[slug]/` | ✅ |
-| [`plan-glossary.md`](./Clickmasterssoftwaredevelopmentcompany.co.uk/plan-glossary.md) | Glossary | `/glossary/[term]/` | ✅ |
-| [`plan-hire-page.md`](./Clickmasterssoftwaredevelopmentcompany.co.uk/plan-hire-page.md) | Hire Pages | `/hire/[role]/[city]/` | ✅ |
-| [`plan-industries-pages.md`](./Clickmasterssoftwaredevelopmentcompany.co.uk/plan-industries-pages.md) | Industries | `/industries/[slug]/` | ✅ |
-| [`plan-industry-service-pages.md`](./Clickmasterssoftwaredevelopmentcompany.co.uk/plan-industry-service-pages.md) | Industry+Service Combos | `/[mainservice]/[subservice]/` | 🔲 |
-| [`plan-international-city.md`](./Clickmasterssoftwaredevelopmentcompany.co.uk/plan-international-city.md) | International Cities (alt) | `/locations/[slug]/` | ✅ |
-| [`plan-resource.md`](./Clickmasterssoftwaredevelopmentcompany.co.uk/plan-resource.md) | Resource Guides | `/resource/[slug]/` | ✅ |
-| [`plan-salary-guide.md`](./Clickmasterssoftwaredevelopmentcompany.co.uk/plan-salary-guide.md) | Salary Guides | `/salary-guide/[slug]/` | ✅ |
+| [`plan-cities-page.md`](./docs/plan-cities-page.md) | International Cities | `/locations/[slug]/` | ✅ |
+| [`plan-comparison-page.md`](./docs/plan-comparison-page.md) | Comparisons | `/comparison/[slug]/` | ✅ |
+| [`plan-glossary.md`](./docs/plan-glossary.md) | Glossary | `/glossary/[term]/` | ✅ |
+| [`plan-hire-page.md`](./docs/plan-hire-page.md) | Hire Pages | `/hire/[role]/[city]/` | ✅ |
+| [`plan-industries-pages.md`](./docs/plan-industries-pages.md) | Industries | `/industries/[slug]/` | ✅ |
+| [`plan-industry-service-pages.md`](./docs/plan-industry-service-pages.md) | Industry+Service Combos | `/[mainservice]/[subservice]/` | 🔲 |
+| [`plan-international-city.md`](./docs/plan-international-city.md) | International Cities (alt) | `/locations/[slug]/` | ✅ |
+| [`plan-resource.md`](./docs/plan-resource.md) | Resource Guides | `/resource/[slug]/` | ✅ |
+| [`plan-salary-guide.md`](./docs/plan-salary-guide.md) | Salary Guides | `/salary-guide/[slug]/` | ✅ |
 
 ### Key Source Folders (DOCX)
 | Folder | Count | Description |
@@ -102,7 +102,7 @@ All content is stored as JS data files in `data/*.js`. Each file exports:
 - **Lookup functions** — for fetching single items (e.g., `getCaseStudyBySlug()`)
 - **Helper functions** — for related items, filtering, dedup (e.g., `getRelatedCaseStudies()`, `getDedupedFaqs()`)
 
-> **Critical:** Listing pages MUST use lightweight arrays, not full data. See [`agent.md` §11.3](./Clickmasterssoftwaredevelopmentcompany.co.uk/agent.md) for TBT impact.
+> **Critical:** Listing pages MUST use lightweight arrays, not full data. See [`agent.md` §11.3](./docs/agent.md) for TBT impact.
 
 ### Route Structure
 ```
@@ -244,7 +244,7 @@ app/
 
 ## 8. PERFORMANCE
 
-> Full audit details in [`agent.md` §11](./Clickmasterssoftwaredevelopmentcompany.co.uk/agent.md)
+> Full audit details in [`agent.md` §11](./docs/agent.md)
 
 ### Lighthouse Baseline (June 2026)
 | Metric | Value | Status |
@@ -310,7 +310,7 @@ const Component = dynamic(() =>
 | | 46 pages missing canonical tags — all fixed June 22, 2026 | ✅ Fixed |
 | | FAQ page had wrong title ("Softflow") — fixed June 22, 2026 | ✅ Fixed |
 | | Pagination SEO links — `rel="prev"`/`rel="next"` added to 5 listing pages | ✅ Fixed |
-| CSU-01…04 | Screaming Frog portfolio SEO tickets (Oct → Nov 2026) | ✅ Code fixed — see [`seo-audit-fixes-2026-11.md`](./Clickmasterssoftwaredevelopmentcompany.co.uk/seo-audit-fixes-2026-11.md); re-crawl to Verified after deploy |
+| CSU-01…04 | Screaming Frog portfolio SEO tickets (Oct → Nov 2026) | ✅ Code fixed — see [`seo-audit-fixes-2026-11.md`](./docs/seo-audit-fixes-2026-11.md); re-crawl to Verified after deploy |
 | CSU-04 weight | HTML documents over 250–300 KB on some service hubs | 🟡 Mitigated (tech-stack + SSR cuts); confirm on next crawl |
 
 ---
@@ -356,7 +356,7 @@ const Component = dynamic(() =>
 1. ✅ **Main & Sub-Services MD Conversion** — 48 sub + 9 main MD files → `data/sub-services-md.js` & `data/main-services-md.js` with non-destructive overlay.
 2. ✅ **Design UI/UX Category** — `/design-ui-ux` + 7 sub-services; jamstack under web-development.
 3. ✅ **Slug Consistency Fix** — PWA / ecommerce / support aliases aligned across menu, override, MD, main-services.
-4. ✅ **Sub-services pipeline A–D (Sep 23)** — Converter harden, overlay `sections`/`cta`/`hasMdSections`, hero full intro, chapter ContentSections, CTA buttons end-to-end, UK £ pricing, main/sub CTA normalize (build green). See [`plan-sub-services-extraction.md`](./Clickmasterssoftwaredevelopmentcompany.co.uk/plan-sub-services-extraction.md).
+4. ✅ **Sub-services pipeline A–D (Sep 23)** — Converter harden, overlay `sections`/`cta`/`hasMdSections`, hero full intro, chapter ContentSections, CTA buttons end-to-end, UK £ pricing, main/sub CTA normalize (build green). See [`plan-sub-services-extraction.md`](./docs/plan-sub-services-extraction.md).
 5. 🔲 **Sub Phase E** — Spot-check custom-software / frontend / NLP; fill empty FAQ MDs; density polish.
 6. 🔲 **~88 override-only sub MDs** — After Phase E.
 7. 🔲 **Industry+Service Combos** — Plan and convert 202 combo files → `/[mainservice]/[subservice]/` route
@@ -364,7 +364,7 @@ const Component = dynamic(() =>
 9. ✅ **Route rename** — `/[mainservice]/[subservice]/`
 10. ✅ **Radix UI / SSG** — Clean static builds
 
-**Service content docs:** [`plan-sub-services-extraction.md`](./Clickmasterssoftwaredevelopmentcompany.co.uk/plan-sub-services-extraction.md) · [`plan-main-services-extraction.md`](./Clickmasterssoftwaredevelopmentcompany.co.uk/plan-main-services-extraction.md) · [`SERVICE-CONTENT-TRACKER.md`](./Clickmasterssoftwaredevelopmentcompany.co.uk/SERVICE-CONTENT-TRACKER.md)
+**Service content docs:** [`plan-sub-services-extraction.md`](./docs/plan-sub-services-extraction.md) · [`plan-main-services-extraction.md`](./docs/plan-main-services-extraction.md) · [`SERVICE-CONTENT-TRACKER.md`](./docs/SERVICE-CONTENT-TRACKER.md)
 
 ---
 
@@ -423,8 +423,8 @@ const blockchainConsultingOverride = {
 ---
 
 **Last Updated:** November 7, 2026
-**Main Reference:** [`Clickmasterssoftwaredevelopmentcompany.co.uk/agent.md`](./Clickmasterssoftwaredevelopmentcompany.co.uk/agent.md)
-**Execution Plan:** [`Clickmasterssoftwaredevelopmentcompany.co.uk/plan.md`](./Clickmasterssoftwaredevelopmentcompany.co.uk/plan.md)
-**SEO audit fixes:** [`seo-audit-fixes-2026-11.md`](./Clickmasterssoftwaredevelopmentcompany.co.uk/seo-audit-fixes-2026-11.md)
-**Service content:** [`plan-sub-services-extraction.md`](./Clickmasterssoftwaredevelopmentcompany.co.uk/plan-sub-services-extraction.md) · [`SERVICE-CONTENT-TRACKER.md`](./Clickmasterssoftwaredevelopmentcompany.co.uk/SERVICE-CONTENT-TRACKER.md)
+**Main Reference:** [`docs/agent.md`](./docs/agent.md)
+**Execution Plan:** [`docs/plan.md`](./docs/plan.md)
+**SEO audit fixes:** [`seo-audit-fixes-2026-11.md`](./docs/seo-audit-fixes-2026-11.md)
+**Service content:** [`plan-sub-services-extraction.md`](./docs/plan-sub-services-extraction.md) · [`SERVICE-CONTENT-TRACKER.md`](./docs/SERVICE-CONTENT-TRACKER.md)
 

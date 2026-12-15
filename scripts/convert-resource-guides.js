@@ -12,7 +12,7 @@ const fs = require('fs');
 const path = require('path');
 const mammoth = require('C:/Users/PC-24/Desktop/Software uk/node_modules/mammoth');
 
-const RESOURCE_GUIDES_DIR = path.join(__dirname, '..', 'Clickmasterssoftwaredevelopmentcompany.co.uk', 'Resource-Guide');
+const RESOURCE_GUIDES_DIR = path.join(__dirname, '..', 'docs', 'Resource-Guide');
 const OUTPUT_FILE = path.join(__dirname, '..', 'data', 'resource-guides.js');
 
 // ─── Helpers ────────────────────────────────────────────────────────────────

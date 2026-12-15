@@ -87,14 +87,16 @@ export default function Footer() {
               <form className="flex gap-2">
                 <input
                   type="email"
+                  aria-label="Your email address"
                   placeholder="Your email address"
                   className="flex-1 px-4 py-3 bg-white/5 border border-white/10 rounded-xl text-white font-body text-sm placeholder:text-white/30 focus:outline-none focus:border-accent transition-colors"
                 />
                 <button
                   type="submit"
+                  aria-label="Subscribe to updates"
                   className="p-3 bg-accent text-white rounded-xl hover:bg-accent-hover transition-all group"
                 >
-                  <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
+                  <ArrowRight aria-hidden="true" className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
                 </button>
               </form>
             </div>
@@ -154,10 +156,12 @@ export default function Footer() {
                     +44 7988 576086
                   </a>
                 </li>
-                <Link href="mailto:sales@clickmasterssoftwaredevelopmentcompany.co.uk" className="flex items-center gap-3 text-white/60 text-sm font-body hover:text-accent transition-colors cursor-pointer">
-                  <Mail className="w-4 h-4 text-accent shrink-0" />
-                  <span>sales@clickmasterssoftwaredevelopmentcompany.co.uk</span>
-                </Link>
+                <li>
+                  <a href="mailto:sales@clickmasterssoftwaredevelopmentcompany.co.uk" className="flex items-center gap-3 text-white/60 text-sm font-body hover:text-accent transition-colors break-all">
+                    <Mail className="w-4 h-4 text-accent shrink-0" />
+                    <span>sales@clickmasterssoftwaredevelopmentcompany.co.uk</span>
+                  </a>
+                </li>
               </ul>
 
             </div>

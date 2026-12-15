@@ -242,7 +242,7 @@ export const caseStudies = [
 ### File Locations
 
 ```
-Clickmasterssoftwaredevelopmentcompany.co.uk/
+docs/
 ├── Case-Study/                    # 280 .docx files
 │   ├── ClickMasters_P1003_case_...
 │   └── ...

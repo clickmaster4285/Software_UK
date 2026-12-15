@@ -43,13 +43,9 @@ export default function Pricing() {
          <motion.div
             initial={{ opacity: 0, x: -50 }}
             whileInView={{ opacity: 0.8, x: 0 }}
-            animate={{ y: [0, 20, 0] }}
-            transition={{
-               opacity: { duration: 1 },
-               y: { duration: 6, repeat: Infinity, ease: "easeInOut" }
-            }}
-            style={{ clipPath: "polygon(5% 5%, 85% 5%, 95% 50%, 85% 95%, 15% 95%, 5% 50%)" }}
-            className="absolute top-18 left-24 w-80 h-80 overflow-hidden pointer-events-none hidden xl:block rounded-[3rem]"
+            transition={{ opacity: { duration: 1 } }}
+            style={{ clipPath: "polygon(5% 5%, 85% 5%, 95% 50%, 85% 95%, 15% 95%, 5% 50%)", "--float-y": "20px", "--float-dur": "6s" }}
+            className="float-loop absolute top-18 left-24 w-80 h-80 overflow-hidden pointer-events-none hidden xl:block rounded-[3rem]"
          >
             <Image
                src="/landing/pricing_1.avif"
@@ -64,13 +60,9 @@ export default function Pricing() {
          <motion.div
             initial={{ opacity: 0, x: 50 }}
             whileInView={{ opacity: 0.8, x: 0 }}
-            animate={{ y: [0, -20, 0] }}
-            transition={{
-               opacity: { duration: 1 },
-               y: { duration: 7, repeat: Infinity, ease: "easeInOut" }
-            }}
-            style={{ clipPath: "polygon(9% 5%, 85% 5%, 95% 50%, 85% 95%, 9% 95%, 5% 50%)" }}
-            className="absolute bottom-32 right-1 w-96 h-96 overflow-hidden pointer-events-none hidden xl:block rounded-[4rem]"
+            transition={{ opacity: { duration: 1 } }}
+            style={{ clipPath: "polygon(9% 5%, 85% 5%, 95% 50%, 85% 95%, 9% 95%, 5% 50%)", "--float-y": "-20px", "--float-dur": "7s" }}
+            className="float-loop absolute bottom-32 right-1 w-96 h-96 overflow-hidden pointer-events-none hidden xl:block rounded-[4rem]"
          >
             <Image
                src="/landing/pricing_2.jpg"
@@ -140,14 +132,9 @@ export default function Pricing() {
                   >
 
                      {/* Decorative animated mesh */}
-                     <motion.div
-                        animate={{
-                           scale: [1, 1.2, 1],
-                           rotate: [0, 90, 0],
-                           opacity: [0.3, 0.5, 0.3]
-                        }}
-                        transition={{ duration: 15, repeat: Infinity }}
-                        className="absolute -top-1/2 -right-1/2 w-full h-full bg-accent/5 rounded-full blur-25 pointer-events-none"
+                     <div
+                        style={{ "--glow-from": 0.3, "--glow-to": 0.5, "--glow-dur": "15s" }}
+                        className="glow-pulse absolute -top-1/2 -right-1/2 w-full h-full bg-accent/5 rounded-full blur-25 pointer-events-none"
                      />
 
                      <div className="grid lg:grid-cols-2 gap-20 items-center">

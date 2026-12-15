@@ -14,7 +14,7 @@
 | 2 | [`plan-main-services-extraction.md`](./plan-main-services-extraction.md) | ✅ Mains extraction + UI (§10); E deferred |
 | 3 | This file | Living counts / per-slug / deferred backlog |
 
-**Active plans only (3 files) in `Clickmasterssoftwaredevelopmentcompany.co.uk/`:**  
+**Active plans only (3 files) in `docs/`:**  
 `plan-sub-services-extraction.md` · `plan-main-services-extraction.md` · `SERVICE-CONTENT-TRACKER.md`  
 
 Removed Sep 23, 2026: `plan-services-improvement.md`, `plan-main-services-ui.md` (merged into main §10), `plan-service-pages.md` (standalone services model — never shipped).
@@ -88,7 +88,7 @@ Removed Sep 23, 2026: `plan-services-improvement.md`, `plan-main-services-ui.md`
 | ~88 override-only sub MDs | After Phase E polish |
 | Main Phase E | AI, Data, Cloud/DevOps, Testing MD files |
 | Lighthouse / remove GSAP | Perf backlog |
-| Industry+service combos | Separate plans under `Clickmasterssoftwaredevelopmentcompany.co.uk/` |
+| Industry+service combos | Separate plans under `docs/` |
 
 ---
 

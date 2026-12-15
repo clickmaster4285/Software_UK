@@ -68,7 +68,8 @@ export default function RootLayout({ children }) {
           gtag('js', new Date());
         `}</Script>
         {/* Not on /erp-preview (the ERP editor's draft preview): no analytics there. */}
-        <Script id="gtm" strategy="afterInteractive">{`
+        {/* lazyOnload: GTM (~180 KB) loads once the page is idle, not while it is rendering. */}
+        <Script id="gtm" strategy="lazyOnload">{`
           if (window.location.pathname.indexOf('/erp-preview') !== 0) {
             var s = document.createElement('script');
             s.async = true;

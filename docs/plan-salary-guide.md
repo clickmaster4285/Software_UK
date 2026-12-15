@@ -12,7 +12,7 @@
 
 1. **Case Studies (Phase 1):** Converted 280 DOCX → 274 unique entries in `data/case-studies.js`. Routes are fully live under `/case-studies/[slug]/`.
 2. **Hire Pages (Phase 2):** Converted 300 DOCX → 258 unique entries in `data/hire-pages.js`. Routes are fully live under `/hire/[role]/[city]/`.
-3. **Salary Guides (Current Phase):** 193 DOCX files in `Clickmasterssoftwaredevelopmentcompany.co.uk/Salary-Guide/` to be converted and served under `/salary-guide/[slug]/`.
+3. **Salary Guides (Current Phase):** 193 DOCX files in `docs/Salary-Guide/` to be converted and served under `/salary-guide/[slug]/`.
 
 ---
 
@@ -145,7 +145,7 @@ We will map each Salary Guide document to the following schema:
 
 ## 4. Current State (Post-Conversion)
 
-* **193 DOCX files** located under `Clickmasterssoftwaredevelopmentcompany.co.uk/Salary-Guide/`
+* **193 DOCX files** located under `docs/Salary-Guide/`
 * No database will be queried.
 * ✅ Data file `data/salary-guides.js` generated (99 unique entries)
 * ✅ Routes `/salary-guide` and `/salary-guide/[slug]` created and live
