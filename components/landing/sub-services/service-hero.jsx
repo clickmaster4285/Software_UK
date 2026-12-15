@@ -19,6 +19,7 @@ import {
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { linkifyMarkdown } from "@/lib/subservice-utils";
+import { getMainServiceHref } from "@/data/main-services";
 
 // Register GSAP plugins
 gsap.registerPlugin(ScrollTrigger);
@@ -285,7 +286,7 @@ export function ServiceHero({ page }) {
             </Link>
             <ChevronRight className="h-3.5 w-3.5 text-slate-500" />
             <Link
-              href={`/${page.categorySlug}`}
+              href={getMainServiceHref(page.categorySlug)}
               className="text-slate-300 hover:text-accent transition-colors font-medium"
             >
               {page.category}
@@ -343,7 +344,7 @@ export function ServiceHero({ page }) {
                     Goal · {page.currentPageLabel}
                   </Badge>
                 ) : (
-                  <Link href={`/${page.categorySlug}`}>
+                  <Link href={getMainServiceHref(page.categorySlug)}>
                     <Badge
                       className="mb-5 border border-border bg-surface text-accent text-[11px] font-medium tracking-[0.08em] uppercase rounded-full px-3 py-1 hover:bg-surface/80 transition-colors cursor-pointer"
                     >

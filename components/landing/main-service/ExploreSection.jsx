@@ -4,7 +4,7 @@
 import Link from 'next/link';
 import { useState, useRef } from 'react';
 import { motion, AnimatePresence, useScroll, useSpring, useTransform } from 'framer-motion';
-import { mainServicesData, iconMap } from '@/data/main-services';
+import { mainServicesData, iconMap, getMainServiceHref } from '@/data/main-services';
 import {
   ArrowRight,
   Code2
@@ -58,7 +58,7 @@ export function ExploreSection({ serviceData }) {
           : []
       )
     : Object.values(mainServicesData).map((service) => ({
-        href: `/${service.slug}`,
+        href: getMainServiceHref(service.slug),
         title: service.title,
         desc: service.description,
         ariaLabel: `Learn about ${service.title}: ${service.description}`,

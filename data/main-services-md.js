@@ -4614,7 +4614,7 @@ export const mainServicesMd = [
       },
       {
         "heading": "Mobile Application Development",
-        "body": "Mobile applications can make business services and workflows accessible on mobile devices.\n\nOur mobile development capabilities include business applications, customer-facing apps, cross-platform development, mobile API integration, testing and ongoing improvements. Find out more about our [mobile development services](/mobile-development).",
+        "body": "Mobile applications can make business services and workflows accessible on mobile devices.\n\nOur mobile development capabilities include business applications, customer-facing apps, cross-platform development, mobile API integration, testing and ongoing improvements. Find out more about our [mobile development services](/mobile-development/mobile-app-development).",
         "items": []
       },
       {
@@ -4771,7 +4771,7 @@ export const mainServicesMd = [
       },
       {
         "label": "mobile development services",
-        "href": "/mobile-development"
+        "href": "/mobile-development/mobile-app-development"
       },
       {
         "label": "Explore our API development and integration services",

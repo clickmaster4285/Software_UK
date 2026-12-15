@@ -57,7 +57,7 @@ export const pwaDevFaqs = [
         It depends on your requirements. A PWA can suit products that need browser access, shareable URLs and selected
         app-like features. Native development may be more suitable when extensive device integration or
         platform-specific functionality is essential. If native development is the better fit, explore our{' '}
-        <Link href="/mobile-development" className={linkClass}>
+        <Link href="/mobile-development/mobile-app-development" className={linkClass}>
           mobile app development services
         </Link>
         .

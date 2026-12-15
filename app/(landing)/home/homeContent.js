@@ -35,7 +35,7 @@ export const homeServices = [
   {
     key: "mobile-app-development",
     title: "Mobile App Development",
-    href: "/mobile-development",
+    href: "/mobile-development/mobile-app-development",
     icon: "Smartphone",
     description:
       "Our mobile app development services for UK businesses include both iOS and Android apps, which can be built natively using Swift or Kotlin or cross-platform using React Native or Flutter. We tell you honestly which approach fits your budget and audience.",

@@ -6950,7 +6950,7 @@ export const subServicesMd = [
     "intro": [
       "ClickMasters provides cross-platform app development services for startups, businesses, and enterprises that want to build mobile applications for iOS and Android without managing completely separate development projects.",
       "We help you plan, design, develop, test, launch, and maintain cross-platform applications using modern technologies such as React Native and Flutter. Whether you need a new mobile product, SaaS companion app, customer application, enterprise tool, marketplace, or MVP, we build around your users, business requirements, integrations, and long-term product goals.",
-      "Explore our complete [mobile development services](/mobile-development) for cross-platform, Android, iOS, Flutter, React Native, and custom mobile application development."
+      "Explore our complete [mobile development services](/mobile-development/mobile-app-development) for cross-platform, Android, iOS, Flutter, React Native, and custom mobile application development."
     ],
     "sections": [
       {
@@ -7447,7 +7447,7 @@ export const subServicesMd = [
     "relatedLinks": [
       {
         "label": "mobile development services",
-        "href": "/mobile-development"
+        "href": "/mobile-development/mobile-app-development"
       },
       {
         "label": "React Native development services",
@@ -7740,7 +7740,7 @@ export const subServicesMd = [
     "sections": [
       {
         "heading": "Custom Software Development Services for Real Business Requirements",
-        "body": "Custom software development is the process of planning, designing, building and maintaining software for a particular organisation, product or group of users. Unlike off-the-shelf software, a bespoke application can be designed around your workflows, business rules, data and integrations. Our services cover business applications, internal tools, workflow automation, dashboards, admin panels, portals, database-driven applications, API integrations, legacy modernisation and custom CRM and ERP-style systems. We can also discuss related services such as [software development](/software-development), [web development](/web-development), [mobile development](/mobile-development), [AI solutions](/artificial-intelligence-ai), [cloud and DevOps](/cloud-and-devops) and [data services](/data-services), especially when these are part of a larger project.",
+        "body": "Custom software development is the process of planning, designing, building and maintaining software for a particular organisation, product or group of users. Unlike off-the-shelf software, a bespoke application can be designed around your workflows, business rules, data and integrations. Our services cover business applications, internal tools, workflow automation, dashboards, admin panels, portals, database-driven applications, API integrations, legacy modernisation and custom CRM and ERP-style systems. We can also discuss related services such as [software development](/software-development), [web development](/web-development), [mobile development](/mobile-development/mobile-app-development), [AI solutions](/artificial-intelligence-ai), [cloud and DevOps](/cloud-and-devops) and [data services](/data-services), especially when these are part of a larger project.",
         "items": [],
         "cta": {
           "primary": "Discuss Your Software Requirements",
@@ -8096,7 +8096,7 @@ export const subServicesMd = [
       },
       {
         "label": "mobile development",
-        "href": "/mobile-development"
+        "href": "/mobile-development/mobile-app-development"
       },
       {
         "label": "AI solutions",
@@ -12688,7 +12688,7 @@ export const subServicesMd = [
     "intro": [
       "ClickMasters provides Flutter app development services for startups, businesses, and enterprises that want to build modern applications for iOS and Android from a shared development environment. We help you plan, design, develop, test, launch, and maintain Flutter applications around your users, business requirements, integrations, and long-term product goals.",
       "Whether you need a startup MVP, customer application, SaaS mobile app, marketplace, ecommerce app, internal business tool, or enterprise mobile application, our team can help turn your requirements into a secure and scalable Flutter product.",
-      "Explore our complete [mobile development services](/mobile-development) for Flutter, React Native, cross-platform, Android, iOS, and custom mobile application development."
+      "Explore our complete [mobile development services](/mobile-development/mobile-app-development) for Flutter, React Native, cross-platform, Android, iOS, and custom mobile application development."
     ],
     "sections": [
       {
@@ -13277,7 +13277,7 @@ export const subServicesMd = [
     "relatedLinks": [
       {
         "label": "mobile development services",
-        "href": "/mobile-development"
+        "href": "/mobile-development/mobile-app-development"
       },
       {
         "label": "iOS app development services",
@@ -19672,7 +19672,7 @@ export const subServicesMd = [
       },
       {
         "heading": "Mobile App Design vs Mobile App Development",
-        "body": "This distinction is especially important for your site architecture. Mobile app design defines the experience. Mobile app development builds the working application. Once the design is approved for implementation, users should be directed to your [mobile app development services](/mobile-development). This separation matters because Google's SERP strongly overlaps design companies with development companies. Your site should recognise the relationship without allowing the two pages to compete for identical primary keywords.",
+        "body": "This distinction is especially important for your site architecture. Mobile app design defines the experience. Mobile app development builds the working application. Once the design is approved for implementation, users should be directed to your [mobile app development services](/mobile-development/mobile-app-development). This separation matters because Google's SERP strongly overlaps design companies with development companies. Your site should recognise the relationship without allowing the two pages to compete for identical primary keywords.",
         "items": [],
         "cta": null
       },
@@ -20041,7 +20041,7 @@ export const subServicesMd = [
       },
       {
         "label": "mobile app development services",
-        "href": "/mobile-development"
+        "href": "/mobile-development/mobile-app-development"
       },
       {
         "label": "digital product design services",
@@ -25561,7 +25561,7 @@ export const subServicesMd = [
     "intro": [
       "ClickMasters provides React Native development services for startups, businesses, and enterprises that want to build mobile applications for iOS and Android through a shared development approach. We help you plan, design, develop, test, launch, and maintain React Native applications around your users, business requirements, integrations, and long-term product goals.",
       "Whether you need a startup MVP, customer app, SaaS mobile application, marketplace, ecommerce app, employee tool, booking platform, or enterprise mobile solution, our team can help turn your requirements into a reliable React Native application.",
-      "Explore our complete [mobile development services](/mobile-development) for React Native, Flutter, cross-platform, Android, iOS, and custom mobile application development."
+      "Explore our complete [mobile development services](/mobile-development/mobile-app-development) for React Native, Flutter, cross-platform, Android, iOS, and custom mobile application development."
     ],
     "sections": [
       {
@@ -26279,7 +26279,7 @@ export const subServicesMd = [
     "relatedLinks": [
       {
         "label": "mobile development services",
-        "href": "/mobile-development"
+        "href": "/mobile-development/mobile-app-development"
       },
       {
         "label": "iOS app development services",

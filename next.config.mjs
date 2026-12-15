@@ -77,6 +77,12 @@ const nextConfig = {
         destination: '/blog/how-to-choose-a-software-development-company-in-the-uk',
         statusCode: 301,
       },
+      // Mobile main page now lives at its sub-service URL — explicit 301.
+      {
+        source: '/mobile-development',
+        destination: '/mobile-development/mobile-app-development',
+        statusCode: 301,
+      },
       // Near-duplicate /industries/{slug}-{industry}[-N] aliases → lowest P-number slug
       ...industrySlugRedirects,
     ];

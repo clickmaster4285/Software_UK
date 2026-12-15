@@ -1146,12 +1146,31 @@ export const getAllSubServicePages = () => {
 /**
  * Organized menu structure for Navbar and MegaMenu.
  */
-export const serviceMenuSections = Object.values(mainServicesData).map(main => ({
-  label: main.title,
-  slug: main.slug,
-  items: main.subServices ? main.subServices.map(sub => ({
-    title: sub.title,
-    slug: sub.slug,
-    description: sub.description
-  })) : []
-}));
+// Menu-only overrides (label, category link, hidden cards) per main service slug.
+const serviceMenuOverrides = {
+  'mobile-development': {
+    label: 'Mobile App Development',
+    href: '/mobile-development/mobile-app-development',
+    excludeSubSlugs: ['mobile-app-development'],
+  },
+};
+
+/** Link target for a main service (honours redirected main pages). */
+export const getMainServiceHref = (slug) => serviceMenuOverrides[slug]?.href || `/${slug}`;
+
+export const serviceMenuSections = Object.values(mainServicesData).map(main => {
+  const override = serviceMenuOverrides[main.slug] || {};
+  const excluded = override.excludeSubSlugs || [];
+  return {
+    label: override.label || main.title,
+    slug: main.slug,
+    ...(override.href ? { href: override.href } : {}),
+    items: main.subServices ? main.subServices
+      .filter(sub => !excluded.includes(sub.slug))
+      .map(sub => ({
+        title: sub.title,
+        slug: sub.slug,
+        description: sub.description
+      })) : []
+  };
+});
