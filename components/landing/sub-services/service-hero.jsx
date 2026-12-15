@@ -59,8 +59,8 @@ function Counter({
     let animationFrame;
     const duration = 2000;
     // Never flash 0 — ease up from ~70% of the final figure
+    // The first animation frame (progress 0) sets the count to `from`.
     const from = Math.max(1, Math.floor(numericTarget * 0.7));
-    setCount(from);
 
     const animate = (currentTime) => {
       if (!startTime) startTime = currentTime;
