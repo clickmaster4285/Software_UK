@@ -74,6 +74,12 @@ import ShopifyDevelopmentPage, {
   SHOPIFY_DEV_META_DESCRIPTION,
   shopifyDevFaqSchemaItems,
 } from '@/components/landing/sub-services/ShopifyDevelopmentPage';
+import WooCommerceDevelopmentPage, {
+  WOOCOMMERCE_DEV_SLUG,
+  WOOCOMMERCE_DEV_META_TITLE,
+  WOOCOMMERCE_DEV_META_DESCRIPTION,
+  wooCommerceDevFaqSchemaItems,
+} from '@/components/landing/sub-services/WooCommerceDevelopmentPage';
 
 // Sub-services with dedicated, supplied content: SEO title and meta are used
 // verbatim and the FAQPage schema mirrors the page's visible FAQs.
@@ -125,6 +131,12 @@ const DEDICATED_PAGES = {
     description: SHOPIFY_DEV_META_DESCRIPTION,
     faqs: shopifyDevFaqSchemaItems,
     Component: ShopifyDevelopmentPage,
+  },
+  [WOOCOMMERCE_DEV_SLUG]: {
+    title: WOOCOMMERCE_DEV_META_TITLE,
+    description: WOOCOMMERCE_DEV_META_DESCRIPTION,
+    faqs: wooCommerceDevFaqSchemaItems,
+    Component: WooCommerceDevelopmentPage,
   },
 };
 
