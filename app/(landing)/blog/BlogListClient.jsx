@@ -61,6 +61,17 @@ const staticPosts = [
     createdAt: '2026-12-14T12:00:00Z',
     href: '/blog/how-to-write-a-software-requirements-brief',
   },
+  {
+    key: 'static:software-development-life-cycle-sdlc-a-plain-english-guide-for-business-owners',
+    title: 'Software Development Life Cycle (SDLC): A Plain-English Guide for Business Owners',
+    excerpt:
+      'Understand the software development life cycle (SDLC), its seven stages, common models, project costs and security considerations for UK businesses.',
+    category: 'Software Development',
+    image: '/assets/software-development-icon.webp',
+    imageFit: 'contain',
+    createdAt: '2026-12-08T12:00:00Z',
+    href: '/blog/software-development-life-cycle-sdlc-a-plain-english-guide-for-business-owners',
+  },
 ];
 
 // Site posts (admin blog, fetched in the browser) merged with published ERP
