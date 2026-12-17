@@ -80,6 +80,12 @@ import WooCommerceDevelopmentPage, {
   WOOCOMMERCE_DEV_META_DESCRIPTION,
   wooCommerceDevFaqSchemaItems,
 } from '@/components/landing/sub-services/WooCommerceDevelopmentPage';
+import SoftwareUiUxDesignPage, {
+  SOFTWARE_UI_UX_DESIGN_SLUG,
+  SOFTWARE_UI_UX_DESIGN_META_TITLE,
+  SOFTWARE_UI_UX_DESIGN_META_DESCRIPTION,
+  softwareUiUxDesignFaqSchemaItems,
+} from '@/components/landing/sub-services/SoftwareUiUxDesignPage';
 
 // Sub-services with dedicated, supplied content: SEO title and meta are used
 // verbatim and the FAQPage schema mirrors the page's visible FAQs.
@@ -137,6 +143,12 @@ const DEDICATED_PAGES = {
     description: WOOCOMMERCE_DEV_META_DESCRIPTION,
     faqs: wooCommerceDevFaqSchemaItems,
     Component: WooCommerceDevelopmentPage,
+  },
+  [SOFTWARE_UI_UX_DESIGN_SLUG]: {
+    title: SOFTWARE_UI_UX_DESIGN_META_TITLE,
+    description: SOFTWARE_UI_UX_DESIGN_META_DESCRIPTION,
+    faqs: softwareUiUxDesignFaqSchemaItems,
+    Component: SoftwareUiUxDesignPage,
   },
 };
 

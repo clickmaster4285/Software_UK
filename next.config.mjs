@@ -83,6 +83,12 @@ const nextConfig = {
         destination: '/mobile-development/mobile-app-development',
         statusCode: 301,
       },
+      // UI/UX Design sub-service moved to its new URL — explicit 301.
+      {
+        source: '/design-ui-ux/ui-ux-design',
+        destination: '/design-ui-ux/software-ui-ux-design',
+        statusCode: 301,
+      },
       // Near-duplicate /industries/{slug}-{industry}[-N] aliases → lowest P-number slug
       ...industrySlugRedirects,
     ];
