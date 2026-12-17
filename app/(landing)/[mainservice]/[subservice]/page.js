@@ -104,6 +104,12 @@ import MobileAppDesignPage, {
   MOBILE_APP_DESIGN_META_DESCRIPTION,
   mobileAppDesignFaqSchemaItems,
 } from '@/components/landing/sub-services/MobileAppDesignPage';
+import UxResearchPage, {
+  UX_RESEARCH_SLUG,
+  UX_RESEARCH_META_TITLE,
+  UX_RESEARCH_META_DESCRIPTION,
+  uxResearchFaqSchemaItems,
+} from '@/components/landing/sub-services/UxResearchPage';
 
 // Sub-services with dedicated, supplied content: SEO title and meta are used
 // verbatim and the FAQPage schema mirrors the page's visible FAQs.
@@ -185,6 +191,12 @@ const DEDICATED_PAGES = {
     description: MOBILE_APP_DESIGN_META_DESCRIPTION,
     faqs: mobileAppDesignFaqSchemaItems,
     Component: MobileAppDesignPage,
+  },
+  [UX_RESEARCH_SLUG]: {
+    title: UX_RESEARCH_META_TITLE,
+    description: UX_RESEARCH_META_DESCRIPTION,
+    faqs: uxResearchFaqSchemaItems,
+    Component: UxResearchPage,
   },
 };
 
