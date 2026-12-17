@@ -92,6 +92,12 @@ import ProductDesignPage, {
   PRODUCT_DESIGN_META_DESCRIPTION,
   productDesignFaqSchemaItems,
 } from '@/components/landing/sub-services/ProductDesignPage';
+import WebDesignPage, {
+  WEB_DESIGN_SLUG,
+  WEB_DESIGN_META_TITLE,
+  WEB_DESIGN_META_DESCRIPTION,
+  webDesignFaqSchemaItems,
+} from '@/components/landing/sub-services/WebDesignPage';
 
 // Sub-services with dedicated, supplied content: SEO title and meta are used
 // verbatim and the FAQPage schema mirrors the page's visible FAQs.
@@ -161,6 +167,12 @@ const DEDICATED_PAGES = {
     description: PRODUCT_DESIGN_META_DESCRIPTION,
     faqs: productDesignFaqSchemaItems,
     Component: ProductDesignPage,
+  },
+  [WEB_DESIGN_SLUG]: {
+    title: WEB_DESIGN_META_TITLE,
+    description: WEB_DESIGN_META_DESCRIPTION,
+    faqs: webDesignFaqSchemaItems,
+    Component: WebDesignPage,
   },
 };
 
