@@ -69,7 +69,7 @@ const staticPosts = [
     category: 'Software Development',
     image: '/assets/software-development-icon.webp',
     imageFit: 'contain',
-    createdAt: '2026-12-08T12:00:00Z',
+    createdAt: '2026-12-16T12:00:00Z',
     href: '/blog/software-development-life-cycle-sdlc-a-plain-english-guide-for-business-owners',
   },
   {
@@ -144,7 +144,6 @@ export default function BlogListClient({ erpPosts = [] }) {
                     category={post.category}
                     image={post.image}
                     imageFit={post.imageFit}
-                    createdAt={post.createdAt}
                     href={post.href}
                   />
                 </div>

@@ -2,18 +2,8 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { ArrowRight, Tag } from 'lucide-react';
 
-// "03 Dec" style date badge text.
-function badgeDate(value) {
-  const d = new Date(value);
-  if (Number.isNaN(d.getTime())) return '';
-  const day = String(d.getDate()).padStart(2, '0');
-  const month = d.toLocaleDateString('en-GB', { month: 'short' });
-  return `${day} ${month}`;
-}
-
-// Blog hub card: image with date badge, category, title, excerpt, Read More.
-export function BlogHubCard({ title, excerpt, category, image, imageFit = 'cover', createdAt, href }) {
-  const date = badgeDate(createdAt);
+// Blog hub card: image, category, title, excerpt, Read More (no date shown).
+export function BlogHubCard({ title, excerpt, category, image, imageFit = 'cover', href }) {
   return (
     <article className="group flex h-full flex-col overflow-hidden rounded-2xl border border-slate-100 bg-white shadow-lg transition-all duration-500 hover:-translate-y-2 hover:shadow-2xl">
       <Link href={href} className="relative block aspect-video overflow-hidden bg-linear-to-br from-primary/10 via-accent/10 to-primary-mid/20" tabIndex={-1} aria-hidden>
@@ -32,11 +22,6 @@ export function BlogHubCard({ title, excerpt, category, image, imageFit = 'cover
               <Tag className="h-8 w-8 text-accent" />
             </div>
           </div>
-        )}
-        {date && (
-          <span className="absolute top-4 left-4 rounded-lg bg-accent px-3 py-1.5 text-xs font-bold uppercase tracking-wide text-white shadow-lg">
-            {date}
-          </span>
         )}
       </Link>
 
