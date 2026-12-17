@@ -86,6 +86,12 @@ import SoftwareUiUxDesignPage, {
   SOFTWARE_UI_UX_DESIGN_META_DESCRIPTION,
   softwareUiUxDesignFaqSchemaItems,
 } from '@/components/landing/sub-services/SoftwareUiUxDesignPage';
+import ProductDesignPage, {
+  PRODUCT_DESIGN_SLUG,
+  PRODUCT_DESIGN_META_TITLE,
+  PRODUCT_DESIGN_META_DESCRIPTION,
+  productDesignFaqSchemaItems,
+} from '@/components/landing/sub-services/ProductDesignPage';
 
 // Sub-services with dedicated, supplied content: SEO title and meta are used
 // verbatim and the FAQPage schema mirrors the page's visible FAQs.
@@ -149,6 +155,12 @@ const DEDICATED_PAGES = {
     description: SOFTWARE_UI_UX_DESIGN_META_DESCRIPTION,
     faqs: softwareUiUxDesignFaqSchemaItems,
     Component: SoftwareUiUxDesignPage,
+  },
+  [PRODUCT_DESIGN_SLUG]: {
+    title: PRODUCT_DESIGN_META_TITLE,
+    description: PRODUCT_DESIGN_META_DESCRIPTION,
+    faqs: productDesignFaqSchemaItems,
+    Component: ProductDesignPage,
   },
 };
 
