@@ -110,6 +110,12 @@ import UxResearchPage, {
   UX_RESEARCH_META_DESCRIPTION,
   uxResearchFaqSchemaItems,
 } from '@/components/landing/sub-services/UxResearchPage';
+import WireframingPrototypingPage, {
+  WIREFRAMING_PROTOTYPING_SLUG,
+  WIREFRAMING_PROTOTYPING_META_TITLE,
+  WIREFRAMING_PROTOTYPING_META_DESCRIPTION,
+  wireframingPrototypingFaqSchemaItems,
+} from '@/components/landing/sub-services/WireframingPrototypingPage';
 
 // Sub-services with dedicated, supplied content: SEO title and meta are used
 // verbatim and the FAQPage schema mirrors the page's visible FAQs.
@@ -197,6 +203,12 @@ const DEDICATED_PAGES = {
     description: UX_RESEARCH_META_DESCRIPTION,
     faqs: uxResearchFaqSchemaItems,
     Component: UxResearchPage,
+  },
+  [WIREFRAMING_PROTOTYPING_SLUG]: {
+    title: WIREFRAMING_PROTOTYPING_META_TITLE,
+    description: WIREFRAMING_PROTOTYPING_META_DESCRIPTION,
+    faqs: wireframingPrototypingFaqSchemaItems,
+    Component: WireframingPrototypingPage,
   },
 };
 
