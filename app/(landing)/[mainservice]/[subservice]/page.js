@@ -116,6 +116,12 @@ import WireframingPrototypingPage, {
   WIREFRAMING_PROTOTYPING_META_DESCRIPTION,
   wireframingPrototypingFaqSchemaItems,
 } from '@/components/landing/sub-services/WireframingPrototypingPage';
+import DesignSystemsPage, {
+  DESIGN_SYSTEMS_SLUG,
+  DESIGN_SYSTEMS_META_TITLE,
+  DESIGN_SYSTEMS_META_DESCRIPTION,
+  designSystemsFaqSchemaItems,
+} from '@/components/landing/sub-services/DesignSystemsPage';
 
 // Sub-services with dedicated, supplied content: SEO title and meta are used
 // verbatim and the FAQPage schema mirrors the page's visible FAQs.
@@ -209,6 +215,12 @@ const DEDICATED_PAGES = {
     description: WIREFRAMING_PROTOTYPING_META_DESCRIPTION,
     faqs: wireframingPrototypingFaqSchemaItems,
     Component: WireframingPrototypingPage,
+  },
+  [DESIGN_SYSTEMS_SLUG]: {
+    title: DESIGN_SYSTEMS_META_TITLE,
+    description: DESIGN_SYSTEMS_META_DESCRIPTION,
+    faqs: designSystemsFaqSchemaItems,
+    Component: DesignSystemsPage,
   },
 };
 
