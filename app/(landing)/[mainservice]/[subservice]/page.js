@@ -80,6 +80,48 @@ import WooCommerceDevelopmentPage, {
   WOOCOMMERCE_DEV_META_DESCRIPTION,
   wooCommerceDevFaqSchemaItems,
 } from '@/components/landing/sub-services/WooCommerceDevelopmentPage';
+import SoftwareUiUxDesignPage, {
+  SOFTWARE_UI_UX_DESIGN_SLUG,
+  SOFTWARE_UI_UX_DESIGN_META_TITLE,
+  SOFTWARE_UI_UX_DESIGN_META_DESCRIPTION,
+  softwareUiUxDesignFaqSchemaItems,
+} from '@/components/landing/sub-services/SoftwareUiUxDesignPage';
+import ProductDesignPage, {
+  PRODUCT_DESIGN_SLUG,
+  PRODUCT_DESIGN_META_TITLE,
+  PRODUCT_DESIGN_META_DESCRIPTION,
+  productDesignFaqSchemaItems,
+} from '@/components/landing/sub-services/ProductDesignPage';
+import WebDesignPage, {
+  WEB_DESIGN_SLUG,
+  WEB_DESIGN_META_TITLE,
+  WEB_DESIGN_META_DESCRIPTION,
+  webDesignFaqSchemaItems,
+} from '@/components/landing/sub-services/WebDesignPage';
+import MobileAppDesignPage, {
+  MOBILE_APP_DESIGN_SLUG,
+  MOBILE_APP_DESIGN_META_TITLE,
+  MOBILE_APP_DESIGN_META_DESCRIPTION,
+  mobileAppDesignFaqSchemaItems,
+} from '@/components/landing/sub-services/MobileAppDesignPage';
+import UxResearchPage, {
+  UX_RESEARCH_SLUG,
+  UX_RESEARCH_META_TITLE,
+  UX_RESEARCH_META_DESCRIPTION,
+  uxResearchFaqSchemaItems,
+} from '@/components/landing/sub-services/UxResearchPage';
+import WireframingPrototypingPage, {
+  WIREFRAMING_PROTOTYPING_SLUG,
+  WIREFRAMING_PROTOTYPING_META_TITLE,
+  WIREFRAMING_PROTOTYPING_META_DESCRIPTION,
+  wireframingPrototypingFaqSchemaItems,
+} from '@/components/landing/sub-services/WireframingPrototypingPage';
+import DesignSystemsPage, {
+  DESIGN_SYSTEMS_SLUG,
+  DESIGN_SYSTEMS_META_TITLE,
+  DESIGN_SYSTEMS_META_DESCRIPTION,
+  designSystemsFaqSchemaItems,
+} from '@/components/landing/sub-services/DesignSystemsPage';
 
 // Sub-services with dedicated, supplied content: SEO title and meta are used
 // verbatim and the FAQPage schema mirrors the page's visible FAQs.
@@ -137,6 +179,48 @@ const DEDICATED_PAGES = {
     description: WOOCOMMERCE_DEV_META_DESCRIPTION,
     faqs: wooCommerceDevFaqSchemaItems,
     Component: WooCommerceDevelopmentPage,
+  },
+  [SOFTWARE_UI_UX_DESIGN_SLUG]: {
+    title: SOFTWARE_UI_UX_DESIGN_META_TITLE,
+    description: SOFTWARE_UI_UX_DESIGN_META_DESCRIPTION,
+    faqs: softwareUiUxDesignFaqSchemaItems,
+    Component: SoftwareUiUxDesignPage,
+  },
+  [PRODUCT_DESIGN_SLUG]: {
+    title: PRODUCT_DESIGN_META_TITLE,
+    description: PRODUCT_DESIGN_META_DESCRIPTION,
+    faqs: productDesignFaqSchemaItems,
+    Component: ProductDesignPage,
+  },
+  [WEB_DESIGN_SLUG]: {
+    title: WEB_DESIGN_META_TITLE,
+    description: WEB_DESIGN_META_DESCRIPTION,
+    faqs: webDesignFaqSchemaItems,
+    Component: WebDesignPage,
+  },
+  [MOBILE_APP_DESIGN_SLUG]: {
+    title: MOBILE_APP_DESIGN_META_TITLE,
+    description: MOBILE_APP_DESIGN_META_DESCRIPTION,
+    faqs: mobileAppDesignFaqSchemaItems,
+    Component: MobileAppDesignPage,
+  },
+  [UX_RESEARCH_SLUG]: {
+    title: UX_RESEARCH_META_TITLE,
+    description: UX_RESEARCH_META_DESCRIPTION,
+    faqs: uxResearchFaqSchemaItems,
+    Component: UxResearchPage,
+  },
+  [WIREFRAMING_PROTOTYPING_SLUG]: {
+    title: WIREFRAMING_PROTOTYPING_META_TITLE,
+    description: WIREFRAMING_PROTOTYPING_META_DESCRIPTION,
+    faqs: wireframingPrototypingFaqSchemaItems,
+    Component: WireframingPrototypingPage,
+  },
+  [DESIGN_SYSTEMS_SLUG]: {
+    title: DESIGN_SYSTEMS_META_TITLE,
+    description: DESIGN_SYSTEMS_META_DESCRIPTION,
+    faqs: designSystemsFaqSchemaItems,
+    Component: DesignSystemsPage,
   },
 };
 

@@ -508,8 +508,8 @@ export const mainServicesData = {
     ],
     subServices: [
       {
-        title: 'UI/UX Design',
-        slug: 'ui-ux-design',
+        title: 'Software UI/UX Design',
+        slug: 'software-ui-ux-design',
         description: 'User-first interfaces.',
         icon: 'Palette',
         heroImage: 'https://images.unsplash.com/photo-1561070791-2526d30994b5?q=80&w=1332&auto=format&fit=crop'

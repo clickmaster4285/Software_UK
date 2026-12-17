@@ -47,7 +47,7 @@ const serviceMenuSections = [
   {
     label: "Design UI/UX",
     items: [
-      { title: "UI/UX Design", description: "User-first interfaces with measurable outcomes." },
+      { title: "Software UI/UX Design", description: "User-first interfaces with measurable outcomes." },
       { title: "Product Design", description: "End-to-end product thinking and execution." },
       { title: "Web Design", description: "Modern web layouts with clear hierarchy." },
       { title: "Mobile App Design", description: "Mobile-first design systems and flows." },
@@ -4940,15 +4940,17 @@ const ecommerceDevelopmentOverride = {
   }
 };
 const uiUxDesignOverride = {
-  slug: "ui-ux-design",
+  // Rendered by components/landing/sub-services/SoftwareUiUxDesignPage.jsx
+  // (old URL /design-ui-ux/ui-ux-design 301-redirects, see next.config.mjs).
+  slug: "software-ui-ux-design",
   categorySlug: "design-ui-ux",
-  sectionId: "ui-ux-design",
+  sectionId: "software-ui-ux-design",
   category: "Design",
-  title: "UI/UX Design Services for B2B Software",
-  serviceName: "UI/UX Design",
+  title: "Software UI/UX Design",
+  serviceName: "Software UI/UX Design",
   heroImage: "https://images.unsplash.com/photo-1561070791-2526d30994b5?q=80&w=1332&auto=format&fit=crop",
-  metaTitle: "UI/UX Design Services | B2B Product & Web App Design | Clickmasters",
-  metaDescription: "Clickmasters delivers UI/UX design for B2B web apps, SaaS platforms, mobile apps, and portals research-backed, Figma-first, WCAG-compliant. Serving USA, Europe, Canada & Australia.",
+  metaTitle: "Software UI/UX Design Services | Clickmasters",
+  metaDescription: "Clickmasters provides software UI/UX design services for B2B software, SaaS platforms and enterprise applications. Get user-focused designs, prototypes and developer-ready handoffs.",
   lead: "Clickmasters delivers UI/UX design for B2B web applications, SaaS platforms, enterprise portals, and mobile apps across the USA, Europe, Canada, and Australia. Research-driven. Figma-first. WCAG 2.1 AA accessible. Designed to be handed off to developers and built exactly as designed no interpretation required.",
   highlights: [
     "UX Research & Discovery",

@@ -69,8 +69,19 @@ const staticPosts = [
     category: 'Software Development',
     image: '/assets/software-development-icon.webp',
     imageFit: 'contain',
-    createdAt: '2026-12-08T12:00:00Z',
+    createdAt: '2026-12-16T12:00:00Z',
     href: '/blog/software-development-life-cycle-sdlc-a-plain-english-guide-for-business-owners',
+  },
+  {
+    key: 'static:custom-software-development-timeline-uk',
+    title: 'Custom Software Development Timelines in the UK: What Business Leaders Can Expect',
+    excerpt:
+      'Explore typical UK custom software development timelines, from focused business tools to enterprise platforms, and the factors that affect delivery.',
+    category: 'Software Development',
+    image: '/assets/software-development-icon.webp',
+    imageFit: 'contain',
+    createdAt: '2026-12-17T12:00:00Z',
+    href: '/blog/custom-software-development-timeline-uk',
   },
 ];
 
@@ -133,7 +144,6 @@ export default function BlogListClient({ erpPosts = [] }) {
                     category={post.category}
                     image={post.image}
                     imageFit={post.imageFit}
-                    createdAt={post.createdAt}
                     href={post.href}
                   />
                 </div>

@@ -160,7 +160,7 @@ Removed Sep 23, 2026: `plan-services-improvement.md`, `plan-main-services-ui.md`
 
 | # | Sub-Service | Slug | Override | MD Data | Status |
 |---|-------------|------|:--------:|:-------:|--------|
-| 1 | UI/UX Design | `ui-ux-design` | ✅ | 🔲 | 🔧 Override only |
+| 1 | Software UI/UX Design | `software-ui-ux-design` | ✅ | 🔲 | 🔧 Override only |
 | 2 | Product Design | `product-design` | ✅ | ✅ | ✅ |
 | 3 | Web Design | `web-design` | ✅ | ✅ | ✅ |
 | 4 | Mobile App Design | `mobile-app-design` | ✅ | ✅ | ✅ |
