@@ -140,6 +140,12 @@ import AiChatbotDevelopmentPage, {
   AI_CHATBOT_DEVELOPMENT_META_DESCRIPTION,
   aiChatbotDevelopmentFaqSchemaItems,
 } from '@/components/landing/sub-services/AiChatbotDevelopmentPage';
+import AiAgentsDevelopmentPage, {
+  AI_AGENTS_DEVELOPMENT_SLUG,
+  AI_AGENTS_DEVELOPMENT_META_TITLE,
+  AI_AGENTS_DEVELOPMENT_META_DESCRIPTION,
+  aiAgentsDevelopmentFaqSchemaItems,
+} from '@/components/landing/sub-services/AiAgentsDevelopmentPage';
 
 // Sub-services with dedicated, supplied content: SEO title and meta are used
 // verbatim and the FAQPage schema mirrors the page's visible FAQs.
@@ -257,6 +263,12 @@ const DEDICATED_PAGES = {
     description: AI_CHATBOT_DEVELOPMENT_META_DESCRIPTION,
     faqs: aiChatbotDevelopmentFaqSchemaItems,
     Component: AiChatbotDevelopmentPage,
+  },
+  [AI_AGENTS_DEVELOPMENT_SLUG]: {
+    title: AI_AGENTS_DEVELOPMENT_META_TITLE,
+    description: AI_AGENTS_DEVELOPMENT_META_DESCRIPTION,
+    faqs: aiAgentsDevelopmentFaqSchemaItems,
+    Component: AiAgentsDevelopmentPage,
   },
 };
 
