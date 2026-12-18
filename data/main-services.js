@@ -1153,6 +1153,33 @@ const serviceMenuOverrides = {
     href: '/mobile-development/mobile-app-development',
     excludeSubSlugs: ['mobile-app-development'],
   },
+  // Menu-only exclusions: Solutions and Hire/Experts pages are hidden from the
+  // Services dropdown but remain live at their existing URLs.
+  'artificial-intelligence-ai': {
+    excludeSubSlugs: [
+      'generative-ai-solutions',
+      'ai-experts',
+      'ai-developers',
+      'ai-prompt-engineers',
+    ],
+  },
+  'machine-learning-ml': {
+    excludeSubSlugs: [
+      'machine-learning-solutions',
+      'deep-learning-solutions',
+      'machine-learning-experts',
+      'deep-learning-experts',
+    ],
+  },
+  'data-services': {
+    excludeSubSlugs: ['big-data-solutions'],
+  },
+  'cloud-and-devops': {
+    excludeSubSlugs: ['cloud-solutions'],
+  },
+  'support-and-outsourcing': {
+    excludeSubSlugs: ['dedicated-development-teams', 'staff-augmentation'],
+  },
 };
 
 /** Link target for a main service (honours redirected main pages). */

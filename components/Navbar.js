@@ -11,8 +11,8 @@ import { ChevronDown } from "lucide-react";
 const ResourcesMegaMenu = lazy(() => import("./ResourcesMegaMenu"));
 
 const navLinks = [
-  { name: "Solutions", href: "/solutions" },
   { name: "Services", href: "/services", hasMegaMenu: true },
+  { name: "Solutions", href: "/solutions" },
   { name: "Resources", href: "/blog", hasMegaMenu: true },
   { name: "About Us", href: "/about" },
   { name: "Contact", href: "/contact" },

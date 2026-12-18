@@ -122,6 +122,54 @@ import DesignSystemsPage, {
   DESIGN_SYSTEMS_META_DESCRIPTION,
   designSystemsFaqSchemaItems,
 } from '@/components/landing/sub-services/DesignSystemsPage';
+import GenerativeAiSolutionsPage, {
+  GENERATIVE_AI_SOLUTIONS_SLUG,
+  GENERATIVE_AI_SOLUTIONS_META_TITLE,
+  GENERATIVE_AI_SOLUTIONS_META_DESCRIPTION,
+  generativeAiSolutionsFaqSchemaItems,
+} from '@/components/landing/sub-services/GenerativeAiSolutionsPage';
+import AiPromptEngineersPage, {
+  AI_PROMPT_ENGINEERS_SLUG,
+  AI_PROMPT_ENGINEERS_META_TITLE,
+  AI_PROMPT_ENGINEERS_META_DESCRIPTION,
+  aiPromptEngineersFaqSchemaItems,
+} from '@/components/landing/sub-services/AiPromptEngineersPage';
+import AiChatbotDevelopmentPage, {
+  AI_CHATBOT_DEVELOPMENT_SLUG,
+  AI_CHATBOT_DEVELOPMENT_META_TITLE,
+  AI_CHATBOT_DEVELOPMENT_META_DESCRIPTION,
+  aiChatbotDevelopmentFaqSchemaItems,
+} from '@/components/landing/sub-services/AiChatbotDevelopmentPage';
+import AiAgentsDevelopmentPage, {
+  AI_AGENTS_DEVELOPMENT_SLUG,
+  AI_AGENTS_DEVELOPMENT_META_TITLE,
+  AI_AGENTS_DEVELOPMENT_META_DESCRIPTION,
+  aiAgentsDevelopmentFaqSchemaItems,
+} from '@/components/landing/sub-services/AiAgentsDevelopmentPage';
+import AiAutomationSystemsPage, {
+  AI_AUTOMATION_SYSTEMS_SLUG,
+  AI_AUTOMATION_SYSTEMS_META_TITLE,
+  AI_AUTOMATION_SYSTEMS_META_DESCRIPTION,
+  aiAutomationSystemsFaqSchemaItems,
+} from '@/components/landing/sub-services/AiAutomationSystemsPage';
+import AiIntegrationServicesPage, {
+  AI_INTEGRATION_SERVICES_SLUG,
+  AI_INTEGRATION_SERVICES_META_TITLE,
+  AI_INTEGRATION_SERVICES_META_DESCRIPTION,
+  aiIntegrationServicesFaqSchemaItems,
+} from '@/components/landing/sub-services/AiIntegrationServicesPage';
+import AiModelDevelopmentPage, {
+  AI_MODEL_DEVELOPMENT_SLUG,
+  AI_MODEL_DEVELOPMENT_META_TITLE,
+  AI_MODEL_DEVELOPMENT_META_DESCRIPTION,
+  aiModelDevelopmentFaqSchemaItems,
+} from '@/components/landing/sub-services/AiModelDevelopmentPage';
+import LlmApplicationsDevelopmentPage, {
+  LLM_APPLICATIONS_DEVELOPMENT_SLUG,
+  LLM_APPLICATIONS_DEVELOPMENT_META_TITLE,
+  LLM_APPLICATIONS_DEVELOPMENT_META_DESCRIPTION,
+  llmApplicationsDevelopmentFaqSchemaItems,
+} from '@/components/landing/sub-services/LlmApplicationsDevelopmentPage';
 
 // Sub-services with dedicated, supplied content: SEO title and meta are used
 // verbatim and the FAQPage schema mirrors the page's visible FAQs.
@@ -221,6 +269,54 @@ const DEDICATED_PAGES = {
     description: DESIGN_SYSTEMS_META_DESCRIPTION,
     faqs: designSystemsFaqSchemaItems,
     Component: DesignSystemsPage,
+  },
+  [GENERATIVE_AI_SOLUTIONS_SLUG]: {
+    title: GENERATIVE_AI_SOLUTIONS_META_TITLE,
+    description: GENERATIVE_AI_SOLUTIONS_META_DESCRIPTION,
+    faqs: generativeAiSolutionsFaqSchemaItems,
+    Component: GenerativeAiSolutionsPage,
+  },
+  [AI_PROMPT_ENGINEERS_SLUG]: {
+    title: AI_PROMPT_ENGINEERS_META_TITLE,
+    description: AI_PROMPT_ENGINEERS_META_DESCRIPTION,
+    faqs: aiPromptEngineersFaqSchemaItems,
+    Component: AiPromptEngineersPage,
+  },
+  [AI_CHATBOT_DEVELOPMENT_SLUG]: {
+    title: AI_CHATBOT_DEVELOPMENT_META_TITLE,
+    description: AI_CHATBOT_DEVELOPMENT_META_DESCRIPTION,
+    faqs: aiChatbotDevelopmentFaqSchemaItems,
+    Component: AiChatbotDevelopmentPage,
+  },
+  [AI_AGENTS_DEVELOPMENT_SLUG]: {
+    title: AI_AGENTS_DEVELOPMENT_META_TITLE,
+    description: AI_AGENTS_DEVELOPMENT_META_DESCRIPTION,
+    faqs: aiAgentsDevelopmentFaqSchemaItems,
+    Component: AiAgentsDevelopmentPage,
+  },
+  [AI_AUTOMATION_SYSTEMS_SLUG]: {
+    title: AI_AUTOMATION_SYSTEMS_META_TITLE,
+    description: AI_AUTOMATION_SYSTEMS_META_DESCRIPTION,
+    faqs: aiAutomationSystemsFaqSchemaItems,
+    Component: AiAutomationSystemsPage,
+  },
+  [AI_INTEGRATION_SERVICES_SLUG]: {
+    title: AI_INTEGRATION_SERVICES_META_TITLE,
+    description: AI_INTEGRATION_SERVICES_META_DESCRIPTION,
+    faqs: aiIntegrationServicesFaqSchemaItems,
+    Component: AiIntegrationServicesPage,
+  },
+  [AI_MODEL_DEVELOPMENT_SLUG]: {
+    title: AI_MODEL_DEVELOPMENT_META_TITLE,
+    description: AI_MODEL_DEVELOPMENT_META_DESCRIPTION,
+    faqs: aiModelDevelopmentFaqSchemaItems,
+    Component: AiModelDevelopmentPage,
+  },
+  [LLM_APPLICATIONS_DEVELOPMENT_SLUG]: {
+    title: LLM_APPLICATIONS_DEVELOPMENT_META_TITLE,
+    description: LLM_APPLICATIONS_DEVELOPMENT_META_DESCRIPTION,
+    faqs: llmApplicationsDevelopmentFaqSchemaItems,
+    Component: LlmApplicationsDevelopmentPage,
   },
 };
 
