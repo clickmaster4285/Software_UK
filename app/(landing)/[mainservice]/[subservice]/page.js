@@ -122,6 +122,12 @@ import DesignSystemsPage, {
   DESIGN_SYSTEMS_META_DESCRIPTION,
   designSystemsFaqSchemaItems,
 } from '@/components/landing/sub-services/DesignSystemsPage';
+import GenerativeAiSolutionsPage, {
+  GENERATIVE_AI_SOLUTIONS_SLUG,
+  GENERATIVE_AI_SOLUTIONS_META_TITLE,
+  GENERATIVE_AI_SOLUTIONS_META_DESCRIPTION,
+  generativeAiSolutionsFaqSchemaItems,
+} from '@/components/landing/sub-services/GenerativeAiSolutionsPage';
 
 // Sub-services with dedicated, supplied content: SEO title and meta are used
 // verbatim and the FAQPage schema mirrors the page's visible FAQs.
@@ -221,6 +227,12 @@ const DEDICATED_PAGES = {
     description: DESIGN_SYSTEMS_META_DESCRIPTION,
     faqs: designSystemsFaqSchemaItems,
     Component: DesignSystemsPage,
+  },
+  [GENERATIVE_AI_SOLUTIONS_SLUG]: {
+    title: GENERATIVE_AI_SOLUTIONS_META_TITLE,
+    description: GENERATIVE_AI_SOLUTIONS_META_DESCRIPTION,
+    faqs: generativeAiSolutionsFaqSchemaItems,
+    Component: GenerativeAiSolutionsPage,
   },
 };
 
