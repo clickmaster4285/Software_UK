@@ -128,6 +128,12 @@ import GenerativeAiSolutionsPage, {
   GENERATIVE_AI_SOLUTIONS_META_DESCRIPTION,
   generativeAiSolutionsFaqSchemaItems,
 } from '@/components/landing/sub-services/GenerativeAiSolutionsPage';
+import AiPromptEngineersPage, {
+  AI_PROMPT_ENGINEERS_SLUG,
+  AI_PROMPT_ENGINEERS_META_TITLE,
+  AI_PROMPT_ENGINEERS_META_DESCRIPTION,
+  aiPromptEngineersFaqSchemaItems,
+} from '@/components/landing/sub-services/AiPromptEngineersPage';
 
 // Sub-services with dedicated, supplied content: SEO title and meta are used
 // verbatim and the FAQPage schema mirrors the page's visible FAQs.
@@ -233,6 +239,12 @@ const DEDICATED_PAGES = {
     description: GENERATIVE_AI_SOLUTIONS_META_DESCRIPTION,
     faqs: generativeAiSolutionsFaqSchemaItems,
     Component: GenerativeAiSolutionsPage,
+  },
+  [AI_PROMPT_ENGINEERS_SLUG]: {
+    title: AI_PROMPT_ENGINEERS_META_TITLE,
+    description: AI_PROMPT_ENGINEERS_META_DESCRIPTION,
+    faqs: aiPromptEngineersFaqSchemaItems,
+    Component: AiPromptEngineersPage,
   },
 };
 
