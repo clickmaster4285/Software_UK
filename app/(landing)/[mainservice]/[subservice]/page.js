@@ -158,6 +158,12 @@ import AiIntegrationServicesPage, {
   AI_INTEGRATION_SERVICES_META_DESCRIPTION,
   aiIntegrationServicesFaqSchemaItems,
 } from '@/components/landing/sub-services/AiIntegrationServicesPage';
+import AiModelDevelopmentPage, {
+  AI_MODEL_DEVELOPMENT_SLUG,
+  AI_MODEL_DEVELOPMENT_META_TITLE,
+  AI_MODEL_DEVELOPMENT_META_DESCRIPTION,
+  aiModelDevelopmentFaqSchemaItems,
+} from '@/components/landing/sub-services/AiModelDevelopmentPage';
 
 // Sub-services with dedicated, supplied content: SEO title and meta are used
 // verbatim and the FAQPage schema mirrors the page's visible FAQs.
@@ -293,6 +299,12 @@ const DEDICATED_PAGES = {
     description: AI_INTEGRATION_SERVICES_META_DESCRIPTION,
     faqs: aiIntegrationServicesFaqSchemaItems,
     Component: AiIntegrationServicesPage,
+  },
+  [AI_MODEL_DEVELOPMENT_SLUG]: {
+    title: AI_MODEL_DEVELOPMENT_META_TITLE,
+    description: AI_MODEL_DEVELOPMENT_META_DESCRIPTION,
+    faqs: aiModelDevelopmentFaqSchemaItems,
+    Component: AiModelDevelopmentPage,
   },
 };
 
