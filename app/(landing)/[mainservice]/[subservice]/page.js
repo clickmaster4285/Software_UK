@@ -170,6 +170,18 @@ import LlmApplicationsDevelopmentPage, {
   LLM_APPLICATIONS_DEVELOPMENT_META_DESCRIPTION,
   llmApplicationsDevelopmentFaqSchemaItems,
 } from '@/components/landing/sub-services/LlmApplicationsDevelopmentPage';
+import ImageProcessingPage, {
+  IMAGE_PROCESSING_SLUG,
+  IMAGE_PROCESSING_META_TITLE,
+  IMAGE_PROCESSING_META_DESCRIPTION,
+  imageProcessingFaqSchemaItems,
+} from '@/components/landing/sub-services/ImageProcessingPage';
+import VideoAnalyticsPage, {
+  VIDEO_ANALYTICS_SLUG,
+  VIDEO_ANALYTICS_META_TITLE,
+  VIDEO_ANALYTICS_META_DESCRIPTION,
+  videoAnalyticsFaqSchemaItems,
+} from '@/components/landing/sub-services/VideoAnalyticsPage';
 
 // Sub-services with dedicated, supplied content: SEO title and meta are used
 // verbatim and the FAQPage schema mirrors the page's visible FAQs.
@@ -317,6 +329,18 @@ const DEDICATED_PAGES = {
     description: LLM_APPLICATIONS_DEVELOPMENT_META_DESCRIPTION,
     faqs: llmApplicationsDevelopmentFaqSchemaItems,
     Component: LlmApplicationsDevelopmentPage,
+  },
+  [IMAGE_PROCESSING_SLUG]: {
+    title: IMAGE_PROCESSING_META_TITLE,
+    description: IMAGE_PROCESSING_META_DESCRIPTION,
+    faqs: imageProcessingFaqSchemaItems,
+    Component: ImageProcessingPage,
+  },
+  [VIDEO_ANALYTICS_SLUG]: {
+    title: VIDEO_ANALYTICS_META_TITLE,
+    description: VIDEO_ANALYTICS_META_DESCRIPTION,
+    faqs: videoAnalyticsFaqSchemaItems,
+    Component: VideoAnalyticsPage,
   },
 };
 
