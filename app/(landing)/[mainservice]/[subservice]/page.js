@@ -182,6 +182,12 @@ import ModelTrainingOptimizationPage, {
   MODEL_TRAINING_OPTIMIZATION_META_DESCRIPTION,
   modelTrainingOptimizationFaqSchemaItems,
 } from '@/components/landing/sub-services/ModelTrainingOptimizationPage';
+import NlpPage, {
+  NLP_SLUG,
+  NLP_META_TITLE,
+  NLP_META_DESCRIPTION,
+  nlpFaqSchemaItems,
+} from '@/components/landing/sub-services/NlpPage';
 
 // Sub-services with dedicated, supplied content: SEO title and meta are used
 // verbatim and the FAQPage schema mirrors the page's visible FAQs.
@@ -341,6 +347,12 @@ const DEDICATED_PAGES = {
     description: MODEL_TRAINING_OPTIMIZATION_META_DESCRIPTION,
     faqs: modelTrainingOptimizationFaqSchemaItems,
     Component: ModelTrainingOptimizationPage,
+  },
+  [NLP_SLUG]: {
+    title: NLP_META_TITLE,
+    description: NLP_META_DESCRIPTION,
+    faqs: nlpFaqSchemaItems,
+    Component: NlpPage,
   },
 };
 
