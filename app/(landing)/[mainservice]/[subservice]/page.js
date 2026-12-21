@@ -176,6 +176,12 @@ import RecommendationSystemsPage, {
   RECOMMENDATION_SYSTEMS_META_DESCRIPTION,
   recommendationSystemsFaqSchemaItems,
 } from '@/components/landing/sub-services/RecommendationSystemsPage';
+import ModelTrainingOptimizationPage, {
+  MODEL_TRAINING_OPTIMIZATION_SLUG,
+  MODEL_TRAINING_OPTIMIZATION_META_TITLE,
+  MODEL_TRAINING_OPTIMIZATION_META_DESCRIPTION,
+  modelTrainingOptimizationFaqSchemaItems,
+} from '@/components/landing/sub-services/ModelTrainingOptimizationPage';
 
 // Sub-services with dedicated, supplied content: SEO title and meta are used
 // verbatim and the FAQPage schema mirrors the page's visible FAQs.
@@ -329,6 +335,12 @@ const DEDICATED_PAGES = {
     description: RECOMMENDATION_SYSTEMS_META_DESCRIPTION,
     faqs: recommendationSystemsFaqSchemaItems,
     Component: RecommendationSystemsPage,
+  },
+  [MODEL_TRAINING_OPTIMIZATION_SLUG]: {
+    title: MODEL_TRAINING_OPTIMIZATION_META_TITLE,
+    description: MODEL_TRAINING_OPTIMIZATION_META_DESCRIPTION,
+    faqs: modelTrainingOptimizationFaqSchemaItems,
+    Component: ModelTrainingOptimizationPage,
   },
 };
 
