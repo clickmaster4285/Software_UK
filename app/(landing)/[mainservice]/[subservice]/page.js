@@ -182,6 +182,42 @@ import VideoAnalyticsPage, {
   VIDEO_ANALYTICS_META_DESCRIPTION,
   videoAnalyticsFaqSchemaItems,
 } from '@/components/landing/sub-services/VideoAnalyticsPage';
+import PredictiveAnalyticsPage, {
+  PREDICTIVE_ANALYTICS_SLUG,
+  PREDICTIVE_ANALYTICS_META_TITLE,
+  PREDICTIVE_ANALYTICS_META_DESCRIPTION,
+  predictiveAnalyticsFaqSchemaItems,
+} from '@/components/landing/sub-services/PredictiveAnalyticsPage';
+import RecommendationSystemsPage, {
+  RECOMMENDATION_SYSTEMS_SLUG,
+  RECOMMENDATION_SYSTEMS_META_TITLE,
+  RECOMMENDATION_SYSTEMS_META_DESCRIPTION,
+  recommendationSystemsFaqSchemaItems,
+} from '@/components/landing/sub-services/RecommendationSystemsPage';
+import ModelTrainingOptimizationPage, {
+  MODEL_TRAINING_OPTIMIZATION_SLUG,
+  MODEL_TRAINING_OPTIMIZATION_META_TITLE,
+  MODEL_TRAINING_OPTIMIZATION_META_DESCRIPTION,
+  modelTrainingOptimizationFaqSchemaItems,
+} from '@/components/landing/sub-services/ModelTrainingOptimizationPage';
+import NlpPage, {
+  NLP_SLUG,
+  NLP_META_TITLE,
+  NLP_META_DESCRIPTION,
+  nlpFaqSchemaItems,
+} from '@/components/landing/sub-services/NlpPage';
+import SpeechRecognitionPage, {
+  SPEECH_RECOGNITION_SLUG,
+  SPEECH_RECOGNITION_META_TITLE,
+  SPEECH_RECOGNITION_META_DESCRIPTION,
+  speechRecognitionFaqSchemaItems,
+} from '@/components/landing/sub-services/SpeechRecognitionPage';
+import ComputerVisionPage, {
+  COMPUTER_VISION_SLUG,
+  COMPUTER_VISION_META_TITLE,
+  COMPUTER_VISION_META_DESCRIPTION,
+  computerVisionFaqSchemaItems,
+} from '@/components/landing/sub-services/ComputerVisionPage';
 
 // Sub-services with dedicated, supplied content: SEO title and meta are used
 // verbatim and the FAQPage schema mirrors the page's visible FAQs.
@@ -341,6 +377,42 @@ const DEDICATED_PAGES = {
     description: VIDEO_ANALYTICS_META_DESCRIPTION,
     faqs: videoAnalyticsFaqSchemaItems,
     Component: VideoAnalyticsPage,
+  },
+  [PREDICTIVE_ANALYTICS_SLUG]: {
+    title: PREDICTIVE_ANALYTICS_META_TITLE,
+    description: PREDICTIVE_ANALYTICS_META_DESCRIPTION,
+    faqs: predictiveAnalyticsFaqSchemaItems,
+    Component: PredictiveAnalyticsPage,
+  },
+  [RECOMMENDATION_SYSTEMS_SLUG]: {
+    title: RECOMMENDATION_SYSTEMS_META_TITLE,
+    description: RECOMMENDATION_SYSTEMS_META_DESCRIPTION,
+    faqs: recommendationSystemsFaqSchemaItems,
+    Component: RecommendationSystemsPage,
+  },
+  [MODEL_TRAINING_OPTIMIZATION_SLUG]: {
+    title: MODEL_TRAINING_OPTIMIZATION_META_TITLE,
+    description: MODEL_TRAINING_OPTIMIZATION_META_DESCRIPTION,
+    faqs: modelTrainingOptimizationFaqSchemaItems,
+    Component: ModelTrainingOptimizationPage,
+  },
+  [NLP_SLUG]: {
+    title: NLP_META_TITLE,
+    description: NLP_META_DESCRIPTION,
+    faqs: nlpFaqSchemaItems,
+    Component: NlpPage,
+  },
+  [SPEECH_RECOGNITION_SLUG]: {
+    title: SPEECH_RECOGNITION_META_TITLE,
+    description: SPEECH_RECOGNITION_META_DESCRIPTION,
+    faqs: speechRecognitionFaqSchemaItems,
+    Component: SpeechRecognitionPage,
+  },
+  [COMPUTER_VISION_SLUG]: {
+    title: COMPUTER_VISION_META_TITLE,
+    description: COMPUTER_VISION_META_DESCRIPTION,
+    faqs: computerVisionFaqSchemaItems,
+    Component: ComputerVisionPage,
   },
 };
 
