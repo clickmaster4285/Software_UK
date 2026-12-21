@@ -170,6 +170,12 @@ import LlmApplicationsDevelopmentPage, {
   LLM_APPLICATIONS_DEVELOPMENT_META_DESCRIPTION,
   llmApplicationsDevelopmentFaqSchemaItems,
 } from '@/components/landing/sub-services/LlmApplicationsDevelopmentPage';
+import RecommendationSystemsPage, {
+  RECOMMENDATION_SYSTEMS_SLUG,
+  RECOMMENDATION_SYSTEMS_META_TITLE,
+  RECOMMENDATION_SYSTEMS_META_DESCRIPTION,
+  recommendationSystemsFaqSchemaItems,
+} from '@/components/landing/sub-services/RecommendationSystemsPage';
 
 // Sub-services with dedicated, supplied content: SEO title and meta are used
 // verbatim and the FAQPage schema mirrors the page's visible FAQs.
@@ -317,6 +323,12 @@ const DEDICATED_PAGES = {
     description: LLM_APPLICATIONS_DEVELOPMENT_META_DESCRIPTION,
     faqs: llmApplicationsDevelopmentFaqSchemaItems,
     Component: LlmApplicationsDevelopmentPage,
+  },
+  [RECOMMENDATION_SYSTEMS_SLUG]: {
+    title: RECOMMENDATION_SYSTEMS_META_TITLE,
+    description: RECOMMENDATION_SYSTEMS_META_DESCRIPTION,
+    faqs: recommendationSystemsFaqSchemaItems,
+    Component: RecommendationSystemsPage,
   },
 };
 
