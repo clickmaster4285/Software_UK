@@ -188,6 +188,12 @@ import NlpPage, {
   NLP_META_DESCRIPTION,
   nlpFaqSchemaItems,
 } from '@/components/landing/sub-services/NlpPage';
+import SpeechRecognitionPage, {
+  SPEECH_RECOGNITION_SLUG,
+  SPEECH_RECOGNITION_META_TITLE,
+  SPEECH_RECOGNITION_META_DESCRIPTION,
+  speechRecognitionFaqSchemaItems,
+} from '@/components/landing/sub-services/SpeechRecognitionPage';
 
 // Sub-services with dedicated, supplied content: SEO title and meta are used
 // verbatim and the FAQPage schema mirrors the page's visible FAQs.
@@ -353,6 +359,12 @@ const DEDICATED_PAGES = {
     description: NLP_META_DESCRIPTION,
     faqs: nlpFaqSchemaItems,
     Component: NlpPage,
+  },
+  [SPEECH_RECOGNITION_SLUG]: {
+    title: SPEECH_RECOGNITION_META_TITLE,
+    description: SPEECH_RECOGNITION_META_DESCRIPTION,
+    faqs: speechRecognitionFaqSchemaItems,
+    Component: SpeechRecognitionPage,
   },
 };
 
