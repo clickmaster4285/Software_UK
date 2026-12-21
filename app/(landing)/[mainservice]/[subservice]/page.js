@@ -176,6 +176,12 @@ import ImageProcessingPage, {
   IMAGE_PROCESSING_META_DESCRIPTION,
   imageProcessingFaqSchemaItems,
 } from '@/components/landing/sub-services/ImageProcessingPage';
+import VideoAnalyticsPage, {
+  VIDEO_ANALYTICS_SLUG,
+  VIDEO_ANALYTICS_META_TITLE,
+  VIDEO_ANALYTICS_META_DESCRIPTION,
+  videoAnalyticsFaqSchemaItems,
+} from '@/components/landing/sub-services/VideoAnalyticsPage';
 
 // Sub-services with dedicated, supplied content: SEO title and meta are used
 // verbatim and the FAQPage schema mirrors the page's visible FAQs.
@@ -329,6 +335,12 @@ const DEDICATED_PAGES = {
     description: IMAGE_PROCESSING_META_DESCRIPTION,
     faqs: imageProcessingFaqSchemaItems,
     Component: ImageProcessingPage,
+  },
+  [VIDEO_ANALYTICS_SLUG]: {
+    title: VIDEO_ANALYTICS_META_TITLE,
+    description: VIDEO_ANALYTICS_META_DESCRIPTION,
+    faqs: videoAnalyticsFaqSchemaItems,
+    Component: VideoAnalyticsPage,
   },
 };
 
