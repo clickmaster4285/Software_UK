@@ -170,6 +170,12 @@ import LlmApplicationsDevelopmentPage, {
   LLM_APPLICATIONS_DEVELOPMENT_META_DESCRIPTION,
   llmApplicationsDevelopmentFaqSchemaItems,
 } from '@/components/landing/sub-services/LlmApplicationsDevelopmentPage';
+import PredictiveAnalyticsPage, {
+  PREDICTIVE_ANALYTICS_SLUG,
+  PREDICTIVE_ANALYTICS_META_TITLE,
+  PREDICTIVE_ANALYTICS_META_DESCRIPTION,
+  predictiveAnalyticsFaqSchemaItems,
+} from '@/components/landing/sub-services/PredictiveAnalyticsPage';
 
 // Sub-services with dedicated, supplied content: SEO title and meta are used
 // verbatim and the FAQPage schema mirrors the page's visible FAQs.
@@ -317,6 +323,12 @@ const DEDICATED_PAGES = {
     description: LLM_APPLICATIONS_DEVELOPMENT_META_DESCRIPTION,
     faqs: llmApplicationsDevelopmentFaqSchemaItems,
     Component: LlmApplicationsDevelopmentPage,
+  },
+  [PREDICTIVE_ANALYTICS_SLUG]: {
+    title: PREDICTIVE_ANALYTICS_META_TITLE,
+    description: PREDICTIVE_ANALYTICS_META_DESCRIPTION,
+    faqs: predictiveAnalyticsFaqSchemaItems,
+    Component: PredictiveAnalyticsPage,
   },
 };
 
