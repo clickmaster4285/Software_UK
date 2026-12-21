@@ -194,6 +194,12 @@ import SpeechRecognitionPage, {
   SPEECH_RECOGNITION_META_DESCRIPTION,
   speechRecognitionFaqSchemaItems,
 } from '@/components/landing/sub-services/SpeechRecognitionPage';
+import ComputerVisionPage, {
+  COMPUTER_VISION_SLUG,
+  COMPUTER_VISION_META_TITLE,
+  COMPUTER_VISION_META_DESCRIPTION,
+  computerVisionFaqSchemaItems,
+} from '@/components/landing/sub-services/ComputerVisionPage';
 
 // Sub-services with dedicated, supplied content: SEO title and meta are used
 // verbatim and the FAQPage schema mirrors the page's visible FAQs.
@@ -365,6 +371,12 @@ const DEDICATED_PAGES = {
     description: SPEECH_RECOGNITION_META_DESCRIPTION,
     faqs: speechRecognitionFaqSchemaItems,
     Component: SpeechRecognitionPage,
+  },
+  [COMPUTER_VISION_SLUG]: {
+    title: COMPUTER_VISION_META_TITLE,
+    description: COMPUTER_VISION_META_DESCRIPTION,
+    faqs: computerVisionFaqSchemaItems,
+    Component: ComputerVisionPage,
   },
 };
 
