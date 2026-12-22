@@ -83,6 +83,17 @@ const staticPosts = [
     createdAt: '2026-12-17T12:00:00Z',
     href: '/blog/custom-software-development-timeline-uk',
   },
+  {
+    key: 'static:mvp-prototype-proof-of-concept',
+    title: 'MVP, Prototype & Proof of Concept: What Business Leaders Need to Know',
+    excerpt:
+      'Understand the differences between MVP, prototype and proof of concept in software development, with UK business examples, development costs, technical considerations and real project outcomes.',
+    category: 'Software Development',
+    image: '/assets/software-development-icon.webp',
+    imageFit: 'contain',
+    createdAt: '2026-12-22T12:00:00Z',
+    href: '/blog/mvp-prototype-proof-of-concept',
+  },
 ];
 
 // Site posts (admin blog, fetched in the browser) merged with published ERP
