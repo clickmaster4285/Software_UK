@@ -218,6 +218,54 @@ import ComputerVisionPage, {
   COMPUTER_VISION_META_DESCRIPTION,
   computerVisionFaqSchemaItems,
 } from '@/components/landing/sub-services/ComputerVisionPage';
+import DataScienceAnalyticsPage, {
+  DATA_SCIENCE_ANALYTICS_SLUG,
+  DATA_SCIENCE_ANALYTICS_META_TITLE,
+  DATA_SCIENCE_ANALYTICS_META_DESCRIPTION,
+  dataScienceAnalyticsFaqSchemaItems,
+} from '@/components/landing/sub-services/DataScienceAnalyticsPage';
+import BusinessIntelligencePage, {
+  BUSINESS_INTELLIGENCE_SLUG,
+  BUSINESS_INTELLIGENCE_META_TITLE,
+  BUSINESS_INTELLIGENCE_META_DESCRIPTION,
+  businessIntelligenceFaqSchemaItems,
+} from '@/components/landing/sub-services/BusinessIntelligencePage';
+import DataEngineeringPage, {
+  DATA_ENGINEERING_SLUG,
+  DATA_ENGINEERING_META_TITLE,
+  DATA_ENGINEERING_META_DESCRIPTION,
+  dataEngineeringFaqSchemaItems,
+} from '@/components/landing/sub-services/DataEngineeringPage';
+import DataWarehousingPage, {
+  DATA_WAREHOUSING_SLUG,
+  DATA_WAREHOUSING_META_TITLE,
+  DATA_WAREHOUSING_META_DESCRIPTION,
+  dataWarehousingFaqSchemaItems,
+} from '@/components/landing/sub-services/DataWarehousingPage';
+import DevOpsServicesPage, {
+  DEVOPS_SERVICES_SLUG,
+  DEVOPS_SERVICES_META_TITLE,
+  DEVOPS_SERVICES_META_DESCRIPTION,
+  devOpsServicesFaqSchemaItems,
+} from '@/components/landing/sub-services/DevOpsServicesPage';
+import CicdPipelineSetupPage, {
+  CICD_PIPELINE_SETUP_SLUG,
+  CICD_PIPELINE_SETUP_META_TITLE,
+  CICD_PIPELINE_SETUP_META_DESCRIPTION,
+  cicdPipelineSetupFaqSchemaItems,
+} from '@/components/landing/sub-services/CicdPipelineSetupPage';
+import ContainerizationPage, {
+  CONTAINERIZATION_SLUG,
+  CONTAINERIZATION_META_TITLE,
+  CONTAINERIZATION_META_DESCRIPTION,
+  containerizationFaqSchemaItems,
+} from '@/components/landing/sub-services/ContainerizationPage';
+import InfrastructureAsCodePage, {
+  INFRASTRUCTURE_AS_CODE_SLUG,
+  INFRASTRUCTURE_AS_CODE_META_TITLE,
+  INFRASTRUCTURE_AS_CODE_META_DESCRIPTION,
+  infrastructureAsCodeFaqSchemaItems,
+} from '@/components/landing/sub-services/InfrastructureAsCodePage';
 
 // Sub-services with dedicated, supplied content: SEO title and meta are used
 // verbatim and the FAQPage schema mirrors the page's visible FAQs.
@@ -413,6 +461,54 @@ const DEDICATED_PAGES = {
     description: COMPUTER_VISION_META_DESCRIPTION,
     faqs: computerVisionFaqSchemaItems,
     Component: ComputerVisionPage,
+  },
+  [DATA_SCIENCE_ANALYTICS_SLUG]: {
+    title: DATA_SCIENCE_ANALYTICS_META_TITLE,
+    description: DATA_SCIENCE_ANALYTICS_META_DESCRIPTION,
+    faqs: dataScienceAnalyticsFaqSchemaItems,
+    Component: DataScienceAnalyticsPage,
+  },
+  [BUSINESS_INTELLIGENCE_SLUG]: {
+    title: BUSINESS_INTELLIGENCE_META_TITLE,
+    description: BUSINESS_INTELLIGENCE_META_DESCRIPTION,
+    faqs: businessIntelligenceFaqSchemaItems,
+    Component: BusinessIntelligencePage,
+  },
+  [DATA_ENGINEERING_SLUG]: {
+    title: DATA_ENGINEERING_META_TITLE,
+    description: DATA_ENGINEERING_META_DESCRIPTION,
+    faqs: dataEngineeringFaqSchemaItems,
+    Component: DataEngineeringPage,
+  },
+  [DATA_WAREHOUSING_SLUG]: {
+    title: DATA_WAREHOUSING_META_TITLE,
+    description: DATA_WAREHOUSING_META_DESCRIPTION,
+    faqs: dataWarehousingFaqSchemaItems,
+    Component: DataWarehousingPage,
+  },
+  [DEVOPS_SERVICES_SLUG]: {
+    title: DEVOPS_SERVICES_META_TITLE,
+    description: DEVOPS_SERVICES_META_DESCRIPTION,
+    faqs: devOpsServicesFaqSchemaItems,
+    Component: DevOpsServicesPage,
+  },
+  [CICD_PIPELINE_SETUP_SLUG]: {
+    title: CICD_PIPELINE_SETUP_META_TITLE,
+    description: CICD_PIPELINE_SETUP_META_DESCRIPTION,
+    faqs: cicdPipelineSetupFaqSchemaItems,
+    Component: CicdPipelineSetupPage,
+  },
+  [CONTAINERIZATION_SLUG]: {
+    title: CONTAINERIZATION_META_TITLE,
+    description: CONTAINERIZATION_META_DESCRIPTION,
+    faqs: containerizationFaqSchemaItems,
+    Component: ContainerizationPage,
+  },
+  [INFRASTRUCTURE_AS_CODE_SLUG]: {
+    title: INFRASTRUCTURE_AS_CODE_META_TITLE,
+    description: INFRASTRUCTURE_AS_CODE_META_DESCRIPTION,
+    faqs: infrastructureAsCodeFaqSchemaItems,
+    Component: InfrastructureAsCodePage,
   },
 };
 
