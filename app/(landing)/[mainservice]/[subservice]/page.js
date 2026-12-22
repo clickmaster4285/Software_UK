@@ -260,6 +260,12 @@ import ContainerizationPage, {
   CONTAINERIZATION_META_DESCRIPTION,
   containerizationFaqSchemaItems,
 } from '@/components/landing/sub-services/ContainerizationPage';
+import InfrastructureAsCodePage, {
+  INFRASTRUCTURE_AS_CODE_SLUG,
+  INFRASTRUCTURE_AS_CODE_META_TITLE,
+  INFRASTRUCTURE_AS_CODE_META_DESCRIPTION,
+  infrastructureAsCodeFaqSchemaItems,
+} from '@/components/landing/sub-services/InfrastructureAsCodePage';
 
 // Sub-services with dedicated, supplied content: SEO title and meta are used
 // verbatim and the FAQPage schema mirrors the page's visible FAQs.
@@ -497,6 +503,12 @@ const DEDICATED_PAGES = {
     description: CONTAINERIZATION_META_DESCRIPTION,
     faqs: containerizationFaqSchemaItems,
     Component: ContainerizationPage,
+  },
+  [INFRASTRUCTURE_AS_CODE_SLUG]: {
+    title: INFRASTRUCTURE_AS_CODE_META_TITLE,
+    description: INFRASTRUCTURE_AS_CODE_META_DESCRIPTION,
+    faqs: infrastructureAsCodeFaqSchemaItems,
+    Component: InfrastructureAsCodePage,
   },
 };
 
