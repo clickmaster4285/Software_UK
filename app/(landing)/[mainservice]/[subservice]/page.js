@@ -224,6 +224,12 @@ import DataScienceAnalyticsPage, {
   DATA_SCIENCE_ANALYTICS_META_DESCRIPTION,
   dataScienceAnalyticsFaqSchemaItems,
 } from '@/components/landing/sub-services/DataScienceAnalyticsPage';
+import BusinessIntelligencePage, {
+  BUSINESS_INTELLIGENCE_SLUG,
+  BUSINESS_INTELLIGENCE_META_TITLE,
+  BUSINESS_INTELLIGENCE_META_DESCRIPTION,
+  businessIntelligenceFaqSchemaItems,
+} from '@/components/landing/sub-services/BusinessIntelligencePage';
 
 // Sub-services with dedicated, supplied content: SEO title and meta are used
 // verbatim and the FAQPage schema mirrors the page's visible FAQs.
@@ -425,6 +431,12 @@ const DEDICATED_PAGES = {
     description: DATA_SCIENCE_ANALYTICS_META_DESCRIPTION,
     faqs: dataScienceAnalyticsFaqSchemaItems,
     Component: DataScienceAnalyticsPage,
+  },
+  [BUSINESS_INTELLIGENCE_SLUG]: {
+    title: BUSINESS_INTELLIGENCE_META_TITLE,
+    description: BUSINESS_INTELLIGENCE_META_DESCRIPTION,
+    faqs: businessIntelligenceFaqSchemaItems,
+    Component: BusinessIntelligencePage,
   },
 };
 
