@@ -254,6 +254,12 @@ import CicdPipelineSetupPage, {
   CICD_PIPELINE_SETUP_META_DESCRIPTION,
   cicdPipelineSetupFaqSchemaItems,
 } from '@/components/landing/sub-services/CicdPipelineSetupPage';
+import ContainerizationPage, {
+  CONTAINERIZATION_SLUG,
+  CONTAINERIZATION_META_TITLE,
+  CONTAINERIZATION_META_DESCRIPTION,
+  containerizationFaqSchemaItems,
+} from '@/components/landing/sub-services/ContainerizationPage';
 
 // Sub-services with dedicated, supplied content: SEO title and meta are used
 // verbatim and the FAQPage schema mirrors the page's visible FAQs.
@@ -485,6 +491,12 @@ const DEDICATED_PAGES = {
     description: CICD_PIPELINE_SETUP_META_DESCRIPTION,
     faqs: cicdPipelineSetupFaqSchemaItems,
     Component: CicdPipelineSetupPage,
+  },
+  [CONTAINERIZATION_SLUG]: {
+    title: CONTAINERIZATION_META_TITLE,
+    description: CONTAINERIZATION_META_DESCRIPTION,
+    faqs: containerizationFaqSchemaItems,
+    Component: ContainerizationPage,
   },
 };
 
