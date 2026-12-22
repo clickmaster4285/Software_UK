@@ -242,6 +242,12 @@ import DataWarehousingPage, {
   DATA_WAREHOUSING_META_DESCRIPTION,
   dataWarehousingFaqSchemaItems,
 } from '@/components/landing/sub-services/DataWarehousingPage';
+import DevOpsServicesPage, {
+  DEVOPS_SERVICES_SLUG,
+  DEVOPS_SERVICES_META_TITLE,
+  DEVOPS_SERVICES_META_DESCRIPTION,
+  devOpsServicesFaqSchemaItems,
+} from '@/components/landing/sub-services/DevOpsServicesPage';
 
 // Sub-services with dedicated, supplied content: SEO title and meta are used
 // verbatim and the FAQPage schema mirrors the page's visible FAQs.
@@ -461,6 +467,12 @@ const DEDICATED_PAGES = {
     description: DATA_WAREHOUSING_META_DESCRIPTION,
     faqs: dataWarehousingFaqSchemaItems,
     Component: DataWarehousingPage,
+  },
+  [DEVOPS_SERVICES_SLUG]: {
+    title: DEVOPS_SERVICES_META_TITLE,
+    description: DEVOPS_SERVICES_META_DESCRIPTION,
+    faqs: devOpsServicesFaqSchemaItems,
+    Component: DevOpsServicesPage,
   },
 };
 
