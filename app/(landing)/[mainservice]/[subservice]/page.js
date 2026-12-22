@@ -218,6 +218,12 @@ import ComputerVisionPage, {
   COMPUTER_VISION_META_DESCRIPTION,
   computerVisionFaqSchemaItems,
 } from '@/components/landing/sub-services/ComputerVisionPage';
+import DataScienceAnalyticsPage, {
+  DATA_SCIENCE_ANALYTICS_SLUG,
+  DATA_SCIENCE_ANALYTICS_META_TITLE,
+  DATA_SCIENCE_ANALYTICS_META_DESCRIPTION,
+  dataScienceAnalyticsFaqSchemaItems,
+} from '@/components/landing/sub-services/DataScienceAnalyticsPage';
 
 // Sub-services with dedicated, supplied content: SEO title and meta are used
 // verbatim and the FAQPage schema mirrors the page's visible FAQs.
@@ -413,6 +419,12 @@ const DEDICATED_PAGES = {
     description: COMPUTER_VISION_META_DESCRIPTION,
     faqs: computerVisionFaqSchemaItems,
     Component: ComputerVisionPage,
+  },
+  [DATA_SCIENCE_ANALYTICS_SLUG]: {
+    title: DATA_SCIENCE_ANALYTICS_META_TITLE,
+    description: DATA_SCIENCE_ANALYTICS_META_DESCRIPTION,
+    faqs: dataScienceAnalyticsFaqSchemaItems,
+    Component: DataScienceAnalyticsPage,
   },
 };
 
