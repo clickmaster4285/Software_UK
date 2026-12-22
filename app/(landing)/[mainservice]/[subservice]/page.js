@@ -248,6 +248,12 @@ import DevOpsServicesPage, {
   DEVOPS_SERVICES_META_DESCRIPTION,
   devOpsServicesFaqSchemaItems,
 } from '@/components/landing/sub-services/DevOpsServicesPage';
+import CicdPipelineSetupPage, {
+  CICD_PIPELINE_SETUP_SLUG,
+  CICD_PIPELINE_SETUP_META_TITLE,
+  CICD_PIPELINE_SETUP_META_DESCRIPTION,
+  cicdPipelineSetupFaqSchemaItems,
+} from '@/components/landing/sub-services/CicdPipelineSetupPage';
 
 // Sub-services with dedicated, supplied content: SEO title and meta are used
 // verbatim and the FAQPage schema mirrors the page's visible FAQs.
@@ -473,6 +479,12 @@ const DEDICATED_PAGES = {
     description: DEVOPS_SERVICES_META_DESCRIPTION,
     faqs: devOpsServicesFaqSchemaItems,
     Component: DevOpsServicesPage,
+  },
+  [CICD_PIPELINE_SETUP_SLUG]: {
+    title: CICD_PIPELINE_SETUP_META_TITLE,
+    description: CICD_PIPELINE_SETUP_META_DESCRIPTION,
+    faqs: cicdPipelineSetupFaqSchemaItems,
+    Component: CicdPipelineSetupPage,
   },
 };
 
