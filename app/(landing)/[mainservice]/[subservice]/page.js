@@ -266,6 +266,12 @@ import InfrastructureAsCodePage, {
   INFRASTRUCTURE_AS_CODE_META_DESCRIPTION,
   infrastructureAsCodeFaqSchemaItems,
 } from '@/components/landing/sub-services/InfrastructureAsCodePage';
+import ManagedCybersecurityServicesPage, {
+  MANAGED_CYBERSECURITY_SLUG,
+  MANAGED_CYBERSECURITY_META_TITLE,
+  MANAGED_CYBERSECURITY_META_DESCRIPTION,
+  managedCybersecurityFaqSchemaItems,
+} from '@/components/landing/sub-services/ManagedCybersecurityServicesPage';
 
 // Sub-services with dedicated, supplied content: SEO title and meta are used
 // verbatim and the FAQPage schema mirrors the page's visible FAQs.
@@ -509,6 +515,12 @@ const DEDICATED_PAGES = {
     description: INFRASTRUCTURE_AS_CODE_META_DESCRIPTION,
     faqs: infrastructureAsCodeFaqSchemaItems,
     Component: InfrastructureAsCodePage,
+  },
+  [MANAGED_CYBERSECURITY_SLUG]: {
+    title: MANAGED_CYBERSECURITY_META_TITLE,
+    description: MANAGED_CYBERSECURITY_META_DESCRIPTION,
+    faqs: managedCybersecurityFaqSchemaItems,
+    Component: ManagedCybersecurityServicesPage,
   },
 };
 

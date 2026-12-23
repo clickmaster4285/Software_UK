@@ -872,9 +872,9 @@ export const mainServicesData = {
     heroImage: 'https://images.unsplash.com/photo-1550751827-4bd374c3f58b?q=80&w=1332&auto=format&fit=crop',
     subServices: [
       {
-        title: "Cybersecurity Services",
-        slug: "cybersecurity-services",
-        description: "Security hardening.",
+        title: "Managed Cybersecurity Services",
+        slug: "managed-cybersecurity-services",
+        description: "Ongoing security support.",
         icon: 'ShieldCheck',
         heroImage: 'https://images.unsplash.com/photo-1550751827-4bd374c3f58b?q=80&w=1332&auto=format&fit=crop'
       },
@@ -894,7 +894,7 @@ export const mainServicesData = {
       },
       {
         title: "Compliance Management",
-        slug: "compliance-management",
+        slug: "cybersecurity-compliance-services",
         description: "GDPR & SOC2.",
         icon: 'FileText',
         heroImage: 'https://images.unsplash.com/photo-1550751827-4bd374c3f58b?q=80&w=1332&auto=format&fit=crop'
