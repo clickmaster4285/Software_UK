@@ -272,6 +272,12 @@ import ManagedCybersecurityServicesPage, {
   MANAGED_CYBERSECURITY_META_DESCRIPTION,
   managedCybersecurityFaqSchemaItems,
 } from '@/components/landing/sub-services/ManagedCybersecurityServicesPage';
+import SecurityAuditsPage, {
+  SECURITY_AUDITS_SLUG,
+  SECURITY_AUDITS_META_TITLE,
+  SECURITY_AUDITS_META_DESCRIPTION,
+  securityAuditsFaqSchemaItems,
+} from '@/components/landing/sub-services/SecurityAuditsPage';
 
 // Sub-services with dedicated, supplied content: SEO title and meta are used
 // verbatim and the FAQPage schema mirrors the page's visible FAQs.
@@ -521,6 +527,12 @@ const DEDICATED_PAGES = {
     description: MANAGED_CYBERSECURITY_META_DESCRIPTION,
     faqs: managedCybersecurityFaqSchemaItems,
     Component: ManagedCybersecurityServicesPage,
+  },
+  [SECURITY_AUDITS_SLUG]: {
+    title: SECURITY_AUDITS_META_TITLE,
+    description: SECURITY_AUDITS_META_DESCRIPTION,
+    faqs: securityAuditsFaqSchemaItems,
+    Component: SecurityAuditsPage,
   },
 };
 
