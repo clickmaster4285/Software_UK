@@ -284,6 +284,12 @@ import PenetrationTestingPage, {
   PENETRATION_TESTING_META_DESCRIPTION,
   penetrationTestingFaqSchemaItems,
 } from '@/components/landing/sub-services/PenetrationTestingPage';
+import CybersecurityCompliancePage, {
+  CYBERSECURITY_COMPLIANCE_SLUG,
+  CYBERSECURITY_COMPLIANCE_META_TITLE,
+  CYBERSECURITY_COMPLIANCE_META_DESCRIPTION,
+  cybersecurityComplianceFaqSchemaItems,
+} from '@/components/landing/sub-services/CybersecurityCompliancePage';
 
 // Sub-services with dedicated, supplied content: SEO title and meta are used
 // verbatim and the FAQPage schema mirrors the page's visible FAQs.
@@ -545,6 +551,12 @@ const DEDICATED_PAGES = {
     description: PENETRATION_TESTING_META_DESCRIPTION,
     faqs: penetrationTestingFaqSchemaItems,
     Component: PenetrationTestingPage,
+  },
+  [CYBERSECURITY_COMPLIANCE_SLUG]: {
+    title: CYBERSECURITY_COMPLIANCE_META_TITLE,
+    description: CYBERSECURITY_COMPLIANCE_META_DESCRIPTION,
+    faqs: cybersecurityComplianceFaqSchemaItems,
+    Component: CybersecurityCompliancePage,
   },
 };
 
