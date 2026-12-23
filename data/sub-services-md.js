@@ -4958,13 +4958,13 @@ export const subServicesMd = [
     "sourceFile": "backend-development.md"
   },
   {
-    "slug": "compliance-management",
+    "slug": "cybersecurity-compliance-services",
     "categorySlug": "cybersecurity",
     "category": "Cybersecurity",
     "title": "Cyber Security Compliance Management Services UK",
     "serviceName": "Cyber Security Compliance Management UK",
     "h1": "Cyber Security Compliance Management Services UK",
-    "url": "https://clickmasterssoftwaredevelopmentcompany.co.uk/cybersecurity/compliance-management",
+    "url": "https://clickmasterssoftwaredevelopmentcompany.co.uk/cybersecurity/cybersecurity-compliance-services",
     "metaTitle": "Cyber Security Compliance Management UK | Clickmasters",
     "metaDescription": "Cyber security compliance management and custom GRC software development in the UK for controls, evidence, policies, risks, audits and compliance automation.",
     "metaKeywords": [
@@ -5728,14 +5728,14 @@ export const subServicesMd = [
       "service": {
         "@context": "https://schema.org",
         "@type": "Service",
-        "@id": "https://clickmasterssoftwaredevelopmentcompany.co.uk/cybersecurity/compliance-management#service",
+        "@id": "https://clickmasterssoftwaredevelopmentcompany.co.uk/cybersecurity/cybersecurity-compliance-services#service",
         "name": "Cyber Security Compliance Management Services",
         "alternateName": [
           "Cyber Security Compliance Software Development",
           "Custom Compliance Software Development",
           "GRC Software Development"
         ],
-        "url": "https://clickmasterssoftwaredevelopmentcompany.co.uk/cybersecurity/compliance-management",
+        "url": "https://clickmasterssoftwaredevelopmentcompany.co.uk/cybersecurity/cybersecurity-compliance-services",
         "description": "Cyber security compliance management and custom compliance software development services in the UK for controls, evidence, policies, risks, audits, workflow automation and reporting.",
         "serviceType": "Cyber Security Compliance Management",
         "category": "Cyber Security",
@@ -5844,8 +5844,8 @@ export const subServicesMd = [
       "faqPage": {
         "@context": "https://schema.org",
         "@type": "FAQPage",
-        "@id": "https://clickmasterssoftwaredevelopmentcompany.co.uk/cybersecurity/compliance-management#faq",
-        "url": "https://clickmasterssoftwaredevelopmentcompany.co.uk/cybersecurity/compliance-management",
+        "@id": "https://clickmasterssoftwaredevelopmentcompany.co.uk/cybersecurity/cybersecurity-compliance-services#faq",
+        "url": "https://clickmasterssoftwaredevelopmentcompany.co.uk/cybersecurity/cybersecurity-compliance-services",
         "mainEntity": [
           {
             "@type": "Question",
@@ -22511,7 +22511,7 @@ export const subServicesMd = [
           {
             "@type": "Service",
             "name": "Cyber Security Compliance Services",
-            "url": "https://clickmasterssoftwaredevelopmentcompany.co.uk/cybersecurity/compliance-management"
+            "url": "https://clickmasterssoftwaredevelopmentcompany.co.uk/cybersecurity/cybersecurity-compliance-services"
           },
           {
             "@type": "Service",
@@ -28125,7 +28125,7 @@ export const subServicesMd = [
       },
       {
         "heading": "Support Compliance Activities",
-        "body": "Audit findings can help organisations understand security-control gaps relevant to applicable internal or external requirements. For broader compliance-specific work, see our [Cyber Security Compliance Services](/cybersecurity/compliance-management).",
+        "body": "Audit findings can help organisations understand security-control gaps relevant to applicable internal or external requirements. For broader compliance-specific work, see our [Cyber Security Compliance Services](/cybersecurity/cybersecurity-compliance-services).",
         "items": [],
         "cta": null
       },
@@ -28190,7 +28190,7 @@ export const subServicesMd = [
       },
       {
         "heading": "Cyber Security Audit vs Compliance Audit",
-        "body": "A general cyber security audit focuses on security posture, risk and controls. A compliance-focused audit evaluates controls against particular requirements or obligations. There can be overlap, but the primary objectives differ: → *How effective are our security controls?* → *How do our controls compare with defined requirements?* For dedicated compliance work, visit our [Compliance Management Services](/cybersecurity/compliance-management).",
+        "body": "A general cyber security audit focuses on security posture, risk and controls. A compliance-focused audit evaluates controls against particular requirements or obligations. There can be overlap, but the primary objectives differ: → *How effective are our security controls?* → *How do our controls compare with defined requirements?* For dedicated compliance work, visit our [Compliance Management Services](/cybersecurity/cybersecurity-compliance-services).",
         "items": [],
         "cta": null
       },
@@ -28616,7 +28616,7 @@ export const subServicesMd = [
       },
       {
         "label": "Cyber Security Compliance Services",
-        "href": "/cybersecurity/compliance-management"
+        "href": "/cybersecurity/cybersecurity-compliance-services"
       }
     ],
     "cta": {
@@ -28724,7 +28724,7 @@ export const subServicesMd = [
           {
             "@type": "Service",
             "name": "Cyber Security Compliance Services",
-            "url": "https://clickmasterssoftwaredevelopmentcompany.co.uk/cybersecurity/compliance-management"
+            "url": "https://clickmasterssoftwaredevelopmentcompany.co.uk/cybersecurity/cybersecurity-compliance-services"
           }
         ]
       },

@@ -266,6 +266,30 @@ import InfrastructureAsCodePage, {
   INFRASTRUCTURE_AS_CODE_META_DESCRIPTION,
   infrastructureAsCodeFaqSchemaItems,
 } from '@/components/landing/sub-services/InfrastructureAsCodePage';
+import ManagedCybersecurityServicesPage, {
+  MANAGED_CYBERSECURITY_SLUG,
+  MANAGED_CYBERSECURITY_META_TITLE,
+  MANAGED_CYBERSECURITY_META_DESCRIPTION,
+  managedCybersecurityFaqSchemaItems,
+} from '@/components/landing/sub-services/ManagedCybersecurityServicesPage';
+import SecurityAuditsPage, {
+  SECURITY_AUDITS_SLUG,
+  SECURITY_AUDITS_META_TITLE,
+  SECURITY_AUDITS_META_DESCRIPTION,
+  securityAuditsFaqSchemaItems,
+} from '@/components/landing/sub-services/SecurityAuditsPage';
+import PenetrationTestingPage, {
+  PENETRATION_TESTING_SLUG,
+  PENETRATION_TESTING_META_TITLE,
+  PENETRATION_TESTING_META_DESCRIPTION,
+  penetrationTestingFaqSchemaItems,
+} from '@/components/landing/sub-services/PenetrationTestingPage';
+import CybersecurityCompliancePage, {
+  CYBERSECURITY_COMPLIANCE_SLUG,
+  CYBERSECURITY_COMPLIANCE_META_TITLE,
+  CYBERSECURITY_COMPLIANCE_META_DESCRIPTION,
+  cybersecurityComplianceFaqSchemaItems,
+} from '@/components/landing/sub-services/CybersecurityCompliancePage';
 
 // Sub-services with dedicated, supplied content: SEO title and meta are used
 // verbatim and the FAQPage schema mirrors the page's visible FAQs.
@@ -509,6 +533,30 @@ const DEDICATED_PAGES = {
     description: INFRASTRUCTURE_AS_CODE_META_DESCRIPTION,
     faqs: infrastructureAsCodeFaqSchemaItems,
     Component: InfrastructureAsCodePage,
+  },
+  [MANAGED_CYBERSECURITY_SLUG]: {
+    title: MANAGED_CYBERSECURITY_META_TITLE,
+    description: MANAGED_CYBERSECURITY_META_DESCRIPTION,
+    faqs: managedCybersecurityFaqSchemaItems,
+    Component: ManagedCybersecurityServicesPage,
+  },
+  [SECURITY_AUDITS_SLUG]: {
+    title: SECURITY_AUDITS_META_TITLE,
+    description: SECURITY_AUDITS_META_DESCRIPTION,
+    faqs: securityAuditsFaqSchemaItems,
+    Component: SecurityAuditsPage,
+  },
+  [PENETRATION_TESTING_SLUG]: {
+    title: PENETRATION_TESTING_META_TITLE,
+    description: PENETRATION_TESTING_META_DESCRIPTION,
+    faqs: penetrationTestingFaqSchemaItems,
+    Component: PenetrationTestingPage,
+  },
+  [CYBERSECURITY_COMPLIANCE_SLUG]: {
+    title: CYBERSECURITY_COMPLIANCE_META_TITLE,
+    description: CYBERSECURITY_COMPLIANCE_META_DESCRIPTION,
+    faqs: cybersecurityComplianceFaqSchemaItems,
+    Component: CybersecurityCompliancePage,
   },
 };
 

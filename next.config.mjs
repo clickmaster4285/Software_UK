@@ -89,6 +89,18 @@ const nextConfig = {
         destination: '/design-ui-ux/software-ui-ux-design',
         statusCode: 301,
       },
+      // Old cybersecurity sub-service now points to the main page — explicit 301.
+      {
+        source: '/cybersecurity/cybersecurity-services',
+        destination: '/cybersecurity',
+        statusCode: 301,
+      },
+      // Compliance sub-service moved to its new URL — explicit 301.
+      {
+        source: '/cybersecurity/compliance-management',
+        destination: '/cybersecurity/cybersecurity-compliance-services',
+        statusCode: 301,
+      },
       // Near-duplicate /industries/{slug}-{industry}[-N] aliases → lowest P-number slug
       ...industrySlugRedirects,
     ];
