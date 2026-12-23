@@ -170,7 +170,7 @@ const serviceMenuSections = [
   {
     label: "Cybersecurity",
     items: [
-      { title: "Cybersecurity Services", description: "Security posture improvements and hardening." },
+      { title: "Managed Cybersecurity Services", description: "Ongoing security support." },
       { title: "Security Audits", description: "Comprehensive infrastructure and app audits." },
       { title: "Penetration Testing", description: "Controlled security testing by experts." },
       { title: "Vulnerability Assessment", description: "Find and prioritize security weaknesses." },
@@ -238,7 +238,7 @@ const baseSlugAliases = {
   'business-intelligence-bi': 'business-intelligence',
   'ci-cd-pipeline-setup': 'cicd-pipeline-setup',
   'containerisation': 'containerization',
-  'compliance-risk-management': 'compliance-management',
+  'compliance-risk-management': 'cybersecurity-compliance-services',
 };
 const sectionSlugAliases = {
   'cloud-devops': 'cloud-and-devops',
@@ -11196,9 +11196,9 @@ const vulnerabilityAssessmentOverride = {
   ]
 };
 const complianceRiskManagementOverride = {
-  slug: "compliance-management",
+  slug: "cybersecurity-compliance-services",
   categorySlug: "cybersecurity",
-  sectionId: "compliance-management",
+  sectionId: "cybersecurity-compliance-services",
   category: "Cybersecurity & Compliance",
   title: "Compliance & Risk Management Services",
   serviceName: "Compliance & Risk Management",
