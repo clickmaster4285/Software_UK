@@ -278,6 +278,12 @@ import SecurityAuditsPage, {
   SECURITY_AUDITS_META_DESCRIPTION,
   securityAuditsFaqSchemaItems,
 } from '@/components/landing/sub-services/SecurityAuditsPage';
+import PenetrationTestingPage, {
+  PENETRATION_TESTING_SLUG,
+  PENETRATION_TESTING_META_TITLE,
+  PENETRATION_TESTING_META_DESCRIPTION,
+  penetrationTestingFaqSchemaItems,
+} from '@/components/landing/sub-services/PenetrationTestingPage';
 
 // Sub-services with dedicated, supplied content: SEO title and meta are used
 // verbatim and the FAQPage schema mirrors the page's visible FAQs.
@@ -533,6 +539,12 @@ const DEDICATED_PAGES = {
     description: SECURITY_AUDITS_META_DESCRIPTION,
     faqs: securityAuditsFaqSchemaItems,
     Component: SecurityAuditsPage,
+  },
+  [PENETRATION_TESTING_SLUG]: {
+    title: PENETRATION_TESTING_META_TITLE,
+    description: PENETRATION_TESTING_META_DESCRIPTION,
+    faqs: penetrationTestingFaqSchemaItems,
+    Component: PenetrationTestingPage,
   },
 };
 
