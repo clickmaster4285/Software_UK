@@ -303,6 +303,12 @@ import AutomatedTestingPage, {
   AUTOMATED_TESTING_META_DESCRIPTION,
   automatedTestingFaqSchemaItems,
 } from '@/components/landing/sub-services/AutomatedTestingPage';
+import PerformanceTestingPage, {
+  PERFORMANCE_TESTING_SLUG,
+  PERFORMANCE_TESTING_META_TITLE,
+  PERFORMANCE_TESTING_META_DESCRIPTION,
+  performanceTestingFaqSchemaItems,
+} from '@/components/landing/sub-services/PerformanceTestingPage';
 
 // Sub-services with dedicated, supplied content: SEO title and meta are used
 // verbatim and the FAQPage schema mirrors the page's visible FAQs.
@@ -582,6 +588,12 @@ const DEDICATED_PAGES = {
     description: AUTOMATED_TESTING_META_DESCRIPTION,
     faqs: automatedTestingFaqSchemaItems,
     Component: AutomatedTestingPage,
+  },
+  [PERFORMANCE_TESTING_SLUG]: {
+    title: PERFORMANCE_TESTING_META_TITLE,
+    description: PERFORMANCE_TESTING_META_DESCRIPTION,
+    faqs: performanceTestingFaqSchemaItems,
+    Component: PerformanceTestingPage,
   },
 };
 
