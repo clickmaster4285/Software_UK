@@ -26,6 +26,7 @@ import { WhyChooseUs } from '@/components/landing/sub-services/WhyChooseUs';
 import { ClientScrollWheel } from './ClientScrollWheel';
 import CmsRoute, { cmsPath, cmsRouteMetadata } from '@/components/cms/CmsRoute';
 import { withEditedPageSeo } from '@/lib/erp-edits';
+import { getHubChild } from '@/data/service-hubs';
 import WebApplicationDevelopmentPage, {
   WEB_APP_DEV_SLUG,
   WEB_APP_DEV_META_TITLE,
@@ -290,6 +291,30 @@ import CybersecurityCompliancePage, {
   CYBERSECURITY_COMPLIANCE_META_DESCRIPTION,
   cybersecurityComplianceFaqSchemaItems,
 } from '@/components/landing/sub-services/CybersecurityCompliancePage';
+import QaSoftwareTestingPage, {
+  QA_SOFTWARE_TESTING_SLUG,
+  QA_SOFTWARE_TESTING_META_TITLE,
+  QA_SOFTWARE_TESTING_META_DESCRIPTION,
+  qaSoftwareTestingFaqSchemaItems,
+} from '@/components/landing/sub-services/QaSoftwareTestingPage';
+import AutomatedTestingPage, {
+  AUTOMATED_TESTING_SLUG,
+  AUTOMATED_TESTING_META_TITLE,
+  AUTOMATED_TESTING_META_DESCRIPTION,
+  automatedTestingFaqSchemaItems,
+} from '@/components/landing/sub-services/AutomatedTestingPage';
+import PerformanceTestingPage, {
+  PERFORMANCE_TESTING_SLUG,
+  PERFORMANCE_TESTING_META_TITLE,
+  PERFORMANCE_TESTING_META_DESCRIPTION,
+  performanceTestingFaqSchemaItems,
+} from '@/components/landing/sub-services/PerformanceTestingPage';
+import BugFixingPage, {
+  BUG_FIXING_SLUG,
+  BUG_FIXING_META_TITLE,
+  BUG_FIXING_META_DESCRIPTION,
+  bugFixingFaqSchemaItems,
+} from '@/components/landing/sub-services/BugFixingPage';
 
 // Sub-services with dedicated, supplied content: SEO title and meta are used
 // verbatim and the FAQPage schema mirrors the page's visible FAQs.
@@ -558,6 +583,30 @@ const DEDICATED_PAGES = {
     faqs: cybersecurityComplianceFaqSchemaItems,
     Component: CybersecurityCompliancePage,
   },
+  [QA_SOFTWARE_TESTING_SLUG]: {
+    title: QA_SOFTWARE_TESTING_META_TITLE,
+    description: QA_SOFTWARE_TESTING_META_DESCRIPTION,
+    faqs: qaSoftwareTestingFaqSchemaItems,
+    Component: QaSoftwareTestingPage,
+  },
+  [AUTOMATED_TESTING_SLUG]: {
+    title: AUTOMATED_TESTING_META_TITLE,
+    description: AUTOMATED_TESTING_META_DESCRIPTION,
+    faqs: automatedTestingFaqSchemaItems,
+    Component: AutomatedTestingPage,
+  },
+  [PERFORMANCE_TESTING_SLUG]: {
+    title: PERFORMANCE_TESTING_META_TITLE,
+    description: PERFORMANCE_TESTING_META_DESCRIPTION,
+    faqs: performanceTestingFaqSchemaItems,
+    Component: PerformanceTestingPage,
+  },
+  [BUG_FIXING_SLUG]: {
+    title: BUG_FIXING_META_TITLE,
+    description: BUG_FIXING_META_DESCRIPTION,
+    faqs: bugFixingFaqSchemaItems,
+    Component: BugFixingPage,
+  },
 };
 
 // Dynamically import heavy below-the-fold components
@@ -617,6 +666,20 @@ export async function generateMetadata({ params }) {
     : withBrandSuffix(page.metaTitle || `${page.title} Services`);
   const canonicalPath = getCanonicalPath(page);
   const canonical = `${siteConfig.url}${canonicalPath}`;
+  // /og/services.webp does not exist (404), so the pages in data/service-hubs.js
+  // use an image that is in /public.
+  const hubChild = dedicated ? getHubChild(canonicalPath) : null;
+  const ogImage = hubChild
+    ? {
+        url: `${siteConfig.url}/landing/main-services/hero-bg.webp`,
+        alt: `${hubChild.name} by Clickmasters`,
+      }
+    : {
+        url: `${siteConfig.url}/og/services.webp`,
+        width: 1200,
+        height: 630,
+        alt: `${page.title} Clickmasters software services`,
+      };
 
   return withEditedPageSeo(canonicalPath, {
     title,
@@ -627,20 +690,13 @@ export async function generateMetadata({ params }) {
       title,
       description,
       url: canonical,
-      images: [
-        {
-          url: `${siteConfig.url}/og/services.webp`,
-          width: 1200,
-          height: 630,
-          alt: `${page.title} Clickmasters software services`,
-        },
-      ],
+      images: [ogImage],
     },
     twitter: {
       card: 'summary_large_image',
       title,
       description,
-      images: [`${siteConfig.url}/og/services.webp`],
+      images: [ogImage.url],
     },
   });
 }
@@ -668,6 +724,21 @@ export default async function ServiceByCategoryPage({ params }) {
     const { Component } = dedicated;
     const dedicatedPath = getCanonicalPath(page);
     const dedicatedUrl = `${siteConfig.url}${dedicatedPath}`;
+    // Pages in data/service-hubs.js: names and breadcrumb match the visible page.
+    const hubChild = getHubChild(dedicatedPath);
+    const serviceName = hubChild ? hubChild.name : page.serviceName;
+    const crumbs = hubChild
+      ? [
+          { name: 'Home', url: '/' },
+          { name: hubChild.parent.name, url: hubChild.parent.path },
+          { name: hubChild.name, url: hubChild.path },
+        ]
+      : [
+          { name: 'Home', url: '/' },
+          { name: 'Services', url: '/services' },
+          { name: page.category, url: `/${page.categorySlug}` },
+          { name: page.serviceName, url: dedicatedPath },
+        ];
     return (
       <>
         <Script
@@ -675,7 +746,7 @@ export default async function ServiceByCategoryPage({ params }) {
           type="application/ld+json"
           dangerouslySetInnerHTML={{
             __html: JSON.stringify(
-              serviceSchema(page.serviceName, dedicated.description, dedicatedUrl)
+              serviceSchema(serviceName, dedicated.description, dedicatedUrl)
             ),
           }}
         />
@@ -690,14 +761,7 @@ export default async function ServiceByCategoryPage({ params }) {
           id={`breadcrumb-${page.slug}`}
           type="application/ld+json"
           dangerouslySetInnerHTML={{
-            __html: JSON.stringify(
-              breadcrumbSchema([
-                { name: 'Home', url: '/' },
-                { name: 'Services', url: '/services' },
-                { name: page.category, url: `/${page.categorySlug}` },
-                { name: page.serviceName, url: dedicatedPath },
-              ])
-            ),
+            __html: JSON.stringify(breadcrumbSchema(crumbs)),
           }}
         />
         <Component />

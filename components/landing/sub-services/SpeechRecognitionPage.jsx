@@ -6,9 +6,16 @@
 // Links: only the URLs from the brief, on the anchor texts supplied.
 import Link from 'next/link';
 import { ChevronDown } from 'lucide-react';
+import {
+  ClosingContact,
+  DataProtection,
+  HeroContactButton,
+  ServiceBreadcrumb,
+  Technologies,
+} from './ServicePageLayout';
 
 export const SPEECH_RECOGNITION_SLUG = 'speech-recognition';
-export const SPEECH_RECOGNITION_META_TITLE = 'Speech Recognition Development UK | Clickmasters';
+export const SPEECH_RECOGNITION_META_TITLE = 'Speech Recognition Development Services UK | Clickmasters';
 export const SPEECH_RECOGNITION_META_DESCRIPTION =
   'Clickmasters develops custom speech recognition software for UK businesses, including speech-to-text, real-time transcription, voice applications and software integration.';
 
@@ -170,7 +177,7 @@ const services = [
         'Where a workflow needs to understand the meaning of recognised text, speech recognition can work alongside ',
         { text: 'Natural Language Processing (NLP)', href: `${SITE}/nlp-computer-vision/nlp` },
         ' and other AI capabilities. For applications that combine spoken input with visual information, ',
-        { text: 'computer vision', href: `${SITE}/nlp-computer-vision/computer-vision` },
+        { text: 'Computer Vision', href: `${SITE}/nlp-computer-vision/computer-vision` },
         ' may also form part of the wider solution.',
       ],
     ],
@@ -243,7 +250,7 @@ const reasons = [
     text: [
       [
         'The right recognition approach depends on accuracy requirements, audio volume, latency, privacy and infrastructure. We assess these factors before selecting an appropriate model, API or deployment approach. Where machine learning is needed beyond the speech recognition component, we can also consider relevant ',
-        { text: 'Machine Learning (ML) solutions', href: `${SITE}/machine-learning-ml` },
+        { text: 'Machine Learning (ML) Solutions', href: `${SITE}/machine-learning-ml` },
       ],
     ],
   },
@@ -321,24 +328,6 @@ const processSteps = [
   },
 ];
 
-const project = {
-  title: 'AI Document Intelligence for a UK Law Firm',
-  paragraphs: [
-    'A UK law firm needed to reduce the time spent processing documents while keeping sensitive information within its own infrastructure.',
-    "Clickmasters developed an AI document intelligence solution designed around the firm's document-processing workflow.",
-  ],
-  lead: 'Project details:',
-  details: [
-    ['Challenge:', 'Document processing was taking an average of 3.2 hours.'],
-    ['Solution:', 'An AI-powered document processing workflow.'],
-    ['Delivery:', '12 weeks.'],
-    ['Initial budget:', '£120,000.'],
-    ['Final project cost:', '£108,000.'],
-    ['Outcome:', 'Processing time reduced from 3.2 hours to 42 minutes, a 78% reduction.'],
-    ['Data handling:', "No client data left the firm's infrastructure during processing."],
-  ],
-};
-
 // Same content width as the other service pages.
 const WIDE = 'mx-auto max-w-[96vw] lg:max-w-[90vw] px-4 sm:px-6 lg:px-8';
 
@@ -376,6 +365,8 @@ const heroText = 'mt-5 font-body text-lg leading-8 text-white/80';
 export default function SpeechRecognitionPage() {
   return (
     <main className="min-h-screen bg-background pt-18 relative overflow-x-clip">
+      <ServiceBreadcrumb path="/nlp-computer-vision/speech-recognition" />
+
       {/* Hero */}
       <section className="relative overflow-hidden py-20 md:py-28" style={heroGradient}>
         <div
@@ -408,11 +399,7 @@ export default function SpeechRecognitionPage() {
             <p className="mt-8 font-body text-lg leading-8 text-white">
               Discuss your speech recognition project with Clickmasters.
             </p>
-            <p className="mt-4 font-body text-lg leading-8 text-white/90">
-              Email: sales@clickmasterssoftwaredevelopmentcompany.co.uk
-              <br />
-              Phone: +44 7988 576086
-            </p>
+            <HeroContactButton />
           </div>
         </div>
       </section>
@@ -473,6 +460,8 @@ export default function SpeechRecognitionPage() {
         </div>
       </section>
 
+      <Technologies items={['Python', 'FastAPI', 'Docker']} />
+
       {/* Why Choose */}
       <section className="bg-background py-16 md:py-24">
         <div className={WIDE}>
@@ -516,39 +505,7 @@ export default function SpeechRecognitionPage() {
         </div>
       </section>
 
-      {/* Project experience */}
-      <section className="bg-background py-16 md:py-24">
-        <div className={WIDE}>
-          <H2>Relevant AI Project Experience</H2>
-          <P className="max-w-5xl">
-            Our experience includes AI-powered software and data-processing systems. While the following example is
-            not a speech recognition project, it demonstrates relevant experience in developing AI applications that
-            handle business information and operational requirements.
-          </P>
-          <article className="mt-10 max-w-5xl rounded-3xl border border-slate-200 bg-white p-7 md:p-9 shadow-sm">
-            <h3 className="font-heading text-2xl font-bold text-primary">{project.title}</h3>
-            {project.paragraphs.map((text, i) => (
-              <p key={i} className={cardText}>
-                {text}
-              </p>
-            ))}
-            <p className={cardText}>
-              <strong className="font-semibold text-primary">{project.lead}</strong>
-            </p>
-            <ul className="mt-4 list-disc space-y-2 pl-6 font-body text-base md:text-lg leading-7 text-slate-600 marker:text-accent">
-              {project.details.map(([label, value]) => (
-                <li key={label}>
-                  <strong className="font-semibold text-primary">{label}</strong> {value}
-                </li>
-              ))}
-            </ul>
-          </article>
-          <P className="max-w-5xl">
-            This was a document intelligence project, not a speech recognition implementation. It demonstrates relevant
-            experience with AI software development, sensitive business information and workflow-focused solutions.
-          </P>
-        </div>
-      </section>
+      <DataProtection />
 
       {/* FAQs — native <details> so every answer is in the server-rendered HTML */}
       <section className="bg-surface py-16 md:py-24">
@@ -563,7 +520,7 @@ export default function SpeechRecognitionPage() {
               >
                 <summary className="flex cursor-pointer list-none items-start justify-between gap-4 p-5 md:p-6 [&::-webkit-details-marker]:hidden">
                   <h3 className="font-heading text-lg md:text-xl font-semibold text-primary">
-                    {f.number} {f.question}
+                    {`${f.number} ${f.question}`}
                   </h3>
                   <ChevronDown
                     className="mt-1 h-5 w-5 shrink-0 text-accent transition-transform group-open:rotate-180"
@@ -582,6 +539,8 @@ export default function SpeechRecognitionPage() {
           </div>
         </div>
       </section>
+
+      <ClosingContact />
     </main>
   );
 }

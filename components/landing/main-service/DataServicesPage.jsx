@@ -5,8 +5,9 @@
 // Links: only the URLs from the brief, each on the text named in the brief.
 import Link from 'next/link';
 import { ChevronDown, ChevronRight } from 'lucide-react';
+import ServiceHubLinks from '@/components/landing/ServiceHubLinks';
 
-export const DATA_SERVICES_META_TITLE = 'Data Management Services UK | ClickMasters';
+export const DATA_SERVICES_META_TITLE = 'Data Services UK | Clickmasters';
 export const DATA_SERVICES_META_DESCRIPTION =
   'ClickMasters provides data management services in the UK, including data quality, integration, migration and database design.';
 
@@ -18,7 +19,7 @@ export const dataServicesSchema = {
       '@type': 'WebPage',
       '@id': 'https://clickmasterssoftwaredevelopmentcompany.co.uk/data-services#webpage',
       url: 'https://clickmasterssoftwaredevelopmentcompany.co.uk/data-services',
-      name: 'Data Management Services UK | ClickMasters',
+      name: 'Data Services UK | Clickmasters',
       description:
         'ClickMasters provides data management services in the UK, including data quality, integration, migration and database design.',
       isPartOf: { '@id': 'https://clickmasterssoftwaredevelopmentcompany.co.uk/#website' },
@@ -59,7 +60,7 @@ export const dataServicesSchema = {
         {
           '@type': 'ListItem',
           position: 2,
-          name: 'Data Management Services',
+          name: 'Data Services',
           item: 'https://clickmasterssoftwaredevelopmentcompany.co.uk/data-services',
         },
       ],
@@ -365,7 +366,7 @@ export default function DataServicesPage() {
               Home
             </Link>
             <ChevronRight className="h-4 w-4 text-border" aria-hidden />
-            <span className="text-foreground font-heading font-semibold">Data Management Services</span>
+            <span className="text-foreground font-heading font-semibold">Data Services</span>
           </nav>
         </div>
       </div>
@@ -475,6 +476,8 @@ export default function DataServicesPage() {
           </div>
         </div>
       </section>
+
+      <ServiceHubLinks parentPath="/data-services" />
 
       {/* Why Choose ClickMasters */}
       <section className="bg-background py-16 md:py-24">

@@ -6,6 +6,13 @@
 // Links: only the URLs from the brief, on the anchor texts supplied.
 import Link from 'next/link';
 import { ChevronDown } from 'lucide-react';
+import {
+  ClosingContact,
+  DataProtection,
+  HeroContactButton,
+  ServiceBreadcrumb,
+  Technologies,
+} from './ServicePageLayout';
 
 export const COMPUTER_VISION_SLUG = 'computer-vision';
 export const COMPUTER_VISION_META_TITLE = 'Computer Vision Development Services UK | Clickmasters';
@@ -395,7 +402,6 @@ const caseStudy = {
       'The project reduced wound documentation time from 8.4 minutes to 3.1 minutes. The platform was designed to help nurses record and review wound information within their existing care workflow.',
     ],
   ],
-  note: 'This project demonstrates relevant experience with image-based machine learning and mobile AI applications. It is an AI-assisted assessment tool, not an industrial visual-inspection deployment.',
 };
 
 // Same content width as the other service pages.
@@ -435,6 +441,8 @@ const heroText = 'mt-5 font-body text-lg leading-8 text-white/80';
 export default function ComputerVisionPage() {
   return (
     <main className="min-h-screen bg-background pt-18 relative overflow-x-clip">
+      <ServiceBreadcrumb path="/nlp-computer-vision/computer-vision" />
+
       {/* Hero */}
       <section className="relative overflow-hidden py-20 md:py-28" style={heroGradient}>
         <div
@@ -468,6 +476,7 @@ export default function ComputerVisionPage() {
               Discuss your computer vision project with Clickmasters. Arrange a paid discovery phase to review your
               requirements, available data and suitable development approach.
             </p>
+            <HeroContactButton />
           </div>
         </div>
       </section>
@@ -538,6 +547,8 @@ export default function ComputerVisionPage() {
         </div>
       </section>
 
+      <Technologies items={['Python', 'OpenCV', 'YOLO', 'PyTorch']} />
+
       {/* Why Choose */}
       <section className="bg-background py-16 md:py-24">
         <div className={WIDE}>
@@ -592,7 +603,6 @@ export default function ComputerVisionPage() {
                 <strong className="font-semibold text-primary">{label}</strong> {value}
               </p>
             ))}
-            <p className={cardText}>{caseStudy.note}</p>
             <p className={cardText}>
               <Link
                 href={`${SITE}/case-studies/medtech-ai-wound-assessment-community`}
@@ -604,6 +614,8 @@ export default function ComputerVisionPage() {
           </article>
         </div>
       </section>
+
+      <DataProtection />
 
       {/* FAQs — native <details> so every answer is in the server-rendered HTML */}
       <section className="bg-surface py-16 md:py-24">
@@ -618,7 +630,7 @@ export default function ComputerVisionPage() {
               >
                 <summary className="flex cursor-pointer list-none items-start justify-between gap-4 p-5 md:p-6 [&::-webkit-details-marker]:hidden">
                   <h3 className="font-heading text-lg md:text-xl font-semibold text-primary">
-                    {f.number} {f.question}
+                    {`${f.number} ${f.question}`}
                   </h3>
                   <ChevronDown
                     className="mt-1 h-5 w-5 shrink-0 text-accent transition-transform group-open:rotate-180"
@@ -638,25 +650,12 @@ export default function ComputerVisionPage() {
         </div>
       </section>
 
-      {/* Closing contact (supplied text, no heading) */}
-      <section className="relative overflow-hidden py-16 md:py-20" style={heroGradient}>
-        <div className={`${WIDE} relative`}>
-          <div className="max-w-4xl">
-            <p className="font-body text-lg md:text-xl leading-8 text-white">
-              Discuss your computer vision project with Clickmasters. Tell us what you need to identify, inspect or
-              analyse, and we can discuss the available data, technical requirements and next steps.
-            </p>
-            <p className="mt-6">
-              <Link
-                href={`${SITE}/contact`}
-                className="inline-flex items-center rounded-full bg-white px-6 py-3 font-heading text-base font-semibold text-primary shadow-sm transition hover:bg-accent hover:text-white"
-              >
-                Contact Clickmasters
-              </Link>
-            </p>
-          </div>
-        </div>
-      </section>
+      <ClosingContact>
+        <p>
+          Discuss your computer vision project with Clickmasters. Tell us what you need to identify, inspect or
+          analyse, and we can discuss the available data, technical requirements and next steps.
+        </p>
+      </ClosingContact>
     </main>
   );
 }

@@ -6,6 +6,7 @@
 // Links: only the URLs from the brief, on the anchor texts supplied.
 import Link from 'next/link';
 import { ChevronDown } from 'lucide-react';
+import { ClosingContact, DataProtection, HeroContactButton, ServiceBreadcrumb } from './ServicePageLayout';
 
 export const DEVOPS_SERVICES_SLUG = 'devops-services';
 export const DEVOPS_SERVICES_META_TITLE = 'DevOps Services UK | Clickmasters';
@@ -15,7 +16,6 @@ export const DEVOPS_SERVICES_META_DESCRIPTION =
 const SITE = 'https://clickmasterssoftwaredevelopmentcompany.co.uk';
 
 const linkClass = 'text-primary underline decoration-accent/50 underline-offset-4 hover:text-accent transition-colors';
-const heroLinkClass = 'text-white underline decoration-accent underline-offset-4 hover:text-accent transition-colors';
 
 // Rich text: an array of plain strings and { text, href } link segments.
 function Rich({ parts, className = linkClass }) {
@@ -230,7 +230,7 @@ const services = [
       {
         p: [
           'Containers help package applications with their dependencies so they can run more consistently across environments. We help businesses use container technology where it supports their deployment and infrastructure needs. Find out more about our ',
-          { text: 'Containerization', href: `${SITE}/cloud-and-devops/containerization` },
+          { text: 'Containerisation', href: `${SITE}/cloud-and-devops/containerization` },
           ' services.',
         ],
       },
@@ -418,6 +418,8 @@ const heroGradient = {
 export default function DevOpsServicesPage() {
   return (
     <main className="min-h-screen bg-background pt-18 relative overflow-x-clip">
+      <ServiceBreadcrumb path="/cloud-and-devops/devops-services" />
+
       {/* Hero */}
       <section className="relative overflow-hidden py-20 md:py-28" style={heroGradient}>
         <div
@@ -445,20 +447,12 @@ export default function DevOpsServicesPage() {
             <p className="mt-5 font-body text-lg leading-8 text-white/80">
               Our work can include DevOps consulting, CI/CD implementation, infrastructure automation, cloud
               configuration, monitoring, security controls and Site Reliability Engineering (SRE) practices. Explore
-              our{' '}
-              <Link href={`${SITE}/cloud-and-devops`} className={heroLinkClass}>
-                Cloud and DevOps
-              </Link>{' '}
-              services to learn more.
+              our Cloud and DevOps services to learn more.
             </p>
             <p className="mt-8 font-body text-lg leading-8 text-white">
-              Need help improving your DevOps environment? Contact our team at
-              sales@clickmasterssoftwaredevelopmentcompany.co.uk or +44 7988 576086, or visit our{' '}
-              <Link href={`${SITE}/contact`} className={heroLinkClass}>
-                Contact page
-              </Link>{' '}
-              to discuss your requirements.
+              Need help improving your DevOps environment? Contact our team to discuss your requirements.
             </p>
+            <HeroContactButton />
           </div>
         </div>
       </section>
@@ -554,6 +548,8 @@ export default function DevOpsServicesPage() {
         </div>
       </section>
 
+      <DataProtection />
+
       {/* FAQs — native <details> so every answer is in the server-rendered HTML */}
       <section className="bg-background py-16 md:py-24">
         <div className={WIDE}>
@@ -567,7 +563,7 @@ export default function DevOpsServicesPage() {
               >
                 <summary className="flex cursor-pointer list-none items-start justify-between gap-4 p-5 md:p-6 [&::-webkit-details-marker]:hidden">
                   <h3 className="font-heading text-lg md:text-xl font-semibold text-primary">
-                    {f.number} {f.question}
+                    {`${f.number} ${f.question}`}
                   </h3>
                   <ChevronDown
                     className="mt-1 h-5 w-5 shrink-0 text-accent transition-transform group-open:rotate-180"
@@ -586,6 +582,8 @@ export default function DevOpsServicesPage() {
           </div>
         </div>
       </section>
+
+      <ClosingContact />
     </main>
   );
 }

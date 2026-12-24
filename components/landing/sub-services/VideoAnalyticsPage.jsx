@@ -6,6 +6,13 @@
 // Links: only the URLs from the brief, on the anchor texts supplied.
 import Link from 'next/link';
 import { ChevronDown } from 'lucide-react';
+import {
+  ClosingContact,
+  DataProtection,
+  HeroContactButton,
+  ServiceBreadcrumb,
+  Technologies,
+} from './ServicePageLayout';
 
 export const VIDEO_ANALYTICS_SLUG = 'video-analytics';
 export const VIDEO_ANALYTICS_META_TITLE = 'Video Analytics Services UK | Clickmasters';
@@ -134,7 +141,7 @@ const services = [
       {
         p: [
           'Development can include capabilities such as ',
-          { text: 'computer vision development', href: `${SITE}/nlp-computer-vision/computer-vision` },
+          { text: 'Computer Vision Development', href: `${SITE}/nlp-computer-vision/computer-vision` },
           ' and:',
         ],
       },
@@ -207,7 +214,7 @@ const services = [
       {
         p: [
           'Video preparation and enhancement requirements can also be addressed through ',
-          { text: 'image processing services', href: `${SITE}/nlp-computer-vision/image-processing` },
+          { text: 'Image Processing Services', href: `${SITE}/nlp-computer-vision/image-processing` },
           ', where suitable for the project.',
         ],
       },
@@ -311,7 +318,7 @@ const reasons = [
     text: [
       [
         'Video analytics involves more than selecting an AI model. We consider video processing, data handling, application logic, APIs, user interfaces and deployment requirements as connected parts of the solution. Our wider ',
-        { text: 'machine learning services', href: `${SITE}/machine-learning-ml` },
+        { text: 'Machine Learning Services', href: `${SITE}/machine-learning-ml` },
         ' support projects that require models to be developed or adapted for specific tasks.',
       ],
     ],
@@ -430,6 +437,8 @@ const heroGradient = {
 export default function VideoAnalyticsPage() {
   return (
     <main className="min-h-screen bg-background pt-18 relative overflow-x-clip">
+      <ServiceBreadcrumb path="/nlp-computer-vision/video-analytics" />
+
       {/* Hero */}
       <section className="relative overflow-hidden py-20 md:py-28" style={heroGradient}>
         <div
@@ -463,11 +472,7 @@ export default function VideoAnalyticsPage() {
             <p className="mt-8 font-body text-lg leading-8 text-white">
               Discuss your video analytics project with Clickmasters.
             </p>
-            <p className="mt-3 font-body text-lg leading-8 text-white/90">
-              Email: sales@clickmasterssoftwaredevelopmentcompany.co.uk
-              <br />
-              Phone: +44 7988 576086
-            </p>
+            <HeroContactButton />
           </div>
         </div>
       </section>
@@ -526,6 +531,8 @@ export default function VideoAnalyticsPage() {
         </div>
       </section>
 
+      <Technologies items={['Python', 'OpenCV', 'YOLO', 'PyTorch', 'Docker']} />
+
       {/* Why Choose */}
       <section className="bg-background py-16 md:py-24">
         <div className={WIDE}>
@@ -573,24 +580,7 @@ export default function VideoAnalyticsPage() {
         </div>
       </section>
 
-      {/* Project experience */}
-      <section className="bg-background py-16 md:py-24">
-        <div className={WIDE}>
-          <H2>Video Analytics Project Experience</H2>
-          <article className="mt-10 max-w-5xl rounded-3xl border border-slate-200 bg-white p-7 md:p-9 shadow-sm">
-            <p className="font-body text-base md:text-lg leading-7 text-slate-600">
-              We only publish case studies when the project details and outcomes can be supported by verified
-              information. We do not currently have a verified, directly relevant video analytics case study approved
-              for publication.
-            </p>
-            <p className={cardText}>
-              For this reason, we have not presented an unrelated software or AI project as a completed video analytics
-              deployment. If you are planning a project, we can discuss the requirements, available video data,
-              technical feasibility and the evidence needed to evaluate a proposed solution.
-            </p>
-          </article>
-        </div>
-      </section>
+      <DataProtection />
 
       {/* FAQs — native <details> so every answer is in the server-rendered HTML */}
       <section className="bg-surface py-16 md:py-24">
@@ -605,7 +595,7 @@ export default function VideoAnalyticsPage() {
               >
                 <summary className="flex cursor-pointer list-none items-start justify-between gap-4 p-5 md:p-6 [&::-webkit-details-marker]:hidden">
                   <h3 className="font-heading text-lg md:text-xl font-semibold text-primary">
-                    {f.number} {f.question}
+                    {`${f.number} ${f.question}`}
                   </h3>
                   <ChevronDown
                     className="mt-1 h-5 w-5 shrink-0 text-accent transition-transform group-open:rotate-180"
@@ -624,6 +614,8 @@ export default function VideoAnalyticsPage() {
           </div>
         </div>
       </section>
+
+      <ClosingContact />
     </main>
   );
 }

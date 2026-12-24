@@ -6,6 +6,7 @@
 // Links: only the URLs from the brief, on the anchor texts supplied.
 import Link from 'next/link';
 import { ChevronDown } from 'lucide-react';
+import { ClosingContact, DataProtection, HeroContactButton, ServiceBreadcrumb } from './ServicePageLayout';
 
 export const BUSINESS_INTELLIGENCE_SLUG = 'business-intelligence';
 export const BUSINESS_INTELLIGENCE_META_TITLE = 'Business Intelligence Services UK | Clickmasters';
@@ -15,7 +16,6 @@ export const BUSINESS_INTELLIGENCE_META_DESCRIPTION =
 const SITE = 'https://clickmasterssoftwaredevelopmentcompany.co.uk';
 
 const linkClass = 'text-primary underline decoration-accent/50 underline-offset-4 hover:text-accent transition-colors';
-const heroLinkClass = 'text-white underline decoration-accent underline-offset-4 hover:text-accent transition-colors';
 
 // Rich text: an array of plain strings and { text, href } link segments.
 function Rich({ parts, className = linkClass }) {
@@ -383,6 +383,8 @@ const heroGradient = {
 export default function BusinessIntelligencePage() {
   return (
     <main className="min-h-screen bg-background pt-18 relative overflow-x-clip">
+      <ServiceBreadcrumb path="/data-services/business-intelligence" />
+
       {/* Hero */}
       <section className="relative overflow-hidden py-20 md:py-28" style={heroGradient}>
         <div
@@ -413,12 +415,9 @@ export default function BusinessIntelligencePage() {
               to access, understand and use.
             </p>
             <p className="mt-8 font-body text-lg leading-8 text-white">
-              Discuss your business intelligence requirements:{' '}
-              <Link href={`${SITE}/contact`} className={heroLinkClass}>
-                Contact Clickmasters
-              </Link>
-              .
+              Discuss your business intelligence requirements:
             </p>
+            <HeroContactButton />
           </div>
         </div>
       </section>
@@ -436,11 +435,8 @@ export default function BusinessIntelligencePage() {
               We bring software development and data capabilities together to help businesses address practical
               reporting and information challenges. Our approach starts with understanding how your organisation uses
               data, which decisions it needs to support and what is preventing teams from getting reliable answers.
-              Explore our wider{' '}
-              <Link href={`${SITE}/data-services`} className={linkClass}>
-                Data Services
-              </Link>{' '}
-              to understand how our data capabilities support business intelligence projects.
+              Explore our wider Data Services to understand how our data capabilities support business intelligence
+              projects.
             </P>
           </div>
         </div>
@@ -545,6 +541,8 @@ export default function BusinessIntelligencePage() {
         </div>
       </section>
 
+      <DataProtection />
+
       {/* FAQs — native <details> so every answer is in the server-rendered HTML */}
       <section className="bg-surface py-16 md:py-24">
         <div className={WIDE}>
@@ -558,7 +556,7 @@ export default function BusinessIntelligencePage() {
               >
                 <summary className="flex cursor-pointer list-none items-start justify-between gap-4 p-5 md:p-6 [&::-webkit-details-marker]:hidden">
                   <h3 className="font-heading text-lg md:text-xl font-semibold text-primary">
-                    {f.number} {f.question}
+                    {`${f.number} ${f.question}`}
                   </h3>
                   <ChevronDown
                     className="mt-1 h-5 w-5 shrink-0 text-accent transition-transform group-open:rotate-180"
@@ -577,6 +575,8 @@ export default function BusinessIntelligencePage() {
           </div>
         </div>
       </section>
+
+      <ClosingContact />
     </main>
   );
 }

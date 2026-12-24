@@ -6,9 +6,9 @@
 import Link from 'next/link';
 import { ChevronDown, ChevronRight } from 'lucide-react';
 
-export const TESTING_QA_META_TITLE = 'Software Testing and QA Services UK | ClickMasters';
+export const TESTING_QA_META_TITLE = 'Software Testing and QA Services UK | Clickmasters';
 export const TESTING_QA_META_DESCRIPTION =
-  'ClickMasters provides software testing and QA services in UK, including manual, automated, API, performance and mobile testing.';
+  'Clickmasters provides software testing and QA services in the UK, including manual, automated, API, performance and mobile testing.';
 
 // JSON-LD schema, exactly as supplied (Organization / WebSite already come from the root layout).
 export const testingQaSchema = {
@@ -18,9 +18,9 @@ export const testingQaSchema = {
       '@type': 'WebPage',
       '@id': 'https://clickmasterssoftwaredevelopmentcompany.co.uk/testing-and-qa#webpage',
       url: 'https://clickmasterssoftwaredevelopmentcompany.co.uk/testing-and-qa',
-      name: 'Software Testing and QA Services UK | ClickMasters',
+      name: 'Software Testing and QA Services UK | Clickmasters',
       description:
-        'ClickMasters provides software testing and QA services in UK, including manual, automated, API, performance and mobile testing.',
+        'Clickmasters provides software testing and QA services in the UK, including manual, automated, API, performance and mobile testing.',
       isPartOf: { '@id': 'https://clickmasterssoftwaredevelopmentcompany.co.uk/#website' },
       about: { '@id': 'https://clickmasterssoftwaredevelopmentcompany.co.uk/testing-and-qa#service' },
       inLanguage: 'en-GB',
@@ -32,7 +32,7 @@ export const testingQaSchema = {
       serviceType: 'Software Testing and QA Services',
       url: 'https://clickmasterssoftwaredevelopmentcompany.co.uk/testing-and-qa',
       description:
-        'ClickMasters provides software testing and QA services in UK, including manual, automated, API, performance and mobile testing.',
+        'Clickmasters provides software testing and QA services in the UK, including manual, automated, API, performance and mobile testing.',
       provider: { '@id': 'https://clickmasterssoftwaredevelopmentcompany.co.uk/#organization' },
       areaServed: { '@type': 'Country', name: 'United Kingdom' },
       hasOfferCatalog: {
@@ -115,10 +115,10 @@ export const testingQaSchema = {
         },
         {
           '@type': 'Question',
-          name: 'Which testing tools does ClickMasters use?',
+          name: 'Which testing tools does Clickmasters use?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: "The tools listed for ClickMasters' testing services include Selenium, Cypress and Playwright. The most suitable option depends on the application, existing setup and type of automated testing required.",
+            text: "The tools listed for Clickmasters' testing services include Selenium, Cypress and Playwright. The most suitable option depends on the application, existing setup and type of automated testing required.",
           },
         },
         {
@@ -163,12 +163,21 @@ const services = [
       'Checking how the application responds to incorrect or unexpected input.',
       'Recording defects for review and correction.',
     ],
+    outro: [
+      <>
+        For dedicated QA support, explore our{' '}
+        <Link href="/testing-and-qa/qa-software-testing" className={linkClass}>
+          qa software testing services
+        </Link>
+        .
+      </>,
+    ],
   },
   {
     title: 'Automated Software Testing',
     intro: [
       'Automated testing uses test scripts and frameworks to run checks repeatedly. It is useful for applications that receive regular updates or need the same checks performed during development.',
-      'ClickMasters works with Selenium, Cypress and Playwright.',
+      'Clickmasters works with Selenium, Cypress and Playwright.',
     ],
     lead: 'Automated testing can include:',
     items: [
@@ -178,7 +187,16 @@ const services = [
       'Integrating automated tests into CI/CD pipelines.',
       'Running agreed checks as part of the development and release process.',
     ],
-    outro: ['The right framework depends on your application, existing technology and testing requirements.'],
+    outro: [
+      'The right framework depends on your application, existing technology and testing requirements.',
+      <>
+        For further details, explore our{' '}
+        <Link href="/testing-and-qa/automated-testing" className={linkClass}>
+          automation testing services
+        </Link>
+        .
+      </>,
+    ],
   },
   {
     title: 'Functional and Regression Testing',
@@ -226,7 +244,16 @@ const services = [
       'Identifying slow responses and performance bottlenecks.',
       'Reviewing how key application functions behave during testing.',
     ],
-    outro: ['The scope and test conditions are agreed around your application and expected usage.'],
+    outro: [
+      'The scope and test conditions are agreed around your application and expected usage.',
+      <>
+        For more information, see our{' '}
+        <Link href="/testing-and-qa/performance-testing" className={linkClass}>
+          performance testing services
+        </Link>
+        .
+      </>,
+    ],
   },
   {
     title: 'Mobile and Cross-Platform Testing',
@@ -236,7 +263,7 @@ const services = [
         We test mobile applications across iOS, Android, multiple devices and browsers. This can support projects
         involving{' '}
         <Link href="/mobile-development/mobile-app-development" className={linkClass}>
-          Mobile App Development Services
+          mobile app development services
         </Link>
         .
       </>,
@@ -294,7 +321,16 @@ const services = [
       'Continuous testing within CI/CD workflows.',
       'Ongoing regression checks based on agreed requirements.',
     ],
-    outro: ['The engagement is planned around your development process, workload and testing needs.'],
+    outro: [
+      'The engagement is planned around your development process, workload and testing needs.',
+      <>
+        If defects are already affecting your application, see our{' '}
+        <Link href="/testing-and-qa/bug-fixing" className={linkClass}>
+          bug fixing services
+        </Link>
+        .
+      </>,
+    ],
   },
 ];
 
@@ -321,7 +357,11 @@ const reasons = [
   },
   {
     title: 'A Practical Focus on Software Quality',
-    text: 'Our aim is to help you understand how your application behaves, where problems exist and what needs attention before release. ClickMasters works with Selenium, Cypress and Playwright, including integrating automated tests into CI/CD pipelines.',
+    text: 'Our aim is to help you understand how your application behaves, where problems exist and what needs attention before release. We do not promise software will be completely free of defects.',
+  },
+  {
+    title: 'Clear Software Ownership',
+    text: 'You own the software we build for you.',
   },
 ];
 
@@ -332,7 +372,7 @@ const processSteps = [
   },
   {
     title: '2. Agree on the Testing Scope',
-    text: 'We identify the relevant testing types, application areas, platforms and environments. The scope, priorities and responsibilities are agreed before testing begins. We do not promise software will be completely free of defects.',
+    text: 'We identify the relevant testing types, application areas, platforms and environments. The scope, priorities and responsibilities are agreed before testing begins.',
   },
   {
     title: '3. Prepare the Tests',
@@ -379,9 +419,9 @@ const faqs = [
       'Yes. QA support can be arranged for existing applications as well as new development projects. The first step is to understand the application, its current issues and the areas that need testing.',
   },
   {
-    question: '6. Which testing tools does ClickMasters use?',
+    question: '6. Which testing tools does Clickmasters use?',
     answer:
-      "The tools listed for ClickMasters' testing services include Selenium, Cypress and Playwright. The most suitable option depends on the application, existing setup and type of automated testing required.",
+      "The tools listed for Clickmasters' testing services include Selenium, Cypress and Playwright. The most suitable option depends on the application, existing setup and type of automated testing required.",
   },
   {
     question: '7. Do you provide mobile application and API testing?',
@@ -471,7 +511,7 @@ export default function TestingQaPage() {
               also cause problems with features that previously worked.
             </p>
             <p className="mt-5 font-body text-lg leading-8 text-white/80">
-              ClickMasters provides software testing and QA services for UK businesses. Through its QA and testing
+              Clickmasters provides software testing and QA services for UK businesses. Through its QA and testing
               operation, T-Tech Solutions, we help teams check software, find defects and improve the quality of their
               applications before and after release.
             </p>
@@ -484,7 +524,7 @@ export default function TestingQaPage() {
               we can help you check that your software works as expected.
             </p>
             <p className="mt-8 font-body text-lg leading-8 text-white">
-              Planning a software release or needing extra QA support? Arrange a paid discovery call with ClickMasters to
+              Planning a software release or needing extra QA support? Arrange a paid discovery call with Clickmasters to
               discuss your application and testing requirements.
             </p>
           </div>
@@ -495,13 +535,13 @@ export default function TestingQaPage() {
       <section className="bg-background py-16 md:py-24">
         <div className={WIDE}>
           <div className="max-w-5xl">
-            <H2>About ClickMasters Software Development Company</H2>
+            <H2>About Clickmasters Software Development Company</H2>
             <P>
-              ClickMasters is a London-based software development company supporting businesses across the UK. We
+              Clickmasters is a software development company supporting businesses across the UK. We
               develop and support digital solutions, including custom software, web applications, mobile applications
               and integrated systems. Learn more about our{' '}
               <Link href="/software-development" className={linkClass}>
-                Software Development Services
+                software development services
               </Link>
               .
             </P>
@@ -510,7 +550,7 @@ export default function TestingQaPage() {
               development and release. We focus on finding issues that could affect how an application works, how
               systems communicate and how users complete important tasks.
             </P>
-            <P>Across the company, ClickMasters has:</P>
+            <P>Across the company, Clickmasters has:</P>
             <ul className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
               {stats.map((s) => (
                 <li
@@ -571,7 +611,7 @@ export default function TestingQaPage() {
       {/* Why Choose */}
       <section className="bg-background py-16 md:py-24">
         <div className={WIDE}>
-          <H2>Why Choose ClickMasters?</H2>
+          <H2>Why Choose Clickmasters?</H2>
           <div className="mt-10 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
             {reasons.map((r) => (
               <div key={r.title} className="rounded-2xl border border-slate-200 bg-white p-7 shadow-sm">
@@ -640,15 +680,27 @@ export default function TestingQaPage() {
             Need help checking an application, preparing for a release or improving your existing testing process?
           </p>
           <p className="mx-auto mt-5 max-w-3xl font-body text-lg leading-8 text-white/85">
-            ClickMasters can discuss your requirements and the QA support that may suit your project. Start with a paid
+            Clickmasters can discuss your requirements and the QA support that may suit your project. Start with a paid
             discovery call so we can understand your application, priorities and expected scope.
           </p>
           <div className="mt-8 flex flex-col items-center gap-2 font-body text-white/85 sm:flex-row sm:justify-center sm:gap-8">
             <p>
-              <strong className="text-white">Call:</strong> +44 7988 576086
+              <strong className="text-white">Call:</strong>{' '}
+              <a
+                href="tel:+447988576086"
+                className="underline decoration-white/50 underline-offset-4 hover:decoration-white transition-colors"
+              >
+                +44 7988 576086
+              </a>
             </p>
             <p>
-              <strong className="text-white">Email:</strong> sales@clickmasterssoftwaredevelopmentcompany.co.uk
+              <strong className="text-white">Email:</strong>{' '}
+              <a
+                href="mailto:sales@clickmasterssoftwaredevelopmentcompany.co.uk"
+                className="break-all underline decoration-white/50 underline-offset-4 hover:decoration-white transition-colors"
+              >
+                sales@clickmasterssoftwaredevelopmentcompany.co.uk
+              </a>
             </p>
           </div>
           <Link

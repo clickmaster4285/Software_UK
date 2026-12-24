@@ -5,6 +5,7 @@
 // Links: only the URLs from the brief, each on the text named in the brief.
 import Link from 'next/link';
 import { ChevronDown, ChevronRight } from 'lucide-react';
+import ServiceHubLinks from '@/components/landing/ServiceHubLinks';
 
 export const ML_META_TITLE = 'Machine Learning Development Services UK | ClickMasters';
 export const ML_META_DESCRIPTION =
@@ -247,10 +248,7 @@ const services = [
       <>
         We use measures that suit the task. These may include precision, recall, F1 score, accuracy or forecasting
         error. A high score alone does not prove that a model will be useful in your business. See our{' '}
-        <Link href="/machine-learning-ml/model-training-optimization" className={linkClass}>
-          Model Training and Optimisation Services
-        </Link>
-        .
+        Model Training and Optimisation Services.
       </>,
     ],
   },
@@ -540,6 +538,8 @@ export default function MachineLearningPage() {
           </div>
         </div>
       </section>
+
+      <ServiceHubLinks parentPath="/machine-learning-ml" />
 
       {/* Why Choose ClickMasters */}
       <section className="bg-background py-16 md:py-24">
