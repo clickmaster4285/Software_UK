@@ -5,6 +5,7 @@
 // Links: only the URLs from the brief, each on the text named in the brief.
 import Link from 'next/link';
 import { ChevronDown, ChevronRight } from 'lucide-react';
+import ServiceHubLinks from '@/components/landing/ServiceHubLinks';
 
 export const CLOUD_DEVOPS_META_TITLE = 'Cloud DevOps Services UK | ClickMasters';
 export const CLOUD_DEVOPS_META_DESCRIPTION =
@@ -558,6 +559,8 @@ export default function CloudDevopsPage() {
           </div>
         </div>
       </section>
+
+      <ServiceHubLinks parentPath="/cloud-and-devops" />
 
       {/* Why Choose ClickMasters */}
       <section className="bg-background py-16 md:py-24">

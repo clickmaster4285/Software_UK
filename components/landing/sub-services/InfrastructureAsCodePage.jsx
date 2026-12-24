@@ -6,6 +6,7 @@
 // Links: only the URLs from the brief, on the anchor texts supplied.
 import Link from 'next/link';
 import { ChevronDown } from 'lucide-react';
+import { ClosingContact, DataProtection, HeroContactButton, ServiceBreadcrumb } from './ServicePageLayout';
 
 export const INFRASTRUCTURE_AS_CODE_SLUG = 'infrastructure-as-code';
 export const INFRASTRUCTURE_AS_CODE_META_TITLE = 'Infrastructure as Code Services UK | Clickmasters';
@@ -15,7 +16,6 @@ export const INFRASTRUCTURE_AS_CODE_META_DESCRIPTION =
 const SITE = 'https://clickmasterssoftwaredevelopmentcompany.co.uk';
 
 const linkClass = 'text-primary underline decoration-accent/50 underline-offset-4 hover:text-accent transition-colors';
-const heroLinkClass = 'text-white underline decoration-accent underline-offset-4 hover:text-accent transition-colors';
 
 // Rich text: an array of plain strings and { text, href } link segments.
 function Rich({ parts, className = linkClass }) {
@@ -143,14 +143,12 @@ const services = [
     blocks: [
       'Drift means your live infrastructure no longer matches your code, often because someone changed something manually.',
       [
-        'We run Terraform checks, review plans before changes, and help connect infrastructure checks to tools like GitHub Actions, GitLab CI or Jenkins. For wider delivery help, see our ',
-        { text: 'Cloud and DevOps', href: `${SITE}/cloud-and-devops` },
-        ' services, our ',
+        'We run Terraform checks, review plans before changes, and help connect infrastructure checks to tools like GitHub Actions, GitLab CI or Jenkins. For wider delivery help, see our Cloud and DevOps services, our ',
         { text: 'DevOps Services', href: `${SITE}/cloud-and-devops/devops-services` },
         ', ',
         { text: 'CI/CD Pipeline Setup', href: `${SITE}/cloud-and-devops/cicd-pipeline-setup` },
         ' and ',
-        { text: 'Containerization', href: `${SITE}/cloud-and-devops/containerization` },
+        { text: 'Containerisation', href: `${SITE}/cloud-and-devops/containerization` },
         ' services.',
       ],
     ],
@@ -245,6 +243,8 @@ const heroGradient = {
 export default function InfrastructureAsCodePage() {
   return (
     <main className="min-h-screen bg-background pt-18 relative overflow-x-clip">
+      <ServiceBreadcrumb path="/cloud-and-devops/infrastructure-as-code" />
+
       {/* Hero */}
       <section className="relative overflow-hidden py-20 md:py-28" style={heroGradient}>
         <div
@@ -274,11 +274,9 @@ export default function InfrastructureAsCodePage() {
               review changes, and repeat deployments safely.
             </p>
             <p className="mt-8 font-body text-lg leading-8 text-white">
-              Discuss your requirements with Clickmasters:{' '}
-              <Link href={`${SITE}/contact`} className={heroLinkClass}>
-                Contact Clickmasters
-              </Link>
+              Discuss your requirements with Clickmasters:
             </p>
+            <HeroContactButton />
           </div>
         </div>
       </section>
@@ -381,6 +379,8 @@ export default function InfrastructureAsCodePage() {
         </div>
       </section>
 
+      <DataProtection />
+
       {/* FAQs — native <details> so every answer is in the server-rendered HTML */}
       <section className="bg-background py-16 md:py-24">
         <div className={WIDE}>
@@ -394,7 +394,7 @@ export default function InfrastructureAsCodePage() {
               >
                 <summary className="flex cursor-pointer list-none items-start justify-between gap-4 p-5 md:p-6 [&::-webkit-details-marker]:hidden">
                   <h3 className="font-heading text-lg md:text-xl font-semibold text-primary">
-                    {f.number} {f.question}
+                    {`${f.number} ${f.question}`}
                   </h3>
                   <ChevronDown
                     className="mt-1 h-5 w-5 shrink-0 text-accent transition-transform group-open:rotate-180"
@@ -414,20 +414,12 @@ export default function InfrastructureAsCodePage() {
         </div>
       </section>
 
-      {/* Closing CTA */}
-      <section className="relative overflow-hidden py-16 md:py-24" style={heroGradient}>
-        <div className={`${WIDE} relative`}>
-          <div className="max-w-4xl">
-            <h2 className="font-heading text-3xl md:text-4xl font-bold tracking-tight text-white">
-              Discuss Your Infrastructure as Code Project
-            </h2>
-            <p className="mt-5 font-body text-lg leading-8 text-white/80">
-              Tell us about your cloud infrastructure and manual setup problems. We will assess whether Infrastructure
-              as Code is right for you and explain the next step clearly.
-            </p>
-          </div>
-        </div>
-      </section>
+      <ClosingContact heading="Discuss Your Infrastructure as Code Project">
+        <p>
+          Tell us about your cloud infrastructure and manual setup problems. We will assess whether Infrastructure
+          as Code is right for you and explain the next step clearly.
+        </p>
+      </ClosingContact>
     </main>
   );
 }

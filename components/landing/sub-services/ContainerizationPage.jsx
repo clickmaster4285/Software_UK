@@ -6,6 +6,13 @@
 // Links: only the URLs from the brief, on the anchor texts supplied.
 import Link from 'next/link';
 import { ChevronDown } from 'lucide-react';
+import {
+  ClosingContact,
+  DataProtection,
+  HeroContactButton,
+  ServiceBreadcrumb,
+  Technologies,
+} from './ServicePageLayout';
 
 export const CONTAINERIZATION_SLUG = 'containerization';
 export const CONTAINERIZATION_META_TITLE = 'App Containerisation Services UK | Clickmasters';
@@ -15,7 +22,6 @@ export const CONTAINERIZATION_META_DESCRIPTION =
 const SITE = 'https://clickmasterssoftwaredevelopmentcompany.co.uk';
 
 const linkClass = 'text-primary underline decoration-accent/50 underline-offset-4 hover:text-accent transition-colors';
-const heroLinkClass = 'text-white underline decoration-accent underline-offset-4 hover:text-accent transition-colors';
 
 // Rich text: an array of plain strings and { text, href } link segments.
 function Rich({ parts, className = linkClass }) {
@@ -128,11 +134,7 @@ const services = [
     blocks: [
       'Moving to containers is more than building an image. The new environment must support your app settings, network, storage and security.',
       'We prepare images for the chosen platform, set up environment settings, and test the app before it goes live. For data that must stay saved, we plan storage carefully. In many cases, a managed database is better than running the database inside a container.',
-      [
-        'We can assess AWS, Microsoft Azure and Google Cloud. The right choice depends on your workload and how much platform management your team wants. Explore our ',
-        { text: 'Cloud and DevOps', href: `${SITE}/cloud-and-devops` },
-        ' services for related help.',
-      ],
+      'We can assess AWS, Microsoft Azure and Google Cloud. The right choice depends on your workload and how much platform management your team wants. Explore our Cloud and DevOps services for related help.',
       'For UK businesses, we also consider UK GDPR, UK cloud regions, where data is stored, backup and monitoring.',
     ],
   },
@@ -280,6 +282,8 @@ const heroGradient = {
 export default function ContainerizationPage() {
   return (
     <main className="min-h-screen bg-background pt-18 relative overflow-x-clip">
+      <ServiceBreadcrumb path="/cloud-and-devops/containerization" />
+
       {/* Hero */}
       <section className="relative overflow-hidden py-20 md:py-28" style={heroGradient}>
         <div
@@ -309,11 +313,9 @@ export default function ContainerizationPage() {
               and deployment.
             </p>
             <p className="mt-8 font-body text-lg leading-8 text-white">
-              Discuss your application requirements with Clickmasters:{' '}
-              <Link href={`${SITE}/contact`} className={heroLinkClass}>
-                Contact Clickmasters
-              </Link>
+              Discuss your application requirements with Clickmasters:
             </p>
+            <HeroContactButton />
           </div>
         </div>
       </section>
@@ -343,7 +345,7 @@ export default function ContainerizationPage() {
               ))}
             </ul>
             <P>
-              We work with Docker, Kubernetes and major cloud platforms. We choose the tools based on what your app
+              We work with Docker and major cloud platforms. We choose the tools based on what your app
               needs, not to add extra complexity.
             </P>
           </div>
@@ -391,6 +393,8 @@ export default function ContainerizationPage() {
         </div>
       </section>
 
+      <Technologies items={['Docker']} />
+
       {/* Why Choose */}
       <section className="bg-surface py-16 md:py-24">
         <div className={WIDE}>
@@ -434,6 +438,8 @@ export default function ContainerizationPage() {
         </div>
       </section>
 
+      <DataProtection />
+
       {/* FAQs — native <details> so every answer is in the server-rendered HTML */}
       <section className="bg-surface py-16 md:py-24">
         <div className={WIDE}>
@@ -447,7 +453,7 @@ export default function ContainerizationPage() {
               >
                 <summary className="flex cursor-pointer list-none items-start justify-between gap-4 p-5 md:p-6 [&::-webkit-details-marker]:hidden">
                   <h3 className="font-heading text-lg md:text-xl font-semibold text-primary">
-                    {f.number} {f.question}
+                    {`${f.number} ${f.question}`}
                   </h3>
                   <ChevronDown
                     className="mt-1 h-5 w-5 shrink-0 text-accent transition-transform group-open:rotate-180"
@@ -467,20 +473,12 @@ export default function ContainerizationPage() {
         </div>
       </section>
 
-      {/* Closing CTA */}
-      <section className="relative overflow-hidden py-16 md:py-24" style={heroGradient}>
-        <div className={`${WIDE} relative`}>
-          <div className="max-w-4xl">
-            <h2 className="font-heading text-3xl md:text-4xl font-bold tracking-tight text-white">
-              Discuss Your Containerisation Project
-            </h2>
-            <p className="mt-5 font-body text-lg leading-8 text-white/80">
-              Tell us about your application and deployment problems. We will assess whether containerisation is
-              right for you and explain the next step clearly.
-            </p>
-          </div>
-        </div>
-      </section>
+      <ClosingContact heading="Discuss Your Containerisation Project">
+        <p>
+          Tell us about your application and deployment problems. We will assess whether containerisation is
+          right for you and explain the next step clearly.
+        </p>
+      </ClosingContact>
     </main>
   );
 }

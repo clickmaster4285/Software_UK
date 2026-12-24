@@ -6,6 +6,13 @@
 // Links: only the URLs from the brief, on the anchor texts supplied.
 import Link from 'next/link';
 import { ChevronDown } from 'lucide-react';
+import {
+  ClosingContact,
+  DataProtection,
+  HeroContactButton,
+  ServiceBreadcrumb,
+  Technologies,
+} from './ServicePageLayout';
 
 export const PREDICTIVE_ANALYTICS_SLUG = 'predictive-analytics';
 export const PREDICTIVE_ANALYTICS_META_TITLE = 'Predictive Analytics Services UK | Clickmasters';
@@ -65,7 +72,7 @@ export const predictiveAnalyticsFaqs = [
     number: '5.',
     question: 'Which technologies are used for predictive analytics?',
     answer: [
-      'The technology depends on the project. Predictive analytics commonly uses Python, SQL, statistical modelling and machine learning methods such as regression, classification and time-series forecasting. The final technology choices should suit the available data, existing infrastructure and deployment requirements.',
+      'The technology depends on the project. Predictive analytics commonly uses Python, Pandas, NumPy, Scikit-learn, statistical modelling and machine learning methods such as regression, classification and time-series forecasting. The final technology choices should suit the available data, existing infrastructure and deployment requirements.',
     ],
   },
   {
@@ -154,7 +161,7 @@ const services = [
       [
         'Where a business also needs to suggest relevant products or content, predictive customer insights may complement dedicated ',
         {
-          text: 'recommendation system development',
+          text: 'Recommendation System Development',
           href: `${SITE}/machine-learning-ml/recommendation-systems`,
         },
         '.',
@@ -339,7 +346,7 @@ const processSteps = [
       [
         'We select performance measures suited to the prediction task, investigate errors and check for issues such as overfitting and data leakage. We refine the model where needed and explain its limitations before deployment. Where further model development is required, this may include relevant ',
         {
-          text: 'model training and optimisation',
+          text: 'Model Training and Optimisation',
           href: `${SITE}/machine-learning-ml/model-training-optimization`,
         },
         ' work.',
@@ -409,6 +416,8 @@ const heroGradient = {
 export default function PredictiveAnalyticsPage() {
   return (
     <main className="min-h-screen bg-background pt-18 relative overflow-x-clip">
+      <ServiceBreadcrumb path="/machine-learning-ml/predictive-analytics" />
+
       {/* Hero */}
       <section className="relative overflow-hidden py-20 md:py-28" style={heroGradient}>
         <div
@@ -441,10 +450,7 @@ export default function PredictiveAnalyticsPage() {
             <p className="mt-8 font-body text-lg leading-8 text-white">
               Discuss your predictive analytics project with Clickmasters.
             </p>
-            <p className="mt-3 font-body text-lg leading-8 text-white">
-              Contact: sales@clickmasterssoftwaredevelopmentcompany.co.uk
-            </p>
-            <p className="mt-1 font-body text-lg leading-8 text-white">Phone: +44 7988 576086</p>
+            <HeroContactButton />
           </div>
         </div>
       </section>
@@ -461,11 +467,8 @@ export default function PredictiveAnalyticsPage() {
             <P>
               We help UK businesses develop software and AI solutions around their operational needs. Our work combines
               business understanding, technical development and practical implementation to create systems that support
-              real business requirements. Predictive analytics is part of our wider{' '}
-              <Link href={`${SITE}/machine-learning-ml`} className={linkClass}>
-                machine learning development services
-              </Link>
-              .
+              real business requirements. Predictive analytics is part of our wider machine learning development
+              services.
             </P>
             <P>
               For predictive analytics projects, this means understanding what you need to predict, assessing whether
@@ -513,6 +516,8 @@ export default function PredictiveAnalyticsPage() {
           </div>
         </div>
       </section>
+
+      <Technologies items={['Python', 'Pandas', 'NumPy', 'Scikit-learn']} />
 
       {/* Why Choose */}
       <section className="bg-background py-16 md:py-24">
@@ -565,28 +570,7 @@ export default function PredictiveAnalyticsPage() {
         </div>
       </section>
 
-      {/* Project experience */}
-      <section className="bg-background py-16 md:py-24">
-        <div className={WIDE}>
-          <H2>Predictive Analytics Project Experience</H2>
-          <div className="mt-10 max-w-5xl rounded-3xl border border-slate-200 bg-white p-7 md:p-9 shadow-sm">
-            <p className="font-body text-base md:text-lg leading-7 text-slate-600">
-              Predictive analytics requires evidence that connects a technical solution to a real business problem. We
-              believe project examples should explain the challenge, development work and outcomes accurately.
-            </p>
-            <p className={cardText}>
-              Our wider experience includes software and AI development projects. However, the information currently
-              available for this page does not establish a completed predictive analytics project with verified
-              forecasting or prediction results. We will not present unrelated AI projects as predictive analytics case
-              studies or invent client outcomes.
-            </p>
-            <p className={cardText}>
-              If you have an existing forecasting, predictive modelling or machine learning project, we can discuss its
-              objectives, data requirements and implementation needs during the discovery phase.
-            </p>
-          </div>
-        </div>
-      </section>
+      <DataProtection />
 
       {/* FAQs — native <details> so every answer is in the server-rendered HTML */}
       <section className="bg-surface py-16 md:py-24">
@@ -601,7 +585,7 @@ export default function PredictiveAnalyticsPage() {
               >
                 <summary className="flex cursor-pointer list-none items-start justify-between gap-4 p-5 md:p-6 [&::-webkit-details-marker]:hidden">
                   <h3 className="font-heading text-lg md:text-xl font-semibold text-primary">
-                    {f.number} {f.question}
+                    {`${f.number} ${f.question}`}
                   </h3>
                   <ChevronDown
                     className="mt-1 h-5 w-5 shrink-0 text-accent transition-transform group-open:rotate-180"
@@ -620,6 +604,8 @@ export default function PredictiveAnalyticsPage() {
           </div>
         </div>
       </section>
+
+      <ClosingContact />
     </main>
   );
 }

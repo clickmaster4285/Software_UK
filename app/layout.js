@@ -4,6 +4,7 @@ import "./globals.css";
 import Providers from "@/components/Providers";
 import { ToasterProvider } from "@/components/ToasterProvider";
 import JsonLd from "@/components/JsonLd";
+import OrganizationJsonLd from "@/components/OrganizationJsonLd";
 import ErpPageEdits from "@/components/cms/ErpPageEdits";
 import { organizationSchema, webSiteSchema } from "@/app/metadata-config";
 
@@ -77,7 +78,7 @@ export default function RootLayout({ children }) {
             document.head.appendChild(s);
           }
         `}</Script>
-        <JsonLd schema={organizationSchema()} />
+        <OrganizationJsonLd schema={organizationSchema()} />
         <JsonLd schema={webSiteSchema()} />
         <ToasterProvider />
         {/* Applies visual edits published in the ERP (Page Editing). Renders nothing. */}

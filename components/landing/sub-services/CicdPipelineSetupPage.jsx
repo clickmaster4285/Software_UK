@@ -6,6 +6,7 @@
 // Links: only the URLs from the brief, on the anchor texts supplied.
 import Link from 'next/link';
 import { ChevronDown } from 'lucide-react';
+import { ClosingContact, DataProtection, HeroContactButton, ServiceBreadcrumb } from './ServicePageLayout';
 
 export const CICD_PIPELINE_SETUP_SLUG = 'cicd-pipeline-setup';
 export const CICD_PIPELINE_SETUP_META_TITLE = 'CI/CD Pipeline Setup Services UK | Clickmasters';
@@ -15,7 +16,6 @@ export const CICD_PIPELINE_SETUP_META_DESCRIPTION =
 const SITE = 'https://clickmasterssoftwaredevelopmentcompany.co.uk';
 
 const linkClass = 'text-primary underline decoration-accent/50 underline-offset-4 hover:text-accent transition-colors';
-const heroLinkClass = 'text-white underline decoration-accent underline-offset-4 hover:text-accent transition-colors';
 
 // Rich text: an array of plain strings and { text, href } link segments.
 function Rich({ parts, className = linkClass }) {
@@ -255,12 +255,10 @@ const services = [
       },
       {
         p: [
-          'The selection of tools depends on your existing environment, application architecture and deployment needs. For related requirements, explore our ',
-          { text: 'Cloud and DevOps', href: `${SITE}/cloud-and-devops` },
-          ' services, ',
+          'The selection of tools depends on your existing environment, application architecture and deployment needs. For related requirements, explore our Cloud and DevOps services, ',
           { text: 'DevOps Services', href: `${SITE}/cloud-and-devops/devops-services` },
           ', ',
-          { text: 'Containerization', href: `${SITE}/cloud-and-devops/containerization` },
+          { text: 'Containerisation', href: `${SITE}/cloud-and-devops/containerization` },
           ' and ',
           { text: 'Infrastructure as Code', href: `${SITE}/cloud-and-devops/infrastructure-as-code` },
           '.',
@@ -389,6 +387,8 @@ const heroGradient = {
 export default function CicdPipelineSetupPage() {
   return (
     <main className="min-h-screen bg-background pt-18 relative overflow-x-clip">
+      <ServiceBreadcrumb path="/cloud-and-devops/cicd-pipeline-setup" />
+
       {/* Hero */}
       <section className="relative overflow-hidden py-20 md:py-28" style={heroGradient}>
         <div
@@ -419,16 +419,8 @@ export default function CicdPipelineSetupPage() {
               Whether you need a new CI/CD pipeline or want to improve an existing setup, we can help you choose a
               suitable approach for your software and team.
             </p>
-            <div className="mt-8 space-y-2 font-body text-lg leading-8 text-white">
-              <p>
-                Discuss your CI/CD requirements:{' '}
-                <Link href={`${SITE}/contact`} className={heroLinkClass}>
-                  Contact Clickmasters
-                </Link>
-              </p>
-              <p>Email: sales@clickmasterssoftwaredevelopmentcompany.co.uk</p>
-              <p>Phone: +44 7988 576086</p>
-            </div>
+            <p className="mt-8 font-body text-lg leading-8 text-white">Discuss your CI/CD requirements:</p>
+            <HeroContactButton />
           </div>
         </div>
       </section>
@@ -529,6 +521,8 @@ export default function CicdPipelineSetupPage() {
         </div>
       </section>
 
+      <DataProtection />
+
       {/* FAQs — native <details> so every answer is in the server-rendered HTML */}
       <section className="bg-background py-16 md:py-24">
         <div className={WIDE}>
@@ -542,7 +536,7 @@ export default function CicdPipelineSetupPage() {
               >
                 <summary className="flex cursor-pointer list-none items-start justify-between gap-4 p-5 md:p-6 [&::-webkit-details-marker]:hidden">
                   <h3 className="font-heading text-lg md:text-xl font-semibold text-primary">
-                    {f.number} {f.question}
+                    {`${f.number} ${f.question}`}
                   </h3>
                   <ChevronDown
                     className="mt-1 h-5 w-5 shrink-0 text-accent transition-transform group-open:rotate-180"
@@ -561,6 +555,8 @@ export default function CicdPipelineSetupPage() {
           </div>
         </div>
       </section>
+
+      <ClosingContact />
     </main>
   );
 }
