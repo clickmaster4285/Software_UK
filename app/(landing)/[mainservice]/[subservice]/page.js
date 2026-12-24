@@ -297,6 +297,12 @@ import QaSoftwareTestingPage, {
   QA_SOFTWARE_TESTING_META_DESCRIPTION,
   qaSoftwareTestingFaqSchemaItems,
 } from '@/components/landing/sub-services/QaSoftwareTestingPage';
+import AutomatedTestingPage, {
+  AUTOMATED_TESTING_SLUG,
+  AUTOMATED_TESTING_META_TITLE,
+  AUTOMATED_TESTING_META_DESCRIPTION,
+  automatedTestingFaqSchemaItems,
+} from '@/components/landing/sub-services/AutomatedTestingPage';
 
 // Sub-services with dedicated, supplied content: SEO title and meta are used
 // verbatim and the FAQPage schema mirrors the page's visible FAQs.
@@ -570,6 +576,12 @@ const DEDICATED_PAGES = {
     description: QA_SOFTWARE_TESTING_META_DESCRIPTION,
     faqs: qaSoftwareTestingFaqSchemaItems,
     Component: QaSoftwareTestingPage,
+  },
+  [AUTOMATED_TESTING_SLUG]: {
+    title: AUTOMATED_TESTING_META_TITLE,
+    description: AUTOMATED_TESTING_META_DESCRIPTION,
+    faqs: automatedTestingFaqSchemaItems,
+    Component: AutomatedTestingPage,
   },
 };
 
