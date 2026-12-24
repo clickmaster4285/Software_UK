@@ -6,6 +6,13 @@
 // Links: only the URLs from the brief, on the anchor texts supplied.
 import Link from 'next/link';
 import { ChevronDown } from 'lucide-react';
+import {
+  ClosingContact,
+  DataProtection,
+  HeroContactButton,
+  ServiceBreadcrumb,
+  Technologies,
+} from './ServicePageLayout';
 
 export const NLP_SLUG = 'nlp';
 export const NLP_META_TITLE = 'Natural Language Processing Services UK | Clickmasters';
@@ -237,9 +244,9 @@ const services = [
 
 const reasons = [
   {
-    title: '10+ Years of Software Development Experience',
+    title: 'Software Development Experience',
     text: [
-      'Clickmasters brings more than 10 years of software development experience, with 200+ projects delivered, 50+ clients served and experience across 12+ industries. This wider engineering experience helps us consider how an NLP solution fits into the software and processes around it.',
+      'Our wider engineering experience helps us consider how an NLP solution fits into the software and processes around it.',
     ],
   },
   {
@@ -294,20 +301,6 @@ const processSteps = [
   },
 ];
 
-const project = {
-  title: 'AI Document Intelligence for a UK Law Firm',
-  challenge:
-    'A law firm needed to reduce the time spent processing large volumes of documents while keeping confidential client data within its own infrastructure.',
-  solution:
-    "Clickmasters delivered an AI document intelligence solution designed around the firm's processing requirements and infrastructure constraints.",
-  outcomes: [
-    'Processing time reduced from 3.2 hours to 42 minutes.',
-    'A 78% reduction in processing time.',
-    'Delivered over a 12-week project.',
-    "No client data left the firm's infrastructure during processing.",
-  ],
-};
-
 // Same content width as the other service pages.
 const WIDE = 'mx-auto max-w-[96vw] lg:max-w-[90vw] px-4 sm:px-6 lg:px-8';
 
@@ -345,6 +338,8 @@ const heroText = 'mt-5 font-body text-lg leading-8 text-white/80';
 export default function NlpPage() {
   return (
     <main className="min-h-screen bg-background pt-18 relative overflow-x-clip">
+      <ServiceBreadcrumb path="/nlp-computer-vision/nlp" />
+
       {/* Hero */}
       <section className="relative overflow-hidden py-20 md:py-28" style={heroGradient}>
         <div
@@ -376,6 +371,7 @@ export default function NlpPage() {
               the latest AI trend.
             </p>
             <p className="mt-8 font-body text-lg leading-8 text-white">Discuss your NLP project with Clickmasters.</p>
+            <HeroContactButton />
           </div>
         </div>
       </section>
@@ -412,15 +408,15 @@ export default function NlpPage() {
             transformer models, large language models (LLMs) or a combination of approaches. For broader predictive and
             data-driven applications, explore our{' '}
             <Link href={`${SITE}/machine-learning-ml`} className={linkClass}>
-              machine learning services
+              Machine Learning Services
             </Link>
             . Where a wider AI project also requires visual analysis or spoken-language processing, we provide related{' '}
             <Link href={`${SITE}/nlp-computer-vision/computer-vision`} className={linkClass}>
-              computer vision services
+              Computer Vision Services
             </Link>{' '}
             and{' '}
             <Link href={`${SITE}/nlp-computer-vision/speech-recognition`} className={linkClass}>
-              Speech Recognition services
+              Speech Recognition Services
             </Link>
             .
           </P>
@@ -448,6 +444,8 @@ export default function NlpPage() {
           </div>
         </div>
       </section>
+
+      <Technologies items={['Python', 'NLTK', 'spaCy', 'Hugging Face Transformers']} />
 
       {/* Why Choose */}
       <section className="bg-background py-16 md:py-24">
@@ -488,34 +486,7 @@ export default function NlpPage() {
         </div>
       </section>
 
-      {/* Project experience */}
-      <section className="bg-background py-16 md:py-24">
-        <div className={WIDE}>
-          <H2>Relevant AI Project Experience</H2>
-          <P className="max-w-5xl">
-            Our verified project experience includes AI and data-intensive software development. The following example
-            demonstrates related document-processing experience; it is not presented as a completed NLP case study.
-          </P>
-          <article className="mt-10 max-w-5xl rounded-3xl border border-slate-200 bg-white p-7 md:p-9 shadow-sm">
-            <h3 className="font-heading text-2xl font-bold text-primary">{project.title}</h3>
-            <p className={cardText}>
-              <strong className="font-semibold text-primary">Challenge:</strong> {project.challenge}
-            </p>
-            <p className={cardText}>
-              <strong className="font-semibold text-primary">Solution:</strong> {project.solution}
-            </p>
-            <p className={cardText}>
-              <strong className="font-semibold text-primary">Verified outcomes:</strong>
-            </p>
-            <Bullets items={project.outcomes} />
-          </article>
-          <P className="max-w-5xl">
-            This project demonstrates our experience building AI solutions for document-heavy workflows where processing
-            time and data handling matter. It should not be taken as a claim that the project used the specific NLP
-            services described on this page.
-          </P>
-        </div>
-      </section>
+      <DataProtection />
 
       {/* FAQs — native <details> so every answer is in the server-rendered HTML */}
       <section className="bg-surface py-16 md:py-24">
@@ -530,7 +501,7 @@ export default function NlpPage() {
               >
                 <summary className="flex cursor-pointer list-none items-start justify-between gap-4 p-5 md:p-6 [&::-webkit-details-marker]:hidden">
                   <h3 className="font-heading text-lg md:text-xl font-semibold text-primary">
-                    {f.number} {f.question}
+                    {`${f.number} ${f.question}`}
                   </h3>
                   <ChevronDown
                     className="mt-1 h-5 w-5 shrink-0 text-accent transition-transform group-open:rotate-180"
@@ -549,6 +520,8 @@ export default function NlpPage() {
           </div>
         </div>
       </section>
+
+      <ClosingContact />
     </main>
   );
 }

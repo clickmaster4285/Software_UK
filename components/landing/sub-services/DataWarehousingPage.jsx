@@ -6,6 +6,7 @@
 // Links: only the URLs from the brief, on the anchor texts supplied.
 import Link from 'next/link';
 import { ChevronDown } from 'lucide-react';
+import { ClosingContact, DataProtection, HeroContactButton, ServiceBreadcrumb } from './ServicePageLayout';
 
 export const DATA_WAREHOUSING_SLUG = 'data-warehousing';
 export const DATA_WAREHOUSING_META_TITLE = 'Data Warehousing Services UK | Clickmasters';
@@ -15,7 +16,6 @@ export const DATA_WAREHOUSING_META_DESCRIPTION =
 const SITE = 'https://clickmasterssoftwaredevelopmentcompany.co.uk';
 
 const linkClass = 'text-primary underline decoration-accent/50 underline-offset-4 hover:text-accent transition-colors';
-const heroLinkClass = 'text-white underline decoration-accent underline-offset-4 hover:text-accent transition-colors';
 
 // Rich text: an array of plain strings and { text, href } link segments.
 function Rich({ parts, className = linkClass }) {
@@ -266,7 +266,7 @@ const reasons = [
   {
     title: 'Experience across software and data projects',
     text: [
-      'Our experience includes 10+ years and 200+ delivered projects across 12+ industries. This provides a foundation in software development and technology delivery. We consider the systems around your warehouse, not only the storage platform.',
+      'Our experience provides a foundation in software development and technology delivery. We consider the systems around your warehouse, not only the storage platform.',
     ],
   },
   {
@@ -330,51 +330,6 @@ const processSteps = [
   },
 ];
 
-// Case studies: each body is a list of { p } paragraphs or { list } bullet lists.
-const caseStudies = [
-  {
-    title: 'Multi-Tenant Data Platform – UK Business Intelligence SaaS',
-    href: `${SITE}/case-studies/multi-tenant-data-platform-bi-saas`,
-    blocks: [
-      {
-        p: 'A UK business intelligence SaaS startup had an MVP using a shared Metabase environment. Its 45 trial customers shared the same server, creating data isolation and scaling concerns.',
-      },
-      {
-        p: 'Clickmasters reworked the platform using separate PostgreSQL databases for each tenant, AWS RDS, Terraform, Python/FastAPI and Next.js, with Apache Superset included in the wider platform architecture.',
-      },
-      { p: 'Project outcomes:' },
-      {
-        list: [
-          'Re-architecture completed in 12 weeks.',
-          '45 customers migrated within a 72-hour migration window.',
-          'UK GDPR audit completed with zero findings.',
-          'Series A technical due diligence reported no data-isolation or GDPR findings.',
-        ],
-      },
-    ],
-  },
-  {
-    title: 'SaaS Data Platform – UK Market Research Agency',
-    href: `${SITE}/case-studies/saas-data-platform-market-research`,
-    blocks: [
-      {
-        p: 'A UK market research agency handling more than 200 surveys each year relied on disconnected tools and manual reporting. The project involved building a data platform to process survey information, prepare analysis and generate reports.',
-      },
-      {
-        p: 'The solution used React, Python/FastAPI, PostgreSQL, AWS and reporting tools including python-pptx, openpyxl and WeasyPrint. It included data cleaning, cross-tabulation, dashboards with more than 40 chart types and automated report generation.',
-      },
-      { p: 'Project outcomes:' },
-      {
-        list: [
-          'Report preparation reduced from 3.5 days to 4 hours.',
-          'PowerPoint slide creation reduced from 8 hours to 12 minutes.',
-          '8.2% of suspect survey responses were flagged for review.',
-        ],
-      },
-    ],
-  },
-];
-
 // Same content width as the other service pages.
 const WIDE = 'mx-auto max-w-[96vw] lg:max-w-[90vw] px-4 sm:px-6 lg:px-8';
 
@@ -428,6 +383,8 @@ const heroGradient = {
 export default function DataWarehousingPage() {
   return (
     <main className="min-h-screen bg-background pt-18 relative overflow-x-clip">
+      <ServiceBreadcrumb path="/data-services/data-warehousing" />
+
       {/* Hero */}
       <section className="relative overflow-hidden py-20 md:py-28" style={heroGradient}>
         <div
@@ -456,19 +413,12 @@ export default function DataWarehousingPage() {
               Our services cover warehouse architecture, Snowflake and BigQuery implementation, Amazon Redshift, data
               modelling, migration, query optimisation and cost management. We focus on building a data environment
               that is practical to operate, secure and ready to support your reporting needs as the business grows.
-              Explore our wider{' '}
-              <Link href={`${SITE}/data-services`} className={heroLinkClass}>
-                Data Services
-              </Link>{' '}
-              to see how data warehousing fits within our broader capabilities.
+              Explore our wider Data Services to see how data warehousing fits within our broader capabilities.
             </p>
             <p className="mt-8 font-body text-lg leading-8 text-white">
-              Discuss your data warehousing requirements:{' '}
-              <Link href={`${SITE}/contact`} className={heroLinkClass}>
-                Contact Clickmasters
-              </Link>{' '}
-              or email sales@clickmasterssoftwaredevelopmentcompany.co.uk | +44 7988 576086
+              Discuss your data warehousing requirements:
             </p>
+            <HeroContactButton />
           </div>
         </div>
       </section>
@@ -567,27 +517,7 @@ export default function DataWarehousingPage() {
         </div>
       </section>
 
-      {/* Case Studies */}
-      <section className="bg-background py-16 md:py-24">
-        <div className={WIDE}>
-          <H2>Case Studies</H2>
-          <div className="mt-10 grid gap-6 lg:grid-cols-2">
-            {caseStudies.map((cs) => (
-              <article
-                key={cs.title}
-                className="rounded-3xl border border-slate-200 bg-white p-7 md:p-9 shadow-sm"
-              >
-                <h3 className="font-heading text-2xl font-bold text-primary">
-                  <Link href={cs.href} className={linkClass}>
-                    {cs.title}
-                  </Link>
-                </h3>
-                <Blocks blocks={cs.blocks} />
-              </article>
-            ))}
-          </div>
-        </div>
-      </section>
+      <DataProtection />
 
       {/* FAQs — native <details> so every answer is in the server-rendered HTML */}
       <section className="bg-surface py-16 md:py-24">
@@ -602,7 +532,7 @@ export default function DataWarehousingPage() {
               >
                 <summary className="flex cursor-pointer list-none items-start justify-between gap-4 p-5 md:p-6 [&::-webkit-details-marker]:hidden">
                   <h3 className="font-heading text-lg md:text-xl font-semibold text-primary">
-                    {f.number} {f.question}
+                    {`${f.number} ${f.question}`}
                   </h3>
                   <ChevronDown
                     className="mt-1 h-5 w-5 shrink-0 text-accent transition-transform group-open:rotate-180"
@@ -621,6 +551,8 @@ export default function DataWarehousingPage() {
           </div>
         </div>
       </section>
+
+      <ClosingContact />
     </main>
   );
 }

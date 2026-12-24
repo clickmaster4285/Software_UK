@@ -6,6 +6,13 @@
 // Links: only the URLs from the brief, on the anchor texts supplied.
 import Link from 'next/link';
 import { ChevronDown } from 'lucide-react';
+import {
+  ClosingContact,
+  DataProtection,
+  HeroContactButton,
+  ServiceBreadcrumb,
+  Technologies,
+} from './ServicePageLayout';
 
 export const MODEL_TRAINING_OPTIMIZATION_SLUG = 'model-training-optimization';
 export const MODEL_TRAINING_OPTIMIZATION_META_TITLE = 'AI Model Training Services UK | Clickmasters';
@@ -163,7 +170,7 @@ const services = [
     lead: 'Our optimisation work can include:',
     items: [
       'Defining and testing suitable hyperparameter search spaces.',
-      'Using Optuna for structured optimisation experiments.',
+      'Using Scikit-learn for structured optimisation experiments.',
       'Comparing grid search, random search and Bayesian optimisation where appropriate.',
       'Adjusting learning rates, batch sizes and regularisation settings.',
       'Reviewing feature importance and selecting useful inputs.',
@@ -253,7 +260,7 @@ const services = [
 const reasons = [
   {
     title: 'Experience across software and AI projects',
-    text: 'Clickmasters brings 10+ years of experience, 200+ projects delivered, 50+ clients served and work across 12+ industries. This wider software engineering experience helps connect model training with the applications and systems that depend on it.',
+    text: 'Our wider software engineering experience helps connect model training with the applications and systems that depend on it.',
   },
   {
     title: 'Decisions based on measured performance',
@@ -308,32 +315,6 @@ const processSteps = [
   },
 ];
 
-const projects = [
-  {
-    title: 'AI Document Intelligence for a UK Law Firm',
-    challenge:
-      "Legal teams needed to reduce the time spent processing documents while keeping confidential client information within the firm's infrastructure.",
-    solution:
-      "Clickmasters delivered an AI document intelligence solution designed around the firm's document-processing requirements.",
-    outcomes: [
-      'Processing time reduced from 3.2 hours to 42 minutes.',
-      'A 78% reduction in processing time.',
-      'Delivered over 12 weeks.',
-      'Final project cost of £108,000 against an initial £120,000 budget.',
-      "No client data left the firm's infrastructure during processing.",
-    ],
-  },
-  {
-    title: 'AI Wound Assessment Application',
-    challenge: 'Clinical teams needed a more efficient way to record and assess wound information.',
-    solution: 'Clickmasters delivered a mobile AI application using React Native, FastAPI, MobileNetV3 and FHIR R4.',
-    outcomes: [
-      'Documentation time reduced from 8.4 minutes to 3.1 minutes.',
-      'The solution supported a patient population of 84,000.',
-    ],
-  },
-];
-
 // Same content width as the other service pages.
 const WIDE = 'mx-auto max-w-[96vw] lg:max-w-[90vw] px-4 sm:px-6 lg:px-8';
 
@@ -367,11 +348,12 @@ const heroGradient = {
 };
 
 const heroText = 'mt-5 font-body text-lg leading-8 text-white/80';
-const heroLink = 'text-white underline decoration-accent underline-offset-4 hover:text-accent transition-colors';
 
 export default function ModelTrainingOptimizationPage() {
   return (
     <main className="min-h-screen bg-background pt-18 relative overflow-x-clip">
+      <ServiceBreadcrumb path="/machine-learning-ml/model-training-optimization" />
+
       {/* Hero */}
       <section className="relative overflow-hidden py-20 md:py-28" style={heroGradient}>
         <div
@@ -402,12 +384,9 @@ export default function ModelTrainingOptimizationPage() {
               you identify the right approach.
             </p>
             <p className="mt-8 font-body text-lg leading-8 text-white">
-              Discuss your requirements with Clickmasters: Contact our team at{' '}
-              <Link href={`${SITE}/contact`} className={heroLink}>
-                {`${SITE}/contact`}
-              </Link>
-              , email sales@clickmasterssoftwaredevelopmentcompany.co.uk or call +44 7988 576086.
+              Discuss your requirements with Clickmasters.
             </p>
+            <HeroContactButton />
           </div>
         </div>
       </section>
@@ -467,13 +446,23 @@ export default function ModelTrainingOptimizationPage() {
             ))}
           </div>
           <P className="max-w-5xl">
-            For wider machine learning capabilities, explore our{' '}
-            <Link href={`${SITE}/machine-learning-ml`} className={linkClass}>
-              machine learning services
-            </Link>
+            For wider machine learning capabilities, explore our machine learning services.
+          </P>
+          <P className="max-w-5xl">
+            Related capabilities include{' '}
+            <Link href={`${SITE}/machine-learning-ml/predictive-analytics`} className={linkClass}>
+              Predictive Analytics Services
+            </Link>{' '}
+            for data-driven forecasting and{' '}
+            <Link href={`${SITE}/machine-learning-ml/recommendation-systems`} className={linkClass}>
+              Recommendation System Development
+            </Link>{' '}
+            for personalised suggestions and ranking applications.
           </P>
         </div>
       </section>
+
+      <Technologies items={['Python', 'TensorFlow', 'PyTorch', 'Scikit-learn', 'Keras', 'FastAPI', 'Docker']} />
 
       {/* Why Choose */}
       <section className="bg-background py-16 md:py-24">
@@ -514,50 +503,7 @@ export default function ModelTrainingOptimizationPage() {
         </div>
       </section>
 
-      {/* Project experience */}
-      <section className="bg-background py-16 md:py-24">
-        <div className={WIDE}>
-          <H2>Relevant AI Project Experience</H2>
-          <P className="max-w-5xl">
-            The following examples demonstrate Clickmasters&apos; wider AI and software delivery experience. They are
-            relevant examples of AI application engineering but are not presented as verified standalone model-training
-            engagements.
-          </P>
-          <div className="mt-10 grid gap-6 lg:grid-cols-2">
-            {projects.map((p) => (
-              <article key={p.title} className="rounded-3xl border border-slate-200 bg-white p-7 md:p-9 shadow-sm">
-                <h3 className="font-heading text-2xl font-bold text-primary">{p.title}</h3>
-                <p className={cardText}>
-                  <strong className="font-semibold text-primary">Challenge:</strong> {p.challenge}
-                </p>
-                <p className={cardText}>
-                  <strong className="font-semibold text-primary">Solution:</strong> {p.solution}
-                </p>
-                <p className={cardText}>
-                  <strong className="font-semibold text-primary">Verified outcome:</strong>
-                </p>
-                <Bullets items={p.outcomes} />
-              </article>
-            ))}
-          </div>
-          <P className="max-w-5xl">
-            These examples show how AI systems can be connected with practical business and operational requirements.
-            Your model-training project will be assessed separately against its own data, technical needs and success
-            measures.
-          </P>
-          <P className="max-w-5xl">
-            Related capabilities include{' '}
-            <Link href={`${SITE}/machine-learning-ml/predictive-analytics`} className={linkClass}>
-              predictive analytics services
-            </Link>{' '}
-            for data-driven forecasting and{' '}
-            <Link href={`${SITE}/machine-learning-ml/recommendation-systems`} className={linkClass}>
-              recommendation system development
-            </Link>{' '}
-            for personalised suggestions and ranking applications.
-          </P>
-        </div>
-      </section>
+      <DataProtection />
 
       {/* FAQs — native <details> so every answer is in the server-rendered HTML */}
       <section className="bg-surface py-16 md:py-24">
@@ -572,7 +518,7 @@ export default function ModelTrainingOptimizationPage() {
               >
                 <summary className="flex cursor-pointer list-none items-start justify-between gap-4 p-5 md:p-6 [&::-webkit-details-marker]:hidden">
                   <h3 className="font-heading text-lg md:text-xl font-semibold text-primary">
-                    {f.number} {f.question}
+                    {`${f.number} ${f.question}`}
                   </h3>
                   <ChevronDown
                     className="mt-1 h-5 w-5 shrink-0 text-accent transition-transform group-open:rotate-180"
@@ -591,6 +537,8 @@ export default function ModelTrainingOptimizationPage() {
           </div>
         </div>
       </section>
+
+      <ClosingContact />
     </main>
   );
 }

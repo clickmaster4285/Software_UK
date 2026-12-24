@@ -6,6 +6,7 @@
 // Links: only the URLs from the brief, on the anchor texts supplied.
 import Link from 'next/link';
 import { ChevronDown } from 'lucide-react';
+import { ClosingContact, DataProtection, HeroContactButton, ServiceBreadcrumb } from './ServicePageLayout';
 
 export const DATA_ENGINEERING_SLUG = 'data-engineering';
 export const DATA_ENGINEERING_META_TITLE = 'Data Engineering Services UK | Clickmasters';
@@ -15,7 +16,6 @@ export const DATA_ENGINEERING_META_DESCRIPTION =
 const SITE = 'https://clickmasterssoftwaredevelopmentcompany.co.uk';
 
 const linkClass = 'text-primary underline decoration-accent/50 underline-offset-4 hover:text-accent transition-colors';
-const heroLinkClass = 'text-white underline decoration-accent underline-offset-4 hover:text-accent transition-colors';
 
 // Rich text: an array of plain strings and { text, href } link segments.
 function Rich({ parts, className = linkClass }) {
@@ -100,6 +100,7 @@ export const dataEngineeringFaqSchemaItems = dataEngineeringFaqs.map((f) => ({
 
 // Each service is a list of blocks rendered in order:
 // { p } paragraph (rich text allowed) or { list } bullet list.
+// A list item may also be rich text (an array of parts).
 const services = [
   {
     title: 'Data Engineering Consulting and Architecture',
@@ -251,7 +252,11 @@ const services = [
           'Moving data from legacy databases and existing environments.',
           'Developing infrastructure using suitable cloud services.',
           'Configuring data storage and processing components.',
-          'Using Infrastructure as Code where appropriate.',
+          [
+            'Using ',
+            { text: 'Infrastructure as Code', href: `${SITE}/cloud-and-devops/infrastructure-as-code` },
+            ' where appropriate.',
+          ],
           'Reviewing resource use and processing requirements.',
         ],
       },
@@ -417,8 +422,10 @@ function P({ children, className = '' }) {
 function Bullets({ items, className = 'text-slate-600 marker:text-accent' }) {
   return (
     <ul className={`mt-4 list-disc space-y-2 pl-6 font-body text-base md:text-lg leading-7 ${className}`}>
-      {items.map((item) => (
-        <li key={item}>{item}</li>
+      {items.map((item, i) => (
+        <li key={i}>
+          <Rich parts={item} />
+        </li>
       ))}
     </ul>
   );
@@ -444,6 +451,8 @@ const heroGradient = {
 export default function DataEngineeringPage() {
   return (
     <main className="min-h-screen bg-background pt-18 relative overflow-x-clip">
+      <ServiceBreadcrumb path="/data-services/data-engineering" />
+
       {/* Hero */}
       <section className="relative overflow-hidden py-20 md:py-28" style={heroGradient}>
         <div
@@ -475,12 +484,9 @@ export default function DataEngineeringPage() {
               solutions around your existing systems and requirements.
             </p>
             <p className="mt-8 font-body text-lg leading-8 text-white">
-              Discuss your data engineering requirements:{' '}
-              <Link href={`${SITE}/contact`} className={heroLinkClass}>
-                Contact Clickmasters
-              </Link>
-              .
+              Discuss your data engineering requirements:
             </p>
+            <HeroContactButton />
           </div>
         </div>
       </section>
@@ -514,11 +520,8 @@ export default function DataEngineeringPage() {
           <P className="max-w-5xl">
             We provide data engineering consulting, development and implementation for businesses that need to improve
             how information moves through their systems. Our work covers the data lifecycle, from connecting source
-            systems to preparing reliable data for its intended use. Explore our wider{' '}
-            <Link href={`${SITE}/data-services`} className={linkClass}>
-              Data Services
-            </Link>{' '}
-            to see how data engineering connects with other data capabilities.
+            systems to preparing reliable data for its intended use. Explore our wider Data Services to see how data
+            engineering connects with other data capabilities.
           </P>
           <div className="mt-12 grid gap-6 lg:grid-cols-2">
             {services.map((s) => (
@@ -599,6 +602,8 @@ export default function DataEngineeringPage() {
         </div>
       </section>
 
+      <DataProtection />
+
       {/* FAQs — native <details> so every answer is in the server-rendered HTML */}
       <section className="bg-surface py-16 md:py-24">
         <div className={WIDE}>
@@ -612,7 +617,7 @@ export default function DataEngineeringPage() {
               >
                 <summary className="flex cursor-pointer list-none items-start justify-between gap-4 p-5 md:p-6 [&::-webkit-details-marker]:hidden">
                   <h3 className="font-heading text-lg md:text-xl font-semibold text-primary">
-                    {f.number} {f.question}
+                    {`${f.number} ${f.question}`}
                   </h3>
                   <ChevronDown
                     className="mt-1 h-5 w-5 shrink-0 text-accent transition-transform group-open:rotate-180"
@@ -631,6 +636,8 @@ export default function DataEngineeringPage() {
           </div>
         </div>
       </section>
+
+      <ClosingContact />
     </main>
   );
 }

@@ -1,5 +1,6 @@
 import Link from "next/link";
 import Image from "next/image";
+import FooterLocation from "@/components/FooterLocation";
 import HomeLogoLink from "@/components/HomeLogoLink";
 import ScrollToTopButton from "@/components/ScrollToTopButton";
 import {
@@ -9,7 +10,6 @@ import {
   // Github, 
   Mail,
   Phone,
-  MapPin,
   ArrowRight,
   ExternalLink
 } from "lucide-react";
@@ -146,10 +146,7 @@ export default function Footer() {
             <div>
               <h2 className="font-heading font-bold text-white mb-6 uppercase tracking-widest text-xs opacity-50">Contact</h2>
               <ul className="flex flex-col gap-4">
-                <li className="flex items-start gap-3 text-white/60 text-sm font-body">
-                  <MapPin className="w-4 h-4 text-accent shrink-0 mt-0.5" />
-                  <span>London, United Kingdom</span>
-                </li>
+                <FooterLocation />
                 <li className="flex items-center gap-3 text-white/60 text-sm font-body">
                   <Phone className="w-4 h-4 text-accent shrink-0" />
                   <a href="tel:+447988576086" className="hover:text-accent transition-colors">

@@ -5,6 +5,7 @@
 // Links: only the URLs from the brief, each on the text named in the brief.
 import Link from 'next/link';
 import { ChevronDown, ChevronRight } from 'lucide-react';
+import ServiceHubLinks from '@/components/landing/ServiceHubLinks';
 
 export const NLP_CV_META_TITLE = 'NLP & Computer Vision Development Services UK | ClickMasters';
 export const NLP_CV_META_DESCRIPTION =
@@ -521,6 +522,8 @@ export default function NlpComputerVisionPage() {
           </div>
         </div>
       </section>
+
+      <ServiceHubLinks parentPath="/nlp-computer-vision" />
 
       {/* Why Choose ClickMasters */}
       <section className="bg-background py-16 md:py-24">

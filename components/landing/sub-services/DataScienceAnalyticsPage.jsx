@@ -6,6 +6,7 @@
 // Links: only the URLs from the brief, on the anchor texts supplied.
 import Link from 'next/link';
 import { ChevronDown } from 'lucide-react';
+import { ClosingContact, DataProtection, HeroContactButton, ServiceBreadcrumb } from './ServicePageLayout';
 
 export const DATA_SCIENCE_ANALYTICS_SLUG = 'data-science-analytics';
 export const DATA_SCIENCE_ANALYTICS_META_TITLE = 'Data Science and Analytics Services UK | Clickmasters';
@@ -15,7 +16,6 @@ export const DATA_SCIENCE_ANALYTICS_META_DESCRIPTION =
 const SITE = 'https://clickmasterssoftwaredevelopmentcompany.co.uk';
 
 const linkClass = 'text-primary underline decoration-accent/50 underline-offset-4 hover:text-accent transition-colors';
-const heroLinkClass = 'text-white underline decoration-accent underline-offset-4 hover:text-accent transition-colors';
 
 // Rich text: an array of plain strings and { text, href } link segments.
 function Rich({ parts, className = linkClass }) {
@@ -128,7 +128,7 @@ const services = [
       {
         p: [
           'Explore our ',
-          { text: 'business intelligence', href: `${SITE}/data-services/business-intelligence` },
+          { text: 'Business Intelligence', href: `${SITE}/data-services/business-intelligence` },
         ],
       },
     ],
@@ -160,7 +160,11 @@ const services = [
     title: 'Predictive Analytics and Forecasting',
     blocks: [
       {
-        p: 'Use historical information to estimate future outcomes and plan with greater confidence. Predictive analytics can help businesses explore likely trends, assess risks and make decisions using evidence rather than relying only on assumptions.',
+        p: [
+          'Use historical information to estimate future outcomes and plan with greater confidence. ',
+          { text: 'Predictive Analytics', href: `${SITE}/machine-learning-ml/predictive-analytics` },
+          ' can help businesses explore likely trends, assess risks and make decisions using evidence rather than relying only on assumptions.',
+        ],
       },
       { p: 'Potential applications include:' },
       {
@@ -199,7 +203,7 @@ const services = [
       {
         p: [
           'Depending on your requirements, technologies may include Python, SQL, Airbyte, Fivetran, dbt, Apache Airflow or Prefect. Learn more about our ',
-          { text: 'data engineering', href: `${SITE}/data-services/data-engineering` },
+          { text: 'Data Engineering', href: `${SITE}/data-services/data-engineering` },
           ' services.',
         ],
       },
@@ -425,6 +429,8 @@ const heroGradient = {
 export default function DataScienceAnalyticsPage() {
   return (
     <main className="min-h-screen bg-background pt-18 relative overflow-x-clip">
+      <ServiceBreadcrumb path="/data-services/data-science-analytics" />
+
       {/* Hero */}
       <section className="relative overflow-hidden py-20 md:py-28" style={heroGradient}>
         <div
@@ -452,16 +458,9 @@ export default function DataScienceAnalyticsPage() {
               the right solution.
             </p>
             <p className="mt-8 font-body text-lg leading-8 text-white">
-              Explore our{' '}
-              <Link href={`${SITE}/data-services`} className={heroLinkClass}>
-                data services
-              </Link>{' '}
-              or talk to Clickmasters about your data project.{' '}
-              <Link href={`${SITE}/contact`} className={heroLinkClass}>
-                Contact
-              </Link>{' '}
-              our team at sales@clickmasterssoftwaredevelopmentcompany.co.uk or call +44 7988 576086.
+              Explore our data services or talk to Clickmasters about your data project.
             </p>
+            <HeroContactButton />
           </div>
         </div>
       </section>
@@ -472,8 +471,7 @@ export default function DataScienceAnalyticsPage() {
           <div className="max-w-5xl">
             <H2>About Clickmasters</H2>
             <P>
-              Clickmasters is a software development company with more than 10 years of experience delivering digital
-              solutions.
+              Clickmasters is a software development company delivering digital solutions.
             </P>
           </div>
           <dl className="mt-10 grid max-w-5xl grid-cols-2 gap-4 md:grid-cols-4">
@@ -575,6 +573,8 @@ export default function DataScienceAnalyticsPage() {
         </div>
       </section>
 
+      <DataProtection />
+
       {/* FAQs — native <details> so every answer is in the server-rendered HTML */}
       <section className="bg-background py-16 md:py-24">
         <div className={WIDE}>
@@ -588,7 +588,7 @@ export default function DataScienceAnalyticsPage() {
               >
                 <summary className="flex cursor-pointer list-none items-start justify-between gap-4 p-5 md:p-6 [&::-webkit-details-marker]:hidden">
                   <h3 className="font-heading text-lg md:text-xl font-semibold text-primary">
-                    {f.number} {f.question}
+                    {`${f.number} ${f.question}`}
                   </h3>
                   <ChevronDown
                     className="mt-1 h-5 w-5 shrink-0 text-accent transition-transform group-open:rotate-180"
@@ -608,25 +608,12 @@ export default function DataScienceAnalyticsPage() {
         </div>
       </section>
 
-      {/* Final CTA */}
-      <section className="relative overflow-hidden py-16 md:py-24" style={heroGradient}>
-        <div className={`${WIDE} relative`}>
-          <div className="max-w-4xl">
-            <h2 className="font-heading text-3xl md:text-4xl font-bold tracking-tight text-white">
-              Discuss Your Data Science and Analytics Project
-            </h2>
-            <p className="mt-5 font-body text-lg leading-8 text-white/80">
-              If your business needs more reliable reporting, connected data or better insight into performance, speak
-              with Clickmasters. Tell us what you want to understand or improve, and we can discuss a suitable approach.
-            </p>
-            <p className="mt-6 font-body text-lg leading-8 text-white/90">
-              Email: sales@clickmasterssoftwaredevelopmentcompany.co.uk
-              <br />
-              Phone: +44 7988 576086
-            </p>
-          </div>
-        </div>
-      </section>
+      <ClosingContact heading="Discuss Your Data Science and Analytics Project">
+        <p>
+          If your business needs more reliable reporting, connected data or better insight into performance, speak with
+          Clickmasters. Tell us what you want to understand or improve, and we can discuss a suitable approach.
+        </p>
+      </ClosingContact>
     </main>
   );
 }

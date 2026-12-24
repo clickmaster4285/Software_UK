@@ -6,6 +6,13 @@
 // Links: only the URLs from the brief, on the anchor texts supplied.
 import Link from 'next/link';
 import { ChevronDown } from 'lucide-react';
+import {
+  ClosingContact,
+  DataProtection,
+  HeroContactButton,
+  ServiceBreadcrumb,
+  Technologies,
+} from './ServicePageLayout';
 
 export const RECOMMENDATION_SYSTEMS_SLUG = 'recommendation-systems';
 export const RECOMMENDATION_SYSTEMS_META_TITLE = 'Recommendation System Development Services UK | Clickmasters';
@@ -258,10 +265,7 @@ const reasons = [
   {
     title: 'Practical Machine Learning and Software Engineering',
     text: [
-      [
-        'A recommendation engine must work as part of a wider application. Our software development experience helps connect data processing, model development, backend services and user-facing platforms. Learn more about our ',
-        { text: 'machine learning development services', href: `${SITE}/machine-learning-ml` },
-      ],
+      'A recommendation engine must work as part of a wider application. Our software development experience helps connect data processing, model development, backend services and user-facing platforms. Learn more about our machine learning development services.',
     ],
   },
   {
@@ -275,7 +279,7 @@ const reasons = [
     text: [
       [
         'We define how recommendation quality will be assessed before deployment. This can include offline ranking metrics, coverage, diversity, response times and controlled online experiments where appropriate. Where a project requires wider analytical capabilities, our ',
-        { text: 'predictive analytics services', href: `${SITE}/machine-learning-ml/predictive-analytics` },
+        { text: 'Predictive Analytics Services', href: `${SITE}/machine-learning-ml/predictive-analytics` },
         ' may also be relevant.',
       ],
     ],
@@ -345,7 +349,7 @@ const processSteps = [
       [
         'After launch, we can monitor agreed technical and recommendation-quality measures. We review changes in user behaviour, catalogue data and model performance to identify when adjustments or retraining may be needed. Our ',
         {
-          text: 'AI model training and optimisation services',
+          text: 'AI Model Training and Optimisation Services',
           href: `${SITE}/machine-learning-ml/model-training-optimization`,
         },
         ' can support relevant model improvement requirements.',
@@ -388,11 +392,12 @@ const heroGradient = {
 };
 
 const heroText = 'mt-5 font-body text-lg leading-8 text-white/80';
-const heroLink = 'text-white underline decoration-accent underline-offset-4 hover:text-accent transition-colors';
 
 export default function RecommendationSystemsPage() {
   return (
     <main className="min-h-screen bg-background pt-18 relative overflow-x-clip">
+      <ServiceBreadcrumb path="/machine-learning-ml/recommendation-systems" />
+
       {/* Hero */}
       <section className="relative overflow-hidden py-20 md:py-28" style={heroGradient}>
         <div
@@ -432,12 +437,8 @@ export default function RecommendationSystemsPage() {
             <p className="mt-8 font-body text-lg leading-8 text-white">
               Build a recommendation system around your business requirements.
             </p>
-            <p className="mt-3 font-body text-lg leading-8 text-white">
-              <Link href={`${SITE}/contact`} className={heroLink}>
-                Discuss your recommendation system project.
-              </Link>{' '}
-              or email sales@clickmasterssoftwaredevelopmentcompany.co.uk.
-            </p>
+            <p className="mt-3 font-body text-lg leading-8 text-white">Discuss your recommendation system project.</p>
+            <HeroContactButton />
           </div>
         </div>
       </section>
@@ -492,6 +493,8 @@ export default function RecommendationSystemsPage() {
         </div>
       </section>
 
+      <Technologies items={['Python', 'Pandas', 'NumPy', 'Scikit-learn', 'TensorFlow']} />
+
       {/* Why Choose */}
       <section className="bg-background py-16 md:py-24">
         <div className={WIDE}>
@@ -538,48 +541,7 @@ export default function RecommendationSystemsPage() {
         </div>
       </section>
 
-      {/* Project experience */}
-      <section className="bg-background py-16 md:py-24">
-        <div className={WIDE}>
-          <H2>Relevant AI and Software Development Experience</H2>
-          <P className="max-w-5xl">
-            Clickmasters has delivered software and AI projects across different industries. While we do not have a
-            verified recommendation-system case study available to publish, our wider project experience demonstrates
-            work with data-intensive applications and machine learning solutions.
-          </P>
-          <div className="mt-10 grid gap-6 lg:grid-cols-2">
-            <article className="rounded-3xl border border-slate-200 bg-white p-7 md:p-9 shadow-sm">
-              <h3 className="font-heading text-2xl font-bold text-primary">AI Document Intelligence for a UK Law Firm</h3>
-              <p className={cardText}>
-                The project involved processing legal documents within the firm&apos;s infrastructure. The solution
-                reduced the reported document-processing time from 3.2 hours to 42 minutes, a 78% reduction. The
-                project was delivered over 12 weeks, with a final project value of £108,000.
-              </p>
-              <p className={cardText}>No client data left the firm&apos;s infrastructure during processing.</p>
-              <p className={cardText}>
-                This is an AI document-processing project, not a recommendation-system deployment. It demonstrates
-                experience developing data-focused software around specific operational requirements.
-              </p>
-            </article>
-            <article className="rounded-3xl border border-slate-200 bg-white p-7 md:p-9 shadow-sm">
-              <h3 className="font-heading text-2xl font-bold text-primary">AI Wound Assessment Application</h3>
-              <p className={cardText}>
-                Clickmasters worked on a medtech application using React Native, FastAPI, MobileNetV3 and FHIR R4. The
-                project supported clinical documentation workflows, with the reported documentation time changing from
-                8.4 minutes to 3.1 minutes.
-              </p>
-              <p className={cardText}>
-                This project is also not a recommendation engine. It provides relevant evidence of experience connecting
-                machine learning capabilities with an application and its wider technical environment.
-              </p>
-            </article>
-          </div>
-          <P className="max-w-5xl">
-            For a recommendation-system project, we would establish the actual baseline, evaluation method and business
-            measures before reporting any performance improvement.
-          </P>
-        </div>
-      </section>
+      <DataProtection />
 
       {/* FAQs — native <details> so every answer is in the server-rendered HTML */}
       <section className="bg-surface py-16 md:py-24">
@@ -594,7 +556,7 @@ export default function RecommendationSystemsPage() {
               >
                 <summary className="flex cursor-pointer list-none items-start justify-between gap-4 p-5 md:p-6 [&::-webkit-details-marker]:hidden">
                   <h3 className="font-heading text-lg md:text-xl font-semibold text-primary">
-                    {f.number} {f.question}
+                    {`${f.number} ${f.question}`}
                   </h3>
                   <ChevronDown
                     className="mt-1 h-5 w-5 shrink-0 text-accent transition-transform group-open:rotate-180"
@@ -613,6 +575,8 @@ export default function RecommendationSystemsPage() {
           </div>
         </div>
       </section>
+
+      <ClosingContact />
     </main>
   );
 }

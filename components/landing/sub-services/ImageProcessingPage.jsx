@@ -6,14 +6,20 @@
 // Links: only the URLs from the brief, on the anchor texts supplied.
 import Link from 'next/link';
 import { ChevronDown } from 'lucide-react';
+import {
+  ClosingContact,
+  DataProtection,
+  HeroContactButton,
+  ServiceBreadcrumb,
+  Technologies,
+} from './ServicePageLayout';
 
 export const IMAGE_PROCESSING_SLUG = 'image-processing';
-export const IMAGE_PROCESSING_META_TITLE = 'Image Processing Services UK | Clickmasters';
+export const IMAGE_PROCESSING_META_TITLE = 'Image Processing Software Development Services UK | Clickmasters';
 export const IMAGE_PROCESSING_META_DESCRIPTION =
   'Clickmasters provides image processing services for UK businesses, including AI image processing, image enhancement, bulk processing, OCR preparation and custom image-processing software.';
 
 const SITE = 'https://clickmasterssoftwaredevelopmentcompany.co.uk';
-const CONTACT_URL = `${SITE}/contact`;
 
 const linkClass = 'text-primary underline decoration-accent/50 underline-offset-4 hover:text-accent transition-colors';
 
@@ -352,11 +358,11 @@ const heroGradient = {
     'linear-gradient(135deg, var(--primary) 0%, var(--primary-mid) 55%, color-mix(in oklch, var(--accent) 70%, var(--primary)) 100%)',
 };
 
-const heroLinkClass = 'text-white underline decoration-accent underline-offset-4 hover:text-accent transition-colors';
-
 export default function ImageProcessingPage() {
   return (
     <main className="min-h-screen bg-background pt-18 relative overflow-x-clip">
+      <ServiceBreadcrumb path="/nlp-computer-vision/image-processing" />
+
       {/* Hero */}
       <section className="relative overflow-hidden py-20 md:py-28" style={heroGradient}>
         <div
@@ -370,7 +376,7 @@ export default function ImageProcessingPage() {
         <div className={`${WIDE} relative`}>
           <div className="max-w-4xl">
             <h1 className="font-heading text-4xl md:text-5xl lg:text-6xl font-bold leading-tight text-white">
-              Image Processing Services for UK Businesses
+              Image Processing Software Development Services for UK Businesses
             </h1>
             <p className="mt-6 font-body text-lg leading-8 text-white/80">
               Clickmasters provides image processing services for UK businesses that need to enhance, transform,
@@ -391,12 +397,10 @@ export default function ImageProcessingPage() {
               processing rules and return consistent outputs.
             </p>
             <p className="mt-8 font-body text-lg leading-8 text-white">
-              Planning an image-processing project?{' '}
-              <Link href={CONTACT_URL} className={heroLinkClass}>
-                Contact Clickmasters
-              </Link>{' '}
-              to discuss your requirements and arrange a paid discovery phase.
+              Planning an image-processing project? Contact Clickmasters to discuss your requirements and arrange a
+              paid discovery phase.
             </p>
+            <HeroContactButton />
           </div>
         </div>
       </section>
@@ -457,6 +461,8 @@ export default function ImageProcessingPage() {
         </div>
       </section>
 
+      <Technologies items={['Python', 'OpenCV', 'PyTorch']} />
+
       {/* Why Choose */}
       <section className="bg-background py-16 md:py-24">
         <div className={WIDE}>
@@ -496,39 +502,7 @@ export default function ImageProcessingPage() {
         </div>
       </section>
 
-      {/* Case study */}
-      <section className="bg-background py-16 md:py-24">
-        <div className={WIDE}>
-          <H2>Relevant Project Experience</H2>
-          <article className="mt-10 max-w-5xl rounded-3xl border border-slate-200 bg-white p-7 md:p-9 shadow-sm">
-            <h3 className="font-heading text-2xl font-bold text-primary">AI-Assisted Wound Assessment Platform</h3>
-            <p className={cardText}>
-              <strong className="text-primary">Challenge:</strong> A UK community nursing service needed a mobile
-              application to support wound assessment using photographs and AI-assisted image analysis.
-            </p>
-            <p className={cardText}>
-              <strong className="text-primary">Solution:</strong> Clickmasters developed a mobile platform using React
-              Native, Python/FastAPI and PostgreSQL. Its image-analysis component used a MobileNetV3 model, with
-              on-device inference and healthcare data integration.
-            </p>
-            <p className={cardText}>
-              <strong className="text-primary">Reported outcome:</strong> The project reduced wound documentation time
-              from 8.4 minutes to 3.1 minutes. The platform supported nurses in recording and reviewing wound
-              information within their care workflow.
-            </p>
-            <p className={cardText}>
-              This project demonstrates relevant experience with image-based machine learning and mobile AI
-              applications. It is not a dedicated image-processing software deployment, and we do not present it as
-              one.
-            </p>
-            <p className={cardText}>
-              <Link href={`${SITE}/case-studies/medtech-ai-wound-assessment-community`} className={linkClass}>
-                View the MedTech AI Wound Assessment case study
-              </Link>
-            </p>
-          </article>
-        </div>
-      </section>
+      <DataProtection />
 
       {/* FAQs — native <details> so every answer is in the server-rendered HTML */}
       <section className="bg-surface py-16 md:py-24">
@@ -543,7 +517,7 @@ export default function ImageProcessingPage() {
               >
                 <summary className="flex cursor-pointer list-none items-start justify-between gap-4 p-5 md:p-6 [&::-webkit-details-marker]:hidden">
                   <h3 className="font-heading text-lg md:text-xl font-semibold text-primary">
-                    {f.number} {f.question}
+                    {`${f.number} ${f.question}`}
                   </h3>
                   <ChevronDown
                     className="mt-1 h-5 w-5 shrink-0 text-accent transition-transform group-open:rotate-180"
@@ -560,19 +534,15 @@ export default function ImageProcessingPage() {
               </details>
             ))}
           </div>
-          <div className="mt-12 max-w-5xl rounded-3xl p-7 md:p-9 shadow-sm" style={heroGradient}>
-            <p className="font-body text-lg leading-8 text-white">
-              Discuss your image-processing requirements with Clickmasters. Tell us what your images need to do, how
-              they enter your current systems and what you want to automate.
-            </p>
-            <p className="mt-5 font-body text-lg leading-8 text-white">
-              <Link href={CONTACT_URL} className={heroLinkClass}>
-                Contact Clickmasters
-              </Link>
-            </p>
-          </div>
         </div>
       </section>
+
+      <ClosingContact>
+        <p>
+          Discuss your image-processing requirements with Clickmasters. Tell us what your images need to do, how
+          they enter your current systems and what you want to automate.
+        </p>
+      </ClosingContact>
     </main>
   );
 }

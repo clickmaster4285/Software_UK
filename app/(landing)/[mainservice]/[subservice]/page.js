@@ -26,6 +26,7 @@ import { WhyChooseUs } from '@/components/landing/sub-services/WhyChooseUs';
 import { ClientScrollWheel } from './ClientScrollWheel';
 import CmsRoute, { cmsPath, cmsRouteMetadata } from '@/components/cms/CmsRoute';
 import { withEditedPageSeo } from '@/lib/erp-edits';
+import { getHubChild } from '@/data/service-hubs';
 import WebApplicationDevelopmentPage, {
   WEB_APP_DEV_SLUG,
   WEB_APP_DEV_META_TITLE,
@@ -617,6 +618,20 @@ export async function generateMetadata({ params }) {
     : withBrandSuffix(page.metaTitle || `${page.title} Services`);
   const canonicalPath = getCanonicalPath(page);
   const canonical = `${siteConfig.url}${canonicalPath}`;
+  // /og/services.webp does not exist (404), so the pages in data/service-hubs.js
+  // use an image that is in /public.
+  const hubChild = dedicated ? getHubChild(canonicalPath) : null;
+  const ogImage = hubChild
+    ? {
+        url: `${siteConfig.url}/landing/main-services/hero-bg.webp`,
+        alt: `${hubChild.name} by Clickmasters`,
+      }
+    : {
+        url: `${siteConfig.url}/og/services.webp`,
+        width: 1200,
+        height: 630,
+        alt: `${page.title} Clickmasters software services`,
+      };
 
   return withEditedPageSeo(canonicalPath, {
     title,
@@ -627,20 +642,13 @@ export async function generateMetadata({ params }) {
       title,
       description,
       url: canonical,
-      images: [
-        {
-          url: `${siteConfig.url}/og/services.webp`,
-          width: 1200,
-          height: 630,
-          alt: `${page.title} Clickmasters software services`,
-        },
-      ],
+      images: [ogImage],
     },
     twitter: {
       card: 'summary_large_image',
       title,
       description,
-      images: [`${siteConfig.url}/og/services.webp`],
+      images: [ogImage.url],
     },
   });
 }
@@ -668,6 +676,21 @@ export default async function ServiceByCategoryPage({ params }) {
     const { Component } = dedicated;
     const dedicatedPath = getCanonicalPath(page);
     const dedicatedUrl = `${siteConfig.url}${dedicatedPath}`;
+    // Pages in data/service-hubs.js: names and breadcrumb match the visible page.
+    const hubChild = getHubChild(dedicatedPath);
+    const serviceName = hubChild ? hubChild.name : page.serviceName;
+    const crumbs = hubChild
+      ? [
+          { name: 'Home', url: '/' },
+          { name: hubChild.parent.name, url: hubChild.parent.path },
+          { name: hubChild.name, url: hubChild.path },
+        ]
+      : [
+          { name: 'Home', url: '/' },
+          { name: 'Services', url: '/services' },
+          { name: page.category, url: `/${page.categorySlug}` },
+          { name: page.serviceName, url: dedicatedPath },
+        ];
     return (
       <>
         <Script
@@ -675,7 +698,7 @@ export default async function ServiceByCategoryPage({ params }) {
           type="application/ld+json"
           dangerouslySetInnerHTML={{
             __html: JSON.stringify(
-              serviceSchema(page.serviceName, dedicated.description, dedicatedUrl)
+              serviceSchema(serviceName, dedicated.description, dedicatedUrl)
             ),
           }}
         />
@@ -690,14 +713,7 @@ export default async function ServiceByCategoryPage({ params }) {
           id={`breadcrumb-${page.slug}`}
           type="application/ld+json"
           dangerouslySetInnerHTML={{
-            __html: JSON.stringify(
-              breadcrumbSchema([
-                { name: 'Home', url: '/' },
-                { name: 'Services', url: '/services' },
-                { name: page.category, url: `/${page.categorySlug}` },
-                { name: page.serviceName, url: dedicatedPath },
-              ])
-            ),
+            __html: JSON.stringify(breadcrumbSchema(crumbs)),
           }}
         />
         <Component />
