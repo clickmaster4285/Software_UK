@@ -291,6 +291,12 @@ import CybersecurityCompliancePage, {
   CYBERSECURITY_COMPLIANCE_META_DESCRIPTION,
   cybersecurityComplianceFaqSchemaItems,
 } from '@/components/landing/sub-services/CybersecurityCompliancePage';
+import QaSoftwareTestingPage, {
+  QA_SOFTWARE_TESTING_SLUG,
+  QA_SOFTWARE_TESTING_META_TITLE,
+  QA_SOFTWARE_TESTING_META_DESCRIPTION,
+  qaSoftwareTestingFaqSchemaItems,
+} from '@/components/landing/sub-services/QaSoftwareTestingPage';
 
 // Sub-services with dedicated, supplied content: SEO title and meta are used
 // verbatim and the FAQPage schema mirrors the page's visible FAQs.
@@ -558,6 +564,12 @@ const DEDICATED_PAGES = {
     description: CYBERSECURITY_COMPLIANCE_META_DESCRIPTION,
     faqs: cybersecurityComplianceFaqSchemaItems,
     Component: CybersecurityCompliancePage,
+  },
+  [QA_SOFTWARE_TESTING_SLUG]: {
+    title: QA_SOFTWARE_TESTING_META_TITLE,
+    description: QA_SOFTWARE_TESTING_META_DESCRIPTION,
+    faqs: qaSoftwareTestingFaqSchemaItems,
+    Component: QaSoftwareTestingPage,
   },
 };
 
