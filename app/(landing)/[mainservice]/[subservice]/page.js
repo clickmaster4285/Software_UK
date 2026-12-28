@@ -321,6 +321,12 @@ import SmartContractDevelopmentPage, {
   SMART_CONTRACT_DEVELOPMENT_META_DESCRIPTION,
   smartContractDevelopmentFaqSchemaItems,
 } from '@/components/landing/sub-services/SmartContractDevelopmentPage';
+import DappDevelopmentPage, {
+  DAPP_DEVELOPMENT_SLUG,
+  DAPP_DEVELOPMENT_META_TITLE,
+  DAPP_DEVELOPMENT_META_DESCRIPTION,
+  dappDevelopmentFaqSchemaItems,
+} from '@/components/landing/sub-services/DappDevelopmentPage';
 
 // Sub-services with dedicated, supplied content: SEO title and meta are used
 // verbatim and the FAQPage schema mirrors the page's visible FAQs.
@@ -618,6 +624,12 @@ const DEDICATED_PAGES = {
     description: SMART_CONTRACT_DEVELOPMENT_META_DESCRIPTION,
     faqs: smartContractDevelopmentFaqSchemaItems,
     Component: SmartContractDevelopmentPage,
+  },
+  [DAPP_DEVELOPMENT_SLUG]: {
+    title: DAPP_DEVELOPMENT_META_TITLE,
+    description: DAPP_DEVELOPMENT_META_DESCRIPTION,
+    faqs: dappDevelopmentFaqSchemaItems,
+    Component: DappDevelopmentPage,
   },
 };
 
