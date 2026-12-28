@@ -5,6 +5,7 @@
 // Links: only the URLs from the brief, each on the text named in the brief.
 import Link from 'next/link';
 import { ChevronDown, ChevronRight } from 'lucide-react';
+import ServiceHubLinks from '@/components/landing/ServiceHubLinks';
 
 export const AI_META_TITLE = 'Artificial Intelligence Development Services UK | ClickMasters';
 export const AI_META_DESCRIPTION =
@@ -531,6 +532,9 @@ export default function ArtificialIntelligencePage() {
           </div>
         </div>
       </section>
+
+      {/* Links to the child service pages */}
+      <ServiceHubLinks parentPath="/artificial-intelligence-ai" />
 
       {/* Why Choose ClickMasters */}
       <section className="bg-background py-16 md:py-24">

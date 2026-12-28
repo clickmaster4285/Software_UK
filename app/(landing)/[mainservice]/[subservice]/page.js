@@ -23,10 +23,12 @@ import DynamicSections from '@/components/landing/sub-services/DynamicSections';
 import { ServicesSection } from '@/components/landing/sub-services/ServicesSection';
 import { EngineeringBaseline } from '@/components/landing/sub-services/EngineeringBaseline';
 import { WhyChooseUs } from '@/components/landing/sub-services/WhyChooseUs';
+import ServiceHubLinks from '@/components/landing/ServiceHubLinks';
 import { ClientScrollWheel } from './ClientScrollWheel';
 import CmsRoute, { cmsPath, cmsRouteMetadata } from '@/components/cms/CmsRoute';
 import { withEditedPageSeo } from '@/lib/erp-edits';
 import { getHubChild } from '@/data/service-hubs';
+import { serviceCardLinks } from '@/data/service-card-links';
 import WebApplicationDevelopmentPage, {
   WEB_APP_DEV_SLUG,
   WEB_APP_DEV_META_TITLE,
@@ -945,6 +947,13 @@ export default async function ServiceByCategoryPage({ params }) {
                 heading={page.servicesHeading}
                 intro={page.servicesIntro}
               />
+            )}
+
+            {/* Links to the child service pages (only /mobile-development/mobile-app-development) */}
+            {serviceCardLinks[canonicalPath] && (
+              <div className="-mx-4 sm:-mx-6 lg:-mx-8">
+                <ServiceHubLinks parentPath={canonicalPath} />
+              </div>
             )}
 
             {page.differentiators && (
