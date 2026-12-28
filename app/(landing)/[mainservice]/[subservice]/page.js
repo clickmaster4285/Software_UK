@@ -315,6 +315,12 @@ import BugFixingPage, {
   BUG_FIXING_META_DESCRIPTION,
   bugFixingFaqSchemaItems,
 } from '@/components/landing/sub-services/BugFixingPage';
+import SmartContractDevelopmentPage, {
+  SMART_CONTRACT_DEVELOPMENT_SLUG,
+  SMART_CONTRACT_DEVELOPMENT_META_TITLE,
+  SMART_CONTRACT_DEVELOPMENT_META_DESCRIPTION,
+  smartContractDevelopmentFaqSchemaItems,
+} from '@/components/landing/sub-services/SmartContractDevelopmentPage';
 
 // Sub-services with dedicated, supplied content: SEO title and meta are used
 // verbatim and the FAQPage schema mirrors the page's visible FAQs.
@@ -606,6 +612,12 @@ const DEDICATED_PAGES = {
     description: BUG_FIXING_META_DESCRIPTION,
     faqs: bugFixingFaqSchemaItems,
     Component: BugFixingPage,
+  },
+  [SMART_CONTRACT_DEVELOPMENT_SLUG]: {
+    title: SMART_CONTRACT_DEVELOPMENT_META_TITLE,
+    description: SMART_CONTRACT_DEVELOPMENT_META_DESCRIPTION,
+    faqs: smartContractDevelopmentFaqSchemaItems,
+    Component: SmartContractDevelopmentPage,
   },
 };
 
