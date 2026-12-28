@@ -16,6 +16,9 @@
   --accent-on-dark: oklch(0.74 0.16 318.97);
   /* Accent for small text on light accent tints (bg-accent/10): base accent is ~4.1:1 there */
   --accent-strong: oklch(0.48 0.19 318.97);
+  /* Near-black purple page and card backgrounds (/projects) */
+  --night: oklch(0.14 0.04 312);
+  --night-card: oklch(0.19 0.06 312);
 
   --white: oklch(1 0 0);
   --surface: oklch(0.97 0.01 250);
@@ -89,6 +92,8 @@
   --color-accent-light: var(--accent-light);
   --color-accent-on-dark: var(--accent-on-dark);
   --color-accent-strong: var(--accent-strong);
+  --color-night: var(--night);
+  --color-night-card: var(--night-card);
   --color-white: var(--white);
   --color-surface: var(--surface);
   --color-surface-2: var(--surface-2);

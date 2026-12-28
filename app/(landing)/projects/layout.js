@@ -1,7 +1,13 @@
+const title = 'Our Projects | Software Development Portfolio | Clickmasters';
+const description =
+  'Explore software projects built by Clickmasters, including ERP systems, CRM platforms, POS software and custom applications for businesses across 12+ industries.';
+const url = 'https://clickmasterssoftwaredevelopmentcompany.co.uk/projects';
+
 export const metadata = {
-  title: 'Project Gallery | Clickmasters',
-  description: 'Browse Clickmasters project gallery and case studies across FinTech, HealthTech, GovTech, EdTech, PropTech and commerce — real delivery outcomes.',
-  alternates: { canonical: 'https://clickmasterssoftwaredevelopmentcompany.co.uk/projects' },
+  title,
+  description,
+  alternates: { canonical: url },
+  openGraph: { title, description, url, type: 'website' },
 };
 
 export default function ProjectsLayout({ children }) {

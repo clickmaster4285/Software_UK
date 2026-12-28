@@ -317,6 +317,12 @@ import BugFixingPage, {
   BUG_FIXING_META_DESCRIPTION,
   bugFixingFaqSchemaItems,
 } from '@/components/landing/sub-services/BugFixingPage';
+import BlockchainDevelopmentPage, {
+  BLOCKCHAIN_DEVELOPMENT_SLUG,
+  BLOCKCHAIN_DEVELOPMENT_META_TITLE,
+  BLOCKCHAIN_DEVELOPMENT_META_DESCRIPTION,
+  blockchainDevelopmentFaqSchemaItems,
+} from '@/components/landing/sub-services/BlockchainDevelopmentPage';
 import SmartContractDevelopmentPage, {
   SMART_CONTRACT_DEVELOPMENT_SLUG,
   SMART_CONTRACT_DEVELOPMENT_META_TITLE,
@@ -632,6 +638,12 @@ const DEDICATED_PAGES = {
     description: BUG_FIXING_META_DESCRIPTION,
     faqs: bugFixingFaqSchemaItems,
     Component: BugFixingPage,
+  },
+  [BLOCKCHAIN_DEVELOPMENT_SLUG]: {
+    title: BLOCKCHAIN_DEVELOPMENT_META_TITLE,
+    description: BLOCKCHAIN_DEVELOPMENT_META_DESCRIPTION,
+    faqs: blockchainDevelopmentFaqSchemaItems,
+    Component: BlockchainDevelopmentPage,
   },
   [SMART_CONTRACT_DEVELOPMENT_SLUG]: {
     title: SMART_CONTRACT_DEVELOPMENT_META_TITLE,
