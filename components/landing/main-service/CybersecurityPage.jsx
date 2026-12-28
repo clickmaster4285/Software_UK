@@ -5,6 +5,7 @@
 // Links: only the URLs from the brief, each on the text named in the brief.
 import Link from 'next/link';
 import { ChevronDown, ChevronRight } from 'lucide-react';
+import ServiceHubLinks from '@/components/landing/ServiceHubLinks';
 
 export const CYBERSECURITY_META_TITLE = 'Cybersecurity Services UK | ClickMasters';
 export const CYBERSECURITY_META_DESCRIPTION =
@@ -595,6 +596,9 @@ export default function CybersecurityPage() {
           </div>
         </div>
       </section>
+
+      {/* Links to the child service pages */}
+      <ServiceHubLinks parentPath="/cybersecurity" />
 
       {/* Practical Security Services With Clear Scope */}
       <section className="bg-background py-16 md:py-24">

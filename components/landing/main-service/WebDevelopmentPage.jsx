@@ -2,9 +2,11 @@
 // Dedicated content for /web-development (rendered by app/(landing)/[mainservice]/page.js).
 // All copy, links, metadata and JSON-LD are used exactly as supplied — do not
 // rewrite, add or remove text here without an updated content brief.
-// Links: only the nine URLs from the brief, each used exactly once.
+// Links: only the nine URLs from the brief, each used exactly once, plus the
+// child page cards from data/service-card-links.js.
 import Link from 'next/link';
 import { ArrowRight, ChevronDown, ChevronRight } from 'lucide-react';
+import ServiceHubLinks from '@/components/landing/ServiceHubLinks';
 
 export const WEB_DEV_META_TITLE = 'Web Development Services UK | ClickMasters';
 export const WEB_DEV_META_DESCRIPTION =
@@ -609,6 +611,9 @@ export default function WebDevelopmentPage() {
           </div>
         </div>
       </section>
+
+      {/* Links to the child service pages */}
+      <ServiceHubLinks parentPath="/web-development" />
 
       {/* Why Choose ClickMasters */}
       <section className="bg-background py-16 md:py-24">

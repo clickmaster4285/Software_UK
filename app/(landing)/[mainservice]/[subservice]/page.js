@@ -23,10 +23,12 @@ import DynamicSections from '@/components/landing/sub-services/DynamicSections';
 import { ServicesSection } from '@/components/landing/sub-services/ServicesSection';
 import { EngineeringBaseline } from '@/components/landing/sub-services/EngineeringBaseline';
 import { WhyChooseUs } from '@/components/landing/sub-services/WhyChooseUs';
+import ServiceHubLinks from '@/components/landing/ServiceHubLinks';
 import { ClientScrollWheel } from './ClientScrollWheel';
 import CmsRoute, { cmsPath, cmsRouteMetadata } from '@/components/cms/CmsRoute';
 import { withEditedPageSeo } from '@/lib/erp-edits';
 import { getHubChild } from '@/data/service-hubs';
+import { serviceCardLinks } from '@/data/service-card-links';
 import WebApplicationDevelopmentPage, {
   WEB_APP_DEV_SLUG,
   WEB_APP_DEV_META_TITLE,
@@ -315,6 +317,30 @@ import BugFixingPage, {
   BUG_FIXING_META_DESCRIPTION,
   bugFixingFaqSchemaItems,
 } from '@/components/landing/sub-services/BugFixingPage';
+import SmartContractDevelopmentPage, {
+  SMART_CONTRACT_DEVELOPMENT_SLUG,
+  SMART_CONTRACT_DEVELOPMENT_META_TITLE,
+  SMART_CONTRACT_DEVELOPMENT_META_DESCRIPTION,
+  smartContractDevelopmentFaqSchemaItems,
+} from '@/components/landing/sub-services/SmartContractDevelopmentPage';
+import DappDevelopmentPage, {
+  DAPP_DEVELOPMENT_SLUG,
+  DAPP_DEVELOPMENT_META_TITLE,
+  DAPP_DEVELOPMENT_META_DESCRIPTION,
+  dappDevelopmentFaqSchemaItems,
+} from '@/components/landing/sub-services/DappDevelopmentPage';
+import CryptoWalletDevelopmentPage, {
+  CRYPTO_WALLET_DEVELOPMENT_SLUG,
+  CRYPTO_WALLET_DEVELOPMENT_META_TITLE,
+  CRYPTO_WALLET_DEVELOPMENT_META_DESCRIPTION,
+  cryptoWalletDevelopmentFaqSchemaItems,
+} from '@/components/landing/sub-services/CryptoWalletDevelopmentPage';
+import NftMarketplaceDevelopmentPage, {
+  NFT_MARKETPLACE_DEVELOPMENT_SLUG,
+  NFT_MARKETPLACE_DEVELOPMENT_META_TITLE,
+  NFT_MARKETPLACE_DEVELOPMENT_META_DESCRIPTION,
+  nftMarketplaceDevelopmentFaqSchemaItems,
+} from '@/components/landing/sub-services/NftMarketplaceDevelopmentPage';
 
 // Sub-services with dedicated, supplied content: SEO title and meta are used
 // verbatim and the FAQPage schema mirrors the page's visible FAQs.
@@ -607,6 +633,30 @@ const DEDICATED_PAGES = {
     faqs: bugFixingFaqSchemaItems,
     Component: BugFixingPage,
   },
+  [SMART_CONTRACT_DEVELOPMENT_SLUG]: {
+    title: SMART_CONTRACT_DEVELOPMENT_META_TITLE,
+    description: SMART_CONTRACT_DEVELOPMENT_META_DESCRIPTION,
+    faqs: smartContractDevelopmentFaqSchemaItems,
+    Component: SmartContractDevelopmentPage,
+  },
+  [DAPP_DEVELOPMENT_SLUG]: {
+    title: DAPP_DEVELOPMENT_META_TITLE,
+    description: DAPP_DEVELOPMENT_META_DESCRIPTION,
+    faqs: dappDevelopmentFaqSchemaItems,
+    Component: DappDevelopmentPage,
+  },
+  [CRYPTO_WALLET_DEVELOPMENT_SLUG]: {
+    title: CRYPTO_WALLET_DEVELOPMENT_META_TITLE,
+    description: CRYPTO_WALLET_DEVELOPMENT_META_DESCRIPTION,
+    faqs: cryptoWalletDevelopmentFaqSchemaItems,
+    Component: CryptoWalletDevelopmentPage,
+  },
+  [NFT_MARKETPLACE_DEVELOPMENT_SLUG]: {
+    title: NFT_MARKETPLACE_DEVELOPMENT_META_TITLE,
+    description: NFT_MARKETPLACE_DEVELOPMENT_META_DESCRIPTION,
+    faqs: nftMarketplaceDevelopmentFaqSchemaItems,
+    Component: NftMarketplaceDevelopmentPage,
+  },
 };
 
 // Dynamically import heavy below-the-fold components
@@ -897,6 +947,13 @@ export default async function ServiceByCategoryPage({ params }) {
                 heading={page.servicesHeading}
                 intro={page.servicesIntro}
               />
+            )}
+
+            {/* Links to the child service pages (only /mobile-development/mobile-app-development) */}
+            {serviceCardLinks[canonicalPath] && (
+              <div className="-mx-4 sm:-mx-6 lg:-mx-8">
+                <ServiceHubLinks parentPath={canonicalPath} />
+              </div>
             )}
 
             {page.differentiators && (

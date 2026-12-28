@@ -2,10 +2,15 @@
 
 import Link from 'next/link';
 import { motion } from 'framer-motion';
-import { ArrowUpRight, Code2, Globe2, Smartphone, BrainCircuit, Cloud, Database, Phone, Mail } from 'lucide-react';
+import {
+  ArrowUpRight, Code2, Globe2, Smartphone, BrainCircuit, Cloud, Database, Palette, ChartNetwork, ScanEye, ShieldCheck,
+  ClipboardCheck, Phone, Mail,
+} from 'lucide-react';
 import { homeServices, CONTACT } from './homeContent';
 
-const ICONS = { Code2, Globe2, Smartphone, BrainCircuit, Cloud, Database };
+const ICONS = {
+  Code2, Globe2, Smartphone, BrainCircuit, Cloud, Database, Palette, ChartNetwork, ScanEye, ShieldCheck, ClipboardCheck,
+};
 
 function ServiceCard({ service, index }) {
   const Icon = ICONS[service.icon] || Code2;
@@ -29,9 +34,8 @@ function ServiceCard({ service, index }) {
         <Link
           href={service.href}
           className="inline-flex items-center gap-2 self-start font-body font-bold text-accent hover:text-accent-hover transition-colors"
-          aria-label={`Explore ${service.title}`}
         >
-          Explore
+          Explore {service.title}
           <ArrowUpRight className="w-5 h-5 group-hover:rotate-45 transition-transform duration-300" />
         </Link>
       </div>

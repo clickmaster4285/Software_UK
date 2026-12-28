@@ -5,6 +5,7 @@
 // Links: only the URLs from the brief, each on the text named in the brief.
 import Link from 'next/link';
 import { ChevronDown, ChevronRight } from 'lucide-react';
+import ServiceHubLinks from '@/components/landing/ServiceHubLinks';
 
 export const DESIGN_UI_UX_META_TITLE = 'UI/UX Design Services UK | ClickMasters';
 export const DESIGN_UI_UX_META_DESCRIPTION =
@@ -644,6 +645,9 @@ export default function DesignUiUxPage() {
           </div>
         </div>
       </section>
+
+      {/* Links to the child service pages */}
+      <ServiceHubLinks parentPath="/design-ui-ux" />
 
       {/* Why Choose ClickMasters */}
       <section className="bg-background py-16 md:py-24">

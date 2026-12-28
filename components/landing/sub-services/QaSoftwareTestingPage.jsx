@@ -330,12 +330,18 @@ export default function QaSoftwareTestingPage() {
               Discuss your software testing requirements with Clickmasters.
             </p>
             <div className="mt-4 flex flex-col items-start gap-3 font-body text-lg text-white sm:flex-row sm:flex-wrap sm:gap-x-8">
-              <a href="mailto:sales@clickmasterssoftwaredevelopmentcompany.co.uk" className={heroLinkClass}>
-                sales@clickmasterssoftwaredevelopmentcompany.co.uk
-              </a>
-              <a href="tel:+447988576086" className={heroLinkClass}>
-                +44 7988 576086
-              </a>
+              <p>
+                Email:{' '}
+                <a href="mailto:sales@clickmasterssoftwaredevelopmentcompany.co.uk" className={heroLinkClass}>
+                  sales@clickmasterssoftwaredevelopmentcompany.co.uk
+                </a>
+              </p>
+              <p>
+                Phone:{' '}
+                <a href="tel:+447988576086" className={heroLinkClass}>
+                  +44 7988 576086
+                </a>
+              </p>
             </div>
           </div>
         </div>
@@ -393,7 +399,6 @@ export default function QaSoftwareTestingPage() {
                     <Link href={s.link.href} className={linkClass}>
                       {s.link.label}
                     </Link>
-                    .
                   </p>
                 )}
               </article>
