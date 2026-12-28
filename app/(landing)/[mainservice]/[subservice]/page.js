@@ -327,6 +327,12 @@ import DappDevelopmentPage, {
   DAPP_DEVELOPMENT_META_DESCRIPTION,
   dappDevelopmentFaqSchemaItems,
 } from '@/components/landing/sub-services/DappDevelopmentPage';
+import CryptoWalletDevelopmentPage, {
+  CRYPTO_WALLET_DEVELOPMENT_SLUG,
+  CRYPTO_WALLET_DEVELOPMENT_META_TITLE,
+  CRYPTO_WALLET_DEVELOPMENT_META_DESCRIPTION,
+  cryptoWalletDevelopmentFaqSchemaItems,
+} from '@/components/landing/sub-services/CryptoWalletDevelopmentPage';
 
 // Sub-services with dedicated, supplied content: SEO title and meta are used
 // verbatim and the FAQPage schema mirrors the page's visible FAQs.
@@ -630,6 +636,12 @@ const DEDICATED_PAGES = {
     description: DAPP_DEVELOPMENT_META_DESCRIPTION,
     faqs: dappDevelopmentFaqSchemaItems,
     Component: DappDevelopmentPage,
+  },
+  [CRYPTO_WALLET_DEVELOPMENT_SLUG]: {
+    title: CRYPTO_WALLET_DEVELOPMENT_META_TITLE,
+    description: CRYPTO_WALLET_DEVELOPMENT_META_DESCRIPTION,
+    faqs: cryptoWalletDevelopmentFaqSchemaItems,
+    Component: CryptoWalletDevelopmentPage,
   },
 };
 
