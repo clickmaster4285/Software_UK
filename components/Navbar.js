@@ -13,6 +13,7 @@ const ResourcesMegaMenu = lazy(() => import("./ResourcesMegaMenu"));
 const navLinks = [
   { name: "Services", href: "/services", hasMegaMenu: true },
   { name: "Solutions", href: "/solutions" },
+  { name: "Projects", href: "/projects" },
   { name: "Resources", href: "/blog", hasMegaMenu: true },
   { name: "About Us", href: "/about" },
   { name: "Contact", href: "/contact" },
