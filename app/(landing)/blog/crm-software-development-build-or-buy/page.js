@@ -136,23 +136,6 @@ const routes = [
   ['Hybrid', 'Mid: licences plus targeted build', 'Fewer licences plus support', 'Weeks to months'],
 ];
 
-const sources = [
-  ['Full Scale, Custom CRM Development Cost in 2026', 'https://fullscale.io/blog/how-to-build-a-custom-crm/'],
-  [
-    'Rework, CRM Build vs Buy (Cleveroad figures)',
-    'https://resources.rework.com/guides/choosing-software/crm-build-vs-buy',
-  ],
-  [
-    'Dotsquares, Custom CRM Development Cost',
-    'https://www.dotsquares.com/press-and-events/tech/custom-crm-development-cost',
-  ],
-  [
-    'Clickmasters, Software Development Services',
-    'https://clickmasterssoftwaredevelopmentcompany.co.uk/software-development',
-  ],
-  ['Salesforce, Sales Cloud Pricing (UK)', 'https://www.salesforce.com/uk/sales/pricing/?bc=HL'],
-];
-
 const linkClass = 'font-medium text-accent underline underline-offset-4 hover:opacity-80';
 
 function H2({ children }) {
@@ -446,18 +429,6 @@ export default function CrmSoftwareDevelopmentBuildOrBuyPage() {
               customers, data under control, and licence spending that no longer makes sense. The hybrid suits
               businesses between those points.
             </P>
-
-            <H2>Sources</H2>
-            <List>
-              {sources.map(([label, url]) => (
-                <li key={url}>
-                  {label} —{' '}
-                  <a href={url} target="_blank" rel="noopener noreferrer" className={`${linkClass} break-all`}>
-                    {url}
-                  </a>
-                </li>
-              ))}
-            </List>
           </div>
         </div>
       </div>
