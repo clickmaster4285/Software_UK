@@ -333,6 +333,12 @@ import CryptoWalletDevelopmentPage, {
   CRYPTO_WALLET_DEVELOPMENT_META_DESCRIPTION,
   cryptoWalletDevelopmentFaqSchemaItems,
 } from '@/components/landing/sub-services/CryptoWalletDevelopmentPage';
+import NftMarketplaceDevelopmentPage, {
+  NFT_MARKETPLACE_DEVELOPMENT_SLUG,
+  NFT_MARKETPLACE_DEVELOPMENT_META_TITLE,
+  NFT_MARKETPLACE_DEVELOPMENT_META_DESCRIPTION,
+  nftMarketplaceDevelopmentFaqSchemaItems,
+} from '@/components/landing/sub-services/NftMarketplaceDevelopmentPage';
 
 // Sub-services with dedicated, supplied content: SEO title and meta are used
 // verbatim and the FAQPage schema mirrors the page's visible FAQs.
@@ -642,6 +648,12 @@ const DEDICATED_PAGES = {
     description: CRYPTO_WALLET_DEVELOPMENT_META_DESCRIPTION,
     faqs: cryptoWalletDevelopmentFaqSchemaItems,
     Component: CryptoWalletDevelopmentPage,
+  },
+  [NFT_MARKETPLACE_DEVELOPMENT_SLUG]: {
+    title: NFT_MARKETPLACE_DEVELOPMENT_META_TITLE,
+    description: NFT_MARKETPLACE_DEVELOPMENT_META_DESCRIPTION,
+    faqs: nftMarketplaceDevelopmentFaqSchemaItems,
+    Component: NftMarketplaceDevelopmentPage,
   },
 };
 
