@@ -64,6 +64,46 @@ export const homeServices = [
     description:
       "Our data services include data integration, database development, data processing, data warehousing, reporting systems, and business intelligence. For organisations using several applications, data integration helps establish more consistent information flows.",
   },
+  {
+    key: "ui-ux-design",
+    title: "UI/UX Design",
+    href: "/design-ui-ux",
+    icon: "Palette",
+    description:
+      "Our UI/UX design services create clear, consistent interfaces and user experiences for websites, mobile apps and software products.",
+  },
+  {
+    key: "machine-learning",
+    title: "Machine Learning Development",
+    href: "/machine-learning-ml",
+    icon: "ChartNetwork",
+    description:
+      "Our machine learning development services include custom ML models, predictive analytics, software integration and deployment.",
+  },
+  {
+    key: "nlp-computer-vision",
+    title: "NLP and Computer Vision",
+    href: "/nlp-computer-vision",
+    icon: "ScanEye",
+    description:
+      "Our NLP and computer vision development services include document processing, chatbots, image analysis and video analytics.",
+  },
+  {
+    key: "cybersecurity",
+    title: "Cybersecurity Services",
+    href: "/cybersecurity",
+    icon: "ShieldCheck",
+    description:
+      "Our cybersecurity services are for UK businesses that need stronger network, endpoint, email and data protection.",
+  },
+  {
+    key: "testing-and-qa",
+    title: "Software Testing and QA",
+    href: "/testing-and-qa",
+    icon: "ClipboardCheck",
+    description:
+      "Our software testing and QA services include manual, automated, API, performance and mobile testing.",
+  },
 ];
 
 export const lifecycleSteps = [
