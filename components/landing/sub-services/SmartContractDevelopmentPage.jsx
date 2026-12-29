@@ -146,7 +146,7 @@ const services = [
     ],
     outro: [
       "The token's purpose, distribution rules and user actions should be agreed before implementation.",
-      'We also support DeFi smart contract development for decentralised finance applications and token-based workflows.',
+      'We also develop smart contracts for decentralised finance (DeFi) applications and token-based workflows.',
     ],
   },
   {
@@ -214,7 +214,7 @@ const services = [
       'Agreed maintenance and improvement work.',
     ],
     outro: [
-      'Development testing is not the same as an independent security audit. Where smart contract audit services are required, an independent audit is arranged separately with a specialist third party. Its scope and provider should be agreed separately.',
+      'Development testing is not the same as an independent security audit. Where a smart contract needs an independent audit, this is arranged separately with a specialist third party. Its scope and provider should be agreed separately.',
     ],
     links: [
       {
@@ -245,7 +245,7 @@ const reasons = [
   },
   {
     title: 'Clear Scope and Communication',
-    text: 'You should understand what is being developed, what is included and what needs separate work. Discovery is paid; if the project proceeds, the discovery fee is adjusted against the project cost.',
+    text: 'You should understand what is being developed, what is included and what needs separate work.',
   },
   {
     title: 'Clear Software Ownership',

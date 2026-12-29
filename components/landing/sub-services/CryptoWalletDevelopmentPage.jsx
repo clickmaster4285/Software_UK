@@ -123,7 +123,7 @@ const services = [
       'Application and backend connectivity.',
     ],
     outro: [
-      'This approach supports custom crypto wallet app development without claiming to provide private-key custody or management infrastructure.',
+      'This approach lets us build a custom crypto wallet app around your needs. We do not provide private-key custody or management infrastructure.',
     ],
   },
   {
@@ -151,7 +151,7 @@ const services = [
     title: '4. Web3 Wallet Development',
     intro: [
       'Web3 wallets connect users with decentralised applications and blockchain-based services. They allow users to approve transactions and interact with supported smart contracts through a wallet interface.',
-      'Our Web3 wallet development scope can include:',
+      'Our work on Web3 wallets can include:',
     ],
     items: [
       'Wallet connection and account access.',
@@ -180,7 +180,7 @@ const services = [
         label: 'Smart Contract Development service',
         href: `${PARENT}/smart-contract-development`,
       },
-      'We also provide crypto DeFi wallet development services for applications that connect users with decentralised finance platforms.',
+      'We also develop crypto wallets for applications that connect users with decentralised finance (DeFi) platforms.',
     ],
   },
   {

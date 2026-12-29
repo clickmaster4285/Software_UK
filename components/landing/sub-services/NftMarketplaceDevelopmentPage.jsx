@@ -50,7 +50,7 @@ const faqs = [
   {
     question: 'Which blockchain networks can an NFT marketplace support?',
     answer: [
-      'The choice depends on the target users, transaction requirements and product design. Our network experience includes Ethereum, EVM-compatible networks, Polygon, BNB Chain and Solana. We help assess the appropriate option during technical planning. Polygon NFT marketplace development, Ethereum-based platforms and BNB Chain solutions each have different integration requirements.',
+      'The choice depends on the target users, transaction requirements and product design. Our network experience includes Ethereum, EVM-compatible networks, Polygon, BNB Chain and Solana. We help assess the appropriate option during technical planning. NFT marketplaces built on Polygon, Ethereum and BNB Chain each have different integration requirements.',
     ],
   },
   {
@@ -102,7 +102,7 @@ const services = [
       'Admin tools for managing marketplace activity.',
     ],
     outro: [
-      'These NFT marketplace development solutions can support different business models, including digital collectibles, artwork, music-related assets and other suitable tokenised products.',
+      'A custom NFT marketplace can support different business models, including digital collectibles, artwork, music-related assets and other suitable tokenised products.',
       {
         before: 'For wider blockchain requirements, see our ',
         label: 'Blockchain Development services',
@@ -113,7 +113,7 @@ const services = [
   {
     title: '2. NFT Art Marketplace Development',
     intro: [
-      'An NFT art marketplace needs tools that help artists publish collections and allow buyers to explore digital artwork. We can develop NFT art marketplace functionality around the needs of creators, collectors and marketplace operators.',
+      'An NFT art marketplace needs tools that help artists publish collections and allow buyers to explore digital artwork. We can develop these features around the needs of creators, collectors and marketplace operators.',
       'Features can include:',
     ],
     items: [
@@ -131,7 +131,7 @@ const services = [
   {
     title: '3. NFT Music Marketplace Development',
     intro: [
-      'NFT music marketplace development requires workflows for presenting music-related digital assets, managing creator information and supporting purchases. We can develop marketplace functionality for businesses planning to offer music NFTs and related digital collectibles.',
+      'An NFT music marketplace needs workflows for presenting music-related digital assets, managing creator information and supporting purchases. We can develop marketplace functionality for businesses planning to offer music NFTs and related digital collectibles.',
       'Depending on the project, this can include:',
     ],
     items: [
@@ -143,13 +143,13 @@ const services = [
       'Agreed royalty and fee logic.',
     ],
     outro: [
-      "Our NFT music marketplace development services can be scoped around the platform's intended use. Music rights, licensing, distribution permissions and the rights transferred to buyers must be clearly defined by the business and its legal advisers.",
+      "We can scope your NFT music marketplace around the platform's intended use. Music rights, licensing, distribution permissions and the rights transferred to buyers must be clearly defined by the business and its legal advisers.",
     ],
   },
   {
     title: '4. NFT Ticketing Marketplace Development',
     intro: [
-      'NFT ticketing marketplace development can support platforms that use blockchain-based tokens to represent tickets or access rights. The application needs to make ticket information and ownership status clear to users.',
+      'An NFT ticketing marketplace can use blockchain-based tokens to represent tickets or access rights. The application needs to make ticket information and ownership status clear to users.',
       'Possible features include:',
     ],
     items: [
@@ -197,7 +197,7 @@ const services = [
       'API connections with marketplace services.',
     ],
     outro: [
-      "Our NFT marketplace app development service focuses on making important actions clear and accessible. The app's supported networks and wallet integrations are defined during project planning.",
+      "When we develop an NFT marketplace app, we focus on making important actions clear and accessible. The app's supported networks and wallet integrations are defined during project planning.",
       {
         before: 'Where wallet functionality is the main requirement, see our ',
         label: 'Crypto Wallet Development services',
@@ -208,7 +208,7 @@ const services = [
   {
     title: '7. Multi-Network and Cross-Chain NFT Marketplace Development',
     intro: [
-      'Businesses may want to support users across more than one blockchain network. Cross-chain NFT marketplace development requires careful planning of network integrations, asset information and transaction workflows.',
+      'Businesses may want to support users across more than one blockchain network. A cross-chain NFT marketplace requires careful planning of network integrations, asset information and transaction workflows.',
       'Our network experience includes Ethereum, EVM-compatible networks, Polygon, BNB Chain and Solana. Depending on the requirements, marketplace development can include:',
     ],
     items: [
@@ -231,7 +231,7 @@ const services = [
   {
     title: '8. NFT Marketplace Smart Contracts, APIs and Maintenance',
     intro: [
-      "Smart contracts and application services support the marketplace's agreed business rules. We develop the required functionality and integrations as part of the wider NFT marketplace software development project.",
+      "Smart contracts and application services support the marketplace's agreed business rules. We develop the required functionality and integrations as part of the wider NFT marketplace project.",
       'The scope can include:',
     ],
     items: [
@@ -423,7 +423,7 @@ export default function NftMarketplaceDevelopmentPage() {
               for minting, listing, buying and selling NFTs.
             </p>
             <p className="mt-5 font-body text-lg leading-8 text-white/80">
-              Our NFT marketplace development solutions cover the application, blockchain connections, smart contracts,
+              Our NFT marketplace development work covers the application, blockchain connections, smart contracts,
               user experience and administration features needed to operate a marketplace. Whether you are planning an
               NFT art platform, a music marketplace, a digital ticketing solution or a marketplace for fashion
               collectibles, we can help you define and develop the required software.
@@ -479,8 +479,8 @@ export default function NftMarketplaceDevelopmentPage() {
         <div className={WIDE}>
           <H2>Our NFT Marketplace Development Services</H2>
           <P className="max-w-5xl">
-            We provide custom NFT marketplace software development based on your product requirements, target users and
-            business model. The scope can include the following services.
+            We develop custom NFT marketplace software based on your product requirements, target users and business
+            model. The scope can include the following services.
           </P>
           <div className="mt-12 grid gap-6 lg:grid-cols-2">
             {services.map((s) => (
