@@ -273,7 +273,6 @@ const processSteps = [
     title: '1. Discovery and Requirements',
     text: [
       'We begin by understanding your business objective, users and core application requirements. We identify the main features, user journeys, integrations and technical constraints.',
-      'Discovery is paid; if the project proceeds, the discovery fee is adjusted against the project cost.',
     ],
   },
   {

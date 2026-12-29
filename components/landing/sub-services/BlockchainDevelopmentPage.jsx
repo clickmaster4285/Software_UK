@@ -262,7 +262,6 @@ const processSteps = [
     title: '1. Requirements and Discovery',
     text: [
       'We discuss your business objectives, users, proposed functionality and technical requirements. We also assess whether blockchain is appropriate and identify the main risks, integrations and decisions that need further investigation.',
-      'Discovery is paid; if the project proceeds, the discovery fee is adjusted against the project cost.',
     ],
   },
   {

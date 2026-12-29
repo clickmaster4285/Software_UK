@@ -258,7 +258,6 @@ const processSteps = [
     title: '1. Discovery and Requirements',
     text: [
       'We discuss your business goals, users, workflows and blockchain requirements. We identify the rules the contract must enforce and assess whether each part belongs on-chain or off-chain.',
-      'Discovery is paid; if the project proceeds, the discovery fee is adjusted against the project cost.',
     ],
   },
   {
