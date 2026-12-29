@@ -348,6 +348,8 @@ import NftMarketplaceDevelopmentPage, {
   nftMarketplaceDevelopmentFaqSchemaItems,
 } from '@/components/landing/sub-services/NftMarketplaceDevelopmentPage';
 
+const BLOCKCHAIN_CATEGORY_SLUG = 'blockchain-and-web3';
+
 // Sub-services with dedicated, supplied content: SEO title and meta are used
 // verbatim and the FAQPage schema mirrors the page's visible FAQs.
 const DEDICATED_PAGES = {
@@ -654,6 +656,8 @@ const DEDICATED_PAGES = {
   [DAPP_DEVELOPMENT_SLUG]: {
     title: DAPP_DEVELOPMENT_META_TITLE,
     description: DAPP_DEVELOPMENT_META_DESCRIPTION,
+    // Schema name, in the page's "dApp" casing.
+    serviceName: 'dApp Development',
     faqs: dappDevelopmentFaqSchemaItems,
     Component: DappDevelopmentPage,
   },
@@ -729,12 +733,13 @@ export async function generateMetadata({ params }) {
   const canonicalPath = getCanonicalPath(page);
   const canonical = `${siteConfig.url}${canonicalPath}`;
   // /og/services.webp does not exist (404), so the pages in data/service-hubs.js
-  // use an image that is in /public.
+  // and the blockchain pages use an image that is in /public.
   const hubChild = dedicated ? getHubChild(canonicalPath) : null;
-  const ogImage = hubChild
+  const isBlockchainPage = Boolean(dedicated) && page.categorySlug === BLOCKCHAIN_CATEGORY_SLUG;
+  const ogImage = hubChild || isBlockchainPage
     ? {
         url: `${siteConfig.url}/landing/main-services/hero-bg.webp`,
-        alt: `${hubChild.name} by Clickmasters`,
+        alt: `${hubChild?.name || dedicated.serviceName || page.serviceName} by Clickmasters`,
       }
     : {
         url: `${siteConfig.url}/og/services.webp`,
@@ -788,7 +793,10 @@ export default async function ServiceByCategoryPage({ params }) {
     const dedicatedUrl = `${siteConfig.url}${dedicatedPath}`;
     // Pages in data/service-hubs.js: names and breadcrumb match the visible page.
     const hubChild = getHubChild(dedicatedPath);
-    const serviceName = hubChild ? hubChild.name : page.serviceName;
+    const serviceName = hubChild ? hubChild.name : dedicated.serviceName || page.serviceName;
+    // next/script only injects inline JSON-LD in the browser; a plain <script>
+    // puts it in the server HTML, as on the /blockchain-and-web3 parent page.
+    const SchemaScript = page.categorySlug === BLOCKCHAIN_CATEGORY_SLUG ? 'script' : Script;
     const crumbs = hubChild
       ? [
           { name: 'Home', url: '/' },
@@ -799,11 +807,11 @@ export default async function ServiceByCategoryPage({ params }) {
           { name: 'Home', url: '/' },
           { name: 'Services', url: '/services' },
           { name: page.category, url: `/${page.categorySlug}` },
-          { name: page.serviceName, url: dedicatedPath },
+          { name: serviceName, url: dedicatedPath },
         ];
     return (
       <>
-        <Script
+        <SchemaScript
           id={`service-schema-${page.slug}`}
           type="application/ld+json"
           dangerouslySetInnerHTML={{
@@ -812,14 +820,14 @@ export default async function ServiceByCategoryPage({ params }) {
             ),
           }}
         />
-        <Script
+        <SchemaScript
           id={`faq-schema-${page.slug}`}
           type="application/ld+json"
           dangerouslySetInnerHTML={{
             __html: JSON.stringify(faqSchema(dedicated.faqs)),
           }}
         />
-        <Script
+        <SchemaScript
           id={`breadcrumb-${page.slug}`}
           type="application/ld+json"
           dangerouslySetInnerHTML={{

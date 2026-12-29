@@ -2,9 +2,11 @@
 // Dedicated content for /blockchain-and-web3 (rendered by app/(landing)/[mainservice]/page.js).
 // All copy, links, metadata and JSON-LD are used exactly as supplied — do not
 // rewrite, add or remove text here without an updated content brief.
-// Links: only the URLs from the brief, each on the text named in the brief.
+// Links: only the URLs from the brief, each on the text named in the brief, plus
+// the child page cards from data/service-card-links.js.
 import Link from 'next/link';
 import { ChevronDown, ChevronRight } from 'lucide-react';
+import ServiceHubLinks from '@/components/landing/ServiceHubLinks';
 
 export const BLOCKCHAIN_WEB3_META_TITLE = 'Blockchain & Web3 Development Services UK | ClickMasters';
 export const BLOCKCHAIN_WEB3_META_DESCRIPTION =
@@ -86,7 +88,7 @@ export const blockchainWeb3Schema = {
         },
         {
           '@type': 'Question',
-          name: 'Which blockchain networks does ClickMasters support?',
+          name: 'Which blockchain networks does Clickmasters support?',
           acceptedAnswer: {
             '@type': 'Answer',
             text: 'Our supported networks include Ethereum, EVM-compatible chains, Solana, Polygon, and BNB Chain, alongside permissioned blockchain solutions using Hyperledger Fabric. The right choice depends on factors such as application requirements, network design, transaction costs, ecosystem support, and access controls.',
@@ -118,7 +120,7 @@ export const blockchainWeb3Schema = {
         },
         {
           '@type': 'Question',
-          name: 'How does ClickMasters approach smart contract security?',
+          name: 'How does Clickmasters approach smart contract security?',
           acceptedAnswer: {
             '@type': 'Answer',
             text: 'Our security review can combine manual code review with tools such as Slither, Mythril, and Echidna. We examine contract logic and relevant risks within the agreed scope. No review can guarantee that a smart contract is completely free from vulnerabilities.',
@@ -137,7 +139,7 @@ export const blockchainWeb3Schema = {
           name: 'Who owns the blockchain software after development?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Ownership and intellectual property rights are defined by contract. Third-party software, libraries, blockchain networks, and external services may have separate licence terms. These terms should be clear in the project agreement.',
+            text: 'You own the software we build for you.',
           },
         },
       ],
@@ -388,7 +390,7 @@ const faqs = [
       'Not necessarily. Blockchain is worth considering when a project needs features such as shared records between parties, controlled digital asset ownership, or transactions governed by smart contracts. A conventional database may be simpler and more suitable for other requirements. We assess the use case before recommending an approach.',
   },
   {
-    question: '2. Which blockchain networks does ClickMasters support?',
+    question: '2. Which blockchain networks does Clickmasters support?',
     answer:
       'Our supported networks include Ethereum, EVM-compatible chains, Solana, Polygon, and BNB Chain, alongside permissioned blockchain solutions using Hyperledger Fabric. The right choice depends on factors such as application requirements, network design, transaction costs, ecosystem support, and access controls.',
   },
@@ -408,7 +410,7 @@ const faqs = [
       'Yes. Blockchain solutions can integrate with existing applications, APIs, databases, payment systems, and cloud services. The integration approach depends on the systems involved and the information that needs to move between them.',
   },
   {
-    question: '6. How does ClickMasters approach smart contract security?',
+    question: '6. How does Clickmasters approach smart contract security?',
     answer:
       'Our security review can combine manual code review with tools such as Slither, Mythril, and Echidna. We examine contract logic and relevant risks within the agreed scope. No review can guarantee that a smart contract is completely free from vulnerabilities.',
   },
@@ -420,7 +422,7 @@ const faqs = [
   {
     question: '8. Who owns the blockchain software after development?',
     answer:
-      'Ownership and intellectual property rights are defined by contract. Third-party software, libraries, blockchain networks, and external services may have separate licence terms. These terms should be clear in the project agreement.',
+      'You own the software we build for you.',
   },
 ];
 
@@ -490,7 +492,7 @@ export default function BlockchainWeb3Page() {
               Blockchain and Web3 Development Services
             </h1>
             <p className="mt-6 font-body text-lg leading-8 text-white/80">
-              Build blockchain applications around real business needs. ClickMasters provides blockchain and Web3
+              Build blockchain applications around real business needs. Clickmasters provides blockchain and Web3
               development services for UK businesses, from smart contracts and decentralised applications to NFT
               marketplaces, tokenisation, and enterprise blockchain solutions.
             </p>
@@ -515,9 +517,9 @@ export default function BlockchainWeb3Page() {
       <section className="bg-background py-16 md:py-24">
         <div className={WIDE}>
           <div className="max-w-5xl">
-            <H2>About ClickMasters</H2>
+            <H2>About Clickmasters</H2>
             <P>
-              ClickMasters is a London-based{' '}
+              Clickmasters is a{' '}
               <Link href="/software-development" className={linkClass}>
                 software development company
               </Link>{' '}
@@ -575,10 +577,13 @@ export default function BlockchainWeb3Page() {
         </div>
       </section>
 
+      {/* Links to the child service pages */}
+      <ServiceHubLinks parentPath="/blockchain-and-web3" />
+
       {/* Why Choose */}
       <section className="bg-background py-16 md:py-24">
         <div className={WIDE}>
-          <H2>Why Choose ClickMasters?</H2>
+          <H2>Why Choose Clickmasters?</H2>
           <div className="mt-10 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
             {reasons.map((r) => (
               <div key={r.title} className="rounded-2xl border border-slate-200 bg-white p-7 shadow-sm">
@@ -643,7 +648,7 @@ export default function BlockchainWeb3Page() {
           <h2 className="font-heading text-3xl md:text-4xl font-bold text-white">Ready to discuss your blockchain project?</h2>
           <p className="mx-auto mt-5 max-w-3xl font-body text-lg leading-8 text-white/85">
             Tell us what you want to build, the problem it needs to solve, and any systems or networks you already use.
-            ClickMasters can discuss the requirements through a{' '}
+            Clickmasters can discuss the requirements through a{' '}
             <Link
               href="/contact"
               className="font-semibold text-white underline decoration-white/60 underline-offset-4 hover:decoration-white transition-colors"

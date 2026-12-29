@@ -4,12 +4,13 @@ import Link from 'next/link';
 import { motion } from 'framer-motion';
 import {
   ArrowUpRight, Code2, Globe2, Smartphone, BrainCircuit, Cloud, Database, Palette, ChartNetwork, ScanEye, ShieldCheck,
-  ClipboardCheck, Phone, Mail,
+  ClipboardCheck, Layers, Phone, Mail,
 } from 'lucide-react';
 import { homeServices, CONTACT } from './homeContent';
 
 const ICONS = {
   Code2, Globe2, Smartphone, BrainCircuit, Cloud, Database, Palette, ChartNetwork, ScanEye, ShieldCheck, ClipboardCheck,
+  Layers,
 };
 
 function ServiceCard({ service, index }) {
