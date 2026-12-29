@@ -101,7 +101,7 @@ const services = [
       'Responsive interfaces for desktop and mobile browsers.',
     ],
     outro: [
-      'Where users need mobile access, we can plan Android dApp development around responsive interfaces and wallet connection flows.',
+      'Where users need mobile access, we can plan a dApp that works well on Android devices, with responsive interfaces and clear wallet connection flows.',
     ],
   },
   {
@@ -218,7 +218,7 @@ const services = [
     links: [
       {
         before:
-          'Our DeFi dApp development services include application interfaces for decentralised finance products. Where an NFT marketplace is the main product, explore our ',
+          'We also build dApp interfaces for decentralised finance (DeFi) products. Where an NFT marketplace is the main product, explore our ',
         label: 'NFT Marketplace Development Services',
         href: `${PARENT}/nft-marketplace-development`,
       },
@@ -381,8 +381,8 @@ export default function DappDevelopmentPage() {
             </p>
             <p className="mt-5 font-body text-lg leading-8 text-white/80">
               Whether you are developing a new Web3 product, validating a dApp idea or adding blockchain features to
-              an existing platform, we can help you plan the right solution. Our blockchain dApp development services
-              combine application engineering with blockchain integration to support complete products.
+              an existing platform, we can help you plan the right solution. Our dApp development services combine
+              application engineering with blockchain integration to support complete products.
             </p>
             <p className="mt-8 font-heading text-lg md:text-xl font-semibold leading-8 text-white">
               Discuss your dApp project:{' '}
@@ -441,8 +441,7 @@ export default function DappDevelopmentPage() {
           <P className="max-w-5xl">
             We provide custom dApp development services for businesses that need a working application connected to
             blockchain networks. The exact scope depends on the product, selected network, user journeys and required
-            integrations. Our Web3 dApp development services focus on building the application around the needs of its
-            users and business.
+            integrations. We build each Web3 application around the needs of its users and business.
           </P>
           <div className="mt-12 grid gap-6 lg:grid-cols-2">
             {services.map((s) => (

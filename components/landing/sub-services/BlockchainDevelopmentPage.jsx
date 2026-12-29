@@ -421,10 +421,10 @@ export default function BlockchainDevelopmentPage() {
               infrastructure.
             </P>
             <P>
-              Whether you are comparing blockchain development companies or looking for a blockchain development agency
-              to support a new product, we focus on understanding your business requirements before recommending a
-              technical approach. Our blockchain development consulting can help assess the use case, architecture,
-              network options and integration needs for your project.
+              Whether you are comparing blockchain development companies or looking for an agency to support a new
+              product, we focus on understanding your business requirements before recommending a technical approach.
+              We also offer blockchain consulting to help you assess the use case, architecture, network options and
+              integration needs for your project.
             </P>
             <P>
               We consider how these components work together so the blockchain functionality supports the wider
