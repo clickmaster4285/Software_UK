@@ -310,7 +310,6 @@ const processSteps = [
     title: '1. Discovery and Requirements',
     text: [
       'We discuss your business model, target users, digital assets, marketplace features and preferred blockchain networks. We also identify third-party integrations and technical requirements.',
-      'Discovery is paid; if the project proceeds, the discovery fee is adjusted against the project cost.',
     ],
   },
   {
