@@ -94,6 +94,17 @@ const staticPosts = [
     createdAt: '2026-12-22T12:00:00Z',
     href: '/blog/mvp-prototype-proof-of-concept',
   },
+  {
+    key: 'static:api-integration-explained',
+    title: 'API Integration Explained: How Connected Systems Save Your Team Hours Every Week',
+    excerpt:
+      'Understand API integration, its business benefits and real examples involving CRM, payments, ecommerce, banking, Xero and WhatsApp.',
+    category: 'Software Development',
+    image: '/assets/software-development-icon.webp',
+    imageFit: 'contain',
+    createdAt: '2026-12-29T12:00:00Z',
+    href: '/blog/api-integration-explained',
+  },
 ];
 
 // Site posts (admin blog, fetched in the browser) merged with published ERP
