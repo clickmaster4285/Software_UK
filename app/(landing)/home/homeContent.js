@@ -12,7 +12,7 @@ export const CONTACT = {
 export const HOME_SEO = {
   title: "Software Development Company UK | Clickmasters",
   description:
-    "Looking for a software development company in the UK? Clickmasters builds custom software, web and mobile apps, AI solutions and SaaS products for UK businesses.",
+    "Looking for a software development company in the UK? Clickmasters builds custom software, web and mobile apps and AI solutions for UK businesses.",
 };
 
 export const homeServices = [
