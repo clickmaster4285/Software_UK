@@ -3,7 +3,7 @@
 // (rendered by app/(landing)/[mainservice]/[subservice]/page.js).
 // All copy, links and FAQs are used exactly as supplied — do not rewrite, add
 // or remove text here without an updated content brief.
-// Headings keep the supplied numbering: services 1-9, process 10-16, FAQs 17-24.
+// Numbering restarts at 1 in each section: services 1-9, process 1-7, FAQs 1-8.
 // Links: only the URLs from the brief, each linked once.
 import Link from 'next/link';
 import { ChevronDown } from 'lucide-react';
@@ -29,21 +29,18 @@ const heroLinkClass =
 // same questions and answers without the list number.
 const faqs = [
   {
-    number: '17.',
     question: 'What are crypto wallet development services?',
     answer: [
       'Crypto wallet development services cover the planning, design and development of applications used to access and manage blockchain-based assets. They can include wallet interfaces, blockchain integration, transaction handling, compatible wallet connections, testing and maintenance.',
     ],
   },
   {
-    number: '18.',
     question: 'What is the difference between custodial and non-custodial wallets?',
     answer: [
       'A custodial wallet involves a service provider safeguarding cryptoassets or private cryptographic keys on behalf of customers. A non-custodial wallet is designed so users control their own private keys. These models have different responsibilities and technical requirements. The right approach depends on the product and business model.',
     ],
   },
   {
-    number: '19.',
     question: 'How much does crypto wallet development cost?',
     answer: [
       'The cost depends on the application features, supported networks, integrations, platforms, transaction workflows and testing scope. A basic wallet application has different requirements from a multi-chain platform with several integrations. We define the requirements before preparing a project estimate.',
@@ -51,35 +48,30 @@ const faqs = [
     ],
   },
   {
-    number: '20.',
     question: 'How long does it take to develop a crypto wallet app?',
     answer: [
       'The timeline depends on the application architecture, features, number of networks, platforms, integrations and testing requirements. A focused MVP has a different scope from a larger wallet platform. The delivery plan is established after discovery and technical planning.',
     ],
   },
   {
-    number: '21.',
     question: 'Can a crypto wallet support multiple blockchains?',
     answer: [
       'Yes. A wallet can be designed to support multiple blockchain networks, provided the required integrations are included. Each network may have different address formats, transaction rules, fee models and asset standards, so multi-chain support needs specific planning and testing.',
     ],
   },
   {
-    number: '22.',
     question: 'What security features should a crypto wallet include?',
     answer: [
       'Requirements depend on the application and its risks. They may include appropriate authentication, access controls, clear transaction review, signing workflows, input validation and security testing. Users should keep control of their private keys and never share recovery phrases with an application. No single feature makes a wallet completely secure.',
     ],
   },
   {
-    number: '23.',
     question: 'Can you develop a custom crypto wallet for a specific business model?',
     answer: [
       'Yes. A custom crypto wallet application can be planned around your business model, intended users, supported networks, required features and integrations. The scope is defined during discovery so the application fits your product requirements.',
     ],
   },
   {
-    number: '24.',
     question: 'Does a crypto wallet business need FCA registration in the UK?',
     answer: [
       'Not every wallet application automatically requires FCA registration. Under the UK Money Laundering Regulations, businesses providing certain in-scope cryptoasset services, including qualifying custodian wallet services, may need to register with the FCA before starting those activities. Requirements depend on the services provided and the business model. Businesses should obtain specialist legal and regulatory advice.',
@@ -99,6 +91,7 @@ const services = [
     title: '1. Custom Crypto Wallet Development',
     intro: [
       'Custom crypto wallet development creates an application around your product requirements rather than forcing your business into a fixed wallet template. We define the core functionality, user experience and technical architecture before development begins.',
+      'The service covers wallet app development, compatible wallet connection, transaction signing flows and integration with your other systems. Users keep control of their own wallets and private keys.',
       'Depending on the agreed scope, features can include:',
     ],
     items: [
@@ -140,7 +133,8 @@ const services = [
       'Integration can cover:',
     ],
     items: [
-      'Compatible wallet connection.',
+      'Compatible wallet connection, including MetaMask and WalletConnect.',
+      'Wallet connection interfaces using wagmi, viem or ethers.js.',
       'Account and network change handling.',
       'Transaction request preparation.',
       'Transaction details for user review.',
@@ -165,13 +159,13 @@ const services = [
       'Transaction and signature requests.',
       'Smart contract interaction.',
       'Digital asset displays.',
-      'DApp connection workflows.',
+      'dApp connection workflows.',
       'Transaction status and error handling.',
     ],
     outro: [
       {
         before: 'For applications that need a complete decentralised user experience, our ',
-        label: 'DApp Development service',
+        label: 'dApp Development service',
         after: ' covers the wider application requirements',
         href: `${PARENT}/dapp-development`,
       },
@@ -186,7 +180,7 @@ const services = [
         label: 'Smart Contract Development service',
         href: `${PARENT}/smart-contract-development`,
       },
-      'We also support crypto defi wallet development services for applications that connect users with decentralised finance platforms.',
+      'We also provide crypto DeFi wallet development services for applications that connect users with decentralised finance platforms.',
     ],
   },
   {
@@ -198,7 +192,7 @@ const services = [
     items: [
       'Network selection and switching.',
       'Blockchain-specific transaction handling.',
-      'Supported token and asset displays.',
+      'Supported token and asset displays, such as ERC-20, ERC-721 and ERC-1155 assets or SPL tokens on Solana.',
       'Address and balance management.',
       'Network fee information.',
       'Transaction history across supported networks.',
@@ -240,7 +234,7 @@ const services = [
       'Payment or exchange-related services.',
       'User account and authentication systems.',
       'Notifications and reporting services.',
-      'Relevant DApp and smart contract functionality.',
+      'Relevant dApp and smart contract functionality.',
     ],
     outro: [
       {
@@ -343,44 +337,44 @@ const reasons = [
 
 const processSteps = [
   {
-    title: '10. Discovery and Requirements',
+    title: '1. Discovery and Requirements',
     text: [
       'We discuss your business model, intended users, wallet application type, supported assets, networks, integrations and essential features. We use this information to define the initial scope.',
       'Discovery is paid; if the project proceeds, the discovery fee is adjusted against the project cost.',
     ],
   },
   {
-    title: '11. Wallet Architecture and Planning',
+    title: '2. Wallet Architecture and Planning',
     text: [
       'We define the application components, blockchain connectivity, transaction workflows and external dependencies. We also identify the security and integration requirements that affect the design.',
     ],
   },
   {
-    title: '12. UX/UI Design',
+    title: '3. UX/UI Design',
     text: [
       "We plan the wallet's main user journeys, including onboarding, wallet connection, asset views, sending and receiving, transaction approval and status updates. The designs are reviewed before implementation.",
     ],
   },
   {
-    title: '13. Application Development',
+    title: '4. Application Development',
     text: [
       'We develop the agreed wallet components, which may include the frontend, backend, blockchain connections, APIs and required integrations. Progress is reviewed against the agreed scope.',
     ],
   },
   {
-    title: '14. Testing and Review',
+    title: '5. Testing and Review',
     text: [
       'We test application functionality, transaction workflows, integrations, error handling and relevant security controls. Issues identified during testing are addressed before release.',
     ],
   },
   {
-    title: '15. Deployment and Handover',
+    title: '6. Deployment and Handover',
     text: [
       'We prepare the application for the agreed deployment environment and provide the relevant source code, documentation and handover information included in the project scope.',
     ],
   },
   {
-    title: '16. Ongoing Support',
+    title: '7. Ongoing Support',
     text: [
       'After delivery, further maintenance and improvements can be agreed according to your support requirements, application dependencies and planned updates.',
     ],
@@ -457,6 +451,10 @@ export default function CryptoWalletDevelopmentPage() {
               Build a crypto wallet that fits your business, users and digital asset requirements. Clickmasters
               provides crypto wallet development services for UK businesses, covering wallet architecture, application
               development, blockchain integration, transaction workflows and testing.
+            </p>
+            <p className="mt-5 font-body text-lg leading-8 text-white/80">
+              What we offer is wallet app development, compatible wallet connection, transaction signing flows and
+              integration with your other systems. Users keep control of their wallets and private keys.
             </p>
             <p className="mt-5 font-body text-lg leading-8 text-white/80">
               Whether you need a wallet application, compatible wallet connections or a multi-chain Web3 wallet, the
@@ -629,7 +627,7 @@ export default function CryptoWalletDevelopmentPage() {
               >
                 <summary className="flex cursor-pointer list-none items-start justify-between gap-4 p-5 md:p-6 [&::-webkit-details-marker]:hidden">
                   <h3 className="font-heading text-lg md:text-xl font-semibold text-primary">
-                    {`${f.number} ${f.question}`}
+                    {`${i + 1}. ${f.question}`}
                   </h3>
                   <ChevronDown
                     className="mt-1 h-5 w-5 shrink-0 text-accent transition-transform group-open:rotate-180"
@@ -641,6 +639,29 @@ export default function CryptoWalletDevelopmentPage() {
                 </div>
               </details>
             ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Closing contact details */}
+      <section className="relative overflow-hidden py-16 md:py-20" style={heroGradient}>
+        <div className={`${WIDE} relative text-center`}>
+          <p className="mx-auto max-w-3xl font-heading text-xl md:text-2xl font-semibold leading-8 text-white">
+            Discuss your crypto wallet project with Clickmasters.
+          </p>
+          <div className="mt-8 flex flex-col items-center gap-2 font-body text-white/85 sm:flex-row sm:flex-wrap sm:justify-center sm:gap-x-8">
+            <p>
+              <strong className="text-white">Email:</strong>{' '}
+              <a href={`mailto:${EMAIL}`} className={heroLinkClass}>
+                {EMAIL}
+              </a>
+            </p>
+            <p>
+              <strong className="text-white">Phone:</strong>{' '}
+              <a href={PHONE_HREF} className={heroLinkClass}>
+                {PHONE}
+              </a>
+            </p>
           </div>
         </div>
       </section>
