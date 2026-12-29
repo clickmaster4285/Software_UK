@@ -347,6 +347,12 @@ import NftMarketplaceDevelopmentPage, {
   NFT_MARKETPLACE_DEVELOPMENT_META_DESCRIPTION,
   nftMarketplaceDevelopmentFaqSchemaItems,
 } from '@/components/landing/sub-services/NftMarketplaceDevelopmentPage';
+import MaintenanceSupportPage, {
+  MAINTENANCE_SUPPORT_SLUG,
+  MAINTENANCE_SUPPORT_META_TITLE,
+  MAINTENANCE_SUPPORT_META_DESCRIPTION,
+  maintenanceSupportFaqSchemaItems,
+} from '@/components/landing/sub-services/MaintenanceSupportPage';
 
 const BLOCKCHAIN_CATEGORY_SLUG = 'blockchain-and-web3';
 
@@ -673,6 +679,14 @@ const DEDICATED_PAGES = {
     faqs: nftMarketplaceDevelopmentFaqSchemaItems,
     Component: NftMarketplaceDevelopmentPage,
   },
+  [MAINTENANCE_SUPPORT_SLUG]: {
+    title: MAINTENANCE_SUPPORT_META_TITLE,
+    description: MAINTENANCE_SUPPORT_META_DESCRIPTION,
+    faqs: maintenanceSupportFaqSchemaItems,
+    // Put the JSON-LD in the server HTML (see SchemaScript below).
+    serverSchema: true,
+    Component: MaintenanceSupportPage,
+  },
 };
 
 // Dynamically import heavy below-the-fold components
@@ -796,7 +810,8 @@ export default async function ServiceByCategoryPage({ params }) {
     const serviceName = hubChild ? hubChild.name : dedicated.serviceName || page.serviceName;
     // next/script only injects inline JSON-LD in the browser; a plain <script>
     // puts it in the server HTML, as on the /blockchain-and-web3 parent page.
-    const SchemaScript = page.categorySlug === BLOCKCHAIN_CATEGORY_SLUG ? 'script' : Script;
+    const SchemaScript =
+      dedicated.serverSchema || page.categorySlug === BLOCKCHAIN_CATEGORY_SLUG ? 'script' : Script;
     const crumbs = hubChild
       ? [
           { name: 'Home', url: '/' },
