@@ -193,6 +193,7 @@ const STATIC_PAGES = [
   { loc: `${BASE_URL}/blog/software-development-life-cycle-sdlc-a-plain-english-guide-for-business-owners`, changefreq: 'monthly', priority: 0.6 },
   { loc: `${BASE_URL}/blog/custom-software-development-timeline-uk`, changefreq: 'monthly', priority: 0.6 },
   { loc: `${BASE_URL}/blog/mvp-prototype-proof-of-concept`, changefreq: 'monthly', priority: 0.6 },
+  { loc: `${BASE_URL}/blog/api-integration-explained`, changefreq: 'monthly', priority: 0.6 },
   { loc: `${BASE_URL}/pricing`, changefreq: 'weekly', priority: 0.7 },
   { loc: `${BASE_URL}/projects`, changefreq: 'weekly', priority: 0.7 },
   { loc: `${BASE_URL}/solutions`, changefreq: 'weekly', priority: 0.7 },
