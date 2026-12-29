@@ -717,7 +717,8 @@ export default function ErpPageEdits() {
         // so the unedited page never flashes. On a first load the list is still
         // loading, and hiding late would flash more than it hides.
         const paths = editedPaths();
-        if (paths.value?.has(path))
+        // The homepage is never hidden: its hero must show immediately.
+        if (path !== '/' && paths.value?.has(path))
             reveal = hideMain();
         (async () => {
             const edited = paths.value ?? (await paths.promise);

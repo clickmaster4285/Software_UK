@@ -3,7 +3,8 @@
 // (rendered by app/(landing)/[mainservice]/[subservice]/page.js).
 // All copy, links and FAQs are used exactly as supplied — do not rewrite, add
 // or remove text here without an updated content brief.
-// Headings keep the supplied numbering: services 1-8, process 9-15, FAQs 16-23.
+// Numbering restarts at 1 in each section: services 1-8, process 1-7, FAQs 1-8.
+// Casing: "dApp" everywhere except the SEO title and H1.
 // Links: only the URLs from the brief, each service page linked once.
 import Link from 'next/link';
 import { ChevronDown } from 'lucide-react';
@@ -11,7 +12,7 @@ import { ChevronDown } from 'lucide-react';
 export const DAPP_DEVELOPMENT_SLUG = 'dapp-development';
 export const DAPP_DEVELOPMENT_META_TITLE = 'DApp Development Services UK | Clickmasters';
 export const DAPP_DEVELOPMENT_META_DESCRIPTION =
-  'Clickmasters provides DApp development services for UK businesses, including custom decentralised applications, wallet integration, smart contracts and blockchain APIs.';
+  'Clickmasters provides dApp development services for UK businesses, including custom decentralised applications, wallet integration, smart contracts and blockchain APIs.';
 
 const SITE = 'https://clickmasterssoftwaredevelopmentcompany.co.uk';
 const PARENT = `${SITE}/blockchain-and-web3`;
@@ -29,60 +30,52 @@ const heroLinkClass =
 // same questions and answers without the list number.
 const faqs = [
   {
-    number: '16.',
-    question: 'What are DApp development services?',
+    question: 'What are dApp development services?',
     answer: [
-      'DApp development services cover the planning, design, development, integration, testing and deployment of decentralised applications. Depending on the product, this can include frontend development, wallet connectivity, smart contract integration, backend APIs and blockchain data services.',
+      'dApp development services cover the planning, design, development, integration, testing and deployment of decentralised applications. Depending on the product, this can include frontend development, wallet connectivity, smart contract integration, backend APIs and blockchain data services.',
     ],
   },
   {
-    number: '17.',
-    question: 'How much does DApp development cost?',
+    question: 'How much does dApp development cost?',
     answer: [
-      'DApp development cost depends on the features, application architecture, selected blockchain, wallet integrations, contract requirements, backend services, testing and deployment scope. A small proof of concept will require a different budget from a production application with multiple workflows and integrations.',
+      'dApp development cost depends on the features, application architecture, selected blockchain, wallet integrations, contract requirements, backend services, testing and deployment scope. A small proof of concept will require a different budget from a production application with multiple workflows and integrations.',
       'Discovery is paid; if the project proceeds, the discovery fee is adjusted against the project cost.',
     ],
   },
   {
-    number: '18.',
-    question: 'How long does it take to develop a DApp?',
+    question: 'How long does it take to develop a dApp?',
     answer: [
       'The timeline depends on the number of features, user journeys, blockchain integrations, contract requirements and testing needs. A proof of concept, MVP and production application have different delivery requirements. We define the expected timeline after reviewing the project scope.',
     ],
   },
   {
-    number: '19.',
-    question: 'Which blockchain is best for DApp development?',
+    question: 'Which blockchain is best for dApp development?',
     answer: [
       "The right network depends on the application's purpose, transaction requirements, costs, ecosystem, wallet support and technical needs. Options may include Ethereum, Polygon, BNB Chain, other EVM-compatible networks or Solana. The choice should follow the product requirements rather than popularity alone.",
     ],
   },
   {
-    number: '20.',
-    question: 'Do DApps need a backend?',
+    question: 'Do dApps need a backend?',
     answer: [
-      'Not always, but many DApps use backend services for features such as APIs, notifications, reporting, search, administration and off-chain data. The right architecture keeps blockchain processing where it adds value and uses conventional software for other application tasks.',
+      'Not always, but many dApps use backend services for features such as APIs, notifications, reporting, search, administration and off-chain data. The right architecture keeps blockchain processing where it adds value and uses conventional software for other application tasks.',
     ],
   },
   {
-    number: '21.',
-    question: 'What is the difference between a DApp and a smart contract?',
+    question: 'What is the difference between a dApp and a smart contract?',
     answer: [
-      'A smart contract is a programme deployed on a blockchain that carries out defined operations. A DApp is the wider application through which users interact with blockchain functionality. It can include a frontend, wallet connectivity, smart contract interactions, APIs and supporting services.',
+      'A smart contract is a programme deployed on a blockchain that carries out defined operations. A dApp is the wider application through which users interact with blockchain functionality. It can include a frontend, wallet connectivity, smart contract interactions, APIs and supporting services.',
     ],
   },
   {
-    number: '22.',
     question: 'How do you test a decentralised application?',
     answer: [
       'Testing covers the application as a whole. This can include frontend functionality, wallet connections, contract interactions, API integrations, network behaviour and transaction states. Security reviews are also important, and an independent smart contract audit may be arranged with a specialist third party where required.',
     ],
   },
   {
-    number: '23.',
-    question: 'Can you maintain or upgrade an existing DApp?',
+    question: 'Can you maintain or upgrade an existing dApp?',
     answer: [
-      'Yes. Existing DApps may need frontend updates, API changes, wallet integration updates, data-service improvements or changes to their blockchain connections. The available options depend on the existing architecture and whether deployed smart contracts can be changed or upgraded.',
+      'Yes. Existing dApps may need frontend updates, API changes, wallet integration updates, data-service improvements or changes to their blockchain connections. The available options depend on the existing architecture and whether deployed smart contracts can be changed or upgraded.',
     ],
   },
 ];
@@ -95,7 +88,7 @@ export const dappDevelopmentFaqSchemaItems = faqs.map(({ question, answer }) => 
 // Each service: intro paragraphs, bullets, closing paragraphs, optional link lines.
 const services = [
   {
-    title: '1. Custom DApp Development',
+    title: '1. Custom dApp Development',
     intro: [
       'We design and build decentralised applications around your product idea, business rules and target users. Each application is planned around a suitable combination of blockchain and conventional software.',
       'This can include:',
@@ -108,18 +101,19 @@ const services = [
       'Responsive interfaces for desktop and mobile browsers.',
     ],
     outro: [
-      'Where users need mobile access, android dapp development requirements can be planned around responsive interfaces and wallet connection flows.',
+      'Where users need mobile access, we can plan a dApp that works well on Android devices, with responsive interfaces and clear wallet connection flows.',
     ],
   },
   {
-    title: '2. DApp Frontend Development',
+    title: '2. dApp Frontend Development',
     intro: [
-      'A DApp needs an interface that makes blockchain interactions understandable. We build user-facing applications that help people connect their wallets, view relevant data and complete transactions.',
+      'A dApp needs an interface that makes blockchain interactions understandable. We build user-facing applications that help people connect their wallets, view relevant data and complete transactions.',
       'Frontend development can include:',
     ],
     items: [
       'React and Next.js application interfaces.',
       'Frontend development using the application technology stack.',
+      'Blockchain connectivity using wagmi, viem or ethers.js.',
       'Wallet connection and account displays.',
       'Transaction forms, dashboards and activity views.',
       'Responsive layouts and clear transaction feedback.',
@@ -127,9 +121,9 @@ const services = [
     ],
   },
   {
-    title: '3. DApp Backend and API Development',
+    title: '3. dApp Backend and API Development',
     intro: [
-      'Not every DApp feature needs to run on-chain. Backend services can handle application tasks that are better suited to conventional servers, databases and APIs.',
+      'Not every dApp feature needs to run on-chain. Backend services can handle application tasks that are better suited to conventional servers, databases and APIs.',
       'Depending on the product, this can include:',
     ],
     items: [
@@ -147,11 +141,11 @@ const services = [
   {
     title: '4. Wallet Integration and Web3 Connectivity',
     intro: [
-      'Wallet integration allows users to connect their blockchain accounts and approve actions within a DApp. We build wallet connection and transaction flows around the networks and compatible wallets required by the product.',
+      'Wallet integration allows users to connect their blockchain accounts and approve actions within a dApp. We build wallet connection and transaction flows around the networks and compatible wallets required by the product.',
       'Integration can include:',
     ],
     items: [
-      'Compatible wallet connections and wallet connection protocols.',
+      'Compatible wallet connections and wallet connection protocols, including MetaMask and WalletConnect.',
       'Wallet connection and disconnection states.',
       'Account and network change handling.',
       'Transaction approval and signing requests.',
@@ -172,11 +166,12 @@ const services = [
   {
     title: '5. Smart Contract Integration',
     intro: [
-      'A DApp can interact with smart contracts to read blockchain data and submit transactions. We connect the application interface and supporting services to the contract functions required by the product.',
+      'A dApp can interact with smart contracts to read blockchain data and submit transactions. We connect the application interface and supporting services to the contract functions required by the product.',
       'Integration can cover:',
     ],
     items: [
       'Reading contract data and account information.',
+      'Working with ERC-20, ERC-721 and ERC-1155 token contracts where required.',
       'Sending contract transactions through connected wallets.',
       'Handling contract events and transaction receipts.',
       'Displaying pending, confirmed and failed states.',
@@ -202,14 +197,14 @@ const services = [
       'Reading and processing smart contract events.',
       'Transaction history and asset information.',
       'Blockchain data APIs.',
-      'Integration with decentralised content storage for suitable content and metadata.',
+      'Integration with decentralised content storage, such as IPFS, for suitable content and metadata.',
       'Synchronising indexed data with application views.',
     ],
   },
   {
-    title: '7. DApp MVP and Enterprise Application Development',
+    title: '7. dApp MVP and Enterprise Application Development',
     intro: [
-      'A DApp MVP helps a business test its core product idea before committing to a larger application. Enterprise DApps may need more detailed access rules, integrations and shared workflows between organisations.',
+      'A dApp MVP helps a business test its core product idea before committing to a larger application. Enterprise dApps may need more detailed access rules, integrations and shared workflows between organisations.',
       'We can support requirements such as:',
     ],
     items: [
@@ -223,16 +218,16 @@ const services = [
     links: [
       {
         before:
-          'We also support requirements for DeFi DApp development services, including application interfaces for decentralised finance products. Where an NFT marketplace is the main product, explore our ',
+          'We also build dApp interfaces for decentralised finance (DeFi) products. Where an NFT marketplace is the main product, explore our ',
         label: 'NFT Marketplace Development Services',
         href: `${PARENT}/nft-marketplace-development`,
       },
     ],
   },
   {
-    title: '8. DApp Testing, Deployment and Maintenance',
+    title: '8. dApp Testing, Deployment and Maintenance',
     intro: [
-      'A DApp must be tested as a complete application, not just as a set of smart contracts. We check how its interface, wallet connections, APIs and blockchain interactions work together.',
+      'A dApp must be tested as a complete application, not just as a set of smart contracts. We check how its interface, wallet connections, APIs and blockchain interactions work together.',
       'Our work can include:',
     ],
     items: [
@@ -249,7 +244,7 @@ const services = [
 const reasons = [
   {
     title: 'Full-Stack Application Development',
-    text: 'A DApp connects several parts of a software product. We consider the frontend, backend, APIs, wallet interactions and blockchain components together, helping avoid gaps between separately developed systems.',
+    text: 'A dApp connects several parts of a software product. We consider the frontend, backend, APIs, wallet interactions and blockchain components together, helping avoid gaps between separately developed systems.',
   },
   {
     title: 'Architecture Based on Your Requirements',
@@ -275,44 +270,44 @@ const reasons = [
 
 const processSteps = [
   {
-    title: '9. Discovery and Requirements',
+    title: '1. Discovery and Requirements',
     text: [
       'We begin by understanding your business objective, users and core application requirements. We identify the main features, user journeys, integrations and technical constraints.',
       'Discovery is paid; if the project proceeds, the discovery fee is adjusted against the project cost.',
     ],
   },
   {
-    title: '10. Architecture and Blockchain Selection',
+    title: '2. Architecture and Blockchain Selection',
     text: [
       'We assess whether blockchain is suitable for the product and compare relevant network options. We plan the frontend, backend, wallet connectivity, contract interactions, data storage and external services.',
     ],
   },
   {
-    title: '11. UX/UI Design',
+    title: '3. UX/UI Design',
     text: [
       'We plan the application screens and user journeys, including wallet connection, transaction approval, confirmation messages and error states. This gives stakeholders a chance to review the experience before development progresses.',
     ],
   },
   {
-    title: '12. Development and Integration',
+    title: '4. Development and Integration',
     text: [
       'We build the agreed application components and connect them to the required blockchain networks, smart contracts, wallets, APIs and data services. Development is reviewed against the agreed requirements.',
     ],
   },
   {
-    title: '13. Testing and Review',
+    title: '5. Testing and Review',
     text: [
       'We test the application’s main features and integration points. This includes wallet behaviour, transaction states, API responses, network interactions and relevant error scenarios. Security reviews are also important, and independent security audits, where required, are arranged separately with specialist third parties.',
     ],
   },
   {
-    title: '14. Deployment and Handover',
+    title: '6. Deployment and Handover',
     text: [
       'After the agreed checks and approvals, we support deployment to the intended environment. We provide relevant documentation and handover information so your team can understand and operate the delivered application.',
     ],
   },
   {
-    title: '15. Ongoing Technical Support',
+    title: '7. Ongoing Technical Support',
     text: [
       'After launch, the application may need updates as dependencies, integrations, wallets or network requirements change. Ongoing maintenance and support can be discussed and agreed as part of the project scope.',
     ],
@@ -375,22 +370,22 @@ export default function DappDevelopmentPage() {
               DApp Development Services for UK Businesses
             </h1>
             <p className="mt-6 font-body text-lg leading-8 text-white/80">
-              Build a decentralised application that people can use with confidence. Clickmasters provides DApp
+              Build a decentralised application that people can use with confidence. Clickmasters provides dApp
               development services for UK businesses, from product planning and application design to blockchain
               integration, testing and deployment.
             </p>
             <p className="mt-5 font-body text-lg leading-8 text-white/80">
-              A successful DApp needs more than smart contracts. It needs a clear user interface, reliable wallet
+              A successful dApp needs more than smart contracts. It needs a clear user interface, reliable wallet
               connections, well-planned application architecture and accurate transaction handling. We bring these
               parts together to create custom blockchain applications around your business requirements.
             </p>
             <p className="mt-5 font-body text-lg leading-8 text-white/80">
-              Whether you are developing a new Web3 product, validating a DApp idea or adding blockchain features to
-              an existing platform, we can help you plan the right solution. Our blockchain DApp development services
-              combine application engineering with blockchain integration to support complete products.
+              Whether you are developing a new Web3 product, validating a dApp idea or adding blockchain features to
+              an existing platform, we can help you plan the right solution. Our dApp development services combine
+              application engineering with blockchain integration to support complete products.
             </p>
             <p className="mt-8 font-heading text-lg md:text-xl font-semibold leading-8 text-white">
-              Discuss your DApp project:{' '}
+              Discuss your dApp project:{' '}
               <a href={`mailto:${EMAIL}`} className={heroLinkClass}>
                 {EMAIL}
               </a>
@@ -418,13 +413,13 @@ export default function DappDevelopmentPage() {
               experience.
             </P>
             <P>
-              We approach DApp development as a product engineering project. This means understanding the users,
+              We approach dApp development as a product engineering project. This means understanding the users,
               business model and technical requirements before deciding which functions should run on a blockchain and
               which should use conventional software components.
             </P>
             <P>
-              Our dapp development consulting helps businesses assess their requirements and plan an appropriate
-              technical approach. Explore our wider{' '}
+              We also offer dApp development consulting to help businesses assess their requirements and plan an
+              appropriate technical approach. Explore our wider{' '}
               <Link href={PARENT} className={linkClass}>
                 Blockchain and Web3 Development Services
               </Link>
@@ -442,12 +437,11 @@ export default function DappDevelopmentPage() {
       {/* Services */}
       <section className="bg-surface py-16 md:py-24">
         <div className={WIDE}>
-          <H2>Our DApp Development Services</H2>
+          <H2>Our dApp Development Services</H2>
           <P className="max-w-5xl">
-            We provide custom DApp development services for businesses that need a working application connected to
+            We provide custom dApp development services for businesses that need a working application connected to
             blockchain networks. The exact scope depends on the product, selected network, user journeys and required
-            integrations. Our web3 dapp development services focus on building the application around the needs of its
-            users and business.
+            integrations. We build each Web3 application around the needs of its users and business.
           </P>
           <div className="mt-12 grid gap-6 lg:grid-cols-2">
             {services.map((s) => (
@@ -490,9 +484,9 @@ export default function DappDevelopmentPage() {
       <section className="bg-surface py-16 md:py-24">
         <div className={WIDE}>
           <div className="max-w-5xl">
-            <H2>Choosing a DApp Development Company</H2>
+            <H2>Choosing a dApp Development Company</H2>
             <P>
-              When comparing dapp development companies, consider their ability to handle the complete application, not
+              When comparing dApp development companies, consider their ability to handle the complete application, not
               just its blockchain components. The frontend, backend, wallet integration, transaction handling and data
               services all need to work together. Clickmasters approaches these requirements as one connected software
               project.
@@ -510,7 +504,7 @@ export default function DappDevelopmentPage() {
       {/* Process */}
       <section className="bg-background py-16 md:py-24">
         <div className={WIDE}>
-          <H2>Our DApp Development Process</H2>
+          <H2>Our dApp Development Process</H2>
           <div className="mt-10 relative border-l-2 border-accent/30 ml-3 space-y-8">
             {processSteps.map((step) => (
               <div key={step.title} className="relative pl-8">
@@ -541,7 +535,7 @@ export default function DappDevelopmentPage() {
               >
                 <summary className="flex cursor-pointer list-none items-start justify-between gap-4 p-5 md:p-6 [&::-webkit-details-marker]:hidden">
                   <h3 className="font-heading text-lg md:text-xl font-semibold text-primary">
-                    {`${f.number} ${f.question}`}
+                    {`${i + 1}. ${f.question}`}
                   </h3>
                   <ChevronDown
                     className="mt-1 h-5 w-5 shrink-0 text-accent transition-transform group-open:rotate-180"
@@ -561,7 +555,7 @@ export default function DappDevelopmentPage() {
       <section className="relative overflow-hidden py-16 md:py-20" style={heroGradient}>
         <div className={`${WIDE} relative text-center`}>
           <p className="mx-auto max-w-3xl font-heading text-xl md:text-2xl font-semibold leading-8 text-white">
-            Discuss your DApp development project with Clickmasters.
+            Discuss your dApp development project with Clickmasters.
           </p>
           <div className="mt-8 flex flex-col items-center gap-2 font-body text-white/85 sm:flex-row sm:flex-wrap sm:justify-center sm:gap-x-8">
             <p>

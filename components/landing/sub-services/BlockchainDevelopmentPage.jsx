@@ -3,7 +3,7 @@
 // (rendered by app/(landing)/[mainservice]/[subservice]/page.js).
 // All copy, links and FAQs are used exactly as supplied — do not rewrite, add
 // or remove text here without an updated content brief.
-// Headings keep the supplied numbering: process 1-7, FAQs 8-15.
+// Numbering restarts at 1 in each section: process 1-7, FAQs 1-8.
 // Links: only the URLs from the brief, each linked once on its anchor text.
 import Link from 'next/link';
 import { ChevronDown } from 'lucide-react';
@@ -11,7 +11,7 @@ import { ChevronDown } from 'lucide-react';
 export const BLOCKCHAIN_DEVELOPMENT_SLUG = 'blockchain-development';
 export const BLOCKCHAIN_DEVELOPMENT_META_TITLE = 'Blockchain Development Services UK | Clickmasters';
 export const BLOCKCHAIN_DEVELOPMENT_META_DESCRIPTION =
-  'Clickmasters provides blockchain development services for UK businesses, including custom blockchain applications, smart contracts, DApps, tokens, wallets and Web3 platforms.';
+  'Clickmasters provides blockchain development services for UK businesses, including custom blockchain applications, smart contracts, dApps, tokens, wallets and Web3 platforms.';
 
 const SITE = 'https://clickmasterssoftwaredevelopmentcompany.co.uk';
 const PARENT = `${SITE}/blockchain-and-web3`;
@@ -29,49 +29,41 @@ const heroLinkClass =
 // the list number.
 const faqs = [
   {
-    number: '8.',
     question: 'What do blockchain development services include?',
     answer:
       'Blockchain development services can include custom blockchain applications, smart contracts, decentralised applications, NFT marketplaces, token functionality, wallet integrations and enterprise blockchain systems. The exact scope depends on the business requirements, selected network and application functionality.',
   },
   {
-    number: '9.',
     question: 'Does my business actually need blockchain technology?',
     answer:
       'Not always. Blockchain may be useful when multiple parties need to share a verifiable record, digital ownership must be transferable or transactions need to follow rules recorded on a distributed ledger. If one organisation controls the data and does not need decentralised participation, a conventional database may be simpler and more cost-effective.',
   },
   {
-    number: '10.',
     question: 'How much does blockchain development cost in the UK?',
     answer:
       'The cost depends on the application, network, smart contract complexity, integrations, security requirements and testing scope. A project involving a focused blockchain feature has different requirements from an enterprise platform with dashboards and several integrations. We assess the requirements before discussing the project scope and cost. Discovery is paid; if the project proceeds, the discovery fee is adjusted against the project cost.',
   },
   {
-    number: '11.',
     question: 'How long does it take to develop a blockchain application?',
     answer:
       "The delivery time depends on the product's features, architecture, integrations and testing requirements. A focused blockchain feature will involve a different level of work from a complete application or enterprise platform. The expected timeframe can be assessed once the requirements and scope are understood.",
   },
   {
-    number: '12.',
     question: 'What is the difference between public, private and permissioned blockchains?',
     answer:
       'A public blockchain allows broad participation and public access to its ledger. A private blockchain restricts participation to an approved group. Permissioned describes a network where access or actions are controlled through defined permissions. The right model depends on who needs to participate, what information they can access and how the network is governed.',
   },
   {
-    number: '13.',
     question: 'Can blockchain applications integrate with existing business systems?',
     answer:
       'Yes. Blockchain applications can connect with existing software through APIs and supporting backend services. Depending on the requirements, integrations may involve databases, business applications, payment services, reporting tools and identity systems. The architecture must define which information belongs on-chain and which should remain off-chain.',
   },
   {
-    number: '14.',
     question: 'How do you develop and test secure blockchain applications?',
     answer:
       'Blockchain applications are designed around agreed business rules and tested for expected behaviour, invalid inputs, permissions and potential failure conditions. Smart contract risks can include reentrancy and access-control errors. Development testing is not the same as an independent security audit; projects holding significant value should consider a specialist third-party audit before deployment.',
   },
   {
-    number: '15.',
     question: 'Which blockchain platform is right for my project?',
     answer:
       "The right platform depends on the application's purpose, transaction requirements, fees, security model, ecosystem, governance and integration needs. Ethereum and other EVM-compatible networks, Solana and permissioned platforms such as Hyperledger Fabric have different characteristics. Platform selection should follow the requirements rather than a general claim that one network is best.",
@@ -139,12 +131,12 @@ const services = [
     ],
   },
   {
-    title: 'DApp Development',
+    title: 'dApp Development',
     intro: [
       {
         before:
           'Decentralised applications connect blockchain networks and smart contracts with interfaces that let users interact with on-chain functions. Where a project needs a dedicated decentralised application, we can develop the application experience and its supporting integrations. Learn more about ',
-        label: 'DApp Development',
+        label: 'dApp Development',
         after: '.',
         href: `${PARENT}/dapp-development`,
       },
@@ -368,7 +360,7 @@ export default function BlockchainDevelopmentPage() {
             <p className="mt-6 font-body text-lg leading-8 text-white/80">
               Clickmasters provides blockchain development services for UK businesses looking to build secure,
               practical and reliable blockchain applications. We develop custom blockchain software, smart contracts,
-              decentralised applications (DApps), NFT marketplaces, crypto wallets, tokens and Web3 platforms.
+              decentralised applications (dApps), NFT marketplaces, crypto wallets, tokens and Web3 platforms.
             </p>
             <p className="mt-5 font-body text-lg leading-8 text-white/80">
               Whether you are exploring blockchain for a new product, improving an existing platform or connecting
@@ -395,6 +387,20 @@ export default function BlockchainDevelopmentPage() {
               Planning a blockchain project? Contact Clickmasters to discuss your requirements and arrange an initial
               assessment.
             </p>
+            <div className="mt-3 flex flex-col gap-2 font-body text-lg text-white/85 sm:flex-row sm:flex-wrap sm:gap-x-8">
+              <p>
+                <strong className="text-white">Email:</strong>{' '}
+                <a href={`mailto:${EMAIL}`} className={heroLinkClass}>
+                  {EMAIL}
+                </a>
+              </p>
+              <p>
+                <strong className="text-white">Phone:</strong>{' '}
+                <a href={PHONE_HREF} className={heroLinkClass}>
+                  {PHONE}
+                </a>
+              </p>
+            </div>
           </div>
         </div>
       </section>
@@ -415,10 +421,10 @@ export default function BlockchainDevelopmentPage() {
               infrastructure.
             </P>
             <P>
-              Whether you are comparing blockchain development companies or looking for a blockchain development agency
-              to support a new product, we focus on understanding your business requirements before recommending a
-              technical approach. Our blockchain development consulting can help assess the use case, architecture,
-              network options and integration needs for your project.
+              Whether you are comparing blockchain development companies or looking for an agency to support a new
+              product, we focus on understanding your business requirements before recommending a technical approach.
+              We also offer blockchain consulting to help you assess the use case, architecture, network options and
+              integration needs for your project.
             </P>
             <P>
               We consider how these components work together so the blockchain functionality supports the wider
@@ -525,7 +531,7 @@ export default function BlockchainDevelopmentPage() {
               >
                 <summary className="flex cursor-pointer list-none items-start justify-between gap-4 p-5 md:p-6 [&::-webkit-details-marker]:hidden">
                   <h3 className="font-heading text-lg md:text-xl font-semibold text-primary">
-                    {`${f.number} ${f.question}`}
+                    {`${i + 1}. ${f.question}`}
                   </h3>
                   <ChevronDown
                     className="mt-1 h-5 w-5 shrink-0 text-accent transition-transform group-open:rotate-180"

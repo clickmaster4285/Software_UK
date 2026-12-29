@@ -3,7 +3,7 @@
 // (rendered by app/(landing)/[mainservice]/[subservice]/page.js).
 // All copy, links and FAQs are used exactly as supplied — do not rewrite, add
 // or remove text here without an updated content brief.
-// Headings keep the supplied numbering: services 1-7, process 8-14, FAQs 15-22.
+// Numbering restarts at 1 in each section: services 1-7, process 1-7, FAQs 1-8.
 // Links: only the URLs from the brief, each service page linked once.
 import Link from 'next/link';
 import { ChevronDown } from 'lucide-react';
@@ -29,49 +29,41 @@ const heroLinkClass =
 // the list number.
 const faqs = [
   {
-    number: '15.',
     question: 'What are smart contract development services?',
     answer:
       'Smart contract development services cover the design, coding, testing and deployment of blockchain-based programmes. They can automate functions such as payments, token transfers, asset management and other agreed business rules.',
   },
   {
-    number: '16.',
     question: 'How much does custom smart contract development cost?',
     answer:
       'The cost depends on contract complexity, business logic, network choice, integrations, testing and security requirements. A simple contract has a different scope from a connected application with multiple contracts and external services. Discovery is paid; if the project proceeds, the discovery fee is adjusted against the project cost. We discuss requirements before preparing a project estimate.',
   },
   {
-    number: '17.',
     question: 'How long does smart contract development take?',
     answer:
       'The timeline depends on the number of contracts, functionality, architecture, integrations, testing and review requirements. We establish a realistic delivery plan after understanding the project scope.',
   },
   {
-    number: '18.',
     question: 'Which programming languages and blockchain networks do you support?',
     answer:
       "Our experience includes Solidity, Rust and Anchor, with Ethereum, EVM-compatible networks, Polygon, BNB Chain and Solana. The appropriate combination depends on the application's technical and business requirements.",
   },
   {
-    number: '19.',
     question: 'How do you test smart contracts for security and reliability?',
     answer:
       'Testing can include unit tests, integration tests, permission checks, transaction validation and edge-case scenarios. Testing helps identify defects, but it does not guarantee complete security or replace an independent security audit. An independent audit is arranged separately with a specialist third party.',
   },
   {
-    number: '20.',
     question: 'Can a smart contract be upgraded after deployment?',
     answer:
       'It depends on how the contract was designed. Some contracts are intended to remain immutable, while others use an upgrade mechanism with specific permissions. Upgradeability introduces additional design and security considerations, so the decision should be made before deployment.',
   },
   {
-    number: '21.',
     question: 'Can smart contracts integrate with existing applications and APIs?',
     answer:
       'Yes. Smart contracts can connect with frontend applications, backend services, wallets and APIs. The integration may also use blockchain events and data services so the application can display transaction activity and contract state.',
   },
   {
-    number: '22.',
     question: 'Are smart contracts legally binding in the UK?',
     answer:
       'A smart contract is not automatically the same as a legally binding agreement. The Law Commission has concluded that the existing legal framework in England and Wales can support smart legal contracts. Whether a particular arrangement creates legally binding obligations depends on its terms and circumstances. Businesses should obtain appropriate legal advice where contractual obligations or regulated activities are involved.',
@@ -106,6 +98,7 @@ const services = [
     items: [
       'Custom Solidity contract logic.',
       'Contract functions, events and modifiers.',
+      'OpenZeppelin contract libraries where they fit the design.',
       'Permission and role management.',
       'Token-related functionality and transfer rules.',
       'Gas-aware implementation decisions.',
@@ -131,6 +124,7 @@ const services = [
       'Instruction and account design.',
       'Account ownership and signer validation.',
       'Program-derived address requirements.',
+      'SPL token functionality where required.',
       'Programme testing and deployment preparation.',
     ],
     outro: ["The design must account for Solana's account model and the permissions required for each instruction."],
@@ -142,6 +136,7 @@ const services = [
       'We can develop functionality for:',
     ],
     items: [
+      'ERC-20, ERC-721 and ERC-1155 token standards where appropriate.',
       'Token issuance and supply rules.',
       'Transfers and transaction restrictions.',
       'Ownership and balance management.',
@@ -151,7 +146,7 @@ const services = [
     ],
     outro: [
       "The token's purpose, distribution rules and user actions should be agreed before implementation.",
-      'We also support defi smart contract development for decentralised finance applications and token-based workflows.',
+      'We also develop smart contracts for decentralised finance (DeFi) applications and token-based workflows.',
     ],
   },
   {
@@ -190,7 +185,7 @@ const services = [
     links: [
       {
         before: 'Our ',
-        label: 'DApp Development services',
+        label: 'dApp Development services',
         after: ' cover the wider application experience',
         href: `${PARENT}/dapp-development`,
       },
@@ -208,8 +203,9 @@ const services = [
       'Depending on the agreed scope, this service can include:',
     ],
     items: [
-      'Unit and integration testing.',
+      'Unit and integration testing, using Foundry or Hardhat for Solidity contracts.',
       'Negative and edge-case testing.',
+      'Static analysis using Slither and Mythril, and fuzz testing using Echidna, where agreed.',
       'Permission and transaction validation.',
       'Review of contract logic and dependencies.',
       'Testnet deployment and application validation.',
@@ -218,7 +214,7 @@ const services = [
       'Agreed maintenance and improvement work.',
     ],
     outro: [
-      'Development testing is not the same as an independent security audit. Where smart contract audit services are required, an independent audit is arranged separately with a specialist third party. Its scope and provider should be agreed separately.',
+      'Development testing is not the same as an independent security audit. Where a smart contract needs an independent audit, this is arranged separately with a specialist third party. Its scope and provider should be agreed separately.',
     ],
     links: [
       {
@@ -249,7 +245,7 @@ const reasons = [
   },
   {
     title: 'Clear Scope and Communication',
-    text: 'You should understand what is being developed, what is included and what needs separate work. Discovery is paid; if the project proceeds, the discovery fee is adjusted against the project cost.',
+    text: 'You should understand what is being developed, what is included and what needs separate work.',
   },
   {
     title: 'Clear Software Ownership',
@@ -259,44 +255,44 @@ const reasons = [
 
 const processSteps = [
   {
-    title: '8. Discovery and Requirements',
+    title: '1. Discovery and Requirements',
     text: [
       'We discuss your business goals, users, workflows and blockchain requirements. We identify the rules the contract must enforce and assess whether each part belongs on-chain or off-chain.',
       'Discovery is paid; if the project proceeds, the discovery fee is adjusted against the project cost.',
     ],
   },
   {
-    title: '9. Architecture and Technical Planning',
+    title: '2. Architecture and Technical Planning',
     text: [
       'We define the contract structure, network, programming approach, permissions and integration requirements. We also consider transaction costs, external dependencies and whether the contract needs an upgrade mechanism.',
     ],
   },
   {
-    title: '10. Smart Contract Development',
+    title: '3. Smart Contract Development',
     text: [
       'Our developers implement the agreed functionality using the selected technology. We build the required functions, state changes, validation rules and events around the approved requirements.',
     ],
   },
   {
-    title: '11. Testing and Review',
+    title: '4. Testing and Review',
     text: [
       'We test expected behaviour, permissions, transaction conditions and relevant edge cases. We investigate defects and make agreed corrections before deployment. Independent security audits are separate unless specifically included in the project scope.',
     ],
   },
   {
-    title: '12. Testnet Deployment and Validation',
+    title: '5. Testnet Deployment and Validation',
     text: [
       'Where supported by the selected network, we deploy to a test environment and validate contract behaviour with the connected application. This gives stakeholders an opportunity to review the workflow before production release.',
     ],
   },
   {
-    title: '13. Production Deployment and Handover',
+    title: '6. Production Deployment and Handover',
     text: [
       'After the required checks and approvals, we support the agreed production deployment. Handover can include source code, documentation, deployment information and relevant access or permission details.',
     ],
   },
   {
-    title: '14. Maintenance and Improvements',
+    title: '7. Maintenance and Improvements',
     text: [
       'If included in the agreement, we provide technical support for the delivered solution. This may cover agreed fixes, application compatibility, maintenance and planned improvements. Changes to deployed contracts depend on their architecture and permissions.',
     ],
@@ -515,7 +511,7 @@ export default function SmartContractDevelopmentPage() {
               >
                 <summary className="flex cursor-pointer list-none items-start justify-between gap-4 p-5 md:p-6 [&::-webkit-details-marker]:hidden">
                   <h3 className="font-heading text-lg md:text-xl font-semibold text-primary">
-                    {`${f.number} ${f.question}`}
+                    {`${i + 1}. ${f.question}`}
                   </h3>
                   <ChevronDown
                     className="mt-1 h-5 w-5 shrink-0 text-accent transition-transform group-open:rotate-180"

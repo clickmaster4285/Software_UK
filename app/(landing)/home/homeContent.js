@@ -104,6 +104,14 @@ export const homeServices = [
     description:
       "Our software testing and QA services include manual, automated, API, performance and mobile testing.",
   },
+  {
+    key: "blockchain-web3",
+    title: "Blockchain & Web3",
+    href: "/blockchain-and-web3",
+    icon: "Layers",
+    description:
+      "Our blockchain and Web3 development services include smart contracts, dApps, NFT marketplaces, tokenisation and enterprise blockchain.",
+  },
 ];
 
 export const lifecycleSteps = [

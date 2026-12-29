@@ -216,4 +216,36 @@ export const serviceCardLinks = {
       },
     ],
   },
+  '/blockchain-and-web3': {
+    name: 'Blockchain and Web3',
+    // The link text is the card name only, exactly as supplied (lowercase).
+    exactAnchor: true,
+    cards: [
+      {
+        href: '/blockchain-and-web3/blockchain-development',
+        name: 'blockchain development services',
+        summary: 'Custom blockchain applications, tokens and business integrations.',
+      },
+      {
+        href: '/blockchain-and-web3/smart-contract-development',
+        name: 'smart contract development services',
+        summary: 'Solidity and Solana contracts, from planning to testing and deployment.',
+      },
+      {
+        href: '/blockchain-and-web3/dapp-development',
+        name: 'dapp development services',
+        summary: 'Decentralised applications with wallet, contract and API integration.',
+      },
+      {
+        href: '/blockchain-and-web3/crypto-wallet-development',
+        name: 'crypto wallet development services',
+        summary: 'Wallet apps, compatible wallet connection and transaction signing flows.',
+      },
+      {
+        href: '/blockchain-and-web3/nft-marketplace-development',
+        name: 'nft marketplace development services',
+        summary: 'Marketplaces for minting, listing, buying and selling NFTs.',
+      },
+    ],
+  },
 };

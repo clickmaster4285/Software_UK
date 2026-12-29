@@ -1,5 +1,6 @@
 "use client";
 
+import { useRef, useState } from "react";
 import Image from "next/image";
 import { X } from "lucide-react";
 import {
@@ -13,15 +14,28 @@ import {
 
 export default function ProjectResultCard({ project }) {
   const { name, category, description, image, imageAlt, highlights, modules } = project;
+  const cardImageRef = useRef(null);
+  const [fullImage, setFullImage] = useState(image);
+
+  // Pictures uploaded in the ERP are swapped into the card's <img> in the browser
+  // (ErpPageEdits sets src and drops srcset), so `image` may not be what is shown.
+  // Open whatever picture this card is displaying.
+  const handleOpenChange = (open) => {
+    if (!open) return;
+    const cardImage = cardImageRef.current;
+    const replaced = cardImage && !cardImage.hasAttribute("srcset");
+    setFullImage((replaced && cardImage.getAttribute("src")) || image);
+  };
 
   return (
-    <Dialog>
+    <Dialog onOpenChange={handleOpenChange}>
       <article className="flex h-full flex-col rounded-3xl border border-accent/30 bg-night-card/70 p-5 backdrop-blur-sm transition-colors hover:border-accent/60 sm:p-7">
         <DialogTrigger
           aria-label={`Open full ${name} screenshot`}
           className="group relative block aspect-[16/10] w-full cursor-zoom-in overflow-hidden rounded-2xl border border-accent/20 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent-on-dark"
         >
           <Image
+            ref={cardImageRef}
             src={image}
             alt={imageAlt}
             fill
@@ -82,7 +96,7 @@ export default function ProjectResultCard({ project }) {
         </div>
         <DialogDescription className="sr-only">Full screenshot of {name}</DialogDescription>
         <div className="relative h-[75vh] w-full">
-          <Image src={image} alt={imageAlt} fill sizes="94vw" className="rounded-lg object-contain" />
+          <Image src={fullImage} alt={imageAlt} fill unoptimized className="rounded-lg object-contain" />
         </div>
       </DialogContent>
     </Dialog>

@@ -12,7 +12,7 @@ export default function HowToChoose() {
             How to Choose the Right <span className="text-accent">Software Development Company</span>
           </h2>
           <p className="font-body text-lg text-text-body leading-relaxed">
-            Choosing a software development partner requires more consideration than comparing the number of services listed on a website. The company should understand the project, explain technical decisions clearly and establish realistic expectations about delivery.
+            Choosing between software development companies in UK requires more consideration than comparing the number of services listed on a website. The company should understand the project, explain technical decisions clearly and establish realistic expectations about delivery.
           </p>
         </div>
 
