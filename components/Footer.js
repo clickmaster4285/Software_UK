@@ -23,6 +23,7 @@ const footerLinks = {
   ],
   company: [
     { name: "About Us", href: "/about" },
+    { name: "Our Team", href: "/our-team" },
     { name: "Our Process", href: "/solutions" },
     { name: "Projects", href: "/projects" },
     { name: "Case Studies", href: "/case-studies" },

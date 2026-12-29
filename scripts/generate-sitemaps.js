@@ -180,6 +180,7 @@ const CATEGORIES = [
 const STATIC_PAGES = [
   { loc: `${BASE_URL}/`, changefreq: 'daily', priority: 1.0 },
   { loc: `${BASE_URL}/about`, changefreq: 'monthly', priority: 0.6 },
+  { loc: `${BASE_URL}/our-team`, changefreq: 'monthly', priority: 0.6 },
   { loc: `${BASE_URL}/contact`, changefreq: 'monthly', priority: 0.6 },
   { loc: `${BASE_URL}/privacy-policy`, changefreq: 'yearly', priority: 0.3 },
   { loc: `${BASE_URL}/terms-of-service`, changefreq: 'yearly', priority: 0.3 },
