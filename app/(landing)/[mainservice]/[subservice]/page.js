@@ -353,6 +353,12 @@ import MaintenanceSupportPage, {
   MAINTENANCE_SUPPORT_META_DESCRIPTION,
   maintenanceSupportFaqSchemaItems,
 } from '@/components/landing/sub-services/MaintenanceSupportPage';
+import TechnicalSupportPage, {
+  TECHNICAL_SUPPORT_SLUG,
+  TECHNICAL_SUPPORT_META_TITLE,
+  TECHNICAL_SUPPORT_META_DESCRIPTION,
+  technicalSupportFaqSchemaItems,
+} from '@/components/landing/sub-services/TechnicalSupportPage';
 
 const BLOCKCHAIN_CATEGORY_SLUG = 'blockchain-and-web3';
 
@@ -686,6 +692,13 @@ const DEDICATED_PAGES = {
     // Put the JSON-LD in the server HTML (see SchemaScript below).
     serverSchema: true,
     Component: MaintenanceSupportPage,
+  },
+  [TECHNICAL_SUPPORT_SLUG]: {
+    title: TECHNICAL_SUPPORT_META_TITLE,
+    description: TECHNICAL_SUPPORT_META_DESCRIPTION,
+    faqs: technicalSupportFaqSchemaItems,
+    serverSchema: true,
+    Component: TechnicalSupportPage,
   },
 };
 
