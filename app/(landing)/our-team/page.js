@@ -2,7 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, ArrowUpRight } from "lucide-react";
 import { metadataConfig } from "@/app/metadata-config";
-import { ceo, teamMembers } from "@/data/team";
+import { ceo, heroTech, teamMembers, techGroups } from "@/data/team";
 import "./our-team.css";
 
 export const dynamic = "force-static";
@@ -13,6 +13,23 @@ export const metadata = metadataConfig.serviceDetail("Meet Our Team", intro, "ou
 
 const WRAP = "relative mx-auto max-w-[96vw] px-6 lg:max-w-[90vw]";
 const H2 = "font-heading text-3xl font-bold leading-tight text-balance md:text-4xl lg:text-5xl";
+
+// Stock workplace photos. None shows a recognisable face: on a team page a
+// stranger would be taken for a member of staff.
+const stock = (id) => `https://images.unsplash.com/photo-${id}?q=80&w=1600&auto=format&fit=crop`;
+
+const photos = {
+  desk: stock("1519389950473-47ba0277781c"),
+  workspace: stock("1498050108023-c5249f4df085"),
+  meeting: stock("1517245386807-bb43f82c33c4"),
+  wireframe: stock("1581291518857-4e27b48ff24e"),
+  laptop: stock("1517694712202-14dd9538aa97"),
+  dashboard: stock("1460925895917-afdab827c52f"),
+  screens: stock("1547658719-da2b51169166"),
+  phone: stock("1512941937669-90a1b58e7e9c"),
+  servers: stock("1558494949-ef010cbdcc31"),
+  code: stock("1461749280684-dccba630e2f6"),
+};
 
 const punchLines = [
   "Less talk. More shipping.",
@@ -27,52 +44,67 @@ const services = [
     title: "Custom software",
     text: "Systems shaped around the way your business already works.",
     href: "/software-development/custom-software-development",
+    photo: photos.dashboard,
+    tone: "violet",
   },
   {
     title: "Web applications",
     text: "Fast, reliable apps your customers and staff open in a browser.",
     href: "/web-development/web-application-development",
+    photo: photos.screens,
+    tone: "blue",
   },
   {
     title: "Mobile apps",
     text: "Your product, in the pocket of the people who use it.",
     href: "/mobile-development/mobile-app-development",
+    photo: photos.phone,
+    tone: "rose",
   },
   {
     title: "API integration",
     text: "The tools you already pay for, finally talking to each other.",
     href: "/software-development/api-development-integration",
+    photo: photos.servers,
+    tone: "teal",
   },
   {
     title: "Maintenance and support",
     text: "Fixes, updates and improvements long after launch day.",
     href: "/support-and-outsourcing/maintenance-support",
+    photo: photos.code,
+    tone: "amber",
   },
 ];
 
 const steps = [
   {
     title: "Plan",
+    tone: "blue",
     line: "Measure twice. Code once.",
     text: "We agree what the software has to do, who uses it and what comes first.",
   },
   {
     title: "Design",
+    tone: "rose",
     line: "If it needs a manual, it needs a redesign.",
     text: "UI/UX design turns the plan into screens you can react to before they are built.",
   },
   {
     title: "Build",
+    tone: "violet",
     line: "Front to back, one team.",
     text: "Frontend, backend and API integration are developed together, so the parts fit.",
   },
   {
     title: "Test",
+    tone: "amber",
     line: "We try to break it, so your users can’t.",
     text: "Features are checked before release, while problems are still cheap to fix.",
   },
   {
     title: "Support",
+    tone: "green",
     line: "Launch day is day one.",
     text: "Maintenance and technical support keep the software useful as your business grows.",
   },
@@ -95,33 +127,49 @@ function ProfilePhoto({ person, sizes }) {
   );
 }
 
-// Decorative: the same names are listed properly in the team section.
-function CodeWindow() {
+// The parent sets the size and clips the zoom (overflow-clip).
+function Photo({ src, alt, sizes, preload = false }) {
+  return <Image src={src} alt={alt} fill sizes={sizes} preload={preload} className="team-photo-zoom object-cover" />;
+}
+
+// Decorative: the technology's name is always written next to it.
+function TechLogo({ item, className }) {
+  return <Image src={item.logo} alt="" width={48} height={48} unoptimized className={`object-contain ${className}`} />;
+}
+
+function HeroPhotos() {
   return (
-    <div
-      aria-hidden="true"
-      className="rounded-2xl border border-accent-on-dark/30 bg-night-card shadow-2xl shadow-accent/20"
-    >
-      <div className="flex items-center gap-2 border-b border-white/10 px-5 py-4">
-        <span className="h-3 w-3 rounded-full bg-accent" />
-        <span className="h-3 w-3 rounded-full bg-accent-on-dark/60" />
-        <span className="h-3 w-3 rounded-full bg-white/25" />
-        <span className="ml-3 font-mono text-xs text-white/60">clickmasters/web-developers.js</span>
+    <div className="relative pb-14 sm:pb-20">
+      <div className="team-hero-layer" style={{ "--shift": "50px" }}>
+        <div className="relative aspect-4/3 overflow-clip rounded-3xl bg-night-card">
+          <Photo
+            src={photos.desk}
+            alt="Laptops, notebooks and phones on a shared work desk"
+            sizes="(max-width: 1024px) 96vw, 42vw"
+            preload
+          />
+        </div>
       </div>
-      <div className="px-5 py-6 font-mono text-sm leading-7 text-white/80 sm:px-7 sm:text-base sm:leading-8">
-        <p>
-          <span className="text-accent-on-dark">const</span> webDevelopers = [
-        </p>
-        {teamMembers.map((member) => (
-          <p key={member.slug} className="pl-6 text-white">
-            &quot;{member.name}&quot;,
-          </p>
+      <div className="team-hero-layer absolute bottom-0 left-3 w-5/12 sm:-left-8 sm:w-1/2" style={{ "--shift": "-70px" }}>
+        <div className="relative aspect-3/2 overflow-clip rounded-2xl border-4 border-night bg-night-card">
+          <Photo src={photos.workspace} alt="Code open on a laptop" sizes="(max-width: 1024px) 48vw, 21vw" />
+        </div>
+      </div>
+      <ul
+        aria-label="Technologies we work with"
+        className="team-hero-layer absolute right-3 bottom-6 flex gap-2 sm:right-4 sm:bottom-10 sm:gap-3"
+        style={{ "--shift": "-30px" }}
+      >
+        {heroTech.map((item) => (
+          <li
+            key={item.name}
+            className="grid h-11 w-11 place-items-center rounded-xl bg-white shadow-xl shadow-night/40 sm:h-16 sm:w-16 sm:rounded-2xl"
+          >
+            <TechLogo item={item} className="h-6 w-6 sm:h-9 sm:w-9" />
+            <span className="sr-only">{item.name}</span>
+          </li>
         ))}
-        <p>];</p>
-        <p className="mt-4">
-          webDevelopers.<span className="text-accent-on-dark">build</span>(yourIdea);
-        </p>
-      </div>
+      </ul>
     </div>
   );
 }
@@ -140,7 +188,7 @@ function Hero() {
         />
       </div>
 
-      <div className={`${WRAP} grid items-center gap-14 lg:grid-cols-[1.15fr_0.85fr] lg:gap-20`}>
+      <div className={`${WRAP} grid items-center gap-14 lg:grid-cols-2 lg:gap-20`}>
         <div className="team-hero-layer" style={{ "--shift": "90px" }}>
           <div className="hero-rise">
             <h1
@@ -170,9 +218,7 @@ function Hero() {
           </div>
         </div>
 
-        <div className="team-hero-layer" style={{ "--shift": "-70px" }}>
-          <CodeWindow />
-        </div>
+        <HeroPhotos />
       </div>
 
       <p
@@ -210,14 +256,14 @@ function CeoVision() {
     <section aria-labelledby="ceo-vision" className="relative overflow-clip bg-white py-20 md:py-28">
       <div className={WRAP}>
         <div className="grid items-center gap-12 lg:grid-cols-[0.8fr_1.2fr] lg:gap-20">
-          <div className="relative mx-auto w-full max-w-sm lg:max-w-none">
+          <div className="relative mx-auto w-full max-w-sm">
             <div
               aria-hidden="true"
               className="team-parallax absolute -inset-x-4 top-10 -bottom-4 rounded-3xl bg-accent/15"
               style={{ "--shift": "36px" }}
             />
             <div className="relative aspect-square overflow-clip rounded-3xl bg-accent">
-              <ProfilePhoto person={ceo} sizes="(max-width: 1024px) 24rem, 36vw" />
+              <ProfilePhoto person={ceo} sizes="24rem" />
             </div>
           </div>
 
@@ -260,6 +306,13 @@ function WhoWeAre() {
           <p className="mt-5 max-w-md font-heading text-xl font-semibold leading-snug text-text-primary md:text-2xl">
             We don&rsquo;t hand it over and disappear.
           </p>
+          <div className="relative mt-8 aspect-video max-w-xl overflow-clip rounded-3xl bg-surface-2">
+            <Photo
+              src={photos.meeting}
+              alt="A project discussion over a laptop and notebook"
+              sizes="(max-width: 640px) 96vw, 36rem"
+            />
+          </div>
         </div>
         <div className="space-y-8 font-body text-lg leading-relaxed text-text-body md:text-xl md:leading-relaxed lg:space-y-14">
           <p className="cms-reveal">
@@ -282,7 +335,7 @@ function WebDevelopers() {
     <section
       id="web-developers"
       aria-labelledby="web-developers-title"
-      className="relative scroll-mt-16 overflow-clip bg-night py-20 text-white md:py-28 lg:pb-40"
+      className="relative scroll-mt-16 overflow-clip bg-night py-20 text-white md:py-28"
     >
       <p
         aria-hidden="true"
@@ -301,28 +354,74 @@ function WebDevelopers() {
           </p>
         </div>
 
-        <ul className="mt-14 grid gap-6 sm:grid-cols-2 lg:mt-24 lg:grid-cols-3 lg:gap-8">
+        <ul className="mt-12 grid gap-5 md:grid-cols-2 lg:mt-16 lg:grid-cols-3">
           {teamMembers.map((member, index) => (
             // The middle column travels further than its neighbours.
-            <li key={member.slug} className="team-column" style={{ "--shift": index % 3 === 1 ? "56px" : "12px" }}>
-              <article className="group relative aspect-square overflow-clip rounded-3xl border border-accent-on-dark/25 bg-night-card transition-colors duration-300 hover:border-accent-on-dark">
-                <ProfilePhoto
-                  person={member}
-                  sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
-                />
-                <div
-                  aria-hidden="true"
-                  className="pointer-events-none absolute inset-0 bg-linear-to-t from-night via-night/60 via-35% to-transparent to-70%"
-                />
-                <div className="absolute inset-x-0 bottom-0 p-6 transition-transform duration-300 group-hover:-translate-y-1.5 motion-reduce:transform-none">
-                  <h3 className="font-heading text-2xl font-bold text-white">{member.name}</h3>
-                  <p className="mt-1 font-body font-medium text-accent-on-dark">{member.role}</p>
-                  <p className="mt-1 font-body text-sm text-white/80">{member.focus}</p>
+            <li key={member.slug} className="team-column" style={{ "--shift": index % 3 === 1 ? "24px" : "6px" }}>
+              <article
+                className={`team-tone-${member.tone} h-full rounded-2xl bg-(--tone-soft) p-5 transition-transform duration-300 hover:-translate-y-1.5 motion-reduce:transform-none`}
+              >
+                <div className="flex items-center gap-4">
+                  <div className="relative h-20 w-20 shrink-0 overflow-clip rounded-2xl bg-(--tone)">
+                    <ProfilePhoto person={member} sizes="80px" />
+                  </div>
+                  <div className="min-w-0">
+                    <h3 className="font-heading text-lg font-bold text-text-primary">{member.name}</h3>
+                    <p className="mt-0.5 font-body text-sm font-semibold text-(--tone)">{member.role}</p>
+                  </div>
                 </div>
+                <p className="mt-4 font-body text-sm text-text-body">{member.focus}</p>
+                <ul aria-label={`Technologies ${member.name} works with`} className="mt-3 flex gap-2">
+                  {member.tech.map((item) => (
+                    <li key={item.name} title={item.name} className="grid h-9 w-9 place-items-center rounded-lg bg-white">
+                      <TechLogo item={item} className="h-5 w-5" />
+                      <span className="sr-only">{item.name}</span>
+                    </li>
+                  ))}
+                </ul>
               </article>
             </li>
           ))}
         </ul>
+      </div>
+    </section>
+  );
+}
+
+function Technologies() {
+  return (
+    <section aria-labelledby="our-technologies" className="relative overflow-clip bg-surface py-20 md:py-28">
+      <div className={`${WRAP} grid items-center gap-12 lg:grid-cols-[0.8fr_1.2fr] lg:gap-20`}>
+        <div>
+          <h2 id="our-technologies" className={`${H2} text-text-primary`}>
+            Right tool. <span className="text-accent">Right job.</span>
+          </h2>
+          <p className="mt-5 max-w-xl font-body text-lg leading-relaxed text-text-body">
+            Proven technologies from the first screen to the server, chosen for what your project needs.
+          </p>
+          <div className="relative mt-8 aspect-3/2 max-w-xl overflow-clip rounded-3xl bg-surface-2">
+            <Photo src={photos.laptop} alt="Node.js code on a laptop screen" sizes="(max-width: 640px) 96vw, 36rem" />
+          </div>
+        </div>
+
+        <div className="grid gap-5 sm:grid-cols-2">
+          {techGroups.map((group) => (
+            <div key={group.title} className={`team-tone-${group.tone} cms-reveal rounded-3xl bg-(--tone-soft) p-6`}>
+              <h3 className="font-heading text-lg font-bold text-(--tone)">{group.title}</h3>
+              <ul className="mt-5 grid grid-cols-2 gap-3">
+                {group.items.map((item) => (
+                  <li
+                    key={item.name}
+                    className="flex flex-col items-center gap-3 rounded-2xl bg-white px-2 py-5 text-center"
+                  >
+                    <TechLogo item={item} className="h-10 w-10" />
+                    <span className="font-body text-sm font-medium text-text-primary">{item.name}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ))}
+        </div>
       </div>
     </section>
   );
@@ -341,21 +440,30 @@ function WhatWeBuild() {
           </p>
         </div>
 
-        <ul className="mt-14 border-t border-border">
-          {services.map((service) => (
-            <li key={service.href} className="cms-reveal border-b border-border">
+        <ul className="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-6">
+          {services.map((service, index) => (
+            // Two wide cards, then three. On tablets the fifth fills its own row.
+            <li
+              key={service.href}
+              className={`cms-reveal ${index < 2 ? "lg:col-span-3" : "lg:col-span-2"} ${index === 4 ? "sm:col-span-2" : ""}`}
+            >
               <Link
                 href={service.href}
-                className="group grid items-center gap-x-8 gap-y-2 py-7 transition-colors hover:bg-surface sm:grid-cols-[1fr_1.2fr_auto] sm:px-4 md:py-9"
+                className={`team-tone-${service.tone} group flex h-full flex-col overflow-clip rounded-3xl bg-(--tone-soft)`}
               >
-                <h3 className="font-heading text-2xl font-bold text-text-primary transition-colors group-hover:text-accent md:text-3xl">
-                  {service.title}
-                </h3>
-                <p className="font-body text-base leading-relaxed text-text-body md:text-lg">{service.text}</p>
-                <ArrowUpRight
-                  aria-hidden="true"
-                  className="hidden h-7 w-7 text-accent transition-transform duration-300 group-hover:translate-x-1 group-hover:-translate-y-1 motion-reduce:transform-none sm:block"
-                />
+                <div className="relative h-52 overflow-clip lg:h-60">
+                  <Photo src={service.photo} alt="" sizes="(max-width: 640px) 96vw, 45vw" />
+                </div>
+                <div className="flex flex-1 items-start justify-between gap-4 p-6 md:p-7">
+                  <div>
+                    <h3 className="font-heading text-xl font-bold text-(--tone) md:text-2xl">{service.title}</h3>
+                    <p className="mt-2 font-body text-base leading-relaxed text-text-body">{service.text}</p>
+                  </div>
+                  <ArrowUpRight
+                    aria-hidden="true"
+                    className="h-6 w-6 shrink-0 text-(--tone) transition-transform duration-300 group-hover:translate-x-1 group-hover:-translate-y-1 motion-reduce:transform-none"
+                  />
+                </div>
               </Link>
             </li>
           ))}
@@ -376,6 +484,13 @@ function HowWeWork() {
           <p className="mt-5 max-w-md font-body text-lg leading-relaxed text-text-body">
             Five steps, one team, and no guessing about what happens next.
           </p>
+          <div className="relative mt-8 aspect-video max-w-xl overflow-clip rounded-3xl bg-white">
+            <Photo
+              src={photos.wireframe}
+              alt="Sketching screen layouts on paper before they are built"
+              sizes="(max-width: 640px) 96vw, 36rem"
+            />
+          </div>
         </div>
 
         {/* On large screens each card sticks a little lower than the last, so they stack up. */}
@@ -383,11 +498,14 @@ function HowWeWork() {
           {steps.map((step, index) => (
             <li
               key={step.title}
-              className="rounded-3xl border border-border bg-white p-7 shadow-lg shadow-primary/5 sm:p-10 lg:sticky lg:min-h-72"
+              className={`team-tone-${step.tone} rounded-3xl border border-border bg-white p-7 shadow-lg shadow-primary/5 sm:p-10 lg:sticky lg:min-h-72`}
               style={{ top: `${6.5 + index * 1.25}rem` }}
             >
-              <div className="flex items-baseline gap-5">
-                <span aria-hidden="true" className="font-heading text-4xl font-bold text-accent md:text-5xl">
+              <div className="flex items-center gap-5">
+                <span
+                  aria-hidden="true"
+                  className="grid h-14 w-14 shrink-0 place-items-center rounded-2xl bg-(--tone-soft) font-heading text-2xl font-bold text-(--tone)"
+                >
                   {index + 1}
                 </span>
                 <h3 className="font-heading text-2xl font-bold text-text-primary md:text-3xl">{step.title}</h3>
@@ -484,6 +602,7 @@ export default function OurTeamPage() {
       <CeoVision />
       <WhoWeAre />
       <WebDevelopers />
+      <Technologies />
       <WhatWeBuild />
       <HowWeWork />
       <Belief />
