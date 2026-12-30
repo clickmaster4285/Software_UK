@@ -259,8 +259,7 @@ function CeoVision() {
           <div className="relative mx-auto w-full max-w-sm">
             <div
               aria-hidden="true"
-              className="team-parallax absolute -inset-x-4 top-10 -bottom-4 rounded-3xl bg-accent/15"
-              style={{ "--shift": "36px" }}
+              className="absolute -inset-3 rounded-[2.25rem] bg-accent/15"
             />
             <div className="relative aspect-square overflow-clip rounded-3xl bg-accent">
               <ProfilePhoto person={ceo} sizes="24rem" />
