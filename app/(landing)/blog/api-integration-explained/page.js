@@ -9,9 +9,9 @@ const WIDE = 'mx-auto max-w-[96vw] lg:max-w-[90vw] px-4 sm:px-6 lg:px-8';
 
 const POST_URL = 'https://clickmasterssoftwaredevelopmentcompany.co.uk/blog/api-integration-explained';
 const TITLE = 'API Integration Explained: How Connected Systems Save Your Team Hours Every Week';
-const META_TITLE = 'What Is API Integration? Examples, Costs and How It Works in the UK | Clickmasters';
+const META_TITLE = 'What Is API Integration? Examples and How It Works in the UK | Clickmasters';
 const DESCRIPTION =
-  'What API integration means, real examples, what it costs in the UK, common mistakes, and how to know if your business needs it.';
+  'What API integration means, real examples, how it works in the UK, and how to know if your business needs it.';
 
 export const metadata = {
   title: META_TITLE,
@@ -22,6 +22,11 @@ export const metadata = {
     title: META_TITLE,
     description: DESCRIPTION,
     url: POST_URL,
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: META_TITLE,
+    description: DESCRIPTION,
   },
 };
 

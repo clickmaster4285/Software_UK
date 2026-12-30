@@ -68,7 +68,8 @@ const faqs = [
         before:
           'Software maintenance involves planned work such as updates, bug fixes, compatibility changes and improvements. ',
         label: 'Technical support',
-        after: ` focuses on helping investigate and resolve problems or user issues. Both can be included in an agreed service arrangement, depending on the requirements. You can learn more about this service at ${TECHNICAL_SUPPORT}.`,
+        after:
+          ' focuses on helping investigate and resolve problems or user issues. Both can be included in an agreed service arrangement, depending on the requirements.',
         href: TECHNICAL_SUPPORT,
       },
     ],
@@ -435,11 +436,11 @@ export default function MaintenanceSupportPage() {
               <Link href={PARENT} className={linkClass}>
                 software maintenance and support solutions
               </Link>{' '}
-              form part of the wider services available through {PARENT}. If you need{' '}
+              form part of the wider services available. We also offer{' '}
               <Link href={SOFTWARE_DEVELOPMENT} className={linkClass}>
                 wider development services
               </Link>{' '}
-              alongside ongoing maintenance, visit {SOFTWARE_DEVELOPMENT}.
+              alongside ongoing maintenance.
             </P>
           </div>
         </div>
