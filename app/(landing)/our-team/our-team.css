@@ -1,0 +1,88 @@
+/* /our-team motion: scroll-driven parallax in pure CSS, the same approach as
+   .cms-reveal in app/globals.css. Browsers without scroll-driven animations and
+   visitors who prefer reduced motion get the finished layout, standing still.
+
+   view() follows the nearest scroll container, and overflow-hidden creates one.
+   Ancestors of these classes must clip with overflow-clip instead. */
+
+.team-outline {
+  color: transparent;
+  -webkit-text-stroke: 1.5px color-mix(in oklch, var(--accent-on-dark) 55%, transparent);
+}
+
+.team-marquee {
+  animation: team-marquee 45s linear infinite;
+}
+.team-marquee-strip:hover .team-marquee {
+  animation-play-state: paused;
+}
+@keyframes team-marquee {
+  to { transform: translateX(-50%); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .team-marquee { animation: none; }
+}
+
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    /* Hero layers: drift by --shift while the first screen scrolls away. */
+    .team-hero-layer {
+      animation: team-hero-layer linear both;
+      animation-timeline: scroll(root);
+      animation-range: 0 100vh;
+    }
+
+    /* Moves from +--shift to minus --shift while crossing the screen. */
+    .team-parallax {
+      animation: team-parallax linear both;
+      animation-timeline: view();
+    }
+
+    /* Sideways version, for the oversized background words. */
+    .team-slide {
+      animation: team-slide linear both;
+      animation-timeline: view();
+    }
+
+    /* Punch lines light up one after another as they reach reading height. */
+    .team-light-up {
+      animation: team-light-up linear both;
+      animation-timeline: view();
+      animation-range: cover 15% cover 42%;
+    }
+
+    /* Slow zoom inside a clipped photo frame. */
+    .team-photo-zoom {
+      animation: team-photo-zoom linear both;
+      animation-timeline: view();
+    }
+  }
+
+  /* Team columns only travel at different speeds when there are three. */
+  @media (prefers-reduced-motion: no-preference) and (min-width: 1024px) {
+    .team-column {
+      animation: team-parallax linear both;
+      animation-timeline: view();
+    }
+  }
+}
+
+@keyframes team-hero-layer {
+  to { translate: 0 var(--shift, 80px); }
+}
+@keyframes team-parallax {
+  from { translate: 0 var(--shift, 60px); }
+  to   { translate: 0 calc(var(--shift, 60px) * -1); }
+}
+@keyframes team-slide {
+  from { translate: var(--slide, 12%) 0; }
+  to   { translate: calc(var(--slide, 12%) * -1) 0; }
+}
+@keyframes team-light-up {
+  from { opacity: 0.2; }
+  to   { opacity: 1; }
+}
+@keyframes team-photo-zoom {
+  from { scale: 1.15; }
+  to   { scale: 1; }
+}

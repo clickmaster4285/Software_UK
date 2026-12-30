@@ -147,6 +147,7 @@ const linkClass = 'text-primary underline decoration-accent/50 underline-offset-
 const services = [
   {
     title: 'Software Maintenance and Support',
+    href: '/support-and-outsourcing/maintenance-support',
     intro: [
       'Software maintenance helps keep an existing application useful, compatible, and easier to manage as business and technology requirements change. It can involve fixing defects, updating software components, and improving existing functionality.',
     ],
@@ -170,6 +171,7 @@ const services = [
   },
   {
     title: 'Technical Support',
+    href: '/support-and-outsourcing/technical-support',
     intro: [
       'When an application stops working as expected, the cause may not be immediately clear. Technical support helps investigate reported problems, understand their cause, and identify suitable corrective work.',
     ],
@@ -489,7 +491,15 @@ export default function SupportOutsourcingPage() {
                 key={s.title}
                 className="rounded-3xl border border-slate-200 bg-white p-7 md:p-9 shadow-sm transition hover:shadow-md"
               >
-                <h3 className="font-heading text-2xl font-bold text-primary">{s.title}</h3>
+                <h3 className="font-heading text-2xl font-bold text-primary">
+                  {s.href ? (
+                    <Link href={s.href} className={linkClass}>
+                      {s.title}
+                    </Link>
+                  ) : (
+                    s.title
+                  )}
+                </h3>
                 {s.intro.map((text, i) => (
                   <p key={i} className={cardText}>
                     {text}

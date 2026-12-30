@@ -340,7 +340,6 @@ const processSteps = [
     title: '1. Discovery and Requirements',
     text: [
       'We discuss your business model, intended users, wallet application type, supported assets, networks, integrations and essential features. We use this information to define the initial scope.',
-      'Discovery is paid; if the project proceeds, the discovery fee is adjusted against the project cost.',
     ],
   },
   {
