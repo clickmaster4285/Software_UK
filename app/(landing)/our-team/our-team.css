@@ -5,6 +5,15 @@
    view() follows the nearest scroll container, and overflow-hidden creates one.
    Ancestors of these classes must clip with overflow-clip instead. */
 
+/* Colours for people, services, steps and technology groups. --tone is dark
+   enough for text on white and on its own --tone-soft. */
+.team-tone-blue   { --tone: oklch(0.48 0.2 262);  --tone-soft: oklch(0.95 0.03 262); }
+.team-tone-violet { --tone: var(--accent-strong); --tone-soft: oklch(0.95 0.035 319); }
+.team-tone-teal   { --tone: oklch(0.46 0.08 190); --tone-soft: oklch(0.95 0.035 190); }
+.team-tone-rose   { --tone: oklch(0.5 0.2 12);    --tone-soft: oklch(0.95 0.03 12); }
+.team-tone-amber  { --tone: oklch(0.49 0.12 55);  --tone-soft: oklch(0.95 0.045 80); }
+.team-tone-green  { --tone: oklch(0.46 0.12 150); --tone-soft: oklch(0.95 0.04 150); }
+
 .team-outline {
   color: transparent;
   -webkit-text-stroke: 1.5px color-mix(in oklch, var(--accent-on-dark) 55%, transparent);
