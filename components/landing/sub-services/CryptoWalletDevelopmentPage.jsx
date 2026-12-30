@@ -144,7 +144,7 @@ const services = [
       'Clear messages when a wallet or network is unavailable.',
     ],
     outro: [
-      'Users keep control of their own wallets and private keys. The application does not ask users to share recovery phrases or private keys.',
+      'Your users sign transactions through their own wallet, and we never hold their private keys. The application does not ask users to share recovery phrases or private keys.',
     ],
   },
   {
