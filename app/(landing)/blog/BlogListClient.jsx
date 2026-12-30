@@ -105,6 +105,17 @@ const staticPosts = [
     createdAt: '2026-12-29T12:00:00Z',
     href: '/blog/api-integration-explained',
   },
+  {
+    key: 'static:budget-for-custom-software',
+    title: 'Budget for Custom Software: Key Cost Factors and Budget Considerations',
+    excerpt:
+      'Understand a budget for custom software, with UK price ranges, a real project example, running costs, risks and ownership points for business leaders.',
+    category: 'Software Development',
+    image: '/assets/software-development-icon.webp',
+    imageFit: 'contain',
+    createdAt: '2026-12-23T12:00:00Z',
+    href: '/blog/budget-for-custom-software',
+  },
 ];
 
 // Site posts (admin blog, fetched in the browser) merged with published ERP
