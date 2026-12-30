@@ -195,9 +195,9 @@ const services = [
       'A useful escalation should include the problem description, affected functionality, reproduction steps, relevant technical evidence and investigation findings. This helps the next team understand the issue without starting again.',
       {
         before:
-          'Technical support is different from software maintenance: technical support investigates reported problems and troubleshoots errors, while software maintenance applies planned updates, fixes and improvements. For ',
+          'Technical support is different from software maintenance: technical support investigates reported problems and troubleshoots errors, while software maintenance applies planned updates, fixes and improvements. See our page for ',
         label: 'ongoing maintenance requirements',
-        after: `, see ${MAINTENANCE_SUPPORT}.`,
+        after: '.',
         href: MAINTENANCE_SUPPORT,
       },
     ],
@@ -417,7 +417,7 @@ export default function TechnicalSupportPage() {
               <Link href={SOFTWARE_DEVELOPMENT} className={linkClass}>
                 wider software services
               </Link>{' '}
-              are available at {SOFTWARE_DEVELOPMENT}.
+              are also available.
             </P>
           </div>
         </div>
@@ -536,7 +536,7 @@ export default function TechnicalSupportPage() {
               <Link href={PARENT} className={darkLinkClass}>
                 wider support services
               </Link>
-              : {PARENT}
+              .
             </p>
           </div>
         </div>
