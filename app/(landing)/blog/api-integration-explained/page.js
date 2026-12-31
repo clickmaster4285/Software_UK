@@ -22,6 +22,7 @@ export const metadata = {
     title: META_TITLE,
     description: DESCRIPTION,
     url: POST_URL,
+    publishedTime: '2026-12-29',
   },
   twitter: {
     card: 'summary_large_image',
@@ -30,7 +31,7 @@ export const metadata = {
   },
 };
 
-// BlogPosting schema, exactly as supplied.
+// BlogPosting schema, as supplied plus the publish date and author.
 const articleSchema = {
   '@context': 'https://schema.org',
   '@type': 'BlogPosting',
@@ -41,6 +42,13 @@ const articleSchema = {
   mainEntityOfPage: {
     '@type': 'WebPage',
     '@id': 'https://clickmasterssoftwaredevelopmentcompany.co.uk/blog/api-integration-explained',
+  },
+  datePublished: '2026-12-29',
+  dateModified: '2026-12-29',
+  author: {
+    '@type': 'Organization',
+    name: 'Clickmasters',
+    url: 'https://clickmasterssoftwaredevelopmentcompany.co.uk/',
   },
   publisher: {
     '@type': 'Organization',
@@ -213,6 +221,11 @@ export default function ApiIntegrationExplainedPage() {
             <span className="font-medium text-white">{TITLE}</span>
           </nav>
           <h1 className="mt-6">{TITLE}</h1>
+          <div className="mt-6 flex flex-wrap items-center justify-center gap-3 font-body text-base text-white/90">
+            <span>By Clickmasters</span>
+            <span aria-hidden>•</span>
+            <time dateTime="2026-12-29">29 December 2026</time>
+          </div>
         </div>
       </section>
 

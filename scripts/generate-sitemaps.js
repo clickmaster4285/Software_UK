@@ -132,6 +132,9 @@ const CATEGORIES = [
     filePath: 'cities.js',
     arrayName: 'cities',
     routeBuilder: (entry) => `/${entry.slug}`,
+    // Dedicated pages in app/(landing)/locations/<slug>/page.js (not in cities.js).
+    // Listed only when the page exists in the build, so the sitemap never has a 404.
+    pageSlugs: ['london', 'manchester', 'birmingham', 'leeds'],
   },
   {
     key: 'comparisons',
@@ -337,6 +340,21 @@ function run() {
       priority: 0.8,
       lastmod: new Date().toISOString()
     });
+
+    // Add dedicated pages that are not part of the data file
+    for (const slug of cat.pageSlugs || []) {
+      const pageFile = path.join(__dirname, '..', 'app', '(landing)', cat.mainPath, slug, 'page.js');
+      if (!fs.existsSync(pageFile)) {
+        console.warn(`  ⚠ Skipping ${cat.mainPath}/${slug}: page not found`);
+        continue;
+      }
+      urls.push({
+        loc: `${BASE_URL}${cat.mainPath}/${slug}`,
+        changefreq: 'weekly',
+        priority: 0.6,
+        lastmod: new Date().toISOString()
+      });
+    }
 
     // Add all sub-pages
     for (const entry of data) {

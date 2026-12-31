@@ -43,7 +43,7 @@ const faqs = [
   {
     question: 'Can you work with businesses in London remotely?',
     answer: [
-      'Yes. We can discuss requirements, project progress, reviews and technical decisions remotely. The communication and review arrangements can be agreed according to the project and the people involved. Businesses looking to outsource software development company London requirements can discuss remote delivery arrangements with us.',
+      'Yes. We can discuss requirements, project progress, reviews and technical decisions remotely. The communication and review arrangements can be agreed according to the project and the people involved. London businesses looking to outsource software development can discuss remote delivery arrangements with us.',
     ],
   },
   {
@@ -89,13 +89,13 @@ export const londonFaqSchemaItems = faqs.map(({ question, answer }) => ({
 const heroIntro = [
   'Businesses need software that fits the way they work. Off-the-shelf products may not support every process, while disconnected systems can create extra work, delays and data problems.',
   'ClickMasters provides software development services to businesses in London. We build custom business applications, web platforms, mobile apps and AI-powered solutions. We also help businesses improve existing software and connect different systems.',
-  'Whether you are planning a new product, replacing an outdated application or improving an existing process, we can help you define the requirements and plan the development work. Businesses researching a bespoke software development company in London can use this page to understand the services and development support available.',
+  'Whether you are planning a new product, replacing an outdated application or improving an existing process, we can help you define the requirements and plan the development work. If you are considering bespoke software development in London, this page explains the services and development support available.',
 ];
 
 const partnerIntro = [
   'ClickMasters helps businesses turn operational needs and product ideas into working software. Our services cover the main stages of development, from understanding requirements and designing the user experience to building, testing and maintaining applications.',
   'We work across different business needs, including internal systems, customer-facing platforms, mobile applications, SaaS products and software integrations.',
-  'Our experience includes projects across different industries and business types. This helps us understand that each project has its own requirements, users and technical challenges. Businesses comparing the best software development companies in London should consider experience, project scope, communication and the ability to support their technical requirements.',
+  'Our experience includes projects across different industries and business types. This helps us understand that each project has its own requirements, users and technical challenges. When comparing software development companies in London, consider their experience, approach to project scope, communication and ability to support your technical requirements.',
 ];
 
 const experience = [
@@ -171,7 +171,7 @@ const services = [
       'Post-launch improvements and maintenance.',
     ],
     outro: [
-      'Native development may suit applications that need specific platform features or performance. Cross-platform development may suit products that share most features across iOS and Android. We consider the project requirements before recommending an approach. Businesses comparing options for a top mobile app development company in London should also consider platform requirements, integration needs and post-launch support.',
+      'Native development may suit applications that need specific platform features or performance. Cross-platform development may suit products that share most features across iOS and Android. We consider the project requirements before recommending an approach. When choosing a mobile app development company in London, you should also consider platform requirements, integration needs and post-launch support.',
       {
         before: 'Find out more about our ',
         label: 'mobile development services',
@@ -253,6 +253,12 @@ const reasons = [
     title: 'A Practical Approach to Project Scope',
     text: [
       'A clear scope helps everyone understand what needs to be built. We discuss the required features, priorities, dependencies and expected deliverables before agreeing on the development work.',
+      {
+        before: 'For help with planning costs, read our guide to setting a ',
+        label: 'budget for custom software',
+        after: '.',
+        href: `${SITE}/blog/budget-for-custom-software`,
+      },
     ],
   },
   {
@@ -345,7 +351,7 @@ const industries = [
   },
   {
     title: 'Healthcare',
-    text: 'Healthcare organisations may need patient-facing applications, appointment systems, portals and tools for managing information. A healthcare software development company london should understand the importance of privacy, permissions, data handling and the systems that need to exchange information.',
+    text: 'Healthcare organisations may need patient-facing applications, appointment systems, portals and tools for managing information. A healthcare software development company in London should understand the importance of privacy, permissions, data handling and the systems that need to exchange information.',
   },
   {
     title: 'Retail and Ecommerce',

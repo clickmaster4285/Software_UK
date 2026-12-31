@@ -22,7 +22,7 @@ export const metadata = {
     title: META_TITLE,
     description: DESCRIPTION,
     url: POST_URL,
-    publishedTime: '2026-12-23',
+    publishedTime: '2026-12-30',
   },
   twitter: {
     card: 'summary_large_image',
@@ -93,8 +93,8 @@ const schema = {
         '@type': 'WebPage',
         '@id': 'https://clickmasterssoftwaredevelopmentcompany.co.uk/blog/budget-for-custom-software',
       },
-      datePublished: '2026-12-23',
-      dateModified: '2026-12-23',
+      datePublished: '2026-12-30',
+      dateModified: '2026-12-30',
       inLanguage: 'en-GB',
       author: {
         '@type': 'Organization',
@@ -258,6 +258,11 @@ export default function BudgetForCustomSoftwarePage() {
             <span className="font-medium text-white">Budget for Custom Software</span>
           </nav>
           <h1 className="mt-6">{TITLE}</h1>
+          <div className="mt-6 flex flex-wrap items-center justify-center gap-3 font-body text-base text-white/90">
+            <span>By Clickmasters</span>
+            <span aria-hidden>•</span>
+            <time dateTime="2026-12-30">30 December 2026</time>
+          </div>
         </div>
       </section>
 
