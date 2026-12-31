@@ -56,7 +56,7 @@ export default function ProjectsPage() {
 
         <section
           aria-label="Projects"
-          className={`mt-20 grid grid-cols-1 gap-8 md:mt-28 lg:grid-cols-2 ${projects.length > 2 ? "xl:grid-cols-3" : ""}`}
+          className="mt-20 grid grid-cols-1 gap-8 md:mt-28 lg:grid-cols-2"
         >
           {projects.map((project) => (
             <ProjectResultCard key={project.slug} project={project} />
