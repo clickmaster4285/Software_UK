@@ -182,6 +182,7 @@ const STATIC_PAGES = [
   { loc: `${BASE_URL}/about`, changefreq: 'monthly', priority: 0.6 },
   { loc: `${BASE_URL}/our-team`, changefreq: 'monthly', priority: 0.6 },
   { loc: `${BASE_URL}/contact`, changefreq: 'monthly', priority: 0.6 },
+  { loc: `${BASE_URL}/locations/birmingham`, changefreq: 'monthly', priority: 0.6 },
   { loc: `${BASE_URL}/locations/london`, changefreq: 'monthly', priority: 0.6 },
   { loc: `${BASE_URL}/locations/manchester`, changefreq: 'monthly', priority: 0.6 },
   { loc: `${BASE_URL}/locations/leeds`, changefreq: 'monthly', priority: 0.6 },
