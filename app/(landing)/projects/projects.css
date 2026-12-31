@@ -1,0 +1,15 @@
+/* /projects: module tags appear one by one. data-status comes from useSeen;
+   "idle" (no JavaScript, reduced motion) leaves every tag visible. */
+.project-tags[data-status="waiting"] > li {
+  opacity: 0;
+}
+.project-tags[data-status="seen"] > li {
+  animation: project-tag-in 0.4s ease-out both;
+  animation-delay: calc(var(--i) * 60ms);
+}
+@keyframes project-tag-in {
+  from { opacity: 0; transform: translateY(10px); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .project-tags > li { animation: none !important; opacity: 1 !important; }
+}
