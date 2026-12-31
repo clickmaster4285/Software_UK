@@ -346,6 +346,8 @@ export default function CustomSoftwareDevelopmentTimelinePage() {
           </span>
           <h1 className="mt-6">{TITLE}</h1>
           <p className="mt-2 inline-flex items-center gap-2 text-sm text-white/80">
+            <span>By Clickmasters</span>
+            <span aria-hidden>•</span>
             <Calendar className="h-4 w-4" aria-hidden />
             <time dateTime={PUBLISHED}>17 December 2026</time>
           </p>
