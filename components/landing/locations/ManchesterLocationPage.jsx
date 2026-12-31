@@ -127,7 +127,13 @@ const services = [
     ],
     outro: [
       'For example, a company may need one system to manage orders, stock and customer information instead of using separate spreadsheets. We can assess the process and plan an application around the requirements.',
-      'Businesses searching for a bespoke software development company in Manchester can assess providers by how well they understand their workflows, integrations and long-term requirements.',
+      'If you are considering bespoke software development in Manchester, look at how well each provider understands your workflows, integrations and long-term requirements.',
+      {
+        before: 'To see how connected systems can reduce manual work, read our guide to ',
+        label: 'API integration',
+        after: '.',
+        href: `${SITE}/blog/api-integration-explained`,
+      },
       { before: 'Explore our ', label: 'software development services', href: `${SITE}/software-development` },
     ],
   },
@@ -148,7 +154,7 @@ const services = [
     ],
     outro: [
       'A website presents information and services online. A web application supports tasks through interactive features, accounts, forms, dashboards or business workflows. We help define the right type of solution before development begins.',
-      'For businesses comparing web development companies in Manchester, the important questions include what the website must do, which systems it needs to connect with and who will maintain it after launch. When comparing affordable web development services in Manchester, businesses should also consider the scope, functionality and ongoing costs included in each proposal. Comparing the top web development companies in Manchester should involve more than looking at the initial price.',
+      'When comparing web development companies in Manchester, ask what the website must do, which systems it needs to connect with and who will maintain it after launch. Look beyond the initial price and consider the scope, functionality and ongoing costs included in each proposal.',
       { before: 'Find out more: ', label: 'web development', href: `${SITE}/web-development` },
     ],
   },
@@ -169,7 +175,7 @@ const services = [
     ],
     outro: [
       'For logistics businesses, an app may support job allocation, delivery updates or communication between drivers and office teams. For other businesses, it may provide customer access, bookings, account information or staff tools.',
-      'The choice between native and cross-platform development depends on the required features, device needs, budget and future plans. We consider these factors during project planning. Businesses comparing providers for the best mobile app development company in Manchester should look at the proposed development approach, integration needs and support after release.',
+      'The choice between native and cross-platform development depends on the required features, device needs, budget and future plans. We consider these factors during project planning. When choosing a mobile app development company in Manchester, look at the proposed development approach, integration needs and support after release.',
       { before: 'Explore our ', label: 'mobile development services', href: `${SITE}/mobile-development` },
     ],
   },
@@ -230,7 +236,7 @@ const services = [
     ],
     outro: [
       'Security requirements differ between businesses. An ecommerce company may need to protect customer accounts and payment-related systems. A healthcare provider or dental practice may need careful controls around access to patient information.',
-      "Businesses searching for cybersecurity services in Manchester should consider which systems need protection and what support is available. We can discuss the systems in use and the areas that need attention. Security requirements should be assessed against the organisation's risks and responsibilities.",
+      "If you need cybersecurity services in Manchester, start by considering which systems need protection and what support is available. We can discuss the systems in use and the areas that need attention. Security requirements should be assessed against the organisation's risks and responsibilities.",
     ],
   },
   {
@@ -259,7 +265,7 @@ const reasons = [
     title: 'Experience Across Different Projects',
     text: [
       'Our experience across 200+ projects, 50+ clients and 12+ industries gives us exposure to different software requirements. We use that experience to understand the problem before recommending an approach.',
-      'Businesses comparing the best software development companies in Manchester should consider relevant experience, project communication, technical fit and the ability to support the product after launch.',
+      'When comparing software development companies in Manchester, consider relevant experience, project communication, technical fit and the ability to support the product after launch.',
     ],
   },
   {

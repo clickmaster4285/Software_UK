@@ -36,7 +36,7 @@ export const metadata = {
     title: META_TITLE,
     description: DESCRIPTION,
     url: POST_URL,
-    publishedTime: '2026-12-08',
+    publishedTime: '2026-12-16',
   },
 };
 
@@ -56,8 +56,8 @@ const schema = {
       headline: 'Software Development Life Cycle (SDLC): A Plain-English Guide for Business Owners',
       description:
         'Understand the software development life cycle (SDLC), its seven stages, common models, project costs and security considerations for UK businesses.',
-      datePublished: '2026-12-08',
-      dateModified: '2026-12-08',
+      datePublished: '2026-12-16',
+      dateModified: '2026-12-16',
       inLanguage: 'en-GB',
       articleSection: 'Software Development',
       keywords: [
@@ -387,8 +387,10 @@ export default function SoftwareDevelopmentLifeCyclePage() {
           </span>
           <h1 className="mt-6">{TITLE}</h1>
           <p className="mt-2 inline-flex items-center gap-2 text-sm text-white/80">
+            <span>By Clickmasters</span>
+            <span aria-hidden>•</span>
             <Calendar className="h-4 w-4" aria-hidden />
-            <time dateTime="2026-12-08">8 December 2026</time>
+            <time dateTime="2026-12-16">16 December 2026</time>
           </p>
         </div>
       </section>

@@ -16,6 +16,7 @@ const navLinks = [
   { name: "Projects", href: "/projects" },
   { name: "Resources", href: "/blog", hasMegaMenu: true },
   { name: "About Us", href: "/about" },
+  { name: "Our Team", href: "/our-team" },
   { name: "Contact", href: "/contact" },
 ];
 
