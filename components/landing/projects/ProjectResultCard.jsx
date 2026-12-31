@@ -14,7 +14,7 @@ import {
 import { useSeen } from "./useSeen";
 
 export default function ProjectResultCard({ project }) {
-  const { name, category, description, image, imageAlt, highlights, modules } = project;
+  const { name, category, description, image, imageAlt, highlights, modules, modulesTitle = "Modules delivered" } = project;
   const cardImageRef = useRef(null);
   const [fullImage, setFullImage] = useState(image);
   const [tagsRef, tagsStatus] = useSeen();
@@ -55,17 +55,19 @@ export default function ProjectResultCard({ project }) {
           <p className="mt-2 font-body text-white/70">{description}</p>
         </div>
 
-        <dl className="mt-6 grid grid-cols-3 divide-x divide-accent/30 rounded-2xl border border-accent/30 bg-accent/5 py-4 text-center">
-          {highlights.map((item) => (
-            <div key={item.value} className="flex flex-col justify-center px-2">
-              <dt className="font-heading text-sm font-bold text-white sm:text-lg">{item.value}</dt>
-              <dd className="mt-1 font-body text-xs text-white/70 sm:text-sm">{item.label}</dd>
-            </div>
-          ))}
-        </dl>
+        {highlights && (
+          <dl className="mt-6 grid grid-cols-3 divide-x divide-accent/30 rounded-2xl border border-accent/30 bg-accent/5 py-4 text-center">
+            {highlights.map((item) => (
+              <div key={item.value} className="flex flex-col justify-center px-2">
+                <dt className="font-heading text-sm font-bold text-white sm:text-lg">{item.value}</dt>
+                <dd className="mt-1 font-body text-xs text-white/70 sm:text-sm">{item.label}</dd>
+              </div>
+            ))}
+          </dl>
+        )}
 
         <div className="mt-6 mb-7">
-          <h3 className="font-heading text-sm font-semibold text-accent-on-dark">Modules delivered</h3>
+          <h3 className="font-heading text-sm font-semibold text-accent-on-dark">{modulesTitle}</h3>
           <ul ref={tagsRef} data-status={tagsStatus} className="project-tags mt-3 flex flex-wrap gap-2">
             {modules.map((module, index) => (
               <li

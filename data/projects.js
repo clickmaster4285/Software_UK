@@ -1,8 +1,12 @@
 /**
  * Cards on the public /projects page, in display order.
  * To add a project: save its real screenshot as public/projects/<slug>.webp
- * and add an entry here. The grid adapts to the number of entries.
+ * and add an entry here. `highlights` and `modulesTitle` are optional.
  */
+
+// Shown until the real homepage screenshot is added.
+const PLACEHOLDER = "/projects/screenshot-placeholder.svg";
+
 export const projects = [
   {
     slug: "alpha-erp",
@@ -59,5 +63,27 @@ export const projects = [
       "Reports & Analytics",
       "AI Monitoring",
     ],
+  },
+  {
+    slug: "t-tech-solutions-lab",
+    name: "T-Tech Solutions Lab",
+    category: "IT Support and Cybersecurity Website",
+    description:
+      "Website redesign with mega menu, service pages and SEO optimisation for an IT support and cybersecurity company.",
+    image: PLACEHOLDER,
+    imageAlt: "T-Tech Solutions Lab website homepage",
+    modulesTitle: "Work delivered",
+    modules: ["Homepage Redesign", "Mega Menu Design", "Service Pages", "SEO Optimisation", "Content"],
+  },
+  {
+    slug: "sync-fulfilment",
+    name: "Sync Fulfilment",
+    category: "E-commerce Fulfilment Website",
+    description:
+      "Website design, pages and SEO optimisation for a Netherlands fulfilment company serving Bol, Amazon and webshops.",
+    image: PLACEHOLDER,
+    imageAlt: "Sync Fulfilment website homepage",
+    modulesTitle: "Work delivered",
+    modules: ["Website Design", "Service Pages", "SEO Optimisation", "Content"],
   },
 ];
