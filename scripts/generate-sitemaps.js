@@ -134,7 +134,7 @@ const CATEGORIES = [
     routeBuilder: (entry) => `/${entry.slug}`,
     // Dedicated pages in app/(landing)/locations/<slug>/page.js (not in cities.js).
     // Listed only when the page exists in the build, so the sitemap never has a 404.
-    pageSlugs: ['london', 'manchester', 'birmingham', 'leeds'],
+    pageSlugs: ['london', 'manchester', 'birmingham', 'leeds', 'glasgow'],
   },
   {
     key: 'comparisons',
@@ -189,6 +189,7 @@ const STATIC_PAGES = [
   { loc: `${BASE_URL}/locations/london`, changefreq: 'monthly', priority: 0.6 },
   { loc: `${BASE_URL}/locations/manchester`, changefreq: 'monthly', priority: 0.6 },
   { loc: `${BASE_URL}/locations/leeds`, changefreq: 'monthly', priority: 0.6 },
+  { loc: `${BASE_URL}/locations/glasgow`, changefreq: 'monthly', priority: 0.6 },
   { loc: `${BASE_URL}/privacy-policy`, changefreq: 'yearly', priority: 0.3 },
   { loc: `${BASE_URL}/terms-of-service`, changefreq: 'yearly', priority: 0.3 },
   { loc: `${BASE_URL}/cookie-policy`, changefreq: 'yearly', priority: 0.3 },
