@@ -204,7 +204,7 @@ const STATIC_PAGES = [
   { loc: `${BASE_URL}/blog/mvp-prototype-proof-of-concept`, changefreq: 'monthly', priority: 0.6 },
   { loc: `${BASE_URL}/blog/api-integration-explained`, changefreq: 'monthly', priority: 0.6 },
   { loc: `${BASE_URL}/blog/budget-for-custom-software`, changefreq: 'monthly', priority: 0.6 },
-  { loc: `${BASE_URL}/blog/how-ai-is-changing-software-development-in-2027`, changefreq: 'monthly', priority: 0.6 },
+  { loc: `${BASE_URL}/blog/how-ai-is-changing-software-development`, changefreq: 'monthly', priority: 0.6 },
   { loc: `${BASE_URL}/pricing`, changefreq: 'weekly', priority: 0.7 },
   { loc: `${BASE_URL}/projects`, changefreq: 'weekly', priority: 0.7 },
   { loc: `${BASE_URL}/solutions`, changefreq: 'weekly', priority: 0.7 },
