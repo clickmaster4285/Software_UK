@@ -21,7 +21,7 @@ const linkClass =
   'break-words text-primary underline decoration-accent/50 underline-offset-4 hover:text-accent transition-colors';
 
 const heroLinkClass =
-  'break-all underline decoration-white/50 underline-offset-4 hover:decoration-white transition-colors';
+  'underline decoration-white/50 underline-offset-4 hover:decoration-white transition-colors';
 
 // Visible FAQs (answers are lists of paragraphs). The FAQPage schema uses the
 // same questions and answers without the list number.
@@ -506,13 +506,13 @@ function ContactDetails({ className = '' }) {
     <div className={`flex flex-col gap-2 font-body text-lg text-white/85 ${className}`}>
       <p>
         <strong className="text-white">Email:</strong>{' '}
-        <a href={`mailto:${EMAIL}`} className={heroLinkClass}>
+        <a href={`mailto:${EMAIL}`} className={`break-all ${heroLinkClass}`}>
           {EMAIL}
         </a>
       </p>
       <p>
         <strong className="text-white">Phone:</strong>{' '}
-        <a href={PHONE_HREF} className={heroLinkClass}>
+        <a href={PHONE_HREF} className={`whitespace-nowrap ${heroLinkClass}`}>
           {PHONE}
         </a>
       </p>
