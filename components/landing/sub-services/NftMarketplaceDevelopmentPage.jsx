@@ -32,6 +32,7 @@ const faqs = [
     question: 'How much does NFT marketplace development cost?',
     answer: [
       "The NFT marketplace development cost depends on the platform's features, blockchain networks, smart contract requirements, user interface, integrations and administration tools. A focused MVP will have a different scope from a marketplace with multiple networks, auctions and advanced trading features. We assess the requirements before preparing a project estimate.",
+      'Projects typically start from £20,000 to £40,000 and take around 10 to 16 weeks for a marketplace MVP with minting, listing and fixed-price sales. Final price and timeline depend on your project requirements, features and integrations. Independent security audits, network fees, third-party services and VAT are charged separately where they apply.',
       'Discovery is paid; if the project proceeds, the discovery fee is adjusted against the project cost.',
     ],
   },
