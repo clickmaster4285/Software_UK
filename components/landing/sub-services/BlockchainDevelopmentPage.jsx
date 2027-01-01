@@ -41,7 +41,7 @@ const faqs = [
   {
     question: 'How much does blockchain development cost in the UK?',
     answer:
-      'The cost depends on the application, network, smart contract complexity, integrations, security requirements and testing scope. A project involving a focused blockchain feature has different requirements from an enterprise platform with dashboards and several integrations. We assess the requirements before discussing the project scope and cost. Discovery is paid; if the project proceeds, the discovery fee is adjusted against the project cost.',
+      'The cost depends on the application, network, smart contract complexity, integrations, security requirements and testing scope. A project involving a focused blockchain feature has different requirements from an enterprise platform with dashboards and several integrations. We assess the requirements before discussing the project scope and cost. Projects typically start from £10,000 to £25,000 and take around 8 to 12 weeks for a defined first scope. Final price and timeline depend on your project requirements, features and integrations. Independent security audits, network fees, third-party services and VAT are charged separately where they apply. Discovery is paid; if the project proceeds, the discovery fee is adjusted against the project cost.',
   },
   {
     question: 'How long does it take to develop a blockchain application?',

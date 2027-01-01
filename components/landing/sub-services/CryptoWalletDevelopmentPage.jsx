@@ -44,6 +44,7 @@ const faqs = [
     question: 'How much does crypto wallet development cost?',
     answer: [
       'The cost depends on the application features, supported networks, integrations, platforms, transaction workflows and testing scope. A basic wallet application has different requirements from a multi-chain platform with several integrations. We define the requirements before preparing a project estimate.',
+      'Projects typically start from £20,000 to £40,000 and take around 10 to 16 weeks for a non-custodial wallet MVP on one network. Final price and timeline depend on your project requirements, features and integrations. Independent security audits, network fees, third-party services and VAT are charged separately where they apply.',
       'Discovery is paid; if the project proceeds, the discovery fee is adjusted against the project cost.',
     ],
   },

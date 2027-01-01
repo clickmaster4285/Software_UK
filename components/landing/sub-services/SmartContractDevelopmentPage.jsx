@@ -36,7 +36,7 @@ const faqs = [
   {
     question: 'How much does custom smart contract development cost?',
     answer:
-      'The cost depends on contract complexity, business logic, network choice, integrations, testing and security requirements. A simple contract has a different scope from a connected application with multiple contracts and external services. Discovery is paid; if the project proceeds, the discovery fee is adjusted against the project cost. We discuss requirements before preparing a project estimate.',
+      'The cost depends on contract complexity, business logic, network choice, integrations, testing and security requirements. A simple contract has a different scope from a connected application with multiple contracts and external services. Projects typically start from £5,000 to £12,000 and take around 3 to 6 weeks for one standard contract with testing. Final price and timeline depend on your project requirements, features and integrations. Independent security audits, network fees, third-party services and VAT are charged separately where they apply. Discovery is paid; if the project proceeds, the discovery fee is adjusted against the project cost. We discuss requirements before preparing a project estimate.',
   },
   {
     question: 'How long does smart contract development take?',
