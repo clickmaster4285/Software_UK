@@ -39,6 +39,7 @@ const faqs = [
     question: 'How much does dApp development cost?',
     answer: [
       'dApp development cost depends on the features, application architecture, selected blockchain, wallet integrations, contract requirements, backend services, testing and deployment scope. A small proof of concept will require a different budget from a production application with multiple workflows and integrations.',
+      'Projects typically start from £15,000 to £35,000 and take around 8 to 14 weeks for a single-network MVP with wallet connection. Final price and timeline depend on your project requirements, features and integrations. Independent security audits, network fees, third-party services and VAT are charged separately where they apply.',
       'Discovery is paid; if the project proceeds, the discovery fee is adjusted against the project cost.',
     ],
   },

@@ -1,6 +1,6 @@
 // /locations/leeds — supplied content; takes priority over locations/[slug].
 import JsonLd from '@/components/JsonLd';
-import { breadcrumbSchema, faqSchema, serviceSchema, siteConfig } from '@/app/metadata-config';
+import { breadcrumbSchema, faqSchema, serviceSchema, siteConfig, webPageSchema } from '@/app/metadata-config';
 import { withEditedPageSeo } from '@/lib/erp-edits';
 import LeedsLocationPage, {
   LEEDS_META_TITLE,
@@ -10,6 +10,11 @@ import LeedsLocationPage, {
 
 const PATH = '/locations/leeds';
 const PAGE_URL = `${siteConfig.url}${PATH}`;
+// Social share image (/og/services.webp does not exist, so use one in /public).
+const SHARE_IMAGE = {
+  url: `${siteConfig.url}/landing/main-services/hero-bg.webp`,
+  alt: LEEDS_META_TITLE,
+};
 
 export const revalidate = 300;
 
@@ -26,11 +31,13 @@ export async function generateMetadata() {
       siteName: siteConfig.name,
       locale: 'en_GB',
       type: 'website',
+      images: [SHARE_IMAGE],
     },
     twitter: {
       card: 'summary_large_image',
       title: LEEDS_META_TITLE,
       description: LEEDS_META_DESCRIPTION,
+      images: [SHARE_IMAGE],
     },
   });
 }
@@ -38,6 +45,13 @@ export async function generateMetadata() {
 export default function LeedsPage() {
   return (
     <>
+      {/* The Service schema below points to this #webpage node. */}
+      <JsonLd
+        schema={{
+          ...webPageSchema(LEEDS_META_TITLE, LEEDS_META_DESCRIPTION, PAGE_URL),
+          mainEntity: { '@id': `${PAGE_URL}/#service` },
+        }}
+      />
       <JsonLd
         schema={{
           ...serviceSchema('Software Development Services', LEEDS_META_DESCRIPTION, PAGE_URL),
