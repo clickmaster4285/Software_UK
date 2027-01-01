@@ -77,6 +77,12 @@ const nextConfig = {
         destination: '/blog/how-to-choose-a-software-development-company-in-the-uk',
         statusCode: 301,
       },
+      // AI article moved to its short URL — explicit 301.
+      {
+        source: '/blog/how-ai-is-changing-software-development-in-2027',
+        destination: '/blog/how-ai-is-changing-software-development',
+        statusCode: 301,
+      },
       // Mobile main page now lives at its sub-service URL — explicit 301.
       {
         source: '/mobile-development',

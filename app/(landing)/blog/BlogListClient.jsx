@@ -117,7 +117,7 @@ const staticPosts = [
     href: '/blog/budget-for-custom-software',
   },
   {
-    key: 'static:how-ai-is-changing-software-development-in-2027',
+    key: 'static:how-ai-is-changing-software-development',
     title: 'AI in Software Development: How AI Is Changing Software Development in 2027',
     excerpt:
       'Discover how AI is changing software development in 2027, from coding agents and automation to business productivity, software quality and security.',
@@ -125,7 +125,8 @@ const staticPosts = [
     image: '/assets/software-development-icon.webp',
     imageFit: 'contain',
     createdAt: '2026-12-31T12:00:00Z',
-    href: '/blog/how-ai-is-changing-software-development-in-2027',
+    // Full URL so the link never points at the www host.
+    href: 'https://clickmasterssoftwaredevelopmentcompany.co.uk/blog/how-ai-is-changing-software-development',
   },
 ];
 
