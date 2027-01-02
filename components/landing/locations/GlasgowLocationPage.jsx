@@ -483,9 +483,9 @@ function PhoneLine({ label }) {
 
 export default function GlasgowLocationPage() {
   return (
-    <div className="min-h-screen bg-background pt-18 relative overflow-x-clip">
+    <div className="min-h-screen bg-background relative overflow-x-clip">
       {/* Hero */}
-      <section className="relative overflow-hidden py-20 md:py-28" style={heroGradient}>
+      <section className="relative overflow-hidden pt-38 pb-20 md:pt-46 md:pb-28" style={heroGradient}>
         <div
           className="pointer-events-none absolute inset-0 opacity-[0.08]"
           aria-hidden
