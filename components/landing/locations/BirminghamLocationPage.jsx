@@ -3,7 +3,7 @@
 // All copy, links and FAQs are used exactly as supplied — do not rewrite, add
 // or remove text here without an updated content brief.
 // The page serves businesses in Birmingham: never add a Birmingham office or address claim.
-// Links: only the URLs from the brief, shown as plain URLs, each linked once.
+// Links: only the URLs from the brief, on anchor words (never a visible URL), each linked once.
 import Link from 'next/link';
 import { ChevronDown } from 'lucide-react';
 
@@ -11,12 +11,13 @@ export const BIRMINGHAM_META_TITLE = 'Software Development Company Birmingham | 
 export const BIRMINGHAM_META_DESCRIPTION =
   'Clickmasters provides software development services for Birmingham businesses, including custom software, web and mobile apps, AI, UI/UX design and ongoing support.';
 
+const SITE = 'https://clickmasterssoftwaredevelopmentcompany.co.uk';
+
 const EMAIL = 'sales@clickmasterssoftwaredevelopmentcompany.co.uk';
 const PHONE = '+44 7988 576086';
 const PHONE_HREF = 'tel:+447988576086';
 
-const linkClass =
-  'break-all text-primary underline decoration-accent/50 underline-offset-4 hover:text-accent transition-colors';
+const linkClass = 'text-accent underline-offset-4 hover:underline';
 
 const heroLinkClass =
   'break-all underline decoration-white/50 underline-offset-4 hover:decoration-white transition-colors';
@@ -94,14 +95,19 @@ const experience = [
   { value: '99.9%', label: 'Uptime' },
 ];
 
-// URLs inside any paragraph are turned into links by <Blocks>.
+// A block is a plain paragraph (string) or a list of parts, where
+// { label, href } is linked anchor text.
 const about = [
   'Every business has its own processes, systems and challenges. Off-the-shelf software can be useful, but it may not support the way your team works. You may need to change your process to fit the software, rely on several separate tools or repeat tasks that could be automated.',
   'Custom software gives you another option. It is designed around your requirements, users and existing systems. It can bring information into one place, reduce manual work and give your business more control over its digital processes.',
   'Clickmasters provides software development services to businesses in Birmingham and across the UK. We work with organisations that need a new application, a business system, a customer-facing platform or improvements to software they already use. As a custom software development company, Birmingham businesses can approach us for tailored applications; our focus is on understanding the work the software needs to support.',
   'Our work covers the full development journey, from understanding requirements and planning the solution to design, development, testing and deployment. We consider how the software will be used in daily operations, how it will connect with other systems and what may need to change as the business grows.',
   'A useful software project does not start with a list of features. It starts with the problem. For example, a team may struggle to track orders across spreadsheets, manage customer information in separate systems or share updates between office and field staff. The right solution depends on the cause of the problem, the people affected and the result the business needs.',
-  'You can learn more about our wider approach to software development here: https://clickmasterssoftwaredevelopmentcompany.co.uk/software-development',
+  [
+    'You can learn more about our wider approach to ',
+    { label: 'software development', href: `${SITE}/software-development` },
+    ' here.',
+  ],
 ];
 
 const services = [
@@ -117,7 +123,7 @@ const services = [
     text: [
       'We build websites and web applications for businesses that need more than a basic online presence. A web application can support customer accounts, staff dashboards, online services, business processes and data management through a browser.',
       'The work may include frontend interfaces, backend development, database design, API connections and responsive layouts. We consider how the application performs across devices and how users complete important tasks. If you are comparing a web development company Birmingham businesses can work with, look beyond the appearance of a website and consider its functionality, performance and ability to support your business processes.',
-      'Explore our web development services: https://clickmasterssoftwaredevelopmentcompany.co.uk/web-development',
+      ['Explore our ', { label: 'web development services', href: `${SITE}/web-development` }, '.'],
     ],
   },
   {
@@ -126,7 +132,11 @@ const services = [
       'A mobile app can give customers, employees or partners access to services and information while away from a desktop computer.',
       'We develop mobile applications for business and customer needs. Depending on the project, may include account management, bookings, notifications, digital forms, staff workflows and connections to existing business systems.',
       'The choice between native and cross-platform development depends on the required features, devices, performance needs and long-term plans. Businesses evaluating a mobile app development company birmingham should consider how the app will serve its users and connect with the systems they already use.',
-      'Read more about mobile app development: https://clickmasterssoftwaredevelopmentcompany.co.uk/mobile-development/mobile-app-development',
+      [
+        'Read more about ',
+        { label: 'mobile app development', href: `${SITE}/mobile-development/mobile-app-development` },
+        '.',
+      ],
     ],
   },
   {
@@ -135,7 +145,7 @@ const services = [
       'AI can help when a task involves large amounts of information, repeated decisions or manual work that follows a clear process. Possible applications include document processing, data extraction, intelligent search, text analysis and workflow automation.',
       'We assess the business problem before suggesting AI. Not every process needs a machine learning model or generative AI. Sometimes a standard software integration or a simple automated workflow is more suitable.',
       'Any AI solution should have a clear purpose, suitable data, defined limits and a way for people to review important outputs.',
-      'Explore our AI development services: https://clickmasterssoftwaredevelopmentcompany.co.uk/artificial-intelligence-ai',
+      ['Explore our ', { label: 'AI development services', href: `${SITE}/artificial-intelligence-ai` }, '.'],
     ],
   },
   {
@@ -322,7 +332,13 @@ const areas = [
 ];
 
 const areasOutro = [
-  'Projects can be discussed remotely, with communication and delivery arrangements agreed around the needs of the business. Our services are not limited to one local area. We also serve businesses across the UK. You can also read about our services for businesses in London https://clickmasterssoftwaredevelopmentcompany.co.uk/locations/london and Manchester https://clickmasterssoftwaredevelopmentcompany.co.uk/locations/manchester',
+  [
+    'Projects can be discussed remotely, with communication and delivery arrangements agreed around the needs of the business. Our services are not limited to one local area. We also serve businesses across the UK. You can also read about our services for businesses in ',
+    { label: 'London', href: `${SITE}/locations/london` },
+    ' and ',
+    { label: 'Manchester', href: `${SITE}/locations/manchester` },
+    '.',
+  ],
   'If your organisation operates across several locations, we can discuss how the software should support users, teams and processes in each location.',
 ];
 
@@ -335,19 +351,20 @@ function H2({ children }) {
   );
 }
 
-// Paragraphs; any plain URL in the text becomes a link showing that same URL.
 function Blocks({ blocks = [], className = 'mt-4 text-base md:text-lg' }) {
-  return blocks.map((block) => (
-    <p key={block} className={`font-body leading-7 text-slate-600 ${className}`}>
-      {block.split(/(https:\/\/\S+)/).map((part) =>
-        part.startsWith('https://') ? (
-          <Link key={part} href={part} className={linkClass}>
-            {part}
-          </Link>
-        ) : (
-          part
-        )
-      )}
+  return blocks.map((block, i) => (
+    <p key={i} className={`font-body leading-7 text-slate-600 ${className}`}>
+      {typeof block === 'string'
+        ? block
+        : block.map((part) =>
+            typeof part === 'string' ? (
+              part
+            ) : (
+              <Link key={part.href} href={part.href} className={linkClass}>
+                {part.label}
+              </Link>
+            )
+          )}
     </p>
   ));
 }
