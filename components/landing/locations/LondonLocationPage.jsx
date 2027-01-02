@@ -17,7 +17,7 @@ const EMAIL = 'sales@clickmasterssoftwaredevelopmentcompany.co.uk';
 const PHONE = '+44 7988 576086';
 const PHONE_HREF = 'tel:+447988576086';
 
-const linkClass = 'text-primary underline decoration-accent/50 underline-offset-4 hover:text-accent transition-colors';
+const linkClass = 'text-accent underline-offset-4 hover:underline';
 
 const heroLinkClass =
   'break-all underline decoration-white/50 underline-offset-4 hover:decoration-white transition-colors';

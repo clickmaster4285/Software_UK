@@ -3,7 +3,7 @@
 // All copy, links and FAQs are used exactly as supplied — do not rewrite, add
 // or remove text here without an updated content brief.
 // The page serves businesses in Leeds: never add a Leeds office or address claim.
-// Links: only the URLs from the brief, shown as plain URLs, each linked once.
+// Links: only the URLs from the brief, on anchor words (never a visible URL), each linked once.
 import Link from 'next/link';
 import { ArrowRight, ChevronDown } from 'lucide-react';
 
@@ -17,8 +17,7 @@ const EMAIL = 'sales@clickmasterssoftwaredevelopmentcompany.co.uk';
 const PHONE = '+44 7988 576086';
 const PHONE_HREF = 'tel:+447988576086';
 
-const linkClass =
-  'break-words text-primary underline decoration-accent/50 underline-offset-4 hover:text-accent transition-colors';
+const linkClass = 'text-accent underline-offset-4 hover:underline';
 
 const heroLinkClass =
   'underline decoration-white/50 underline-offset-4 hover:decoration-white transition-colors';
@@ -97,7 +96,8 @@ const companyFigures = [
 ];
 
 // Content entries: { title, text, items, outro }. A block in text/outro is a
-// plain paragraph (string) or a list of parts, where { href } is a linked URL.
+// plain paragraph (string) or a list of parts, where
+// { label, href } is linked anchor text.
 const about = [
   {
     title: 'Software built around your business requirements',
@@ -143,7 +143,7 @@ const services = [
       'We develop applications for business operations, internal systems, customer-facing services and digital products. The scope may include user accounts, dashboards, approval processes, reporting, databases and integrations.',
       "Businesses comparing bespoke software development companies Leeds should look beyond a supplier's service list. Consider how well the proposed solution addresses your workflows, data, integrations and plans for future changes.",
       'If you are looking for a custom software development company Leeds, start by defining the business problem and the outcomes the software needs to support.',
-      ['Explore our software development services: ', { href: `${SITE}/software-development` }],
+      ['Explore our ', { label: 'software development services', href: `${SITE}/software-development` }, '.'],
     ],
   },
   {
@@ -154,7 +154,7 @@ const services = [
       'When comparing the best web development companies Leeds, assess their ability to understand your users, build the required functionality and connect the website or application to your existing systems.',
       'A web development company Leeds businesses choose should also explain how the solution will be tested, deployed and maintained.',
       "For organisations considering WordPress, wordpress web development services Leeds may be suitable for content-led websites and business sites that can use the platform's features and supported extensions. The choice should depend on the site's functionality, performance needs and long-term maintenance requirements.",
-      ['Explore our web development services: ', { href: `${SITE}/web-development` }],
+      ['Explore our ', { label: 'web development services', href: `${SITE}/web-development` }, '.'],
     ],
   },
   {
@@ -164,7 +164,11 @@ const services = [
       'We develop mobile applications around their intended users and purpose. Depending on the project, requirements may include account access, forms, notifications, data views and connections to backend systems.',
       'The right approach depends on the product. A mobile app may be suitable when users need regular access to device-based features or a dedicated mobile experience. A responsive web application may be more practical when users mainly need browser access.',
       'When choosing a mobile app development company Leeds businesses should consider the target users, required features, supported devices, backend integrations and ongoing maintenance.',
-      ['Learn about our mobile app development services: ', { href: `${SITE}/mobile-development/mobile-app-development` }],
+      [
+        'Learn about our ',
+        { label: 'mobile app development services', href: `${SITE}/mobile-development/mobile-app-development` },
+        '.',
+      ],
     ],
   },
   {
@@ -173,7 +177,7 @@ const services = [
       'AI can help with tasks that involve large amounts of information, repeated decisions or language-based interaction. However, it should solve a defined problem rather than be added simply because it is available.',
       'Potential applications include document processing, information extraction, business workflow automation, AI-powered assistants and data analysis. The right solution depends on the quality of the available data, the task, the level of human review required and the impact of an incorrect result.',
       'We can help assess where AI may add value and how it could fit into an existing application or business process.',
-      ['Explore our AI development services: ', { href: `${SITE}/artificial-intelligence-ai` }],
+      ['Explore our ', { label: 'AI development services', href: `${SITE}/artificial-intelligence-ai` }, '.'],
     ],
   },
   {
@@ -429,12 +433,13 @@ const areas = [
 const areasOutro = [
   'Whether your team operates from one location or across several sites, the project can be planned around your users, systems and working requirements.',
   [
-    'We also serve businesses in other parts of the UK. You can explore our pages for London ',
-    { href: `${SITE}/locations/london` },
-    ' , Manchester ',
-    { href: `${SITE}/locations/manchester` },
-    ' and Birmingham ',
-    { href: `${SITE}/locations/birmingham` },
+    'We also serve businesses in other parts of the UK. You can explore our pages for ',
+    { label: 'London', href: `${SITE}/locations/london` },
+    ', ',
+    { label: 'Manchester', href: `${SITE}/locations/manchester` },
+    ' and ',
+    { label: 'Birmingham', href: `${SITE}/locations/birmingham` },
+    '.',
   ],
 ];
 
@@ -465,7 +470,7 @@ function Blocks({ blocks = [], className = 'mt-4 text-base md:text-lg' }) {
               part
             ) : (
               <Link key={part.href} href={part.href} className={linkClass}>
-                {part.href}
+                {part.label}
               </Link>
             )
           )}

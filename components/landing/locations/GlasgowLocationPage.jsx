@@ -3,7 +3,7 @@
 // All copy, links and FAQs are used exactly as supplied — do not rewrite, add
 // or remove text here without an updated content brief.
 // The page serves businesses in Glasgow: never add a Glasgow office or address claim.
-// Links: only the URLs from the brief, shown as plain URLs, each linked once.
+// Links: only the URLs from the brief, on anchor words (never a visible URL), each linked once.
 import Link from 'next/link';
 import { ChevronDown } from 'lucide-react';
 
@@ -17,8 +17,7 @@ const EMAIL = 'sales@clickmasterssoftwaredevelopmentcompany.co.uk';
 const PHONE = '+44 7988 576086';
 const PHONE_HREF = 'tel:+447988576086';
 
-const linkClass =
-  'break-words text-primary underline decoration-accent/50 underline-offset-4 hover:text-accent transition-colors';
+const linkClass = 'text-accent underline-offset-4 hover:underline';
 
 const heroLinkClass =
   'underline decoration-white/50 underline-offset-4 hover:decoration-white transition-colors';
@@ -84,8 +83,8 @@ const companyFigures = [
   { value: '99.9%', label: 'Uptime' },
 ];
 
-// A block is a plain paragraph (string) or a list of parts, where { href } is a
-// linked URL and { strong } is bold text. Entries: { title, text, items, outro }.
+// A block is a plain paragraph (string) or a list of parts, where
+// { label, href } is linked anchor text and { strong } is bold text. Entries: { title, text, items, outro }.
 const about = {
   text: [
     'Every business has its own processes, users and goals. Off-the-shelf software can work well for common tasks. But it may not support the way your organisation operates. You may need several tools to complete one process, move information between spreadsheets or rely on manual checks to keep records accurate.',
@@ -103,7 +102,7 @@ const about = {
   ],
   outro: [
     'We build software for specific business needs, not simply to add more technology. If an existing product or a simpler process is a better fit, that should be part of the discussion.',
-    ['Learn more about Clickmasters: ', { href: `${SITE}/` }],
+    ['Learn more about ', { label: 'Clickmasters', href: `${SITE}/` }, '.'],
   ],
 };
 
@@ -113,13 +112,20 @@ const services = [
     text: [
       'Our software development services cover business applications, digital products and internal systems. We work on projects that need planning, design, engineering, testing and deployment.',
       'This can include customer portals, staff platforms, management systems, SaaS products and tools that connect different parts of a business.',
-      ['Explore our software development services: ', { href: `${SITE}/software-development` }],
+      ['Explore our ', { label: 'software development services', href: `${SITE}/software-development` }, '.'],
     ],
   },
   {
     title: 'Custom Software Development',
     text: [
-      'A custom software development company should understand your business process before recommending a technical solution. We build applications around your workflows, users and operating needs.',
+      [
+        'A ',
+        {
+          label: 'custom software development',
+          href: `${SITE}/software-development/custom-software-development`,
+        },
+        ' company should understand your business process before recommending a technical solution. We build applications around your workflows, users and operating needs.',
+      ],
       'Examples include:',
     ],
     items: [
@@ -131,17 +137,18 @@ const services = [
       'Reporting dashboards and business applications.',
     ],
     outro: [
-      'Custom software can be useful when standard products do not support your requirements or when separate subscriptions create extra work.',
-      [{ href: `${SITE}/software-development/custom-software-development` }],
-    ],
+      'Custom software can be useful when standard products do not support your requirements or when separate subscriptions create extra work.',    ],
   },
   {
     title: 'Web Development',
     text: [
       'We develop websites, web applications and browser-based platforms for business use. A web application can give customers, staff or business partners secure access to information and services.',
       'Projects may include customer portals, booking platforms, dashboards, online systems and SaaS applications. We consider the front end, back end, database, user access and integrations as part of the wider solution.',
-      'Businesses comparing web development companies glasgow can consider us for projects that involve more than a basic website. We can discuss the features and technical needs.',
-      [{ href: `${SITE}/web-development` }],
+      [
+        'Businesses comparing ',
+        { label: 'web development', href: `${SITE}/web-development` },
+        ' companies glasgow can consider us for projects that involve more than a basic website. We can discuss the features and technical needs.',
+      ],
     ],
   },
   {
@@ -158,18 +165,23 @@ const services = [
       'Mobile products for startups and new digital services.',
     ],
     outro: [
-      'The right approach depends on the required features, user experience, device needs and future plans. If you need a mobile app development company glasgow businesses can work with remotely, we can discuss your project requirements.',
-      [{ href: `${SITE}/mobile-development/mobile-app-development` }],
+      [
+        'The right approach depends on the required features, user experience, device needs and future plans. If you need a ',
+        { label: 'mobile app development', href: `${SITE}/mobile-development/mobile-app-development` },
+        ' company glasgow businesses can work with remotely, we can discuss your project requirements.',
+      ],
     ],
   },
   {
     title: 'AI and Machine Learning',
     text: [
-      'AI can help businesses process information, find patterns and automate suitable tasks. We develop AI-powered software for use cases such as document processing, knowledge assistants, customer service automation and predictive analytics.',
+      [
+        'AI can help businesses process information, find patterns and automate suitable tasks. We develop ',
+        { label: 'AI-powered software', href: `${SITE}/artificial-intelligence-ai` },
+        ' for use cases such as document processing, knowledge assistants, customer service automation and predictive analytics.',
+      ],
       'Machine learning can support classification, forecasting, recommendations and other data-led tasks. The value depends on the quality of the available data and how well the model fits the business problem.',
-      'We consider data handling, integration, testing and human review where a decision needs oversight. AI should solve a clear problem rather than add complexity without a business reason.',
-      [{ href: `${SITE}/artificial-intelligence-ai` }],
-    ],
+      'We consider data handling, integration, testing and human review where a decision needs oversight. AI should solve a clear problem rather than add complexity without a business reason.',    ],
   },
   {
     title: 'Data Development and Analytics',
@@ -393,10 +405,10 @@ const otherLocations = {
     'We also work with businesses in other UK locations:',
   ],
   items: [
-    ['London: ', { href: `${SITE}/locations/london` }],
-    ['Manchester: ', { href: `${SITE}/locations/manchester` }],
-    ['Birmingham: ', { href: `${SITE}/locations/birmingham` }],
-    ['Leeds: ', { href: `${SITE}/locations/leeds` }],
+    [{ label: 'London', href: `${SITE}/locations/london` }],
+    [{ label: 'Manchester', href: `${SITE}/locations/manchester` }],
+    [{ label: 'Birmingham', href: `${SITE}/locations/birmingham` }],
+    [{ label: 'Leeds', href: `${SITE}/locations/leeds` }],
   ],
 };
 
@@ -427,7 +439,7 @@ function Parts({ block }) {
     }
     return (
       <Link key={part.href} href={part.href} className={linkClass}>
-        {part.href}
+        {part.label}
       </Link>
     );
   });

@@ -3,7 +3,7 @@
 // All copy, links and FAQs are used exactly as supplied — do not rewrite, add
 // or remove text here without an updated content brief.
 // The page serves businesses in Edinburgh: never add an Edinburgh office or address claim.
-// Links: only the URLs from the brief, shown as plain URLs, each linked once.
+// Links: only the URLs from the brief, on anchor words (never a visible URL), each linked once.
 import Link from 'next/link';
 import { ChevronDown } from 'lucide-react';
 
@@ -17,8 +17,7 @@ const EMAIL = 'sales@clickmasterssoftwaredevelopmentcompany.co.uk';
 const PHONE = '+44 7988 576086';
 const PHONE_HREF = 'tel:+447988576086';
 
-const linkClass =
-  'break-words text-primary underline decoration-accent/50 underline-offset-4 hover:text-accent transition-colors';
+const linkClass = 'text-accent underline-offset-4 hover:underline';
 
 const heroLinkClass =
   'underline decoration-white/50 underline-offset-4 hover:decoration-white transition-colors';
@@ -85,8 +84,8 @@ const companyFigures = [
   { value: '99.9%', label: 'Uptime' },
 ];
 
-// A block is a plain paragraph (string) or a list of parts, where { href } is a
-// linked URL. Entries: { title, text, items }.
+// A block is a plain paragraph (string) or a list of parts, where
+// { label, href } is linked anchor text. Entries: { title, text }.
 const about = {
   text: [
     "Edinburgh has a strong business and technology environment. Its economy includes financial services, fintech, software, higher education, tourism, professional services and research-led organisations. The city's technology sector also supports work in artificial intelligence, data, gaming and travel technology.",
@@ -95,7 +94,7 @@ const about = {
     'Clickmasters works with Edinburgh businesses remotely to address these needs. We start by understanding the business problem, the people who will use the software and the systems already in place. We then assess the technical requirements and agree on a suitable development approach.',
     'Our services cover the full software development process, from planning and UI/UX design to development, testing, deployment and ongoing support.',
     'We do not assume that every business needs a completely new platform. Sometimes an existing product, integration or focused improvement is the better choice. Our aim is to help you choose an approach that fits your requirements.',
-    ['Learn more about Clickmasters: ', { href: `${SITE}/` }],
+    ['Learn more about ', { label: 'Clickmasters', href: `${SITE}/` }, '.'],
   ],
 };
 
@@ -106,8 +105,12 @@ const services = [
       'Off-the-shelf software may not support every business process. Custom software gives you an application built around your users, workflows and requirements.',
       'We develop business applications, management systems, customer portals, internal platforms and workflow tools. These can help reduce repetitive tasks, organise information and give teams a clearer way to manage daily work.',
       [
-        'Explore our custom software development services: ',
-        { href: `${SITE}/software-development/custom-software-development` },
+        'Explore our ',
+        {
+          label: 'custom software development services',
+          href: `${SITE}/software-development/custom-software-development`,
+        },
+        '.',
       ],
     ],
   },
@@ -116,7 +119,7 @@ const services = [
     text: [
       'We develop software for business operations, digital products and specific technical requirements. This can include planning, architecture, frontend and backend development, databases, APIs and system integration.',
       'If you are comparing software development companies in Edinburgh, look beyond the initial feature list. Consider how each provider handles requirements, technical risks, testing, documentation and future changes.',
-      ['Read about our software development services: ', { href: `${SITE}/software-development` }],
+      ['Read about our ', { label: 'software development services', href: `${SITE}/software-development` }, '.'],
     ],
   },
   {
@@ -125,7 +128,7 @@ const services = [
       'We build business websites, web applications, customer portals, e-commerce platforms and custom online systems.',
       'A web application can help customers submit information, manage accounts, make bookings or access services. Internal web platforms can support staff, reporting and business workflows.',
       'Our web development work can also include backend systems, database design, API connections, responsive interfaces and improvements to existing websites. We provide custom web development services Edinburgh businesses can use to support their specific workflows and customer needs. For Magento projects, look for the experience expected from a magento web development company edinburgh businesses can work with. When comparing web development companies edinburgh businesses should consider technical capability, integrations, ongoing support and the needs of their own project.',
-      ['Explore our web development services: ', { href: `${SITE}/web-development` }],
+      ['Explore our ', { label: 'web development services', href: `${SITE}/web-development` }, '.'],
     ],
   },
   {
@@ -134,7 +137,11 @@ const services = [
       'We develop mobile applications for businesses that need customer-facing products or tools for their teams.',
       'Depending on the project, an app may support bookings, payments, account management, field operations, customer communication or access to business information.',
       'The right approach depends on the required features, devices, integrations and user experience. We consider these needs before recommending a mobile development approach.',
-      ['Explore mobile app development: ', { href: `${SITE}/mobile-development/mobile-app-development` }],
+      [
+        'Explore ',
+        { label: 'mobile app development', href: `${SITE}/mobile-development/mobile-app-development` },
+        '.',
+      ],
     ],
   },
   {
@@ -143,7 +150,7 @@ const services = [
       'Artificial intelligence can help businesses handle information, support users and improve selected workflows. We develop AI solutions based on practical business requirements.',
       'Potential applications include document processing, intelligent search, AI assistants, data analysis and workflow automation. We also consider data quality, privacy, accuracy and the need for human review.',
       'AI should solve a clear problem. It should not be added to a project simply because it is popular.',
-      ['Explore our AI development services: ', { href: `${SITE}/artificial-intelligence-ai` }],
+      ['Explore our ', { label: 'AI development services', href: `${SITE}/artificial-intelligence-ai` }, '.'],
     ],
   },
   {
@@ -376,14 +383,19 @@ const areas = [
 
 const otherLocations = {
   text: [
-    'We also work with businesses in other parts of the UK. You can explore our location pages for London, Manchester, Birmingham, Leeds and Glasgow:',
-  ],
-  items: [
-    [{ href: `${SITE}/locations/london` }],
-    [{ href: `${SITE}/locations/manchester` }],
-    [{ href: `${SITE}/locations/birmingham` }],
-    [{ href: `${SITE}/locations/leeds` }],
-    [{ href: `${SITE}/locations/glasgow` }],
+    [
+      'We also work with businesses in other parts of the UK. You can explore our location pages for ',
+      { label: 'London', href: `${SITE}/locations/london` },
+      ', ',
+      { label: 'Manchester', href: `${SITE}/locations/manchester` },
+      ', ',
+      { label: 'Birmingham', href: `${SITE}/locations/birmingham` },
+      ', ',
+      { label: 'Leeds', href: `${SITE}/locations/leeds` },
+      ' and ',
+      { label: 'Glasgow', href: `${SITE}/locations/glasgow` },
+      '.',
+    ],
   ],
 };
 
@@ -407,7 +419,7 @@ function Parts({ block }) {
     if (typeof part === 'string') return part;
     return (
       <Link key={part.href} href={part.href} className={linkClass}>
-        {part.href}
+        {part.label}
       </Link>
     );
   });
@@ -422,20 +434,7 @@ function Blocks({ blocks = [], className = 'mt-4 text-base md:text-lg' }) {
 }
 
 function Entry({ entry }) {
-  return (
-    <>
-      <Blocks blocks={entry.text} />
-      {entry.items && (
-        <ul className="mt-4 list-disc space-y-2 pl-5 font-body text-base md:text-lg leading-7 text-slate-600 marker:text-accent">
-          {entry.items.map((item, i) => (
-            <li key={i}>
-              <Parts block={item} />
-            </li>
-          ))}
-        </ul>
-      )}
-    </>
-  );
+  return <Blocks blocks={entry.text} />;
 }
 
 function ContactLines() {
